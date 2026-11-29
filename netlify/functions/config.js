@@ -5,5 +5,6 @@ exports.handler = async () => json(200, {
   supabaseAnonKey: process.env.SUPABASE_ANON_KEY || '',
   upiId: process.env.UPI_ID || '',
   upiName: process.env.UPI_NAME || 'BimaPrep',
+  gateway: (process.env.CASHFREE_APP_ID && process.env.CASHFREE_SECRET_KEY) ? 'cashfree' : ((process.env.RAZORPAY_KEY_ID && process.env.RAZORPAY_KEY_SECRET) ? 'razorpay' : null),
   paymentsLive: (process.env.PAYMENTS_LIVE || 'false') === 'true',
 });
