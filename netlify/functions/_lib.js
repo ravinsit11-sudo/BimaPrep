@@ -97,7 +97,7 @@ async function cfCreateOrder(orderId, amountRupees, customer, notes) {
   const r = await fetch(cfBase() + '/orders', { method: 'POST', headers: cfHeaders(), body: JSON.stringify({
     order_id: String(orderId), order_amount: Number(amountRupees.toFixed(2)), order_currency: 'INR',
     customer_details: { customer_id: customer.id, customer_email: customer.email || undefined, customer_phone: customer.phone || '9999999999', customer_name: customer.name || undefined },
-    order_meta: { notify_url: 'https://bimaprep.in/.netlify/functions/cashfree-webhook', return_url: 'https://bimaprep.in/#mypapers' },
+    order_meta: { notify_url: 'https://bimaprep.in/.netlify/functions/cashfree-webhook', return_url: 'https://bimaprep.in/?cf_order={order_id}#mypapers' },
     order_note: notes || '' }) });
   const d = await r.json();
   if (!r.ok) throw new Error((d && d.message) || 'Cashfree order failed');
