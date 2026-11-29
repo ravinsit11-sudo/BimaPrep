@@ -438,7 +438,7 @@ footer .wrap{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
 
 </main>
 
-<footer><div class="wrap"><span>© BimaPrep · bimaprep.in · website only, no mobile app · <small style="opacity:.6">v35</small> · <a href="#legal">Privacy · Terms · Refunds</a> · Not affiliated with IRDAI, III or any insurer</span><span>Sources: Insurance Act 1938 · IRDA Act 1999 · IRDAI regulations & master circulars 2024 · PMFBY Operational Guidelines 2023</span></div></footer>
+<footer><div class="wrap"><span>© BimaPrep · bimaprep.in · website only, no mobile app · <small style="opacity:.6">v36</small> · <a href="#legal">Privacy · Terms · Refunds</a> · Not affiliated with IRDAI, III or any insurer</span><span>Sources: Insurance Act 1938 · IRDA Act 1999 · IRDAI regulations & master circulars 2024 · PMFBY Operational Guidelines 2023</span></div></footer>
 
 <script src="vendor/supabase.js" onerror="var x=document.createElement('script');x.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js';document.head.appendChild(x)"></script>
 <script>
@@ -2858,6 +2858,19 @@ async function connectAuth(){   // late connection, e.g. first config call faile
   sb.auth.onAuthStateChange(async(ev,s)=>{session=s; await loadUser(); renderNav(); show(location.hash.replace('#','').split('&')[0])});
   return true;
 }
+async function finishCashfreeReturn(){
+  const m=location.search.match(/[?&]cf_order=([^&]+)/); let pend=null; try{pend=JSON.parse(localStorage.getItem('bp_cf_pending')||'null')}catch(e){}
+  const orderId=m?decodeURIComponent(m[1]):(pend&&Date.now()-pend.t<3600000?pend.orderId:null);
+  if(!orderId||!sb||!session) return;
+  history.replaceState(null,'',location.pathname+'#mypapers'); show('mypapers');
+  const box=document.getElementById('mineList'); if(box) box.innerHTML='<div class="card" style="border-color:var(--saffron)"><b>Confirming your payment…</b> this takes a few seconds.</div>';
+  let r=null,lastErr='';
+  for(let i=0;i<8&&!r;i++){try{r=await api('verify-payment',{orderId,gateway:'cashfree'})}catch(e){lastErr=e.message;await new Promise(x=>setTimeout(x,2500))}}
+  try{localStorage.removeItem('bp_cf_pending')}catch(e){}
+  await loadUser(); renderNav();
+  if(r){ renderMine(); const b=document.getElementById('mineList'); if(b) b.insertAdjacentHTML('afterbegin',`<div class="card" style="border-color:var(--ok,#2e9e5b);margin-bottom:1rem"><h3 style="margin:0 0 .3rem">Payment successful 🎉</h3><p style="margin:0">${esc(pend&&pend.pack||'Your paper')} is unlocked · reference ${esc(r.reference)}. Start a mock below.</p></div>`) }
+  else { renderMine(); const b=document.getElementById('mineList'); if(b) b.insertAdjacentHTML('afterbegin',`<div class="card" style="border-color:#c0392b;margin-bottom:1rem"><b>Payment not confirmed yet.</b> ${esc(lastErr||'')} If money was deducted, the paper unlocks automatically within a few minutes — reload this page. Otherwise go to Pricing and try again, or email support@bimaprep.in.</div>`) }
+}
 async function boot(){
   const tok0=location.hash.replace('#','').split('&')[0];
   let cat=null; try{cat=JSON.parse(localStorage.getItem('bp_catalog')||'null')}catch(e){}
@@ -2878,6 +2891,7 @@ async function boot(){
     sb.auth.onAuthStateChange(async(ev,s)=>{session=s; if(ev==='PASSWORD_RECOVERY'){recovery=true} await loadUser(); renderNav(); if(recovery){history.replaceState(null,'','#account');show('account')} else show(location.hash.replace('#','').split('&')[0])});
   }
   renderNav(); show(recovery?'account':location.hash.replace('#','').split('&')[0]); renderHomeFeedback();
+  finishCashfreeReturn();
 }
 let _loading=null;
 async function loadUser(){
@@ -3081,13 +3095,14 @@ function showGatewayStep(o,box){
     try{
       if(g.needPhone){const ph=(box.querySelector('#gwPhone')?.value||'').replace(/\D/g,'');if(!/^[6-9]\d{9}$/.test(ph)){reset('Enter a valid 10-digit mobile number.',true);return} try{await sb.from('profiles').update({phone:ph}).eq('id',user.id)}catch(e){}}
       if(g.name==='cashfree'){
-        await loadScript('https://sdk.cashfree.com/js/v3/cashfree.js');
+        err.style.color='';err.textContent='Loading the secure payment page…';
+        await Promise.race([loadScript('https://sdk.cashfree.com/js/v3/cashfree.js'),new Promise((_,rej)=>setTimeout(()=>rej(new Error('The payment library did not load (network or office firewall). Try on your phone, or use Pay by QR below.')),12000))]);
+        if(typeof Cashfree!=='function') throw new Error('Payment library blocked by the browser. Try another browser or your phone, or use Pay by QR below.');
+        try{localStorage.setItem('bp_cf_pending',JSON.stringify({orderId:o.orderId,pack:o.pack,reference:o.reference,t:Date.now()}))}catch(e){}
         const cf=Cashfree({mode:g.env==='sandbox'?'sandbox':'production'});
-        const res=await cf.checkout({paymentSessionId:g.sessionId,redirectTarget:'_modal'});
-        if(res&&res.error){reset('Payment window closed. Nothing was charged — click Pay again when ready.');return}
-        btn.textContent='Confirming…';err.style.color='';err.textContent='Payment received, unlocking your paper…';
-        let r=null;for(let i=0;i<6&&!r;i++){try{r=await api('verify-payment',{orderId:o.orderId,gateway:'cashfree'})}catch(e){if(i===5){reset(e.message,true);return}await new Promise(x=>setTimeout(x,2000))}}
-        await afterPaid(o,box,r,null);
+        err.textContent='Taking you to the payment page…';
+        await cf.checkout({paymentSessionId:g.sessionId,redirectTarget:'_self'});   // full-page: pay on Cashfree, return to bimaprep.in
+        setTimeout(()=>reset('If the payment page did not open, click Pay again or use Pay by QR below.'),8000);
       }else{
         await loadScript('https://checkout.razorpay.com/v1/checkout.js');
         const rz=new Razorpay({key:g.keyId,amount:g.amountPaise,currency:'INR',name:'BimaPrep',description:o.pack,order_id:g.rzpOrderId,prefill:g.prefill||{},notes:{reference:o.reference},theme:{color:'#e8792b'},
