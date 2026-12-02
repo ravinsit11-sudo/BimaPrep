@@ -325,7 +325,7 @@ footer .wrap{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
     <div class="grid g3" style="margin:1.2rem 0">
       <div class="card"><div class="big">7</div><div class="eyebrow">papers</div><p class="note">All subjects of the written test, common to the four PSU general insurers and all scales.</p></div>
       <div class="card"><div class="big" id="promoMocks">55</div><div class="eyebrow">full-length mocks</div><p class="note"><span id="promoQs">2,450</span> questions · 50 per mock · 60 minutes · scored like the real paper.</p></div>
-      <div class="card"><div class="big">₹1,499</div><div class="eyebrow">all 7 papers · <s style="opacity:.7">₹3,999</s></div><p class="note">Launch offer — 63% off the full price. Or ₹499 for any single paper. Valid 3 months.</p></div>
+      <div class="card"><div class="big">₹799</div><div class="eyebrow">all 7 papers · <s style="opacity:.7">₹3,999</s></div><p class="note">Launch offer — 80% off the full price. Or ₹499 for any single paper. Valid 3 months.</p></div>
     </div>
     <div class="tablewrap"><table><thead><tr><th>Paper</th><th>What it covers</th><th>Mocks</th></tr></thead><tbody id="promoTable"></tbody></table></div>
     <h3 style="margin-top:1.6rem">How candidates use it</h3>
@@ -335,7 +335,7 @@ footer .wrap{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
       <div class="card step"><div class="eyebrow">3</div><h3>Repeat the mocks</h3><p>Key limits, sections and IMT/GR numbers come back across mocks so they stick. Best scores are saved to your account.</p></div>
     </div>
     <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem">
-      <a class="btn" href="#pricing" style="background:var(--saffron)">Get all 7 papers — ₹1,499</a>
+      <a class="btn" href="#pricing" style="background:var(--saffron)">Get all 7 papers — ₹799</a>
       <a class="btn ghost" href="#tests">Try the free sample</a>
     </div>
     <p class="note" style="margin-top:1rem">BimaPrep is an independent preparation website (bimaprep.in only — no mobile app); not affiliated with any insurer, GIPSA or the Insurance Institute of India. Study material of the training programmes is not reproduced — only original practice questions.</p>
@@ -440,7 +440,7 @@ footer .wrap{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
 
 </main>
 
-<footer><div class="wrap"><span>© BimaPrep · bimaprep.in · website only, no mobile app · <small style="opacity:.6">v38</small> · <a href="#legal">Privacy · Terms · Refunds</a> · Not affiliated with IRDAI, III or any insurer</span><span>Sources: Insurance Act 1938 · IRDA Act 1999 · IRDAI regulations & master circulars 2024 · PMFBY Operational Guidelines 2023</span></div></footer>
+<footer><div class="wrap"><span>© BimaPrep · bimaprep.in · website only, no mobile app · <small style="opacity:.6">v39</small> · <a href="#legal">Privacy · Terms · Refunds</a> · Not affiliated with IRDAI, III or any insurer</span><span>Sources: Insurance Act 1938 · IRDA Act 1999 · IRDAI regulations & master circulars 2024 · PMFBY Operational Guidelines 2023</span></div></footer>
 
 <script src="vendor/supabase.js" onerror="var x=document.createElement('script');x.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js';document.head.appendChild(x)"></script>
 <script>
@@ -2941,7 +2941,7 @@ const _show=show; show=function(tok){_show(tok); hit(VIEWS.includes(tok)?tok:'ho
 window.colorOf=c=>({'IC-02':'life','IC-11':'property','IC-14':'reg','IC-27':'health','IC-72':'motor','IC-71':'crop','IC-57':'property'})[c]||'ic01';
 function renderTicker(){
   const pe=SUBJECTS.filter(s=>s.level==='Promotion Exam'); const mocks=pe.reduce((n,s)=>n+s.mocks.length,0);
-  const t=`FREE sample mock for every promotion-exam paper (30 questions, attempt 25) — try without signing in · Promotion Exercise 2026-27 — ${pe.length} papers (Motor OD · Motor TP · Fire & Engg · Marine · Reinsurance · Accounts · Legal) · ${mocks} full-length mocks · all 7 papers for ₹1,499 (full price ₹3,999) · click for details`;
+  const t=`FREE sample mock for every promotion-exam paper (30 questions, attempt 25) — try without signing in · Promotion Exercise 2026-27 — ${pe.length} papers (Motor OD · Motor TP · Fire & Engg · Marine · Reinsurance · Accounts · Legal) · ${mocks} full-length mocks · all 7 papers for ₹799 (full price ₹3,999) · click for details`;
   const a=document.getElementById('tickerText'),b=document.getElementById('tickerText2'); if(a){a.textContent=t; b.textContent=t}
   const fb=document.getElementById('freeBtns'); if(fb){fb.innerHTML=pe.map(s=>`<a class="btn sm ghost" href="#tests&free-${s.id}">${esc(s.code)} · ${esc(s.name)}</a>`).join('')}
 }
@@ -3057,7 +3057,7 @@ function planBtn(p){
 function renderPlans(){
   const bundles=PLANS.filter(p=>p.level==='Licentiate'||p.level==='IC-38'||p.id==='pe_all');
   document.getElementById('planList').innerHTML=bundles.map(p=>`<div class="card plan ${p.pop?'pop':''}"><h3>${esc(p.name)}</h3><div class="price">${p.mrp?`<s style="font-size:1rem;opacity:.6;font-weight:500;margin-right:.4rem">₹${p.mrp.toLocaleString('en-IN')}</s>`:''}₹${p.price.toLocaleString('en-IN')} <small>/ 3 months</small>${p.mrp?`<span class="pill ok" style="margin-left:.5rem">save ${Math.round(100-100*p.price/p.mrp)}%</span>`:''}</div><ul>${p.bullets.filter(Boolean).map(b=>`<li>${esc(b)}</li>`).join('')}<li>Explanations for every answer and result history</li></ul>${planBtn(p)}</div>`).join('');
-  const levels=[{L:'Associateship',price:499,note:'Core papers (choose one from each pair as per III rules) and optional papers. ₹499 per paper · 5 full-syllabus mocks of 50 questions · 3 months.'},{L:'Fellowship',price:699,note:'40-credit papers and the actuarial compulsory papers. ₹699 per paper · 5 full-syllabus mocks of 50 questions · 3 months.'},{L:'Promotion Exam',price:499,note:'For the departmental promotion exam of general insurers — common for all scales. Seven papers: Motor OD, Motor TP Claims, Fire &amp; Engineering, Marine, Reinsurance, Accounts and Legal — built from trainers\' material and question banks, with worked numericals. ₹499 per paper, or all seven for ₹1,499 — full price ₹3,999, launch offer (above).'}];
+  const levels=[{L:'Associateship',price:499,note:'Core papers (choose one from each pair as per III rules) and optional papers. ₹499 per paper · 5 full-syllabus mocks of 50 questions · 3 months.'},{L:'Fellowship',price:699,note:'40-credit papers and the actuarial compulsory papers. ₹699 per paper · 5 full-syllabus mocks of 50 questions · 3 months.'},{L:'Promotion Exam',price:499,note:'For the departmental promotion exam of general insurers — common for all scales. Seven papers: Motor OD, Motor TP Claims, Fire &amp; Engineering, Marine, Reinsurance, Accounts and Legal — built from trainers\' material and question banks, with worked numericals. ₹499 per paper, or all seven for ₹799 — full price ₹3,999, launch offer (above).'}];
   document.getElementById('subjectPlans').innerHTML=levels.map(({L,note})=>{const subs=PLANS.filter(p=>p.level===L&&p.id!=='pe_all');const groups=[...new Set(subs.map(p=>p.group))];
     return `<h2 style="margin-top:1.8rem">${L} papers · subject-wise</h2><p style="color:var(--muted);font-size:.93rem">${note}</p>${groups.map(g=>`<h3 style="margin:1rem 0 .4rem;font-size:1rem;color:var(--muted)">${esc(g)}</h3><div class="tablewrap"><table><tbody>${subs.filter(p=>p.group===g).map(p=>`<tr><td style="white-space:nowrap;font-family:var(--mono)">${esc(p.name.split(' ')[0])}</td><td>${esc(p.name.split(' ').slice(1).join(' '))}${p.ready?` <small style="color:var(--muted)">· ${(SUBJECTS.find(x=>x.id===p.id)||{mocks:[]}).mocks.length} mocks</small>`:' <span class="pill tag-paid">coming soon</span>'}</td><td class="num">₹${p.price}</td><td style="text-align:right">${planBtn(p)}</td></tr>`).join('')}</tbody></table></div>`).join('')}`}).join('');
   document.querySelectorAll('[data-buy]').forEach(b=>b.addEventListener('click',()=>buy(b.dataset.buy)));
