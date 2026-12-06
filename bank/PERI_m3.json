@@ -10,7 +10,7 @@
 "Engineering and Misc"
 ],
 "a": 0,
-"e": "The Indian Insurance Companies Association initiated reinsurance pools in Fire and Hull in 1966.",
+"e": "Before nationalisation, Indian insurers reinsured abroad; to retain premium in the country the Indian Insurance Companies Association started voluntary market pools in Fire and Hull in 1966. These were followed by the India Reinsurance Corporation (1956) and the Indian Guarantee and General Insurance Company as statutory reinsurers, and after 1973 by GIC.",
 "d": "e"
 },
 {
@@ -38,7 +38,7 @@
 "India Nuclear Insurance Pool (INIP)"
 ],
 "a": 3,
-"e": "GIC Re is designated manager of INIP and the Fertilizer pool; it manages IMTRIP and FNCRIP.",
+"e": "GIC Re is the designated manager of the India Nuclear Insurance Pool (INIP) and the Fertilizer pool, and it also manages the Indian Market Terrorism Risk Insurance Pool (IMTRIP) and the FAIR Natural Catastrophe Reinsurance Pool (FNCRIP). The Motor Third Party Pool, by contrast, was a declined-risk pool that was dismantled in 2012.",
 "d": "e"
 },
 {
@@ -52,7 +52,7 @@
 "facultatively, risk by risk"
 ],
 "a": 3,
-"e": "Unfamiliar or newly emerging risks such as cyber are a stated use of facultative reinsurance.",
+"e": "Treaties cover classes of business described in their wording; a new product that does not fit – cyber liability, a novel parametric cover – cannot be ceded to them. Facultative reinsurance, negotiated risk by risk, is the stated route for unfamiliar, hazardous or emerging risks and for amounts above treaty capacity; once the class matures, a treaty can be arranged.",
 "d": "m"
 },
 {
@@ -94,7 +94,7 @@
 "life insurance"
 ],
 "a": 3,
-"e": "The study notes notes that fac-oblig is not common but is seen in life insurance.",
+"e": "Facultative-obligatory (\"fac-oblig\") arrangements let the cedant choose which risks to cede while the reinsurer must accept them – an asymmetry reinsurers dislike because of anti-selection. It is therefore rare in general insurance, but it appears in life reinsurance, where underwriting is standardised and the cedant's selection risk is lower.",
 "d": "e"
 },
 {
@@ -136,7 +136,7 @@
 "25 lines"
 ],
 "a": 0,
-"e": "★ Key fact (repeated across the mocks of this paper). Surplus = 30 − 5 = ₹25 lakh; 25 ÷ 5 = 5 lines ceded.",
+"e": "Surplus = sum insured – retention = ₹30 lakh – ₹5 lakh = ₹25 lakh; lines = surplus ÷ retention = 25 ÷ 5 = 5 lines. Cedant's share 1/6, treaty's share 5/6 of premium and claims. The same arithmetic, with different numbers, is asked in every reinsurance paper.",
 "r": "key",
 "d": "m"
 },
@@ -151,7 +151,7 @@
 "₹80 lakh"
 ],
 "a": 2,
-"e": "PML = 40% of ₹2 crore = ₹80 lakh; reinsured = 80 − 20 = ₹60 lakh (3 lines).",
+"e": "Where cession is on a PML basis, the cedant measures the risk by the probable maximum loss rather than the full sum insured, retaining more premium. PML = 40% of ₹2 crore = ₹80 lakh; retention ₹20 lakh; reinsured = ₹60 lakh, i.e. 3 lines of ₹20 lakh. The danger is PML error – if the loss exceeds the PML, the PML excess clause limits the reinsurer's additional liability.",
 "d": "m"
 },
 {
@@ -165,7 +165,7 @@
 "the cedant cannot retain small risks"
 ],
 "a": 1,
-"e": "Surplus is more complex than quota share and the premium ceded varies month to month with the risks written.",
+"e": "Quota share cedes a fixed percentage of everything, so the reinsurer's premium is predictable; a surplus treaty cedes only the portion above the retention of each risk, so the amount ceded varies from month to month with the mix of large and small risks written. That variability, and the administrative effort of calculating cessions risk by risk, are the surplus treaty's disadvantages – the price of keeping small risks net.",
 "d": "m"
 },
 {
@@ -179,7 +179,7 @@
 "₹4,50,000"
 ],
 "a": 3,
-"e": "Retention 10% = ₹50,000; the reinsurer takes the balance ₹4,50,000.",
+"e": "Variable quota share: at 10% retention the cedant keeps ₹50,000 of a ₹5,00,000 risk and the reinsurer takes ₹4,50,000; premium and claims are split 10:90. On a larger risk the retention percentage might fall to 5%, which is what makes the quota share \"variable\".",
 "d": "m"
 },
 {
@@ -278,7 +278,7 @@
 "is a percentage of GNPI agreed in advance"
 ],
 "a": 1,
-"e": "Premium follows the sum insured in proportional treaties; XL premium, by contrast, is a percentage of GNPI.",
+"e": "In proportional treaties premium follows the sum insured – if 80% of the sum insured is ceded, 80% of the original premium (less ceding commission) goes to the reinsurer. In non-proportional (XL) covers the reinsurer's premium is a separately negotiated percentage of GNPI, unrelated to any individual sum insured.",
 "d": "m"
 },
 {
@@ -405,7 +405,7 @@
 "₹900 crore"
 ],
 "a": 2,
-"e": "Recovery = loss − deductible = 1,000 − 50 = ₹950 crore, within the ₹2,900 crore limit.",
+"e": "Catastrophe XL responds to the aggregate net loss from one event above the priority: ₹1,000 crore – ₹50 crore = ₹950 crore, which is within the ₹2,900 crore limit, so it is recovered in full. The ₹50 crore priority is the insurer's event retention; the limit is sized to its PML for an earthquake in its most exposed zone.",
 "d": "t"
 },
 {
@@ -419,7 +419,7 @@
 "retention is increased beyond capacity following adverse underwriting results"
 ],
 "a": 3,
-"e": "Per-risk XL protection supports increased retention levels and is mainly used in property risks.",
+"e": "Per-risk XL is bought when a cedant raises its retention (to keep more premium) beyond what it is comfortable holding on a single large loss – often after adverse results – so that individual large claims are capped. It is mainly used in property classes, where single-risk losses can be severe.",
 "d": "e"
 },
 {
@@ -433,7 +433,7 @@
 "₹83 lakh"
 ],
 "a": 1,
-"e": "Per-risk recoveries are 20 + 20 + 10 + 18 = ₹68 lakh, capped by the event limit of 3 × 20 = ₹60 lakh.",
+"e": "Per-risk recoveries: ₹45L – 20 = 20 (capped at limit), ₹50L – 20 = 20 (capped), ₹30L – 20 = 10, ₹38L – 20 = 18; total ₹68 lakh. But the event limit of three times the per-risk limit (3 × ₹20 lakh = ₹60 lakh) caps the reinsurer's total for one event at ₹60 lakh. Event limits stop a per-risk cover from becoming an unpriced catastrophe cover.",
 "d": "t"
 },
 {
@@ -461,7 +461,7 @@
 "aviation hull"
 ],
 "a": 2,
-"e": "Stop loss limits the aggregate loss ratio of a class and suits portfolios like motor OD, health and crop.",
+"e": "Stop loss caps the loss ratio of a whole class in a year rather than individual losses, so it suits portfolios of many small, correlated claims – motor own damage, health, crop (weather) – where no single claim is large but a bad year can be ruinous. Fire or aviation, with few large claims, are better protected by per-risk or catastrophe XL.",
 "d": "e"
 },
 {
@@ -490,7 +490,7 @@
 "a cover for the reinsurer's own retrocession"
 ],
 "a": 1,
-"e": "Whole account XL protects the whole business across classes and is common in the miscellaneous class.",
+"e": "A whole-account excess of loss protects the cedant's entire net retained portfolio across all classes under one cover, usually per event, with the priority set at the overall net retention. It is common for the miscellaneous classes and for smaller insurers, and avoids gaps between class-specific covers.",
 "d": "e"
 },
 {
@@ -518,7 +518,7 @@
 "the loss ratio and earned premium"
 ],
 "a": 2,
-"e": "Cat cover rating focuses on retention and exposure to natural perils; burning cost is unsuitable.",
+"e": "Catastrophe covers respond to rare, severe events, so past losses (burning cost) are a poor guide – there may be none in the cedant's history. Rating therefore turns on exposure: how much the cedant retains per event and how exposed its portfolio is to natural perils (earthquake zones, flood plains, cyclone coasts), typically measured by catastrophe models.",
 "d": "e"
 },
 {
@@ -532,7 +532,7 @@
 "0.7%"
 ],
 "a": 2,
-"e": "Pure burning cost = 7 × 100 ÷ 200 = 3.5%; loading by 100/70 would give a rate of 5%.",
+"e": "Burning cost = losses to the layer ÷ GNPI, over the experience period: ₹7 crore ÷ ₹200 crore = 3.5%. Because this covers only past losses, it is loaded for expenses, profit and IBNR – commonly by 100/70 (i.e. ÷ 0.7), giving 5% – and expressed as a rate on GNPI with minimum and maximum rates.",
 "d": "m"
 },
 {
@@ -546,7 +546,7 @@
 "0.4%"
 ],
 "a": 1,
-"e": "Payback over 100 years is a 1% probability and over 250 years a 0.4% probability of the PML.",
+"e": "The payback (return period) method prices a catastrophe layer by asking how many years of premium it would take to pay for one full-limit loss. A 100-year payback implies the layer is expected to be hit once in 100 years – a 1% annual probability; a 250-year payback implies 0.4%. Rate on line is roughly the inverse of the payback period.",
 "d": "m"
 },
 {
@@ -673,7 +673,7 @@
 "50% of the amount that would have been payable had the PML not gone wrong"
 ],
 "a": 3,
-"e": "The PML excess clause safeguards reinsurers against PML error by capping the extra liability at 50%.",
+"e": "When a surplus treaty cedes on a PML basis and the PML is under-estimated, the loss can exceed what was reinsured. The PML excess (PML error) clause limits the reinsurer's additional liability to 50% of the amount that would have been payable had the PML not gone wrong, so the cedant bears half the cost of its own estimation error.",
 "d": "m"
 },
 {
@@ -701,7 +701,7 @@
 "75%"
 ],
 "a": 2,
-"e": "IRDAI requires Indian reinsurers to retain a minimum of 50% of their Indian business.",
+"e": "To ensure that Indian reinsurers (GIC Re and the Indian branches of foreign reinsurers) actually carry risk rather than fronting it abroad, IRDAI requires them to retain at least 50% of the Indian business they write. This retention requirement sits alongside the obligatory cession and the order-of-preference rules.",
 "d": "e"
 }
 ]

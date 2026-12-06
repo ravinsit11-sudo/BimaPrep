@@ -10,7 +10,7 @@
 "100% to the FAIR nat-cat pool"
 ],
 "a": 1,
-"e": "Terrorism and nuclear risks go wholly to their pools; no obligatory cession applies to them.",
+"e": "Terrorism cover is pooled: the whole terrorism premium of every policy is ceded to the Indian Market Terrorism Risk Insurance Pool, which shares losses among members, and no obligatory cession applies to it; nuclear risks likewise go wholly to the nuclear pool. The fire portion of the policy follows the normal path – obligatory cession, retention, treaties.",
 "d": "m"
 },
 {
@@ -24,7 +24,7 @@
 "lower (1-2% against 5%)"
 ],
 "a": 3,
-"e": "Property retention is up to 5% of net worth, non-property 1-2%.",
+"e": "Retention thumb rules: up to 5% of net worth per property risk, 1–2% for non-property (liability and other long-tail) risks – lower because liability losses are uncertain in size and take years to settle. The ratio of 5 : 1–2 is the point of the question.",
 "d": "m"
 },
 {
@@ -38,7 +38,7 @@
 "coverage is always restricted to a single peril"
 ],
 "a": 0,
-"e": "Cat bonds may carry geographical restrictions; the other statements use absolute terms that do not hold.",
+"e": "A catastrophe bond transfers peak risk to capital-market investors who lose their principal if a defined event occurs. Its drawbacks include basis risk and geographical or peril restrictions in the trigger, and high structuring cost; but it is not \"always\" costlier than reinsurance, nor always single-peril, so the absolute statements are wrong.",
 "d": "e"
 },
 {
@@ -137,7 +137,7 @@
 "the number of years of the treaty"
 ],
 "a": 0,
-"e": "One line equals the retention; the lines express how many multiples of retention the treaty can absorb.",
+"e": "In a surplus treaty one line equals the cedant's retention, and the treaty's capacity is stated as a number of lines – a 10-line treaty with a ₹5 lakh retention can absorb ₹50 lakh above the retention. The number of lines has nothing to do with the number of reinsurers on the slip or the premium percentage.",
 "d": "e"
 },
 {
@@ -165,7 +165,7 @@
 "₹6 lakh"
 ],
 "a": 2,
-"e": "Premium ceded = 60% of ₹50 lakh = ₹30 lakh; ceding commission 30% of ₹30 lakh = ₹9 lakh.",
+"e": "Premium ceded = 60% × ₹50 lakh = ₹30 lakh; ceding commission at 30% of the premium ceded = ₹9 lakh. The commission reimburses the cedant's acquisition and administration costs on the ceded share, and the net premium remitted is ₹21 lakh.",
 "d": "t"
 },
 {
@@ -207,7 +207,7 @@
 "₹45 crore"
 ],
 "a": 2,
-"e": "6 + 5 + 30 + 40 + 35 = ₹116 crore; 150 − 116 = ₹34 crore facultative.",
+"e": "Fill the programme in order: obligatory cession 4% of ₹150 crore = ₹6 crore; retention ₹5 crore; quota share 20% = ₹30 crore; first surplus up to ₹40 crore; second surplus up to ₹35 crore – total capacity ₹116 crore. The balance ₹34 crore must be placed facultatively before the risk is accepted.",
 "d": "t"
 },
 {
@@ -221,7 +221,7 @@
 "₹5 crore"
 ],
 "a": 2,
-"e": "4% of ₹50 crore = ₹2 crore, followed by ₹5 crore net retention and ₹10 crore quota share.",
+"e": "The obligatory cession is a fixed percentage of each risk taken off the top: 4% of ₹50 crore = ₹2 crore to GIC Re. The cedant then keeps its ₹5 crore net retention and cedes 20% (₹10 crore) to the quota share treaty, with the balance to the surplus treaties.",
 "d": "m"
 },
 {
@@ -235,7 +235,7 @@
 "automatically within the treaty"
 ],
 "a": 0,
-"e": "The treaty applies only to the listed territories; risks outside need separate facultative arrangement.",
+"e": "A treaty's territorial scope defines which risks it automatically covers. A risk in Dubai is outside \"India and SAARC countries\", so it cannot be ceded to the treaty and must be placed facultatively (or the treaty extended). Writing it and assuming treaty protection would leave the cedant with the full risk net.",
 "d": "m"
 },
 {
@@ -278,7 +278,7 @@
 "₹1,70,000"
 ],
 "a": 1,
-"e": "Agents' commission is not deducted; 90% of the original gross premium ₹2,00,000 = ₹1,80,000 is ceded.",
+"e": "Proportional cessions are made on the original gross premium charged to the insured, before agents' commission – the reinsurer pays the cedant a ceding commission to cover such acquisition costs. 90% of ₹2,00,000 = ₹1,80,000 is ceded. Deducting agency commission first would understate the reinsurer's premium.",
 "d": "t"
 },
 {
@@ -362,7 +362,7 @@
 "the maximum payout cap"
 ],
 "a": 0,
-"e": "The attachment point is the priority or deductible above which the XL reinsurer starts to pay.",
+"e": "The attachment point (also called priority, deductible, excess or underlying) is the amount of each loss – or of the year's aggregate loss under stop loss – that the cedant bears before the XL reinsurer's cover attaches. The limit above it defines the layer; reinstatements govern how many times the layer can be used.",
 "d": "e"
 },
 {
@@ -391,7 +391,7 @@
 "₹1,200 crore"
 ],
 "a": 0,
-"e": "400 − 50 = ₹350 crore recoverable, within the ₹1,200 crore limit.",
+"e": "Cat XL recovery = net event loss – priority, up to the limit: ₹400 crore – ₹50 crore = ₹350 crore, well within ₹1,200 crore. The cover applies to the aggregate of all losses from the flood event (subject to the hours clause defining one event), not to individual policies.",
 "d": "t"
 },
 {
@@ -405,7 +405,7 @@
 "₹20 lakh"
 ],
 "a": 2,
-"e": "Risk 1: 5L; risk 2: nil (below priority); risk 3: capped at 10L; total ₹15 lakh.",
+"e": "Apply the per-risk layer to each loss separately: ₹15 lakh – ₹10 lakh = ₹5 lakh; ₹8 lakh is below the priority, nil; ₹25 lakh – ₹10 lakh = ₹15 lakh but capped at the ₹10 lakh limit. Total ₹15 lakh. With an event limit, the total might be further capped; without one, each risk stands alone.",
 "d": "t"
 },
 {
@@ -419,7 +419,7 @@
 "13.5%"
 ],
 "a": 3,
-"e": "Excess over 80% is 15%; 90% × 15% = 13.5%.",
+"e": "Loss ratio 95% exceeds 80% by 15 points; reinsurer pays 90% of 15 = 13.5% of premium, cedant's net loss ratio 81.5%. The 90% factor is the reinsurer's share of the excess; the remaining 10% stays with the cedant as co-participation.",
 "d": "m"
 },
 {
@@ -475,7 +475,7 @@
 "2.45%"
 ],
 "a": 0,
-"e": "Pure burning cost × 100/70 = 3.5 × 100/70 = 5%; the loading covers the reinsurer's expenses and profit.",
+"e": "Pure burning cost covers only the historical losses; loading it by 100/70 (dividing by 0.7) adds about 43% for the reinsurer's expenses, profit margin and the losses that have not yet developed: 3.5% × 100/70 = 5%. The loaded figure becomes the XL rate on GNPI, usually with minimum and maximum rates around it.",
 "d": "m"
 },
 {
@@ -489,7 +489,7 @@
 "quota share"
 ],
 "a": 1,
-"e": "Reinstatement restores the limit after a loss and is relevant for Cat XL; risk XL gives the first two free.",
+"e": "A reinstatement restores the limit of an excess-of-loss layer after it has been used, so that a second large loss in the same year is still covered. Risk XL covers usually give unlimited or several free reinstatements; catastrophe XL covers, where one event can exhaust the whole layer, typically allow one or two reinstatements at additional premium (100% or 50%, pro rata to amount and sometimes time). Proportional treaties and stop loss have no reinstatements.",
 "d": "m"
 },
 {
@@ -532,7 +532,7 @@
 "working covers on a per event basis with a catastrophe cover"
 ],
 "a": 3,
-"e": "Complete protection is secured through per-event working covers plus a catastrophe cover.",
+"e": "A complete reinsurance programme has two levels: working covers (per-risk and per-event excess of loss on each class) that absorb the ordinary run of large losses, and a catastrophe cover sitting above the per-event retention that protects against an accumulation of many losses from one event. One without the other leaves either large single losses or accumulations unprotected.",
 "d": "e"
 },
 {
@@ -546,7 +546,7 @@
 "per bottom per quarter basis"
 ],
 "a": 2,
-"e": "Marine working XL is commonly placed per voyage per event, to keep a higher retention.",
+"e": "Marine cargo and hull accumulations arise per voyage – many consignments or many hulls can be lost in one casualty – so marine working excess-of-loss covers are placed on a per-voyage, per-event basis, which lets the cedant keep a higher per-risk retention while protecting against an aggregation on one vessel or voyage. Property XL, by contrast, is per risk and per event.",
 "d": "e"
 },
 {
@@ -574,7 +574,7 @@
 "set-off clause"
 ],
 "a": 2,
-"e": "The sudden death clause allows termination without notice for clearly stated extraordinary circumstances.",
+"e": "Treaties run from year to year on notice, but the \"sudden death\" clause lets either party terminate immediately, without notice, in defined extraordinary circumstances – insolvency or liquidation of the other party, loss of its licence, a change of control, war between the parties' countries, or inability to perform. The downgrade clause (rating fall), index clause (inflation adjustment of priority) and set-off clause are different provisions.",
 "d": "m"
 },
 {
@@ -645,7 +645,7 @@
 "₹95,000"
 ],
 "a": 1,
-"e": "Incurred losses = paid + outgoing loss reserve − incoming loss reserve = 1,20,000 + 40,000 − 25,000.",
+"e": "Incurred losses for a treaty year match losses to the period they belong to, not to the cash paid: incurred = losses paid + outstanding loss reserve at the end (outgoing reserve) − outstanding loss reserve at the start (incoming reserve) = ₹1,20,000 + ₹40,000 − ₹25,000 = ₹1,35,000. The same formula drives the loss ratio, the sliding-scale commission and the profit commission.",
 "d": "t"
 },
 {
@@ -687,7 +687,7 @@
 "Fertilizer pool"
 ],
 "a": 0,
-"e": "ART risk carriers include self-insurance, risk retention groups (a US concept), pools and captives.",
+"e": "Alternative risk transfer (ART) covers mechanisms outside traditional reinsurance: self-insurance, captives, pools, finite risk, catastrophe bonds and – a specifically US concept created by federal law – Risk Retention Groups, which are member-owned liability insurers formed by businesses in the same industry. SWIFT is a payments network and FRB the US Federal Reserve, both distractors.",
 "d": "m"
 },
 {

@@ -66,7 +66,7 @@
 "Goods carriage"
 ],
 "a": 0,
-"e": "The amendment merged MGV/MPV/HGV/HPV into 'Transport Vehicle' and replaced 'without gear' with 'up to 50 cc'.",
+"e": "The 1994 amendment (effective 14 November 1994) simplified vehicle classes for licensing: the separate categories of medium and heavy goods and passenger vehicles were merged into a single class, \"transport vehicle\", and the motorcycle class \"without gear\" was redefined as \"not exceeding 50 cc\". A transport-vehicle licence is therefore the single endorsement for all commercial driving.",
 "d": "t"
 },
 {
@@ -80,7 +80,7 @@
 "Till age 40"
 ],
 "a": 0,
-"e": "Road roller licences are valid for 3 years, minimum age 20, and require a medical certificate.",
+"e": "Road rollers are heavy, slow and used on public roads, so their licence has its own rule: minimum age 20 years, validity 3 years, and a medical certificate is required. Compare: transport vehicles – 5 years, minimum age 20; learner's licence – 6 months.",
 "d": "e"
 },
 {
@@ -94,7 +94,7 @@
 "The driver attains 65 years"
 ],
 "a": 2,
-"e": "For a driver above 50 but below 55 at issue, validity runs till age 60; above 55 it is 5 years.",
+"e": "Age at issue decides the validity band for non-transport licences: 50 to below 55 years gives validity till the driver attains 60. The 52-year-old therefore gets eight years. Had the driver been 56, the licence would run for only 5 years; had he been 45, for 10 years.",
 "d": "e"
 },
 {
@@ -165,7 +165,7 @@
 "The first day of the following month"
 ],
 "a": 2,
-"e": "Renewal of a permit takes effect from the date of expiry even when there is a gap in renewal.",
+"e": "A permit under Section 81 is valid for five years and, on renewal, takes effect from the date of expiry of the old permit even if the application was late and there was a gap – the renewal fills the gap, with the fees and penalties for the delay. This differs from a driving licence, which on late renewal is renewed from the date of renewal.",
 "d": "e"
 },
 {
@@ -193,7 +193,7 @@
 "Drivers on highways only"
 ],
 "a": 2,
-"e": "Every person above four years must wear a helmet, except a Sikh wearing a turban while driving or riding.",
+"e": "Section 129 makes protective headgear compulsory for every person above four years driving or riding a motorcycle, with a single exception: a person professing the Sikh religion who is wearing a turban. Pillion riders and children above four are covered by the requirement; the exemption is not about age or road type.",
 "d": "t"
 },
 {
@@ -249,7 +249,7 @@
 "Covered, as transit by road, rail, inland waterway, lift, elevator or air is a listed peril"
 ],
 "a": 3,
-"e": "Transit by road, rail, inland waterway, lift, elevator or air is an insured peril under Section I.",
+"e": "Section I of the package policy lists the insured perils expressly, and \"transit by road, rail, inland waterway, lift, elevator or air\" is one of them – along with fire, theft, riot, earthquake, flood, accidental external means, malicious act, terrorism and landslide. So a car damaged while on a railway wagon is covered without any marine policy, subject to the deductible.",
 "d": "e"
 },
 {
@@ -320,7 +320,7 @@
 "Is governed by the Marine tariff for transit"
 ],
 "a": 0,
-"e": "GR-1 states that motor insurance in India cannot be transacted outside the purview of the India Motor Tariff.",
+"e": "GR-1 is the opening rule of the India Motor Tariff: motor insurance in India cannot be transacted outside its purview, and the Tariff Advisory Committee's interpretations are binding (GR-49). After detariffing in 2007 only the rates and discounts were freed; the policy forms, terms, conditions and endorsements of the Tariff continue to govern.",
 "d": "e"
 },
 {
@@ -348,7 +348,7 @@
 "50%"
 ],
 "a": 3,
-"e": "The IDV schedule reads 5%, 15%, 20%, 30%, 40% and 50% for the successive age bands up to 5 years.",
+"e": "The GR-8 IDV schedule runs 5% (up to 6 months), 15% (6 months–1 year), 20% (1–2 years), 30% (2–3 years), 40% (3–4 years) and 50% (4–5 years). \"Above 4 years but not exceeding 5 years\" is the last band – 50%. Do not confuse this with the partial-loss depreciation table of GR-9, where the 4–5 year band is 35%.",
 "d": "m"
 },
 {
@@ -391,7 +391,7 @@
 "Nil"
 ],
 "a": 2,
-"e": "Tyres attract 50% depreciation, so ₹4,000 is admissible when the vehicle is damaged at the same time.",
+"e": "Tyres and tubes are excluded unless the vehicle is damaged in the same accident; when they are admissible, GR-9 applies 50% depreciation because tyres wear out in use. So ₹8,000 × 50% = ₹4,000 is admissible before the deductible. Damage to tyres alone (a puncture, a burst) is never payable under the standard policy.",
 "d": "t"
 },
 {
@@ -405,7 +405,7 @@
 "Zone D"
 ],
 "a": 0,
-"e": "Hyderabad is among the eight Zone A cities for private cars and two wheelers.",
+"e": "For private cars, two-wheelers and commercial vehicles rated under 4.C.1 and 4.C.4, GR-10 defines Zone A as eight cities – Ahmedabad, Bangalore, Chennai, Hyderabad, Kolkata, Mumbai, New Delhi and Pune – and Zone B as the rest of India. The zone is decided by the office of registration of the vehicle, not where it is used.",
 "d": "e"
 },
 {
@@ -419,7 +419,7 @@
 "Cities with population above 10 lakh"
 ],
 "a": 1,
-"e": "Commercial vehicle zoning: Zone A is the four metros, Zone B other State capitals, Zone C rest of India.",
+"e": "Other commercial vehicles have three zones: Zone A – the four metros (Chennai, Delhi, Kolkata, Mumbai); Zone B – all other State capitals; Zone C – the rest of India. The two zoning schemes are a frequent source of error: eight cities for cars and two-wheelers, four metros for commercial vehicles.",
 "d": "e"
 },
 {
@@ -433,7 +433,7 @@
 "On the IDV"
 ],
 "a": 0,
-"e": "GR-27 directs NCB to be computed on OD premium after deducting the laid-up vehicle rebate.",
+"e": "NCB is a percentage of the own-damage premium. GR-27 specifies the base: the OD premium after deducting the rebate for the vehicle being laid up (IMT-11), but before other discounts such as AA membership or anti-theft devices, which are applied after NCB. Order matters when several discounts apply.",
 "d": "e"
 },
 {
@@ -503,7 +503,7 @@
 "₹2,600"
 ],
 "a": 1,
-"e": "Compulsory deductible for two wheelers is ₹100, so ₹3,500 is payable.",
+"e": "Two-wheelers carry the smallest compulsory deductible under GR-40 – ₹100 – reflecting their lower claim values. ₹3,600 assessed after depreciation less ₹100 = ₹3,500 payable. Depreciation is applied first to the parts bill, then the deductible to the assessed loss.",
 "d": "m"
 },
 {
@@ -546,7 +546,7 @@
 "0.5% of IDV"
 ],
 "a": 0,
-"e": "GR-45B: fire only 25%, theft only 30%, fire and theft 50% of the appropriate OD premium.",
+"e": "GR-45B allows a Liability Only policy to be extended to restricted own-damage perils at a fraction of the full OD premium: fire only – 25%; theft only – 30%; fire and theft – 50%. It is not available for Class D vehicles. GR-45A, by contrast, is for laid-up vehicles without liability cover, charged as a percentage of IDV.",
 "d": "e"
 },
 {
@@ -574,7 +574,7 @@
 "₹150"
 ],
 "a": 1,
-"e": "GR-47 charges 5% of the amount opted; 5% of ₹1,500 is ₹75.",
+"e": "The standard package policy pays towing up to fixed limits (₹1,500 for cars). GR-47 lets the insured buy higher towing cover for an additional premium of 5% of the extra amount opted – 5% of ₹1,500 = ₹75. The extended limit applies per accident.",
 "d": "m"
 },
 {
@@ -588,7 +588,7 @@
 "Double the scale"
 ],
 "a": 2,
-"e": "Outstation spot/final/re-inspection surveys with overnight stay are paid at 150% of the scale fee.",
+"e": "Surveyor fees follow a scale linked to the assessed loss. Where the surveyor has to travel outstation and stay overnight away from the normal place of work, the fee is 150% of the scale amount, in addition to travel and halting expenses as prescribed, to compensate for the time lost. Local surveys are paid at 100% of scale.",
 "d": "m"
 },
 {
@@ -623,7 +623,7 @@
 {
 "n": 45,
 "topic": "Claims procedure",
-"t": "Under the 2024 master circular as summarised by the trainer, depreciation is NOT to be applied on",
+"t": "Under the 2024 IRDAI master circular on general insurance claims, depreciation is NOT to be applied on",
 "o": [
 "Tyres and tubes",
 "Glass parts",
@@ -631,7 +631,7 @@
 "Non-OEM/non-OES parts"
 ],
 "a": 3,
-"e": "The circular directs that no depreciation be deducted on non-OEM/non-OES replacement parts.",
+"e": "The 2024 IRDAI master circular on general insurance set customer-friendly claim rules for motor: no depreciation is to be deducted on non-OEM/non-OES replacement parts (because such parts are cheaper and the insured is already bearing a quality trade-off), surveyors are to be allotted within 24 hours by a random tech-based process, and claims settled within 7 days of the survey report.",
 "d": "t"
 },
 {
@@ -659,7 +659,7 @@
 "Permitted with TAC approval"
 ],
 "a": 2,
-"e": "Class F policies cannot be issued for fire and/or theft without the Liability Only cover.",
+"e": "Motor Trade Road Risks (Class F) covers dealers' vehicles on the road under trade certificates or named drivers. Because the Act requires liability cover for any vehicle on the road, a Class F policy cannot be issued for fire and/or theft alone – the Liability Only cover is the base, and fire/theft can be added to it.",
 "d": "m"
 },
 {

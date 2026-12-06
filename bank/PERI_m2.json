@@ -38,7 +38,7 @@
 "A-; Excellent"
 ],
 "a": 1,
-"e": "CARE rates GIC Re AAA with a Stable outlook; A.M. Best's FSR is A- (Excellent).",
+"e": "Reinsurance security is judged by ratings. GIC Re carries AAA (Stable) from CARE – the highest domestic rating – and A- (Excellent) financial strength from A.M. Best, with a matching A- issuer credit rating. Cedants track these because IRDAI's regulations tie the amount they may place with a reinsurer to its rating, and treaties carry downgrade clauses.",
 "d": "e"
 },
 {
@@ -94,7 +94,7 @@
 "Proportional (quota or surplus) or excess of loss"
 ],
 "a": 3,
-"e": "Facultative cover can be proportional (quota or surplus) or an individual-risk excess of loss.",
+"e": "Facultative reinsurance is placed risk by risk and can take any form the parties agree: proportional (the reinsurer takes a quota or surplus share of the sum insured, premium and claims) or non-proportional (an individual-risk excess of loss above a deductible). It is used for risks outside treaty limits or scope, hazardous or unusual risks, and new products.",
 "d": "e"
 },
 {
@@ -136,7 +136,7 @@
 "25 lines"
 ],
 "a": 0,
-"e": "★ Key fact (repeated across the mocks of this paper). Surplus = 30 − 5 = ₹25 lakh; 25 ÷ 5 = 5 lines ceded.",
+"e": "Surplus = ₹30 lakh – ₹5 lakh = ₹25 lakh; one line = the retention of ₹5 lakh; lines ceded = 25 ÷ 5 = 5. The cedant keeps 1/6 and the treaty takes 5/6 of sum insured, premium and claims. This single calculation – retention, surplus, lines – underlies every surplus-treaty question.",
 "r": "key",
 "d": "m"
 },
@@ -179,7 +179,7 @@
 "₹10,00,000"
 ],
 "a": 2,
-"e": "With 10% retained, 90% i.e. ₹9,00,000 of the sum insured is ceded; premium and losses follow the same split.",
+"e": "In a fixed quota share the cession percentage is constant: 10% retention means 90% ceded – ₹9,00,000 of a ₹10,00,000 risk. Premium and losses follow the same 10:90 split, and the reinsurer pays a ceding commission to reimburse the cedant's acquisition costs. The treaty gives capital relief but cedes even the small risks.",
 "d": "t"
 },
 {
@@ -249,7 +249,7 @@
 "only when a claim occurs"
 ],
 "a": 1,
-"e": "The bordereau is a periodic list of cessions submitted monthly or quarterly as agreed.",
+"e": "Bordereaux are periodic, not real-time: proportional treaties provide for monthly or quarterly submission of premium and claims bordereaux as agreed, together with the quarterly account. Many modern treaties dispense with risk bordereaux altogether and rely on accounts, with the right to inspect records.",
 "d": "e"
 },
 {
@@ -306,7 +306,7 @@
 "₹50 lakh"
 ],
 "a": 2,
-"e": "Treaty profit = 10 − 6 − 2.5 = ₹1.5 crore; profit commission 20% of ₹1.5 crore = ₹30 lakh.",
+"e": "Profit commission rewards the cedant for a profitable treaty. Treaty profit = earned premium – incurred claims – ceding commission – (management expense allowance, if any) = ₹10 – ₹6 – ₹2.5 = ₹1.5 crore. Profit commission at 20% = ₹30 lakh. Losses carried forward from earlier years and a reinsurer's expense allowance would reduce the figure where the treaty provides for them.",
 "d": "t"
 },
 {
@@ -320,7 +320,7 @@
 "the stamp duty on the policy"
 ],
 "a": 1,
-"e": "Claim costs such as legal and assessor's fees are shared in the same proportion as the sum insured.",
+"e": "Proportional reinsurance follows the fortunes of the cedant: the reinsurer shares not only the claim but also the costs of settling it – legal fees, surveyor's and assessor's fees, salvage expenses – in the same proportion as the sum insured. The cedant's general overheads (salaries, advertising) are its own, covered notionally by the ceding commission.",
 "d": "m"
 },
 {
@@ -419,7 +419,7 @@
 "per event only"
 ],
 "a": 2,
-"e": "Per risk reinsurance applies the limit and retention to each individual risk, mainly in property classes.",
+"e": "\"Per risk\" excess of loss applies the deductible and limit to each individual risk (each policy or each location), so several risks damaged in one event each trigger a separate recovery – hence the usual event limit. \"Per event\" (catastrophe) XL applies them to the aggregate of all losses from one event, and \"aggregate\" or stop-loss XL to the total losses of a year.",
 "d": "m"
 },
 {
@@ -447,7 +447,7 @@
 "18% and the cedant retains 82%"
 ],
 "a": 3,
-"e": "Excess over 80% is 20%; 90% of 20% = 18% paid by the reinsurer; the cedant keeps 80% plus 2%.",
+"e": "Loss ratio 100% exceeds the 80% retention by 20 points; the reinsurer pays 90% of those = 18% of premium and the cedant keeps the other 10% (2 points) plus its 80% retention – a net loss ratio of 82%. The co-participation stops the cedant from being indifferent to losses once the retention is breached.",
 "d": "m"
 },
 {
@@ -517,7 +517,7 @@
 "a percentage of the gross net premium income of the reinsured"
 ],
 "a": 3,
-"e": "XL premium is quoted as a percentage of GNPI; the larger the deductible, the smaller the premium.",
+"e": "Excess-of-loss premium is not tied to individual sums insured; it is quoted as a percentage (rate) of the cedant's gross net premium income (GNPI) – gross written premium of the protected class net of returns and of other reinsurance that inures to the cover. The higher the deductible, the lower the rate, because fewer losses reach the layer. A deposit premium is paid and adjusted on actual GNPI.",
 "d": "e"
 },
 {
@@ -546,7 +546,7 @@
 "20%"
 ],
 "a": 0,
-"e": "Rate on line = premium ÷ limit of cover = 5 ÷ 100 = 5%; it reduces for each successive higher layer.",
+"e": "Rate on line = premium ÷ limit = ₹5 crore ÷ ₹100 crore = 5%. Its inverse (100 ÷ 5 = 20 years) is the \"payback\" – the number of loss-free years needed to recover one full-limit loss. Lower layers have higher rates on line because they are hit more often; the top layer of a programme may be priced at 1–2% on line.",
 "d": "m"
 },
 {
@@ -645,7 +645,7 @@
 "Facultative is signed by each party; a treaty by the reinsurer only"
 ],
 "a": 2,
-"e": "Facultative acceptances are signed by the reinsurer alone, while treaties are signed by each party.",
+"e": "A facultative placement is an offer by the cedant that the reinsurer accepts by signing the slip or acceptance, so only the reinsurer signs. A treaty is a bilateral contract binding both parties to cede and accept business, so each party signs it. The distinction mirrors the nature of the two arrangements – offer-and-acceptance versus mutual obligation.",
 "d": "e"
 },
 {
@@ -659,7 +659,7 @@
 "disputes go to arbitration within 15 days"
 ],
 "a": 2,
-"e": "The E&O clause is a safety device protecting the cedant against inadvertent delays or omissions.",
+"e": "Reinsurance runs on utmost good faith and large volumes of data, so the errors and omissions clause provides that an inadvertent error or omission by the cedant (a risk left off a bordereau, a late advice) does not relieve the reinsurer of liability, provided it is corrected on discovery. It protects the cedant; it does not excuse deliberate non-disclosure.",
 "d": "e"
 },
 {
@@ -673,7 +673,7 @@
 "must pay gross amounts within 15 days"
 ],
 "a": 1,
-"e": "Set-off permits netting of balances, which protects a party in case of the other's insolvency.",
+"e": "Set-off (offset) allows each party to net what it owes against what it is owed before paying – premium due to the reinsurer against claims due from it. Its real importance arises on insolvency: without set-off a cedant might have to pay premium in full to a liquidator while receiving only a dividend on its claims.",
 "d": "e"
 },
 {
@@ -687,7 +687,7 @@
 "₹50 crore"
 ],
 "a": 0,
-"e": "A rating above BBB+ and up to A+ carries a 15% limit: 15% of ₹500 crore = ₹75 crore.",
+"e": "IRDAI's reinsurance regulations cap how much premium a cedant may place with a single cross-border reinsurer (CBR) according to its rating: up to 10% for ratings up to BBB+, 15% for above BBB+ up to A+ (an S&P \"A\" falls here), and 20% for above A+. 15% of ₹500 crore = ₹75 crore. The limits spread counterparty risk across reinsurers.",
 "d": "m"
 },
 {

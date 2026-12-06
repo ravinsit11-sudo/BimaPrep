@@ -38,7 +38,7 @@
 "15 lines"
 ],
 "a": 2,
-"e": "Retention 1 + 1st surplus 15 = ₹16 crore; the 2nd surplus must absorb ₹9 crore = 9 lines of ₹1 crore each.",
+"e": "Retention ₹1 crore + first surplus 15 lines × ₹1 crore = ₹16 crore of automatic capacity. To reach ₹25 crore without facultative, the second surplus must provide ₹9 crore = 9 lines of ₹1 crore. Treaty lines are always multiples of the cedant's retention, so the retention level chosen determines how many lines are needed.",
 "d": "m"
 },
 {
@@ -52,7 +52,7 @@
 "₹63,000"
 ],
 "a": 3,
-"e": "Premium ceded = 60% × 1,50,000 = ₹90,000; commission 30% = ₹27,000; net ₹63,000.",
+"e": "Premium ceded to the surplus treaty = 60% × ₹1,50,000 = ₹90,000; the treaty allows ceding commission of 30% of ceded premium = ₹27,000, which the cedant deducts to cover its acquisition and administration costs; net premium remitted = ₹63,000. The reinsurer's share of any claim remains 60%, undiminished by the commission.",
 "d": "m"
 },
 {
@@ -123,7 +123,7 @@
 "₹98 lakh"
 ],
 "a": 2,
-"e": "Burning cost 2/50 = 4%; loaded 4 × 100/70 = 5.714%, within the band. Premium = 5.714% × ₹14 crore = ₹80 lakh.",
+"e": "Burning cost = losses to the layer ₹2 crore ÷ GNPI ₹50 crore = 4%; loaded at 100/70 = 5.714%, which lies within the agreed minimum (4.5%) and maximum (7%), so it applies as is. XL premium = 5.714% × current GNPI ₹14 crore = ₹80 lakh. Had the loaded figure fallen outside the band, the minimum or maximum rate would have applied instead.",
 "d": "m"
 },
 {
@@ -151,7 +151,7 @@
 "₹5.4 lakh"
 ],
 "a": 0,
-"e": "First loss exhausts the limit: RP = 150/150 × 9 = ₹9 lakh. Second: 90/150 × 9 = ₹5.4 lakh. Total ₹14.4 lakh.",
+"e": "Reinstatement premium at 100% pro rata to amount: the first loss recovers the full ₹1.5 crore limit, so the reinstatement costs 150/150 × ₹9 lakh = ₹9 lakh; the second loss recovers ₹90 lakh, costing 90/150 × ₹9 lakh = ₹5.4 lakh; total ₹14.4 lakh. Two reinstatements means the layer can be used three times in all; a third full loss would not be reinstated.",
 "d": "t"
 },
 {
@@ -179,7 +179,7 @@
 "loss of ₹70,000"
 ],
 "a": 1,
-"e": "5% share: premium 80,000 + reinstatement 3,200 = ₹83,200 received; loss paid 70,000; net profit ₹13,200.",
+"e": "A 5% participant receives 5% of the final premium (₹80,000) plus 5% of the reinstatement premium (₹3,200) = ₹83,200, and pays 5% of the ₹14 lakh recovery = ₹70,000. Net result: a profit of ₹13,200 before its own expenses. Each reinsurer on a slip shares premiums and losses in exactly its signed-line proportion.",
 "d": "t"
 },
 {
@@ -235,7 +235,7 @@
 "nil, as the three-year average is a loss of ₹2 lakh"
 ],
 "a": 3,
-"e": "Average = (10 + 4 − 20)/3 = −₹2 lakh. No profit commission is payable on a negative average.",
+"e": "Under a three-year average profit commission the result is the arithmetic average of the current and two preceding years: (₹10 + ₹4 − ₹20) ÷ 3 = −₹2 lakh. Since the average is a loss, no profit commission is payable for year 3; the method smooths results and prevents a cedant from collecting commission in a good year straight after a bad one. A \"losses carried forward\" method would deduct the deficit until extinguished.",
 "d": "m"
 },
 {
@@ -278,7 +278,7 @@
 "₹11.5 lakh"
 ],
 "a": 3,
-"e": "10% of premium = ₹20 lakh → 20% = ₹4 lakh; balance ₹10 lakh → 75% = ₹7.5 lakh; total ₹11.5 lakh.",
+"e": "Tiered profit commission: profit up to 10% of ceded premium (₹20 lakh) earns 20% = ₹4 lakh; the balance of profit (₹30 lakh − ₹20 lakh = ₹10 lakh) earns 75% = ₹7.5 lakh; total ₹11.5 lakh. The steep second tier gives the cedant most of the profit above a basic margin, aligning its interest with careful underwriting.",
 "d": "m"
 },
 {
@@ -292,7 +292,7 @@
 "₹8,90,000"
 ],
 "a": 0,
-"e": "Earned premium = 5,00,000 + 1,80,000 − 2,10,000 = ₹4,70,000.",
+"e": "Treaty earned premium adjusts the premium ceded for the movement in the premium (unearned) reserve: earned = ceded ₹5,00,000 + reserve brought forward ₹1,80,000 (premium from last year now earned) − reserve carried forward ₹2,10,000 (this year's premium still unearned) = ₹4,70,000. This is the denominator for loss ratios and the starting point for profit commission.",
 "d": "m"
 },
 {
@@ -306,7 +306,7 @@
 "5%"
 ],
 "a": 2,
-"e": "It was 20% up to 2006-07, 15% in 2007-08 and 10% from 2008-09 (continuing in 2011-12), later 5% and now 4%.",
+"e": "The obligatory cession sequence: 20% up to 2006-07; 15% in 2007-08; 10% from 2008-09, continuing through 2012-13; 5% from 2013-14; 4% from 2022-23 onwards. For 2008-09 the answer is 10%. Examiners ask for the percentage in a given year, so the timeline is worth memorising.",
 "d": "e"
 },
 {
@@ -320,7 +320,7 @@
 "the regulator"
 ],
 "a": 2,
-"e": "The cedant fixes its retention schedule; the treaty then provides capacity in lines above that retention.",
+"e": "Retention is a management decision of the ceding insurer, based on its capital, risk appetite, class of business and PML – reinsurers and brokers advise, the regulator sets prudential limits, but the cedant fixes its own retention table. The surplus treaty then supplies capacity above that retention in lines; a higher retention means fewer lines are needed but more net exposure.",
 "d": "e"
 },
 {
@@ -447,7 +447,7 @@
 "₹4 crore"
 ],
 "a": 2,
-"e": "Excess loss = 5 − 1 = ₹4 crore; each contributes in proportion to its participation, i.e. ₹2 crore apiece.",
+"e": "Under \"contributing excess\" the loss above the retention is shared by the participating reinsurers in proportion to their shares of the cover: excess loss = ₹5 crore − ₹1 crore = ₹4 crore; each half-share reinsurer pays ₹2 crore. Had the reinsurers taken successive layers instead (first ₹5 crore and next ₹5 crore), the first-layer reinsurer alone would pay ₹4 crore – the difference between contributing and layered participation.",
 "d": "m"
 },
 {

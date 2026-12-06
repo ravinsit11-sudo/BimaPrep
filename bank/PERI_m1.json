@@ -24,7 +24,7 @@
 "General Insurance Business (Nationalisation) Act, 1972"
 ],
 "a": 3,
-"e": "GIC was formed in 1972 under GIBNA, the General Insurance Business (Nationalisation) Act, 1972.",
+"e": "The General Insurance Business (Nationalisation) Act 1972 took over 107 insurers and vested the business in the General Insurance Corporation of India and its four subsidiaries from 1 January 1973. GIC was thus a creature of GIBNA, not of the Companies Act. After the 2002 amendment the four companies were delinked and GIC became the Indian reinsurer (\"GIC Re\"), which is why obligatory cessions go to it. The IRDA Act 1999 created the regulator, and the Insurance Act 1938 is the general statute – neither created GIC.",
 "d": "e"
 },
 {
@@ -80,7 +80,7 @@
 "Indian Market Terrorism Risk Insurance Pool"
 ],
 "a": 2,
-"e": "GIC Re is designated manager of INIP and the Fertilizer pool, the latter having a corpus of Rs 500 crore.",
+"e": "India has several market pools managed by GIC Re: the Indian Market Terrorism Risk Insurance Pool (2002, after 9/11), the FAIR Natural Catastrophe Reinsurance Pool, the India Nuclear Insurance Pool (2015, ₹1,500 crore capacity for operators' liability under the Civil Liability for Nuclear Damage Act) and the Fertilizer pool, which was created with a corpus of ₹500 crore for fertilizer plants' large exposures. Pools spread risks that a single insurer cannot carry and that the international market prices highly.",
 "d": "m"
 },
 {
@@ -137,7 +137,7 @@
 "₹20 crore"
 ],
 "a": 2,
-"e": "Property retention is up to 5% of net worth: 5% of ₹2,000 crore = ₹100 crore.",
+"e": "Retention is how much of each risk an insurer keeps for its own account; it is set in relation to capital so that one loss cannot threaten solvency. The thumb rule used in practice is up to 5% of net worth for a single property risk and 1–2% for non-property (liability) risks, where losses are less predictable. 5% of ₹2,000 crore = ₹100 crore. Actual retentions are then refined by class, PML and the insurer's appetite, and the reinsurance programme is built above them.",
 "d": "t"
 },
 {
@@ -235,7 +235,7 @@
 "cession"
 ],
 "a": 1,
-"e": "One line equals the cedant's retention, and the treaty capacity is expressed as a number of lines.",
+"e": "A surplus treaty is built in multiples of the cedant's retention: the retention is one \"line\", and the treaty capacity is expressed as a number of lines (a 10-line treaty absorbs ten times the retention). \"Priority\" is the retention under an excess-of-loss cover, a \"layer\" is a band of XL cover, and a \"cession\" is the amount ceded. Mixing up line (proportional) and priority (non-proportional) is the classic error.",
 "d": "e"
 },
 {
@@ -249,7 +249,7 @@
 "25 lines"
 ],
 "a": 0,
-"e": "Surplus = 30 − 5 = ₹25 lakh; 25 ÷ 5 = 5 lines ceded.",
+"e": "Under a surplus treaty the cedant keeps its retention and cedes the surplus above it, measured in lines: surplus = ₹30 lakh – ₹5 lakh = ₹25 lakh; ₹25 lakh ÷ ₹5 lakh (one line) = 5 lines. Premium and claims are then shared in the same proportion – 1/6 retained, 5/6 ceded. If the treaty had fewer than 5 lines the excess would go to a second surplus or facultative.",
 "d": "m"
 },
 {
@@ -292,7 +292,7 @@
 "₹6 lakh"
 ],
 "a": 2,
-"e": "Quota share applies the fixed percentage to sum insured, premium and claims alike: 40% of ₹10 lakh = ₹4 lakh.",
+"e": "Quota share is the simplest proportional treaty: the reinsurer takes a fixed percentage of every risk, and therefore of every premium and every claim, regardless of size. At 40% cession the reinsurer pays 40% of a ₹10 lakh claim = ₹4 lakh and the cedant bears ₹6 lakh. Its weakness is that it cedes small, safe risks the cedant could have kept – which the surplus treaty avoids.",
 "d": "m"
 },
 {
@@ -320,7 +320,7 @@
 "₹2,50,000"
 ],
 "a": 2,
-"e": "7.5% of ₹50 lakh = ₹3,75,000 retained; the reinsurer takes ₹46,25,000.",
+"e": "A variable quota share lets the retention percentage change with the size of the risk (higher percentage on small risks, lower on large ones) while still sharing proportionally. At 7.5% retention on ₹50 lakh the cedant keeps ₹3,75,000 and the reinsurer takes ₹46,25,000; premium and any claim follow the same 7.5 : 92.5 split.",
 "d": "m"
 },
 {
@@ -348,7 +348,7 @@
 "₹70 lakh"
 ],
 "a": 1,
-"e": "Retention ₹5 lakh + 1st surplus ₹25 lakh = ₹30 lakh; the balance ₹45 lakh (9 lines) goes to the 2nd surplus.",
+"e": "Stack the programme from the bottom: retention ₹5 lakh; first surplus 5 lines × ₹5 lakh = ₹25 lakh; together ₹30 lakh. The risk is ₹75 lakh, so ₹45 lakh (nine lines) remains for the second surplus treaty. If the second surplus were smaller than nine lines, the balance would need facultative placement.",
 "d": "m"
 },
 {
@@ -391,7 +391,7 @@
 "exclude USA and Canada"
 ],
 "a": 3,
-"e": "By market convention 'worldwide' in a treaty means worldwide excluding USA and Canada.",
+"e": "Treaty wordings follow market convention: \"worldwide\" means worldwide excluding the USA and Canada, because North American exposures (litigation, punitive damages, hurricane accumulation) are priced and written separately. A cedant that needs US/Canada cover must have it expressly included at additional premium.",
 "d": "e"
 },
 {
@@ -405,7 +405,7 @@
 "a statement of the reinsurer's security rating"
 ],
 "a": 1,
-"e": "The bordereau details each risk ceded and is submitted monthly or quarterly as agreed.",
+"e": "A bordereau (French: \"slip\") is the cedant's periodic listing of risks ceded to a proportional treaty – insured's name, class, sum insured, rate, retention, amount reinsured and period – so that the reinsurer knows what it is on risk for and can check accumulations. It is sent monthly or quarterly as the treaty provides; claims bordereaux list losses similarly. Under XL covers no bordereau is needed because the cover is on the whole account.",
 "d": "e"
 },
 {
@@ -574,7 +574,7 @@
 "₹50 lakh"
 ],
 "a": 1,
-"e": "The reinsurer pays the loss above the priority up to the limit: 1.5 − 0.5 = ₹1 crore.",
+"e": "Under a per-risk excess of loss the reinsurer pays the part of each loss above the priority (deductible), up to the limit: ₹1.5 crore – ₹0.5 crore = ₹1 crore, within the ₹2 crore limit. Losses below ₹50 lakh fall entirely on the cedant; a loss of ₹3 crore would be paid ₹2 crore by the reinsurer with ₹1 crore (priority ₹50 lakh plus ₹50 lakh above the limit) on the cedant.",
 "d": "m"
 },
 {
@@ -616,7 +616,7 @@
 "4.5% of premium"
 ],
 "a": 3,
-"e": "Excess over 80% is 5%; the reinsurer pays 90% of it = 4.5%, leaving the cedant with 80% + 0.5%.",
+"e": "A stop-loss treaty protects the annual loss ratio of a class. Here the reinsurer pays 90% of the loss ratio above 80% up to 130%, so the cedant keeps 10% co-participation to preserve its incentive to underwrite well. With a loss ratio of 85% the excess is 5 points; 90% of 5 = 4.5% of premium is paid by the reinsurer and the cedant's net loss ratio is 80.5%.",
 "d": "t"
 },
 {
@@ -630,7 +630,7 @@
 "10% of the premium"
 ],
 "a": 1,
-"e": "The reinsurer pays the loss ratio above 85% up to 120%: 110 − 85 = 25%.",
+"e": "With retention 85% and limit 120%, the reinsurer bears the band from 85% to 120% – a maximum of 35 points. At an actual loss ratio of 110%, the reinsurer pays 110 – 85 = 25% of premium and the cedant's loss ratio is held at 85%. Had the ratio been 130%, the reinsurer would pay 35% and the cedant would bear the 10 points above the limit as well.",
 "d": "m"
 },
 {
@@ -644,7 +644,7 @@
 "₹2 crore"
 ],
 "a": 2,
-"e": "Retention per risk = retention per event ÷ PMN = 10 crore ÷ 20 = ₹50 lakh.",
+"e": "Catastrophe planning works backwards from the event: the insurer decides how much it can lose in one event (₹10 crore) and estimates the probable maximum number of risks (PMN) that one event – a flood, an earthquake – could hit (20). Retention per risk = ₹10 crore ÷ 20 = ₹50 lakh. If it retained more per risk, a single event would exceed its event appetite; the Cat XL cover is then bought above the per-event retention.",
 "d": "m"
 },
 {

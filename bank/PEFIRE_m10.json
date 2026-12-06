@@ -1,702 +1,702 @@
 [
- {
-  "n": 1,
-  "d": "m",
-  "topic": "Warranties",
-  "t": "A general store is rated as non-hazardous with the usual warranty on hazardous goods. At the time of a fire, hazardous goods formed 4% of the total stock value. The claim is",
-  "o": [
-   "Payable in full, as the warranty permits hazardous goods up to 5% of the stock",
-   "Payable as a non-standard claim with a deduction",
-   "Payable only for the non-hazardous portion",
-   "Not payable due to breach of warranty"
-  ],
-  "a": 0,
-  "e": "The storage warranty for non-hazardous rating is that hazardous goods shall not exceed 5% of the total stock; 4% is within the warranty."
- },
- {
-  "n": 2,
-  "d": "m",
-  "topic": "Reinsurance",
-  "t": "Underwriters keep the risk excess of loss cover (single large loss) and the catastrophe cover (event losses) distinct by means of the",
-  "o": [
-   "Two-risk warranty",
-   "Hours clause",
-   "Event limit clause",
-   "Single-risk warranty"
-  ],
-  "a": 0,
-  "e": "The two-risk warranty requires that at least two risks be involved before the CAT cover responds, keeping it separate from the per-risk XoL."
- },
- {
-  "n": 3,
-  "d": "t",
-  "topic": "Claims",
-  "t": "A chemical factory is insured under SFSP on market value basis from 1 April 2025 with escalation of 10% and a deductible of 5% of the claim subject to a minimum of ₹5 lakh. A cyclone on 30 September 2025 causes gross assessed loss (replacement basis) of ₹30 lakh to the building (10 years old, depreciation 2% p.a.; SI ₹1.2 crore, market value ₹1.2 crore) and ₹40 lakh to machinery (3 years old, depreciation 10% p.a.; SI ₹2 crore, market value ₹1.5 crore). The net amount payable is",
-  "o": [
-   "₹52 lakh",
-   "₹65 lakh",
-   "₹47 lakh",
-   "₹49.4 lakh"
-  ],
-  "a": 2,
-  "e": "Building: 30 × (1 − 0.20) = ₹24 lakh; machinery: 40 × (1 − 0.30) = ₹28 lakh; total ₹52 lakh. With escalation the building SI at 6 months is ₹1.26 crore ≥ MV and machinery SI exceeds MV, so no under-insurance. Deductible: 5% of 52 lakh = ₹2.6 lakh, below the minimum, so ₹5 lakh is deducted: ₹47 lakh."
- },
- {
-  "n": 4,
-  "d": "m",
-  "topic": "Design defect",
-  "t": "The London Engineering Group wording LEG3/06 corresponds most closely to",
-  "o": [
-   "DE1/95",
-   "DE5/95",
-   "DE3/95",
-   "DE2/95"
-  ],
-  "a": 1,
-  "e": "LEG1 = DE1 (total exclusion), LEG2 = DE3/DE4 (defective part excluded), LEG3 = DE5 (full cover for defective and non-defective property, excluding improvement costs)."
- },
- {
-  "n": 5,
-  "d": "m",
-  "topic": "Contractors plant and machinery",
-  "t": "An air compressor forming part of a contractor's plant insured under CPM bursts because of excessive internal pressure, with no external cause. The loss is",
-  "o": [
-   "Excluded, as internal explosion and mechanical breakdown are excluded under CPM",
-   "Covered as an accidental external means",
-   "Covered subject to the boom section excess",
-   "Covered under the fire and allied perils section of CPM"
-  ],
-  "a": 0,
-  "e": "CPM is an all-risks cover for external accidental damage but excludes electrical/mechanical breakdown and internal (centrifugal) explosion; those belong under MBD."
- },
- {
-  "n": 6,
-  "d": "e",
-  "topic": "SFSP exclusions",
-  "t": "The cost of removal of debris is inbuilt in an SFSP policy up to",
-  "o": [
-   "3% of the claim amount",
-   "1% of the claim amount",
-   "5% of the claim amount",
-   "2% of the claim amount"
-  ],
-  "a": 1,
-  "e": "Debris removal is excluded only in excess of 1% of the claim amount under SFSP; higher amounts need the Removal of Debris add-on (2% inbuilt under Bharat products)."
- },
- {
-  "n": 7,
-  "d": "m",
-  "topic": "SFSP exclusions",
-  "t": "Biomedical equipment in a hospital is insured under an SFSP policy. It stops working because of a short circuit, without any fire. The claim is",
-  "o": [
-   "Not payable, as electrical breakdown is excluded and should be covered under an MBD/EEI policy",
-   "Payable in full as short circuit is an insured peril",
-   "Payable as a compromise settlement",
-   "Payable after depreciation at 10% per annum"
-  ],
-  "a": 0,
-  "e": "Fire policy covers only fire damage; electrical/mechanical breakdown of the equipment itself is excluded and belongs under MBD or EEI."
- },
- {
-  "n": 8,
-  "d": "e",
-  "topic": "Advance loss of profit",
-  "t": "An Advance Loss of Profit policy is issued in the name of",
-  "o": [
-   "The principal or project owner",
-   "The erection contractor",
-   "The consulting engineer",
-   "The sub-contractor"
-  ],
-  "a": 0,
-  "e": "ALOP indemnifies the principal/project owner for loss of anticipated gross profit from delay in commencement of commercial operations caused by insured damage."
- },
- {
-  "n": 9,
-  "d": "e",
-  "topic": "Deterioration of stocks",
-  "t": "Under a Deterioration of Stocks policy issued on declaration basis, the insured must submit declarations of stock",
-  "o": [
-   "Fortnightly",
-   "Monthly",
-   "Weekly",
-   "Quarterly"
-  ],
-  "a": 0,
-  "e": "DOS declaration policies require a 12-month period, stock value above ₹50 lakh and fortnightly declarations; refund is limited to 50%."
- },
- {
-  "n": 10,
-  "d": "t",
-  "topic": "Machinery breakdown",
-  "t": "Refractory lining of a 3-year-old furnace is destroyed in an MBD claim and replaced at a cost of ₹6,00,000. Ignoring excess, the amount payable is",
-  "o": [
-   "₹1,20,000",
-   "₹2,40,000",
-   "₹6,00,000",
-   "₹3,60,000"
-  ],
-  "a": 1,
-  "e": "Refractory material depreciates at 20% per year subject to a maximum of 80%: 3 years = 60%; payable 6,00,000 × 40% = ₹2,40,000."
- },
- {
-  "n": 11,
-  "d": "t",
-  "topic": "Declaration policy",
-  "t": "A stock declaration policy with SI ₹2 crore and premium ₹20,000 receives all twelve monthly declarations on time, averaging ₹50 lakh. The refund admissible on adjustment is",
-  "o": [
-   "₹5,000",
-   "₹15,000",
-   "₹20,000",
-   "₹10,000"
-  ],
-  "a": 3,
-  "e": "Premium on average declared value = 20,000 × 50/200 = ₹5,000, giving a notional refund of ₹15,000; but AIFT GR 14(d) restricts the refund to 50% of the total premium, i.e. ₹10,000."
- },
- {
-  "n": 12,
-  "d": "m",
-  "topic": "Deterioration of stocks",
-  "t": "The racks in a cold storage collapse, crushing the stored potatoes. Under a DOS policy this loss is",
-  "o": [
-   "Payable subject to the 10% excess",
-   "Payable if the MBD policy on the plant is in force",
-   "Payable as accidental damage to stock",
-   "Excluded, since rack collapse is not a machinery breakdown risk"
-  ],
-  "a": 3,
-  "e": "DOS covers deterioration due to rise in temperature following breakdown of the refrigeration plant or escape of refrigerant; rack structure collapse is specifically excluded."
- },
- {
-  "n": 13,
-  "d": "e",
-  "topic": "Deterioration of stocks",
-  "t": "Deterioration of Stocks policies issued to cold storages are of two types, namely",
-  "o": [
-   "Annual and short period",
-   "Potatoes in cold storage and goods other than potatoes in cold storage",
-   "With FOES extension and without FOES extension",
-   "Declaration basis and non-declaration basis"
-  ],
-  "a": 1,
-  "e": "The two DOS policy forms are (1) potatoes in cold storage and (2) other than potatoes (sea food, dairy products, fruits, vegetables)."
- },
- {
-  "n": 14,
-  "d": "m",
-  "topic": "Cancellation",
-  "t": "An annual SFSP policy (premium ₹12,000) is cancelled by the insurer by giving 15 days' notice, exactly 4 months after inception. The refund due to the insured is",
-  "o": [
-   "₹4,800",
-   "Nil",
-   "₹6,000",
-   "₹8,000"
-  ],
-  "a": 3,
-  "e": "Cancellation at the insurer's option: refund on pro-rata basis for the unexpired term = 12,000 × 8/12 = ₹8,000. (At the insured's option, short-period scale would apply.)"
- },
- {
-  "n": 15,
-  "d": "t",
-  "topic": "Declaration policy",
-  "t": "Stock valued at ₹6 lakh is covered by an SFSP policy for ₹2 lakh and a declaration policy for ₹3 lakh. A fire causes a loss of ₹3 lakh. The total amount recoverable under the two policies is",
-  "o": [
-   "₹3,00,000",
-   "₹1,50,000",
-   "₹2,50,000",
-   "₹2,00,000"
-  ],
-  "a": 2,
-  "e": "The non-declaration policy pays first: 3 × 2/6 = ₹1 lakh. The declaration policy pays only on the excess of stock value over the other SI (6 − 2 = ₹4 lakh), limited to its own SI of ₹3 lakh: 3 × 3/6 = ₹1.5 lakh. Total ₹2.5 lakh; the loss is not paid in full as value at risk exceeds total SI."
- },
- {
-  "n": 16,
-  "d": "t",
-  "topic": "Escalation clause",
-  "t": "An SFSP policy on a building is issued for ₹50 crore with an escalation of 20%. A loss occurs exactly 6 months after inception. For applying average, the value at risk will be compared with",
-  "o": [
-   "₹52.5 crore",
-   "₹60 crore",
-   "₹50 crore",
-   "₹55 crore"
-  ],
-  "a": 3,
-  "e": "Escalation accrues daily: SI at date of loss = 50 + 50 × 20% × 6/12 = ₹55 crore. Pro-rata average continues to apply on this enhanced sum insured."
- },
- {
-  "n": 17,
-  "d": "m",
-  "topic": "Renewal",
-  "t": "Consider: (1) It is not legally binding on the insurer to send a renewal notice and non-receipt cannot be pleaded to make the insurer liable for a loss in the break period. (2) A renewal notice gives brief details of the policy, takes into account changes made during the currency and calls for renewal on the revised basis.",
-  "o": [
-   "Neither statement is correct",
-   "Both statements are correct",
-   "Only statement 2 is correct",
-   "Only statement 1 is correct"
-  ],
-  "a": 1,
-  "e": "Renewal notices are issued as a courtesy, not a legal obligation, and they reflect all mid-term changes so that renewal is on the revised basis."
- },
- {
-  "n": 18,
-  "d": "m",
-  "topic": "Project insurance",
-  "t": "Where the sum insured under a project policy is increased mid-term, the additional premium is",
-  "o": [
-   "Charged on pro-rata basis for the unexpired period",
-   "Charged on short-period scale for the unexpired period",
-   "Waived if the increase is within 10%",
-   "Charged with effect from the original inception of the policy"
-  ],
-  "a": 3,
-  "e": "Project policies are rated for the whole project period; an increase in contract value is charged from inception, since the risk relates to the entire project."
- },
- {
-  "n": 19,
-  "d": "m",
-  "topic": "Policy conditions",
-  "t": "The insured sells the insured factory to another firm during the currency of the fire policy. For the cover to continue in favour of the buyer",
-  "o": [
-   "The seller can assign the policy by a simple letter to the buyer",
-   "The insurer must agree to the transfer and endorse the policy in the new owner's name",
-   "The buyer must inform the insurer within 14 days of the sale",
-   "The policy stands automatically transferred with the property"
-  ],
-  "a": 1,
-  "e": "Condition 3: insurance ceases when the interest passes otherwise than by will or operation of law unless the insurer's consent is obtained and endorsed; a fire policy is not freely assignable."
- },
- {
-  "n": 20,
-  "d": "m",
-  "topic": "Electronic equipment",
-  "t": "Which of the following is NOT an exclusion under Section I of an Electronic Equipment Insurance policy?",
-  "o": [
-   "Pre-loaded licensed system software forming part of the computer system",
-   "Aesthetic defects such as scratches on painted surfaces",
-   "Operating media such as lubricating oil and chemicals",
-   "Objects made of glass and ceramic sieves"
-  ],
-  "a": 0,
-  "e": "The computer system under EEI includes CPU, peripherals, stabilisers, UPS and system software; consumables, glass, ceramics and aesthetic defects are excluded."
- },
- {
-  "n": 21,
-  "d": "m",
-  "topic": "Partial insurance",
-  "t": "A factory wishes to insure only one item of plant in a block under a fire policy. This is permissible only if the item is a",
-  "o": [
-   "Compressor",
-   "Boiler",
-   "Transformer",
-   "Generator"
-  ],
-  "a": 1,
-  "e": "AIFT GR 7: a policy covering only specified machinery in the same block is not permissible, except for boilers; plinth and foundations may also be excluded."
- },
- {
-  "n": 22,
-  "d": "t",
-  "topic": "Basis of indemnity",
-  "t": "A fire at a factory destroys finished goods valued at ₹50 lakh per the latest sale invoices (gross profit 20% of sales) and raw material purchased for ₹10 lakh on which ₹1 lakh freight was paid to bring it to the factory. The total amount payable under the fire policy is",
-  "o": [
-   "₹50 lakh",
-   "₹60 lakh",
-   "₹61 lakh",
-   "₹51 lakh"
-  ],
-  "a": 3,
-  "e": "Finished goods at manufacturing cost = 50 − 20% = ₹40 lakh (profit is not payable under a material damage policy); raw material at landed cost = 10 + 1 = ₹11 lakh. Total ₹51 lakh."
- },
- {
-  "n": 23,
-  "d": "e",
-  "topic": "Declaration policy",
-  "t": "Refund of premium on adjustment of declarations under a Fire Declaration policy cannot exceed",
-  "o": [
-   "80% of the total premium",
-   "25% of the total premium",
-   "50% of the total premium",
-   "20% of the total premium"
-  ],
-  "a": 2,
-  "e": "AIFT GR 14(d): refund on the basis of declarations/cancellation shall not exceed 50% of the total premium (20% for floater declaration policies)."
- },
- {
-  "n": 24,
-  "d": "e",
-  "topic": "Add-on covers",
-  "t": "Under the add-on for additional expenses of rent for alternative accommodation, the maximum indemnity period that can be granted is",
-  "o": [
-   "5 years",
-   "3 years",
-   "2 years",
-   "1 year"
-  ],
-  "a": 1,
-  "e": "The cover is available only to non-manufacturing units in pucca buildings, with alternative accommodation within the city limits and a maximum indemnity period of 3 years."
- },
- {
-  "n": 25,
-  "d": "m",
-  "topic": "Machinery breakdown",
-  "t": "A newly installed compressor insured under MBD fails within its guarantee period due to a manufacturing defect for which the supplier is liable under the contract. The MBD claim is",
-  "o": [
-   "Not payable, since loss for which the manufacturer or supplier is responsible is excluded",
-   "Payable after 50% deduction",
-   "Payable only if the supplier refuses to repair",
-   "Payable in full as design defects are covered"
-  ],
-  "a": 0,
-  "e": "MBD excludes loss or damage for which the manufacturer, supplier or repairer is responsible by law or contract; the insured must pursue the supplier."
- },
- {
-  "n": 26,
-  "d": "m",
-  "topic": "Add-on covers",
-  "t": "Which of the following is NOT covered under the Leakage and Contamination add-on to an SFSP policy?",
-  "o": [
-   "Contamination of oil caused by improper handling by the insured's own employees",
-   "Contamination of chemicals resulting from accidental leakage",
-   "Physical loss of oil by accidental leakage from its storage tank",
-   "Physical loss of chemicals by accidental leakage from pipelines within the premises"
-  ],
-  "a": 0,
-  "e": "The add-on covers physical loss of oils and chemicals by accidental leakage or contamination; losses due to improper handling or controls by the insured's employees are excluded."
- },
- {
-  "n": 27,
-  "d": "e",
-  "topic": "Claims",
-  "t": "The close proximity rule for scrutiny of fire claims applies to a loss occurring within how many days of inception of a new policy or a renewal after a break?",
-  "o": [
-   "30 days",
-   "7 days",
-   "3 days",
-   "15 days"
-  ],
-  "a": 1,
-  "e": "Close proximity claims are those occurring within 7 days of the date of inception or renewal after a break and call for careful investigation."
- },
- {
-  "n": 28,
-  "d": "e",
-  "topic": "Fire extinguishing appliances",
-  "t": "Carbon dioxide extinguishers are chiefly suited for fires involving",
-  "o": [
-   "Thatched roofs and hay stacks",
-   "Ordinary combustibles such as wood and paper",
-   "Metals such as magnesium",
-   "Electrical equipment and flammable liquids"
-  ],
-  "a": 3,
-  "e": "CO2 and dry chemical extinguishers are used on electrical and flammable-liquid fires; foam is for oil/gasoline type liquids; water/sprinklers for ordinary combustibles."
- },
- {
-  "n": 29,
-  "d": "e",
-  "topic": "Project insurance",
-  "t": "The minimum policy period for a Contractor's All Risks policy is",
-  "o": [
-   "12 months",
-   "6 months",
-   "3 months",
-   "1 month erection plus 1 month testing"
-  ],
-  "a": 2,
-  "e": "CAR minimum period is 3 months; EAR minimum is 1 month erection plus 1 month testing. CAR has no testing cover."
- },
- {
-  "n": 30,
-  "d": "m",
-  "topic": "Bharat products",
-  "t": "A forklift owned and driven by the insured's employee collides with the insured's own factory wall. Under which policy is this impact damage covered?",
-  "o": [
-   "SFSP, BSUS and BLUS alike",
-   "None of the Bharat products",
-   "Bharat Griha Raksha only, since it covers impact by any external physical object including the insured's own items",
-   "Bharat Laghu Udyam Suraksha only"
-  ],
-  "a": 2,
-  "e": "SFSP covers impact by rail/road vehicles or animals not belonging to the insured; BSUS and BLUS cover impact by any external object except vehicles, animals or aircraft owned by the insured or employees; only BGR includes the insured's own items."
- },
- {
-  "n": 31,
-  "d": "m",
-  "topic": "Electronic equipment",
-  "t": "Under an EEI policy, which of the following is NOT covered?",
-  "o": [
-   "Rent of substitute equipment under Section III",
-   "Cost of reproducing data from a back-up medium",
-   "Cost of regenerating data where no back-up copy exists",
-   "Replacement cost of damaged external data media"
-  ],
-  "a": 2,
-  "e": "Section II covers replacement of data media and restoration of information from back-up; where there is no back-up, re-creation of data is not covered."
- },
- {
-  "n": 32,
-  "d": "t",
-  "topic": "Contractors plant and machinery",
-  "t": "A crane of individual value ₹30 lakh insured under CPM is damaged by flood; the assessed loss is ₹4,00,000. The amount payable after the tariff excess is",
-  "o": [
-   "₹3,60,000",
-   "₹3,70,000",
-   "₹3,00,000",
-   "₹3,50,000"
-  ],
-  "a": 3,
-  "e": "For items over ₹25 lakh up to ₹50 lakh the AOG excess is 1% of SI subject to a minimum of ₹50,000: 1% of 30 lakh = ₹30,000, so the minimum ₹50,000 applies; 4,00,000 − 50,000 = ₹3,50,000."
- },
- {
-  "n": 33,
-  "d": "m",
-  "topic": "Subrogation",
-  "t": "Under an EAR policy a machine was dropped and destroyed while being lifted by local labourers engaged by the contractor. The insurer pays the insured principal. Under the subrogation clause the insurer should proceed against",
-  "o": [
-   "The contractor, who was contractually responsible for the erection",
-   "The labourers who lifted the machine",
-   "The consultant who selected the contractor",
-   "The insured principal"
-  ],
-  "a": 0,
-  "e": "The loss is payable (fault in erection is covered); the party legally responsible under the erection contract is the contractor, so subrogation lies against him."
- },
- {
-  "n": 34,
-  "d": "t",
-  "topic": "Design defect",
-  "t": "Under a basic CAR policy (no design-defect add-on), a column cast with defective concrete fails and brings down the floor slab and roof it supported. The insurer is liable for",
-  "o": [
-   "The entire loss including the defective concrete",
-   "Nothing, since the whole loss flows from a defect",
-   "The floor slab and roof only",
-   "The floor slab and roof, and the column except the cost of the defective concrete itself"
-  ],
-  "a": 3,
-  "e": "For defective material or workmanship the basic CAR policy gives DE4-equivalent cover: the exclusion is limited to the defective item itself, and correctly executed items damaged in consequence are covered. (Faulty design would be DE1 — nothing payable.)"
- },
- {
-  "n": 35,
-  "d": "m",
-  "topic": "Sum insured",
-  "t": "A building is insured under SFSP for its full value excluding the plinth and foundation, which the insured chose not to include. A fire destroys the superstructure. The claim is",
-  "o": [
-   "Payable only after collecting extra premium",
-   "Subject to average for the value of the foundation",
-   "Payable as a non-standard claim",
-   "Payable in full without any under-insurance deduction"
-  ],
-  "a": 3,
-  "e": "AIFT GR 7 permits exclusion of the plinth and foundations (or foundations alone) from the insurance; the SI is adequate for what is insured, so average does not apply."
- },
- {
-  "n": 36,
-  "d": "m",
-  "topic": "Claims procedure",
-  "t": "As per IRDAI regulations, a licensed surveyor must be appointed for assessing a fire claim when the claim amount is",
-  "o": [
-   "₹50,000 and above",
-   "₹5,00,000 and above",
-   "₹1,00,000 and above",
-   "₹20,000 and above"
-  ],
-  "a": 2,
-  "e": "Claims of ₹1 lakh and above (other than motor) must be surveyed by a licensed surveyor; the surveyor is to be appointed within 72 hours of intimation."
- },
- {
-  "n": 37,
-  "d": "e",
-  "topic": "Machinery breakdown",
-  "t": "A hairline crack in a turbine casing that has been slowly developing and does not require immediate stoppage of the machine is",
-  "o": [
-   "Covered under MBD as physical damage",
-   "Excluded under MBD as a gradually developing defect",
-   "Covered under MBD after 20% depreciation",
-   "Covered under the BPP policy"
-  ],
-  "a": 1,
-  "e": "MBD excludes gradually developing flaws, defects, cracks or partial fractures not necessitating immediate stoppage, even if repair may become necessary later."
- },
- {
-  "n": 38,
-  "d": "e",
-  "topic": "Add-on covers",
-  "t": "Under the add-on covering deterioration of stocks in cold storage due to failure of the insured's cold storage machinery, no liability attaches unless each failure lasts more than",
-  "o": [
-   "36 hours",
-   "72 hours",
-   "24 hours",
-   "12 hours"
-  ],
-  "a": 2,
-  "e": "The cold storage add-on (damage to machinery by an insured peril) carries a time excess: failure must exceed 24 hours."
- },
- {
-  "n": 39,
-  "d": "m",
-  "topic": "Industrial all risks",
-  "t": "A dairy's cold storage is insured under an IAR policy. Electricity supply from the public grid fails and the milk in storage spoils. The loss is",
-  "o": [
-   "Payable under the business interruption section only",
-   "Payable, since all risks are covered unless specifically excluded",
-   "Not payable, as interruption of electricity supply to the premises is an excluded cause",
-   "Payable under the MBD section of the policy"
-  ],
-  "a": 2,
-  "e": "IAR exclusion 1(a)(ii): interruption of water, gas, electricity or fuel supply to the premises. Had the stoppage followed damage to the insured's own substation, the ensuing spoilage would be payable."
- },
- {
-  "n": 40,
-  "d": "m",
-  "topic": "Bharat products",
-  "t": "Under Bharat Laghu Udyam Suraksha, the excess applicable to each claim (other than terrorism) is",
-  "o": [
-   "A flat ₹5,000",
-   "5% of the claim amount subject to a minimum of ₹10,000",
-   "Nil, as under-insurance is waived up to 15%",
-   "5% of the claim amount subject to a minimum of ₹25,000"
-  ],
-  "a": 1,
-  "e": "BLUS excess: 5% of each claim, minimum ₹10,000; BSUS carries a flat excess of ₹5,000."
- },
- {
-  "n": 41,
-  "d": "t",
-  "topic": "Add-on covers",
-  "t": "An owner-occupant of an office has the Additional Rent for Alternative Accommodation cover with SI ₹2,40,000 for an indemnity period of 12 months. After a fire he rents alternative premises at ₹50,000 per month for 6 months; the standard rent of his own premises fixed by the municipality is ₹20,000 per month. The amount payable is",
-  "o": [
-   "₹1,80,000",
-   "₹1,20,000",
-   "₹2,40,000",
-   "₹3,00,000"
-  ],
-  "a": 1,
-  "e": "Additional rent = 50,000 − 20,000 = ₹30,000 per month; claim = 30,000 × 6 = ₹1,80,000. Sum that ought to have been insured = 30,000 × 12 = ₹3,60,000; under-insurance: 1,80,000 × 2,40,000/3,60,000 = ₹1,20,000."
- },
- {
-  "n": 42,
-  "d": "m",
-  "topic": "Contingent BI",
-  "t": "Under the contingent business interruption extension, cover for un-named customers and suppliers located in India is limited to",
-  "o": [
-   "17% of the BI sum insured for all perils",
-   "10% of the BI sum insured and restricted to FLEXA perils",
-   "5% of the BI sum insured for all perils",
-   "20% of the BI sum insured and restricted to FLEXA and AOG perils"
-  ],
-  "a": 1,
-  "e": "Named suppliers/customers: 20% (FLEXA + AOG for domestic); un-named Indian: 10% FLEXA only; public utilities 17%; no cover for un-named overseas suppliers."
- },
- {
-  "n": 43,
-  "d": "m",
-  "topic": "Project insurance",
-  "t": "At final adjustment of an EAR policy with escalation, additional premium becomes chargeable. The correct treatment is",
-  "o": [
-   "Charge the additional premium along with additional escalation premium; no refund of escalation premium is ever allowed",
-   "Charge the additional premium only; escalation premium is never adjusted",
-   "Waive the additional premium if the escalation limit was not used",
-   "Refund the escalation premium proportionately"
-  ],
-  "a": 0,
-  "e": "Where additional premium is chargeable at final adjustment, additional escalation premium is also charged; where premium is refundable, no refund is given against escalation premium."
- },
- {
-  "n": 44,
-  "d": "e",
-  "topic": "AIFT general rules",
-  "t": "The minimum premium per fire policy under the AIFT general rules (other than Section III risks and tiny sector industries) is",
-  "o": [
-   "₹250",
-   "₹500",
-   "₹50",
-   "₹100"
-  ],
-  "a": 3,
-  "e": "AIFT GR 6: minimum premium ₹100 per policy; ₹50 for risks rateable under Section III and tiny-sector industries under Section IV."
- },
- {
-  "n": 45,
-  "d": "m",
-  "topic": "Project insurance",
-  "t": "In computing the EAR sum insured, 'landed cost at site' of imported machinery does NOT include",
-  "o": [
-   "Clearing and forwarding charges",
-   "Customs duty",
-   "Inflation index",
-   "Freight"
-  ],
-  "a": 2,
-  "e": "Landed cost = basic cost + freight + customs duty + clearing, forwarding and handling charges; future inflation is handled separately through the escalation extension."
- },
- {
-  "n": 46,
-  "d": "m",
-  "topic": "Deductibles circular",
-  "t": "Under the minimum deductibles circular, for a CAR/EAR policy with sum insured of ₹3,000 crore (not a specialised risk), the deductibles in the TAC tariff are increased to",
-  "o": [
-   "5 times the minimum amount",
-   "10 times the minimum amount",
-   "20 times the minimum amount",
-   "15 times the minimum amount"
-  ],
-  "a": 3,
-  "e": "CAR/EAR: up to ₹1,500 crore – 5 times; above ₹1,500 crore up to ₹2,500 crore – 10 times; above ₹2,500 crore – 15 times."
- },
- {
-  "n": 47,
-  "d": "e",
-  "topic": "Machinery breakdown",
-  "t": "Under MBD insurance, the standstill discount available for a plant lying idle on account of a lock-out is",
-  "o": [
-   "Nil",
-   "25%",
-   "10%",
-   "50%"
-  ],
-  "a": 0,
-  "e": "Standstill discount (up to 50%, minimum 3 months) is not granted for lock-out periods; stand-by discount is 50% except for DG sets."
- },
- {
-  "n": 48,
-  "d": "t",
-  "topic": "Excess",
-  "t": "An earthquake causes a loss of ₹80 crore to a project insured under EAR for ₹800 crore. The excess applicable is",
-  "o": [
-   "₹8 crore",
-   "₹3 crore",
-   "₹5 crore",
-   "₹2 crore"
-  ],
-  "a": 2,
-  "e": "AOG/major peril excess: 10% of the claim subject to a minimum of the testing-period excess, with an upper limit of ₹5 crore; 10% of 80 crore = ₹8 crore, capped at ₹5 crore."
- },
- {
-  "n": 49,
-  "d": "e",
-  "topic": "Machinery loss of profit",
-  "t": "A Machinery Loss of Profit policy indemnifies the insured for",
-  "o": [
-   "Penalties for delayed delivery to customers",
-   "Cost of repairing the broken-down machine",
-   "Loss of net profit, insured standing charges and increased cost of working",
-   "Loss of turnover during the indemnity period"
-  ],
-  "a": 2,
-  "e": "MLOP follows the Fire LOP pattern — net profit, insured standing charges and ICOW — consequent upon a breakdown admissible under the MBD/BPP policy."
- },
- {
-  "n": 50,
-  "d": "e",
-  "topic": "Floater declaration",
-  "t": "The minimum sum insured for a Floater Declaration policy on stocks is",
-  "o": [
-   "₹2 crore",
-   "₹1 crore",
-   "₹25 lakh",
-   "₹5 crore"
-  ],
-  "a": 0,
-  "e": "AIFT GR 15: floater declaration policies need a minimum SI of ₹2 crore, with minimum retention of 80% of the annual premium (maximum refund 20%)."
- }
+{
+"n": 1,
+"d": "m",
+"topic": "Warranties",
+"t": "A general store is rated as non-hazardous with the usual warranty on hazardous goods. At the time of a fire, hazardous goods formed 4% of the total stock value. The claim is",
+"o": [
+"Payable in full, as the warranty permits hazardous goods up to 5% of the stock",
+"Payable as a non-standard claim with a deduction",
+"Payable only for the non-hazardous portion",
+"Not payable due to breach of warranty"
+],
+"a": 0,
+"e": "The storage warranty for non-hazardous rating is that hazardous goods shall not exceed 5% of the total stock; 4% is within the warranty."
+},
+{
+"n": 2,
+"d": "m",
+"topic": "Reinsurance",
+"t": "Underwriters keep the risk excess of loss cover (single large loss) and the catastrophe cover (event losses) distinct by means of the",
+"o": [
+"Two-risk warranty",
+"Hours clause",
+"Event limit clause",
+"Single-risk warranty"
+],
+"a": 0,
+"e": "The two-risk warranty requires that at least two risks be involved before the CAT cover responds, keeping it separate from the per-risk XoL."
+},
+{
+"n": 3,
+"d": "t",
+"topic": "Claims",
+"t": "A chemical factory is insured under SFSP on market value basis from 1 April 2025 with escalation of 10% and a deductible of 5% of the claim subject to a minimum of ₹5 lakh. A cyclone on 30 September 2025 causes gross assessed loss (replacement basis) of ₹30 lakh to the building (10 years old, depreciation 2% p.a.; SI ₹1.2 crore, market value ₹1.2 crore) and ₹40 lakh to machinery (3 years old, depreciation 10% p.a.; SI ₹2 crore, market value ₹1.5 crore). The net amount payable is",
+"o": [
+"₹52 lakh",
+"₹65 lakh",
+"₹47 lakh",
+"₹49.4 lakh"
+],
+"a": 2,
+"e": "Building: 30 × (1 − 0.20) = ₹24 lakh; machinery: 40 × (1 − 0.30) = ₹28 lakh; total ₹52 lakh. With escalation the building SI at 6 months is ₹1.26 crore ≥ MV and machinery SI exceeds MV, so no under-insurance. Deductible: 5% of 52 lakh = ₹2.6 lakh, below the minimum, so ₹5 lakh is deducted: ₹47 lakh."
+},
+{
+"n": 4,
+"d": "m",
+"topic": "Design defect",
+"t": "The London Engineering Group wording LEG3/06 corresponds most closely to",
+"o": [
+"DE1/95",
+"DE5/95",
+"DE3/95",
+"DE2/95"
+],
+"a": 1,
+"e": "LEG1 = DE1 (total exclusion), LEG2 = DE3/DE4 (defective part excluded), LEG3 = DE5 (full cover for defective and non-defective property, excluding improvement costs)."
+},
+{
+"n": 5,
+"d": "m",
+"topic": "Contractors plant and machinery",
+"t": "An air compressor forming part of a contractor's plant insured under CPM bursts because of excessive internal pressure, with no external cause. The loss is",
+"o": [
+"Excluded, as internal explosion and mechanical breakdown are excluded under CPM",
+"Covered as an accidental external means",
+"Covered subject to the boom section excess",
+"Covered under the fire and allied perils section of CPM"
+],
+"a": 0,
+"e": "CPM is an all-risks cover for external accidental damage but excludes electrical/mechanical breakdown and internal (centrifugal) explosion; those belong under MBD."
+},
+{
+"n": 6,
+"d": "e",
+"topic": "SFSP exclusions",
+"t": "The cost of removal of debris is inbuilt in an SFSP policy up to",
+"o": [
+"3% of the claim amount",
+"1% of the claim amount",
+"5% of the claim amount",
+"2% of the claim amount"
+],
+"a": 1,
+"e": "Debris removal is excluded only in excess of 1% of the claim amount under SFSP; higher amounts need the Removal of Debris add-on (2% inbuilt under Bharat products)."
+},
+{
+"n": 7,
+"d": "m",
+"topic": "SFSP exclusions",
+"t": "Biomedical equipment in a hospital is insured under an SFSP policy. It stops working because of a short circuit, without any fire. The claim is",
+"o": [
+"Not payable, as electrical breakdown is excluded and should be covered under an MBD/EEI policy",
+"Payable in full as short circuit is an insured peril",
+"Payable as a compromise settlement",
+"Payable after depreciation at 10% per annum"
+],
+"a": 0,
+"e": "Fire policy covers only fire damage; electrical/mechanical breakdown of the equipment itself is excluded and belongs under MBD or EEI."
+},
+{
+"n": 8,
+"d": "e",
+"topic": "Advance loss of profit",
+"t": "An Advance Loss of Profit policy is issued in the name of",
+"o": [
+"The principal or project owner",
+"The erection contractor",
+"The consulting engineer",
+"The sub-contractor"
+],
+"a": 0,
+"e": "ALOP indemnifies the principal/project owner for loss of anticipated gross profit from delay in commencement of commercial operations caused by insured damage."
+},
+{
+"n": 9,
+"d": "e",
+"topic": "Deterioration of stocks",
+"t": "Under a Deterioration of Stocks policy issued on declaration basis, the insured must submit declarations of stock",
+"o": [
+"Fortnightly",
+"Monthly",
+"Weekly",
+"Quarterly"
+],
+"a": 0,
+"e": "DOS declaration policies require a 12-month period, stock value above ₹50 lakh and fortnightly declarations; refund is limited to 50%."
+},
+{
+"n": 10,
+"d": "t",
+"topic": "Machinery breakdown",
+"t": "Refractory lining of a 3-year-old furnace is destroyed in an MBD claim and replaced at a cost of ₹6,00,000. Ignoring excess, the amount payable is",
+"o": [
+"₹1,20,000",
+"₹2,40,000",
+"₹6,00,000",
+"₹3,60,000"
+],
+"a": 1,
+"e": "Refractory material depreciates at 20% per year subject to a maximum of 80%: 3 years = 60%; payable 6,00,000 × 40% = ₹2,40,000."
+},
+{
+"n": 11,
+"d": "t",
+"topic": "Declaration policy",
+"t": "A stock declaration policy with SI ₹2 crore and premium ₹20,000 receives all twelve monthly declarations on time, averaging ₹50 lakh. The refund admissible on adjustment is",
+"o": [
+"₹5,000",
+"₹15,000",
+"₹20,000",
+"₹10,000"
+],
+"a": 3,
+"e": "Premium on average declared value = 20,000 × 50/200 = ₹5,000, giving a notional refund of ₹15,000; but AIFT GR 14(d) restricts the refund to 50% of the total premium, i.e. ₹10,000."
+},
+{
+"n": 12,
+"d": "m",
+"topic": "Deterioration of stocks",
+"t": "The racks in a cold storage collapse, crushing the stored potatoes. Under a DOS policy this loss is",
+"o": [
+"Payable subject to the 10% excess",
+"Payable if the MBD policy on the plant is in force",
+"Payable as accidental damage to stock",
+"Excluded, since rack collapse is not a machinery breakdown risk"
+],
+"a": 3,
+"e": "DOS covers deterioration due to rise in temperature following breakdown of the refrigeration plant or escape of refrigerant; rack structure collapse is specifically excluded."
+},
+{
+"n": 13,
+"d": "e",
+"topic": "Deterioration of stocks",
+"t": "Deterioration of Stocks policies issued to cold storages are of two types, namely",
+"o": [
+"Annual and short period",
+"Potatoes in cold storage and goods other than potatoes in cold storage",
+"With FOES extension and without FOES extension",
+"Declaration basis and non-declaration basis"
+],
+"a": 1,
+"e": "The two DOS policy forms are (1) potatoes in cold storage and (2) other than potatoes (sea food, dairy products, fruits, vegetables)."
+},
+{
+"n": 14,
+"d": "m",
+"topic": "Cancellation",
+"t": "An annual SFSP policy (premium ₹12,000) is cancelled by the insurer by giving 15 days' notice, exactly 4 months after inception. The refund due to the insured is",
+"o": [
+"₹4,800",
+"Nil",
+"₹6,000",
+"₹8,000"
+],
+"a": 3,
+"e": "Cancellation at the insurer's option: refund on pro-rata basis for the unexpired term = 12,000 × 8/12 = ₹8,000. (At the insured's option, short-period scale would apply.)"
+},
+{
+"n": 15,
+"d": "t",
+"topic": "Declaration policy",
+"t": "Stock valued at ₹6 lakh is covered by an SFSP policy for ₹2 lakh and a declaration policy for ₹3 lakh. A fire causes a loss of ₹3 lakh. The total amount recoverable under the two policies is",
+"o": [
+"₹3,00,000",
+"₹1,50,000",
+"₹2,50,000",
+"₹2,00,000"
+],
+"a": 2,
+"e": "The non-declaration policy pays first: 3 × 2/6 = ₹1 lakh. The declaration policy pays only on the excess of stock value over the other SI (6 − 2 = ₹4 lakh), limited to its own SI of ₹3 lakh: 3 × 3/6 = ₹1.5 lakh. Total ₹2.5 lakh; the loss is not paid in full as value at risk exceeds total SI."
+},
+{
+"n": 16,
+"d": "t",
+"topic": "Escalation clause",
+"t": "An SFSP policy on a building is issued for ₹50 crore with an escalation of 20%. A loss occurs exactly 6 months after inception. For applying average, the value at risk will be compared with",
+"o": [
+"₹52.5 crore",
+"₹60 crore",
+"₹50 crore",
+"₹55 crore"
+],
+"a": 3,
+"e": "Escalation accrues daily: SI at date of loss = 50 + 50 × 20% × 6/12 = ₹55 crore. Pro-rata average continues to apply on this enhanced sum insured."
+},
+{
+"n": 17,
+"d": "m",
+"topic": "Renewal",
+"t": "Consider: (1) It is not legally binding on the insurer to send a renewal notice and non-receipt cannot be pleaded to make the insurer liable for a loss in the break period. (2) A renewal notice gives brief details of the policy, takes into account changes made during the currency and calls for renewal on the revised basis.",
+"o": [
+"Neither statement is correct",
+"Both statements are correct",
+"Only statement 2 is correct",
+"Only statement 1 is correct"
+],
+"a": 1,
+"e": "Renewal notices are issued as a courtesy, not a legal obligation, and they reflect all mid-term changes so that renewal is on the revised basis."
+},
+{
+"n": 18,
+"d": "m",
+"topic": "Project insurance",
+"t": "Where the sum insured under a project policy is increased mid-term, the additional premium is",
+"o": [
+"Charged on pro-rata basis for the unexpired period",
+"Charged on short-period scale for the unexpired period",
+"Waived if the increase is within 10%",
+"Charged with effect from the original inception of the policy"
+],
+"a": 3,
+"e": "Project policies are rated for the whole project period; an increase in contract value is charged from inception, since the risk relates to the entire project."
+},
+{
+"n": 19,
+"d": "m",
+"topic": "Policy conditions",
+"t": "The insured sells the insured factory to another firm during the currency of the fire policy. For the cover to continue in favour of the buyer",
+"o": [
+"The seller can assign the policy by a simple letter to the buyer",
+"The insurer must agree to the transfer and endorse the policy in the new owner's name",
+"The buyer must inform the insurer within 14 days of the sale",
+"The policy stands automatically transferred with the property"
+],
+"a": 1,
+"e": "Condition 3: insurance ceases when the interest passes otherwise than by will or operation of law unless the insurer's consent is obtained and endorsed; a fire policy is not freely assignable."
+},
+{
+"n": 20,
+"d": "m",
+"topic": "Electronic equipment",
+"t": "Which of the following is NOT an exclusion under Section I of an Electronic Equipment Insurance policy?",
+"o": [
+"Pre-loaded licensed system software forming part of the computer system",
+"Aesthetic defects such as scratches on painted surfaces",
+"Operating media such as lubricating oil and chemicals",
+"Objects made of glass and ceramic sieves"
+],
+"a": 0,
+"e": "The computer system under EEI includes CPU, peripherals, stabilisers, UPS and system software; consumables, glass, ceramics and aesthetic defects are excluded."
+},
+{
+"n": 21,
+"d": "m",
+"topic": "Partial insurance",
+"t": "A factory wishes to insure only one item of plant in a block under a fire policy. This is permissible only if the item is a",
+"o": [
+"Compressor",
+"Boiler",
+"Transformer",
+"Generator"
+],
+"a": 1,
+"e": "AIFT GR 7: a policy covering only specified machinery in the same block is not permissible, except for boilers; plinth and foundations may also be excluded."
+},
+{
+"n": 22,
+"d": "t",
+"topic": "Basis of indemnity",
+"t": "A fire at a factory destroys finished goods valued at ₹50 lakh per the latest sale invoices (gross profit 20% of sales) and raw material purchased for ₹10 lakh on which ₹1 lakh freight was paid to bring it to the factory. The total amount payable under the fire policy is",
+"o": [
+"₹50 lakh",
+"₹60 lakh",
+"₹61 lakh",
+"₹51 lakh"
+],
+"a": 3,
+"e": "Finished goods at manufacturing cost = 50 − 20% = ₹40 lakh (profit is not payable under a material damage policy); raw material at landed cost = 10 + 1 = ₹11 lakh. Total ₹51 lakh."
+},
+{
+"n": 23,
+"d": "e",
+"topic": "Declaration policy",
+"t": "Refund of premium on adjustment of declarations under a Fire Declaration policy cannot exceed",
+"o": [
+"80% of the total premium",
+"25% of the total premium",
+"50% of the total premium",
+"20% of the total premium"
+],
+"a": 2,
+"e": "AIFT GR 14(d): refund on the basis of declarations/cancellation shall not exceed 50% of the total premium (20% for floater declaration policies)."
+},
+{
+"n": 24,
+"d": "e",
+"topic": "Add-on covers",
+"t": "Under the add-on for additional expenses of rent for alternative accommodation, the maximum indemnity period that can be granted is",
+"o": [
+"5 years",
+"3 years",
+"2 years",
+"1 year"
+],
+"a": 1,
+"e": "The cover is available only to non-manufacturing units in pucca buildings, with alternative accommodation within the city limits and a maximum indemnity period of 3 years."
+},
+{
+"n": 25,
+"d": "m",
+"topic": "Machinery breakdown",
+"t": "A newly installed compressor insured under MBD fails within its guarantee period due to a manufacturing defect for which the supplier is liable under the contract. The MBD claim is",
+"o": [
+"Not payable, since loss for which the manufacturer or supplier is responsible is excluded",
+"Payable after 50% deduction",
+"Payable only if the supplier refuses to repair",
+"Payable in full as design defects are covered"
+],
+"a": 0,
+"e": "MBD excludes loss or damage for which the manufacturer, supplier or repairer is responsible by law or contract; the insured must pursue the supplier."
+},
+{
+"n": 26,
+"d": "m",
+"topic": "Add-on covers",
+"t": "Which of the following is NOT covered under the Leakage and Contamination add-on to an SFSP policy?",
+"o": [
+"Contamination of oil caused by improper handling by the insured's own employees",
+"Contamination of chemicals resulting from accidental leakage",
+"Physical loss of oil by accidental leakage from its storage tank",
+"Physical loss of chemicals by accidental leakage from pipelines within the premises"
+],
+"a": 0,
+"e": "The add-on covers physical loss of oils and chemicals by accidental leakage or contamination; losses due to improper handling or controls by the insured's employees are excluded."
+},
+{
+"n": 27,
+"d": "e",
+"topic": "Claims",
+"t": "The close proximity rule for scrutiny of fire claims applies to a loss occurring within how many days of inception of a new policy or a renewal after a break?",
+"o": [
+"30 days",
+"7 days",
+"3 days",
+"15 days"
+],
+"a": 1,
+"e": "Close proximity claims are those occurring within 7 days of the date of inception or renewal after a break and call for careful investigation."
+},
+{
+"n": 28,
+"d": "e",
+"topic": "Fire extinguishing appliances",
+"t": "Carbon dioxide extinguishers are chiefly suited for fires involving",
+"o": [
+"Thatched roofs and hay stacks",
+"Ordinary combustibles such as wood and paper",
+"Metals such as magnesium",
+"Electrical equipment and flammable liquids"
+],
+"a": 3,
+"e": "CO2 and dry chemical extinguishers are used on electrical and flammable-liquid fires; foam is for oil/gasoline type liquids; water/sprinklers for ordinary combustibles."
+},
+{
+"n": 29,
+"d": "e",
+"topic": "Project insurance",
+"t": "The minimum policy period for a Contractor's All Risks policy is",
+"o": [
+"12 months",
+"6 months",
+"3 months",
+"1 month erection plus 1 month testing"
+],
+"a": 2,
+"e": "CAR minimum period is 3 months; EAR minimum is 1 month erection plus 1 month testing. CAR has no testing cover."
+},
+{
+"n": 30,
+"d": "m",
+"topic": "Bharat products",
+"t": "A forklift owned and driven by the insured's employee collides with the insured's own factory wall. Under which policy is this impact damage covered?",
+"o": [
+"SFSP, BSUS and BLUS alike",
+"None of the Bharat products",
+"Bharat Griha Raksha only, since it covers impact by any external physical object including the insured's own items",
+"Bharat Laghu Udyam Suraksha only"
+],
+"a": 2,
+"e": "SFSP covers impact by rail/road vehicles or animals not belonging to the insured; BSUS and BLUS cover impact by any external object except vehicles, animals or aircraft owned by the insured or employees; only BGR includes the insured's own items."
+},
+{
+"n": 31,
+"d": "m",
+"topic": "Electronic equipment",
+"t": "Under an EEI policy, which of the following is NOT covered?",
+"o": [
+"Rent of substitute equipment under Section III",
+"Cost of reproducing data from a back-up medium",
+"Cost of regenerating data where no back-up copy exists",
+"Replacement cost of damaged external data media"
+],
+"a": 2,
+"e": "Section II covers replacement of data media and restoration of information from back-up; where there is no back-up, re-creation of data is not covered."
+},
+{
+"n": 32,
+"d": "t",
+"topic": "Contractors plant and machinery",
+"t": "A crane of individual value ₹30 lakh insured under CPM is damaged by flood; the assessed loss is ₹4,00,000. The amount payable after the tariff excess is",
+"o": [
+"₹3,60,000",
+"₹3,70,000",
+"₹3,00,000",
+"₹3,50,000"
+],
+"a": 3,
+"e": "For items over ₹25 lakh up to ₹50 lakh the AOG excess is 1% of SI subject to a minimum of ₹50,000: 1% of 30 lakh = ₹30,000, so the minimum ₹50,000 applies; 4,00,000 − 50,000 = ₹3,50,000."
+},
+{
+"n": 33,
+"d": "m",
+"topic": "Subrogation",
+"t": "Under an EAR policy a machine was dropped and destroyed while being lifted by local labourers engaged by the contractor. The insurer pays the insured principal. Under the subrogation clause the insurer should proceed against",
+"o": [
+"The contractor, who was contractually responsible for the erection",
+"The labourers who lifted the machine",
+"The consultant who selected the contractor",
+"The insured principal"
+],
+"a": 0,
+"e": "The loss is payable (fault in erection is covered); the party legally responsible under the erection contract is the contractor, so subrogation lies against him."
+},
+{
+"n": 34,
+"d": "t",
+"topic": "Design defect",
+"t": "Under a basic CAR policy (no design-defect add-on), a column cast with defective concrete fails and brings down the floor slab and roof it supported. The insurer is liable for",
+"o": [
+"The entire loss including the defective concrete",
+"Nothing, since the whole loss flows from a defect",
+"The floor slab and roof only",
+"The floor slab and roof, and the column except the cost of the defective concrete itself"
+],
+"a": 3,
+"e": "For defective material or workmanship the basic CAR policy gives DE4-equivalent cover: the exclusion is limited to the defective item itself, and correctly executed items damaged in consequence are covered. (Faulty design would be DE1 — nothing payable.)"
+},
+{
+"n": 35,
+"d": "m",
+"topic": "Sum insured",
+"t": "A building is insured under SFSP for its full value excluding the plinth and foundation, which the insured chose not to include. A fire destroys the superstructure. The claim is",
+"o": [
+"Payable only after collecting extra premium",
+"Subject to average for the value of the foundation",
+"Payable as a non-standard claim",
+"Payable in full without any under-insurance deduction"
+],
+"a": 3,
+"e": "AIFT GR 7 permits exclusion of the plinth and foundations (or foundations alone) from the insurance; the SI is adequate for what is insured, so average does not apply."
+},
+{
+"n": 36,
+"d": "m",
+"topic": "Claims procedure",
+"t": "As per IRDAI regulations, a licensed surveyor must be appointed for assessing a fire claim when the claim amount is",
+"o": [
+"₹50,000 and above",
+"₹5,00,000 and above",
+"₹1,00,000 and above",
+"₹20,000 and above"
+],
+"a": 2,
+"e": "Claims of ₹1 lakh and above (other than motor) must be surveyed by a licensed surveyor; the surveyor is to be appointed within 72 hours of intimation."
+},
+{
+"n": 37,
+"d": "e",
+"topic": "Machinery breakdown",
+"t": "A hairline crack in a turbine casing that has been slowly developing and does not require immediate stoppage of the machine is",
+"o": [
+"Covered under MBD as physical damage",
+"Excluded under MBD as a gradually developing defect",
+"Covered under MBD after 20% depreciation",
+"Covered under the BPP policy"
+],
+"a": 1,
+"e": "MBD excludes gradually developing flaws, defects, cracks or partial fractures not necessitating immediate stoppage, even if repair may become necessary later."
+},
+{
+"n": 38,
+"d": "e",
+"topic": "Add-on covers",
+"t": "Under the add-on covering deterioration of stocks in cold storage due to failure of the insured's cold storage machinery, no liability attaches unless each failure lasts more than",
+"o": [
+"36 hours",
+"72 hours",
+"24 hours",
+"12 hours"
+],
+"a": 2,
+"e": "The cold storage add-on (damage to machinery by an insured peril) carries a time excess: failure must exceed 24 hours."
+},
+{
+"n": 39,
+"d": "m",
+"topic": "Industrial all risks",
+"t": "A dairy's cold storage is insured under an IAR policy. Electricity supply from the public grid fails and the milk in storage spoils. The loss is",
+"o": [
+"Payable under the business interruption section only",
+"Payable, since all risks are covered unless specifically excluded",
+"Not payable, as interruption of electricity supply to the premises is an excluded cause",
+"Payable under the MBD section of the policy"
+],
+"a": 2,
+"e": "IAR exclusion 1(a)(ii): interruption of water, gas, electricity or fuel supply to the premises. Had the stoppage followed damage to the insured's own substation, the ensuing spoilage would be payable."
+},
+{
+"n": 40,
+"d": "m",
+"topic": "Bharat products",
+"t": "Under Bharat Laghu Udyam Suraksha, the excess applicable to each claim (other than terrorism) is",
+"o": [
+"A flat ₹5,000",
+"5% of the claim amount subject to a minimum of ₹10,000",
+"Nil, as under-insurance is waived up to 15%",
+"5% of the claim amount subject to a minimum of ₹25,000"
+],
+"a": 1,
+"e": "The three IRDAI standard dwelling and MSME fire products carry graded excesses: Bharat Griha Raksha (dwellings) – no excess except for terrorism; Bharat Sookshma Udyam Suraksha (sum insured up to ₹5 crore) – a flat ₹5,000 per claim; Bharat Laghu Udyam Suraksha (₹5 crore to ₹50 crore) – 5% of each claim subject to a minimum of ₹10,000. All three waive under-insurance up to 15% (BGR waives it altogether)."
+},
+{
+"n": 41,
+"d": "t",
+"topic": "Add-on covers",
+"t": "An owner-occupant of an office has the Additional Rent for Alternative Accommodation cover with SI ₹2,40,000 for an indemnity period of 12 months. After a fire he rents alternative premises at ₹50,000 per month for 6 months; the standard rent of his own premises fixed by the municipality is ₹20,000 per month. The amount payable is",
+"o": [
+"₹1,80,000",
+"₹1,20,000",
+"₹2,40,000",
+"₹3,00,000"
+],
+"a": 1,
+"e": "Additional rent = 50,000 − 20,000 = ₹30,000 per month; claim = 30,000 × 6 = ₹1,80,000. Sum that ought to have been insured = 30,000 × 12 = ₹3,60,000; under-insurance: 1,80,000 × 2,40,000/3,60,000 = ₹1,20,000."
+},
+{
+"n": 42,
+"d": "m",
+"topic": "Contingent BI",
+"t": "Under the contingent business interruption extension, cover for un-named customers and suppliers located in India is limited to",
+"o": [
+"17% of the BI sum insured for all perils",
+"10% of the BI sum insured and restricted to FLEXA perils",
+"5% of the BI sum insured for all perils",
+"20% of the BI sum insured and restricted to FLEXA and AOG perils"
+],
+"a": 1,
+"e": "Named suppliers/customers: 20% (FLEXA + AOG for domestic); un-named Indian: 10% FLEXA only; public utilities 17%; no cover for un-named overseas suppliers."
+},
+{
+"n": 43,
+"d": "m",
+"topic": "Project insurance",
+"t": "At final adjustment of an EAR policy with escalation, additional premium becomes chargeable. The correct treatment is",
+"o": [
+"Charge the additional premium along with additional escalation premium; no refund of escalation premium is ever allowed",
+"Charge the additional premium only; escalation premium is never adjusted",
+"Waive the additional premium if the escalation limit was not used",
+"Refund the escalation premium proportionately"
+],
+"a": 0,
+"e": "Where additional premium is chargeable at final adjustment, additional escalation premium is also charged; where premium is refundable, no refund is given against escalation premium."
+},
+{
+"n": 44,
+"d": "e",
+"topic": "AIFT general rules",
+"t": "The minimum premium per fire policy under the AIFT general rules (other than Section III risks and tiny sector industries) is",
+"o": [
+"₹250",
+"₹500",
+"₹50",
+"₹100"
+],
+"a": 3,
+"e": "AIFT GR 6: minimum premium ₹100 per policy; ₹50 for risks rateable under Section III and tiny-sector industries under Section IV."
+},
+{
+"n": 45,
+"d": "m",
+"topic": "Project insurance",
+"t": "In computing the EAR sum insured, 'landed cost at site' of imported machinery does NOT include",
+"o": [
+"Clearing and forwarding charges",
+"Customs duty",
+"Inflation index",
+"Freight"
+],
+"a": 2,
+"e": "Landed cost = basic cost + freight + customs duty + clearing, forwarding and handling charges; future inflation is handled separately through the escalation extension."
+},
+{
+"n": 46,
+"d": "m",
+"topic": "Deductibles circular",
+"t": "Under the minimum deductibles circular, for a CAR/EAR policy with sum insured of ₹3,000 crore (not a specialised risk), the deductibles in the TAC tariff are increased to",
+"o": [
+"5 times the minimum amount",
+"10 times the minimum amount",
+"20 times the minimum amount",
+"15 times the minimum amount"
+],
+"a": 3,
+"e": "CAR/EAR: up to ₹1,500 crore – 5 times; above ₹1,500 crore up to ₹2,500 crore – 10 times; above ₹2,500 crore – 15 times."
+},
+{
+"n": 47,
+"d": "e",
+"topic": "Machinery breakdown",
+"t": "Under MBD insurance, the standstill discount available for a plant lying idle on account of a lock-out is",
+"o": [
+"Nil",
+"25%",
+"10%",
+"50%"
+],
+"a": 0,
+"e": "Standstill discount (up to 50%, minimum 3 months) is not granted for lock-out periods; stand-by discount is 50% except for DG sets."
+},
+{
+"n": 48,
+"d": "t",
+"topic": "Excess",
+"t": "An earthquake causes a loss of ₹80 crore to a project insured under EAR for ₹800 crore. The excess applicable is",
+"o": [
+"₹8 crore",
+"₹3 crore",
+"₹5 crore",
+"₹2 crore"
+],
+"a": 2,
+"e": "AOG/major peril excess: 10% of the claim subject to a minimum of the testing-period excess, with an upper limit of ₹5 crore; 10% of 80 crore = ₹8 crore, capped at ₹5 crore."
+},
+{
+"n": 49,
+"d": "e",
+"topic": "Machinery loss of profit",
+"t": "A Machinery Loss of Profit policy indemnifies the insured for",
+"o": [
+"Penalties for delayed delivery to customers",
+"Cost of repairing the broken-down machine",
+"Loss of net profit, insured standing charges and increased cost of working",
+"Loss of turnover during the indemnity period"
+],
+"a": 2,
+"e": "MLOP follows the Fire LOP pattern — net profit, insured standing charges and ICOW — consequent upon a breakdown admissible under the MBD/BPP policy."
+},
+{
+"n": 50,
+"d": "e",
+"topic": "Floater declaration",
+"t": "The minimum sum insured for a Floater Declaration policy on stocks is",
+"o": [
+"₹2 crore",
+"₹1 crore",
+"₹25 lakh",
+"₹5 crore"
+],
+"a": 0,
+"e": "AIFT GR 15: floater declaration policies need a minimum SI of ₹2 crore, with minimum retention of 80% of the annual premium (maximum refund 20%)."
+}
 ]

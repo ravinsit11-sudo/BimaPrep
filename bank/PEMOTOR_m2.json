@@ -306,7 +306,7 @@
 "Gross vehicle weight"
 ],
 "a": 3,
-"e": "GCVs are rated on GVW and PCVs on licensed carrying capacity, besides IDV, zone and age of vehicle.",
+"e": "Private cars and two-wheelers are rated on IDV, cubic capacity, zone and age. For commercial vehicles cubic capacity gives way to a carrying measure: goods carriers use gross vehicle weight and passenger carriers use licensed carrying capacity (seats), because exposure grows with load, not engine size. IDV, zone and age of vehicle remain common factors.",
 "d": "e"
 },
 {
@@ -320,7 +320,7 @@
 "200% plus a further 50%"
 ],
 "a": 2,
-"e": "Loading of 100% is permitted, with a further 100% if the experience remains adverse, i.e. maximum 100%+100%.",
+"e": "GR-3B allows insurers to load the premium for adverse claims experience. The permitted loading is 100% of the tariff rate; if the experience continues to be adverse a further loading of 100% may be applied – so the maximum is 100% plus a further 100%. Discounts for favourable experience are not provided in the same way; the Tariff uses NCB for that.",
 "d": "e"
 },
 {
@@ -362,7 +362,7 @@
 "₹5,60,000"
 ],
 "a": 2,
-"e": "For age above 1 year but below 2 years the IDV depreciation is 20%, giving ₹6,40,000.",
+"e": "GR-8 depreciation for IDV: not exceeding 6 months – 5%; over 6 months to 1 year – 15%; over 1 to 2 years – 20%; over 2 to 3 years – 30%; over 3 to 4 years – 40%; over 4 to 5 years – 50%. A car aged 1 year 6 months is in the \"over 1 to 2 years\" band: ₹8,00,000 × 80% = ₹6,40,000. Beyond 5 years, or for obsolete models, IDV is agreed between insurer and insured.",
 "d": "t"
 },
 {
@@ -405,7 +405,7 @@
 "₹10,000"
 ],
 "a": 1,
-"e": "Batteries attract 50% (₹4,000) while glass parts attract nil depreciation, so total depreciation is ₹4,000.",
+"e": "GR-9 treats parts by material, not age, for two groups: rubber, nylon, plastic parts, tyres, tubes, batteries and airbags always attract 50%; glass parts attract nil. So the battery loses 50% (₹4,000) while the windscreen is paid in full – total depreciation ₹4,000. Painting material takes 50%, and metal parts follow the age scale.",
 "d": "m"
 },
 {
@@ -475,7 +475,7 @@
 "₹1,500"
 ],
 "a": 1,
-"e": "₹5,000 voluntary deductible gives 25% of OD premium subject to a maximum of ₹1,500; 25% of ₹4,000 is ₹1,000.",
+"e": "Voluntary deductibles for private cars earn discounts under GR-40: ₹2,500 – 20% of OD premium (max ₹750); ₹5,000 – 25% (max ₹1,500); ₹7,500 – 30% (max ₹2,000); ₹15,000 – 35% (max ₹2,500). Here 25% of ₹4,000 = ₹1,000, below the ₹1,500 cap, so ₹1,000. The voluntary deductible is added to the compulsory one at claim time.",
 "d": "m"
 },
 {
@@ -546,7 +546,7 @@
 "₹2,000"
 ],
 "a": 0,
-"e": "Taxis and three wheelers rated as commercial vehicles carry ₹500 below 1500 cc and ₹1,000 above 1500 cc.",
+"e": "Taxis and three-wheelers rated as commercial vehicles follow the engine-capacity slab: ₹500 up to 1500 cc and ₹1,000 above 1500 cc – half the private-car figures. A 1300 cc taxi therefore bears ₹500. Note the contrast: the same 1300 cc engine in a private car would bear ₹1,000.",
 "d": "e"
 },
 {
@@ -574,7 +574,7 @@
 "Two wheeler 150-350 cc"
 ],
 "a": 0,
-"e": "GR-46: battery driven cars/taxis are rated as up to 1000 cc; battery two wheelers as 150-350 cc.",
+"e": "GR-46 deals with electric and battery-operated vehicles under the tariff: a battery-driven car or taxi is rated as if it were a vehicle not exceeding 1000 cc, and a battery-driven two-wheeler as one in the 150–350 cc band. Under the current IRDAI TP schedule electric vehicles are rated by kilowatt (up to 30 kW, 30–65 kW, above 65 kW) with a 15% discount on TP premium.",
 "d": "e"
 },
 {
@@ -631,7 +631,7 @@
 "Bank rate plus 1%"
 ],
 "a": 1,
-"e": "Interest at 2% above bank rate runs from receipt of the last necessary document till actual payment.",
+"e": "Under the policyholder-protection regulations a claim must be settled within 30 days of receiving the last necessary document (survey report); if the insurer delays, it must pay interest at 2% above the bank rate from the date the claim fell due until payment. The rule applies to all general insurance claims, not only motor.",
 "d": "e"
 },
 {
@@ -687,7 +687,7 @@
 "₹2,00,000"
 ],
 "a": 2,
-"e": "Section 173(2) bars appeals where the disputed amount is below ₹1 lakh.",
+"e": "Section 173 allows appeal to the High Court against a Tribunal award within 90 days, but sub-section (2) bars appeals where the amount in dispute is less than ₹1,00,000 – small awards are meant to be final so that victims are not dragged into litigation. The appellant must also deposit ₹25,000 or 50% of the award, whichever is less.",
 "d": "e"
 },
 {
@@ -700,8 +700,8 @@
 "₹50 lakh",
 "₹1 crore"
 ],
-"a": 1,
-"e": "The study notes states the financial limit as ₹30 lakh (note: the 2021 amendment raised this to ₹50 lakh).",
+"a": 2,
+"e": "Under the Insurance Ombudsman Rules 2017 the pecuniary limit was ₹30 lakh; the 2021 amendment raised it to ₹50 lakh, inclusive of expenses, so the current answer is ₹50 lakh. The Ombudsman is a free forum for personal-lines complaints; awards must be honoured within 30 days, failing which ₹5,000 per day is payable to the complainant.",
 "d": "m"
 }
 ]
