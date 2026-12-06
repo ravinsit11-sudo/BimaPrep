@@ -321,7 +321,7 @@ footer .wrap{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
   <div class="wrap">
     <div class="eyebrow">Departmental promotion exam · PSU general insurers · all scales</div>
     <h2>Promotion Exercise 2026-27 — prepare all seven papers in one place</h2>
-    <p class="lead">Mock tests built from the trainers' own material and question banks used in the promotion-exam training programmes — Motor OD, Motor TP Claims, Fire &amp; Engineering, Marine, Reinsurance, Accounts and Legal. Every mock is a full 50-question timed paper with the answer explained.</p>
+    <p class="lead">Mock tests built from the trainers' own material and question banks used in the promotion-exam training programmes — Motor (OD &amp; TP), Fire &amp; Engineering, Reinsurance, Marine &amp; Aviation, Finance (Accounts, Investment &amp; IT), HR &amp; Legal and Miscellaneous. Every mock is a full 50-question timed paper, difficulty-graded, with every answer explained so the concept is clear.</p>
     <div class="grid g3" style="margin:1.2rem 0">
       <div class="card"><div class="big">7</div><div class="eyebrow">papers</div><p class="note">All subjects of the written test, common to the four PSU general insurers and all scales.</p></div>
       <div class="card"><div class="big" id="promoMocks">55</div><div class="eyebrow">full-length mocks</div><p class="note"><span id="promoQs">2,450</span> questions · 50 per mock · 60 minutes · scored like the real paper.</p></div>
@@ -440,7 +440,7 @@ footer .wrap{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
 
 </main>
 
-<footer><div class="wrap"><span>© BimaPrep · bimaprep.in · website only, no mobile app · <small style="opacity:.6">v41</small> · <a href="#legal">Privacy · Terms · Refunds</a> · Not affiliated with IRDAI, III or any insurer</span><span>Sources: Insurance Act 1938 · IRDA Act 1999 · IRDAI regulations & master circulars 2024 · PMFBY Operational Guidelines 2023</span></div></footer>
+<footer><div class="wrap"><span>© BimaPrep · bimaprep.in · website only, no mobile app · <small style="opacity:.6">v42</small> · <a href="#legal">Privacy · Terms · Refunds</a> · Not affiliated with IRDAI, III or any insurer</span><span>Sources: Insurance Act 1938 · IRDA Act 1999 · IRDAI regulations & master circulars 2024 · PMFBY Operational Guidelines 2023</span></div></footer>
 
 <script src="vendor/supabase.js" onerror="var x=document.createElement('script');x.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js';document.head.appendChild(x)"></script>
 <script>
@@ -2820,10 +2820,10 @@ const TESTS=[
 // ---------- full-length subject mocks (100 Q, 120 min) loaded from bank/*.json ----------
 // SUBJECTS and PLANS are loaded from catalog.json at boot (single source of truth, shared with the server)
 let SUBJECTS=[], PLANS=[], CATALOG={days:90,packs:[],subjects:[]};
-const mocksFor=(id,n,extra)=>Array.from({length:n||5},(_,k)=>k+1).map(i=>({id:`${id}_m${i}`,title:`Mock ${i}`,file:`bank/${id}_m${i}.json`})).concat((extra||[]).map(e=>({id:e.id,title:e.title,file:`bank/${e.id}.json`,minutes:e.minutes||60,graded:!!e.graded})));
+const mocksFor=(id,n,extra,titles)=>Array.from({length:n||5},(_,k)=>k+1).map(i=>({id:`${id}_m${i}`,title:(titles&&titles[String(i)])||`Mock ${i}`,file:`bank/${id}_m${i}.json`})).concat((extra||[]).map(e=>({id:e.id,title:e.title,file:`bank/${e.id}.json`,minutes:e.minutes||60,graded:!!e.graded})));
 function loadCatalog(c){
   CATALOG=c;
-  SUBJECTS=c.subjects.map(x=>({...x,pack:x.pack||x.id,mocks:mocksFor(x.id,x.mocks,x.extra)}));
+  SUBJECTS=c.subjects.map(x=>({...x,pack:x.pack||x.id,mocks:mocksFor(x.id,x.mocks,x.extra,x.titles)}));
   PLANS=[
     ...c.packs.map(p=>({...p,tests:p.id==='licentiate'?['ic01','life','reg']:p.id==='ic38'?['ic01','reg']:[],bullets:[p.desc||''],pop:p.id==='pe_all'})),
     ...c.subjects.filter(x=>!x.pack).map(x=>({id:x.id,name:`${x.code} ${x.name}`,price:x.price,level:x.level,group:x.group,ready:!!x.ready,also_in:x.also_in,tests:[],bullets:[]}))
@@ -2910,17 +2910,18 @@ async function _loadUser(){
     sb.from('orders').select('id,pack,final_amount,status,utr,created_at,submitted_at,review_note').eq('user_id',uid).in('status',['pending','rejected']).order('created_at',{ascending:false}).limit(20)]);
   user=p||{id:uid,email:session.user.email,name:session.user.user_metadata?.name||'',is_admin:false,phone:session.user.user_metadata?.phone||''};
   if(p&&!p.welcome_sent_at&&!window._welcomeTried){window._welcomeTried=true;api('send-welcome',{}).catch(()=>{})}
-  ents=e||[]; results=r||[]; pending=o||[];
+  ents=e||[]; results=(r||[]).map(x=>{const m=/^PETP_m(\d+)$/.exec(x.mock_id||'');return m?{...x,mock_id:'PEMOTOR_m'+(13+ +m[1])}:x}); pending=o||[];
 }
 function owned(testId){
   const sub=SUBJECTS.find(x=>x.mocks.some(m=>m.id===testId));
-  if(sub) return ents.some(x=>x.pack===sub.pack||(sub.also_in&&x.pack===sub.also_in));
+  if(sub) return hasPack(sub);
   return FREE.includes(testId)||ents.some(x=>x.pack===QUICKPACK[testId]);
 }
 const QUICKPACK={ic01:'licentiate',life:'licentiate',reg:'licentiate',health:'IC27',motor:'IC72',crop:'IC71',property:'IC57'};
 function packFor(testId){return PLANS.find(p=>p.id===QUICKPACK[testId])}
 function mistakesIdx(sub){const out={};sub.mocks.forEach(m=>{const r=results.find(x=>x.mock_id===m.id&&Array.isArray(x.answers));const bank=bankCache[m.id];if(!r||!bank)return;const idx=[];r.answers.forEach((a,i)=>{if(bank[i]&&a!==bank[i].a)idx.push(i)});if(idx.length)out[m.id]=idx});return out}
 function mistakesFor(sub){let n=0;sub.mocks.forEach(m=>{const r=results.find(x=>x.mock_id===m.id&&Array.isArray(x.answers));if(r)n+=Math.max(0,r.total-r.correct)});return n?Array(n).fill(0):[]}
+function hasPack(sub){const al=Array.isArray(sub.also_in)?sub.also_in:(sub.also_in?[sub.also_in]:[]);return ents.some(e=>e.pack===sub.pack||al.includes(e.pack))}
 function best(id){const r=results.filter(x=>x.mock_id===id);return r.length?Math.max(...r.map(x=>x.pct)):null}
 
 // ================= routing =================
@@ -2941,17 +2942,17 @@ const _show=show; show=function(tok){_show(tok); hit(VIEWS.includes(tok)?tok:'ho
 window.colorOf=c=>({'IC-02':'life','IC-11':'property','IC-14':'reg','IC-27':'health','IC-72':'motor','IC-71':'crop','IC-57':'property'})[c]||'ic01';
 function renderTicker(){
   const pe=SUBJECTS.filter(s=>s.level==='Promotion Exam'); const mocks=pe.reduce((n,s)=>n+s.mocks.length,0);
-  const t=`FREE sample mock for every promotion-exam paper (30 questions, attempt 25) — try without signing in · Promotion Exercise 2026-27 — ${pe.length} papers (Motor OD · Motor TP · Fire & Engg · Marine · Reinsurance · Accounts · Legal) · ${mocks} full-length mocks · all 7 papers for ₹799 (full price ₹3,999) · click for details`;
+  const t=`FREE sample mock for every promotion-exam paper (30 questions, attempt 25) — try without signing in · Promotion Exercise 2026-27 — ${pe.length} papers (Motor OD & TP · Fire & Engg · Reinsurance · Marine & Aviation · Finance · HR & Legal · Misc) · ${mocks} full-length mocks · all 7 papers for ₹799 (full price ₹3,999) · click for details`;
   const a=document.getElementById('tickerText'),b=document.getElementById('tickerText2'); if(a){a.textContent=t; b.textContent=t}
   const fb=document.getElementById('freeBtns'); if(fb){fb.innerHTML=pe.map(s=>`<a class="btn sm ghost" href="#tests&free-${s.id}">${esc(s.code)} · ${esc(s.name)}</a>`).join('')}
 }
 function renderPromotion(){
-  const desc={PEMOTOR:'Tariff, IMT endorsements & GRs, trade policies, OD claims, premium/IDV/NCB numericals',PETP:'MV Act 2019 sections, MACT, s.161/164, limitations, BNS, compensation workings (Sarla Verma / Pranay Sethi)',PEFIRE:'SFSP perils & conditions, AIFT rules, floater/declaration, BI, deductibles; CAR/EAR/MBD/EEI/CPM/ALOP',PEMARINE:'ICC A/B/C, hull clauses, general average, bill of lading & carriage laws, IV & duty policy numericals',PERI:'Treaty & facultative, XL, burning cost, retention, treaty accounts, profit commission — numerical-heavy',PEACC:'Insurance accounts, IRDAI formats, investments, ratios, GST and finance basics',PELEGAL:'Insurance Act, CPA 2019, s.147, ombudsman, policyholder protection and legal framework'};
+  const desc={PEMOTOR:'OD: tariff, IMT endorsements & GRs, trade policies, claims, IDV/NCB numericals · TP: MV Act 2019, MACT, s.161/164, Rule 150A process, compensation workings',PEFIRE:'SFSP perils & conditions, AIFT rules, floater/declaration, BI, deductibles; CAR/EAR/MBD/EEI/CPM/ALOP',PEMARINE:'ICC A/B/C, Incoterms & insurable interest cases, duration of cover, hull, general average, carriage laws, numericals; aviation hull, liability & AVN clauses',PERI:'Treaty & facultative, XL, burning cost, retention, treaty accounts, profit commission — numerical-heavy',PEACC:'Insurance accounts & IRDAI formats, solvency & ratios, investment regulations 2024/26 (pattern, exposure, governance), IT basics, MS Office, networks & cyber security',PELEGAL:'Insurance Act & 2025 amendment, IRDAI, distribution, AML, Ombudsman, RTI; vigilance (CVC, CVO), CDA Rules, service matters, HRM theory, Labour Codes 2025',PEMISC:'Health (Master Circular 2024, Arogya Sanjeevani, PM-JAY, TPA, claim numericals), PA, travel, burglary, money, fidelity, package policies, liability, EC Act, PL Act, CPA 2019, rural'};
   const pe=SUBJECTS.filter(s=>s.level==='Promotion Exam');
   const nm=pe.reduce((n,x)=>n+x.mocks.length,0); document.getElementById('promoMocks').textContent=nm; document.getElementById('promoQs').textContent=(nm*50).toLocaleString('en-IN');
   document.getElementById('promoTable').innerHTML=pe.map(s=>`<tr><td><b>${esc(s.code)}</b><br>${esc(s.name)}</td><td>${esc(desc[s.id]||'')}</td><td>${s.mocks.length}</td></tr>`).join('');
 }
-function ownedSubjects(){return user?SUBJECTS.filter(sub=>ents.some(e=>e.pack===sub.pack||(sub.also_in&&e.pack===sub.also_in))):[]}
+function ownedSubjects(){return user?SUBJECTS.filter(sub=>hasPack(sub)):[]}
 function renderMine(){
   const box=document.getElementById('mineList');
   if(!user&&sb&&session){box.innerHTML='<div class="card">Loading your papers…</div>';loadUser().then(()=>{renderNav();renderMine()}).catch(()=>{box.innerHTML='<div class="card" style="border-color:#c0392b">Could not load your papers. Please reload the page.</div>'});return}
@@ -3032,7 +3033,7 @@ async function renderAccount(){
   if(!user) return;
   document.getElementById('accName').textContent=user.name||user.email;
   document.getElementById('accProfile').innerHTML=`<dt>Email</dt><dd>${esc(user.email)}</dd><dt>Mobile</dt><dd>${esc(user.phone||'—')}</dd><dt>Organisation</dt><dd>${esc(user.org||'—')}</dd><dt>Preparing for</dt><dd>${esc(user.goal||'—')}</dd><dt>Member since</dt><dd>${fmtDate(user.created_at)}</dd>`;
-  const mine=SUBJECTS.filter(sub=>ents.some(e=>e.pack===sub.pack||(sub.also_in&&e.pack===sub.also_in)));
+  const mine=SUBJECTS.filter(sub=>hasPack(sub));
   const mineHtml=mine.length?`<h4 style="margin:.2rem 0 .5rem">My papers</h4><div style="display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.9rem">${mine.map(sub=>`<a class="btn sm" href="#mypapers" style="background:var(--saffron)">${esc(sub.code)} ${esc(sub.name)} · ${sub.mocks.length} mocks</a>`).join('')}</div>`:'';
   const pendHtml=pending.length?`<h4 style="margin:.9rem 0 .3rem">Payment requests</h4><div class="tablewrap"><table><thead><tr><th>Pack</th><th>Amount</th><th>Ref</th><th>UTR</th><th>Status</th></tr></thead><tbody>${pending.map(o=>`<tr><td>${esc((PLANS.find(p=>p.id===o.pack)||{}).name||o.pack)}</td><td class="num">₹${o.final_amount}</td><td style="font-family:var(--mono)">${refOf(o.id)}</td><td style="font-family:var(--mono);font-size:.8rem">${esc(o.utr||'')}</td><td>${o.status==='pending'?'<span class="pill warn">Pending approval</span>':`<span class="pill bad">Rejected</span><br><small>${esc(o.review_note||'')}</small>`}</td></tr>`).join('')}</tbody></table></div><p class="note">Pending requests are usually approved within 24 hours. Rejected? Check the note and <a href="#pricing">submit again</a> with the correct UTR and screenshot.</p>`:'';
   document.getElementById('accPacks').innerHTML=mineHtml+(ents.length?`<div class="tablewrap"><table><thead><tr><th>Pack</th><th>Valid till</th><th>How</th></tr></thead><tbody>${ents.map(e=>`<tr><td>${esc((PLANS.find(p=>p.id===e.pack)||{}).name||e.pack)}</td><td>${fmtDate(e.expires_at)}</td><td>${esc(e.source)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="note">No packs yet · <a href="#pricing">see pricing</a></p>')+pendHtml;
@@ -3048,7 +3049,7 @@ document.getElementById('copyMail').addEventListener('click',e=>{const t='knowyo
 // ================= pricing & checkout =================
 function planBtn(p){
   const live=CFG.paymentsLive, have=ents.find(e=>e.pack===p.id), pend=pending.find(o=>o.pack===p.id&&o.status==='pending');
-  const viaBundle=p.also_in&&ents.find(e=>e.pack===p.also_in); if(viaBundle&&!have) return `<span class="pill ok">Included in your pack · till ${fmtDate(viaBundle.expires_at)}</span>`;
+  const _al=Array.isArray(p.also_in)?p.also_in:(p.also_in?[p.also_in]:[]);const viaBundle=_al.length&&ents.find(e=>_al.includes(e.pack)); if(viaBundle&&!have) return `<span class="pill ok">Included in your pack · till ${fmtDate(viaBundle.expires_at)}</span>`;
   if(have) return `<span class="pill ok">Purchased · till ${fmtDate(have.expires_at)}</span>`;
   if(pend) return `<span class="pill warn">Payment pending approval</span>`;
   if(!p.ready||!live) return notify.includes(p.id)?'<span class="pill ok">You will be notified</span>':`<button class="btn ghost sm" data-buy="${p.id}">Coming soon · Notify me</button>`;
@@ -3211,7 +3212,7 @@ async function startFree(id){
 }
 function renderTests(){
   document.getElementById('signinGate').hidden=!!user;
-  const mineT=user?SUBJECTS.filter(sub=>ents.some(e=>e.pack===sub.pack||(sub.also_in&&e.pack===sub.also_in))):[];
+  const mineT=user?SUBJECTS.filter(sub=>hasPack(sub)):[];
   let myBox=document.getElementById('myPapers'); if(!myBox){myBox=document.createElement('div');myBox.id='myPapers';document.getElementById('testHome').prepend(myBox)}
   myBox.innerHTML=mineT.length?`<div class="card" style="border-color:var(--saffron);margin-bottom:1rem"><h3 style="margin:0 0 .5rem">My papers</h3><div style="display:flex;flex-wrap:wrap;gap:.5rem">${mineT.map(sub=>`<a class="btn sm" href="#mypapers" style="background:var(--saffron)">${esc(sub.code)} ${esc(sub.name)}</a>`).join('')}</div></div>`:'';
   document.getElementById('testHome').hidden=false; document.getElementById('testRun').hidden=true; document.getElementById('testResult').hidden=true;
@@ -3224,7 +3225,7 @@ function renderTests(){
   const levels=['Licentiate','Associateship','Fellowship','Promotion Exam'];
   const colorOf=window.colorOf||(c=>({'IC-02':'life','IC-11':'property','IC-14':'reg','IC-27':'health','IC-72':'motor','IC-71':'crop','IC-57':'property'})[c]||'ic01');
   document.getElementById('subjectList').innerHTML=levels.map(L=>{const subs=SUBJECTS.filter(x=>x.level===L);if(!subs.length)return '';
-    return `<h2 style="margin-top:1.6rem">${L} · subject-wise mock papers</h2><p style="color:var(--muted);font-size:.93rem">50 questions · 60 minutes · 60% to pass. Five or more mocks per subject (up to 17 where the bank is large); each mock covers the whole syllabus of that paper. The paper's key facts recur across its mocks, and the regulatory basics common to all III papers recur across papers — by design, so they stick.${L==='Licentiate'?'':L==='Promotion Exam'?' Sold per paper or as a 4-paper pack.':' Sold per subject.'}</p><div class="grid g2">${subs.map(sub=>{const pk=PLANS.find(p=>p.id===sub.pack);const ok=ents.some(e=>e.pack===sub.pack||(sub.also_in&&e.pack===sub.also_in));
+    return `<h2 style="margin-top:1.6rem">${L} · subject-wise mock papers</h2><p style="color:var(--muted);font-size:.93rem">50 questions · 60 minutes · 60% to pass. Five or more mocks per subject (up to 17 where the bank is large); each mock covers the whole syllabus of that paper. The paper's key facts recur across its mocks, and the regulatory basics common to all III papers recur across papers — by design, so they stick.${L==='Licentiate'?'':L==='Promotion Exam'?' Sold per paper or as the 7-paper pack.':' Sold per subject.'}</p><div class="grid g2">${subs.map(sub=>{const pk=PLANS.find(p=>p.id===sub.pack);const ok=hasPack(sub);
       const body=!sub.ready?`<p class="note" style="margin-top:.5rem">Mock papers for this subject are being prepared. ${pk?`<button class="btn ghost sm" data-unlock="${sub.pack}">Notify me</button>`:''}</p>`:
         `<div style="display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem">${sub.mocks.map(m=>{const b=best(m.id);return ok?`<button class="btn sm ghost" data-mock="${m.id}" ${user?'':'disabled'}>${m.title}${b===null?'':' · '+b+'%'}</button>`:`<span class="pill tag-paid">${m.title} · locked</span>`}).join('')}</div>${ok?'':`<div style="margin-top:.9rem"><button class="btn sm" data-unlock="${sub.pack}" style="background:var(--saffron)">${live?'Unlock':'Coming soon ·'} ${esc(pk?pk.name:'')} · ₹${pk?pk.price:''}</button></div>`}`;
       const freeBtn=sub.level==='Promotion Exam'?`<div style="margin-top:.5rem"><button class="btn sm" data-free="${sub.id}" style="background:var(--saffron)">Free sample · 30 Q, best 25 count</button> <span class="note" style="display:inline">no sign-in needed</span></div>`:'';

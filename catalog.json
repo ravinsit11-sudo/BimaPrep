@@ -23,7 +23,7 @@
    "price": 799,
    "level": "Promotion Exam",
    "ready": true,
-   "desc": "Motor OD · Motor TP Claims · Fire & Engineering · Marine · Reinsurance · Accounts · Legal — all seven papers of the departmental promotion exam, 55 mocks",
+   "desc": "Motor (OD & TP) · Fire & Engineering · Reinsurance · Marine & Aviation · Finance (Accounts, Investment & IT) · HR & Legal · Miscellaneous — all seven papers of the departmental promotion exam, 68 mocks",
    "mrp": 3999
   }
  ],
@@ -358,28 +358,28 @@
   {
    "id": "PEMOTOR",
    "code": "PE-Motor",
-   "name": "Motor Insurance (Own Damage)",
+   "name": "Motor Insurance (OD & TP)",
    "level": "Promotion Exam",
    "group": "Departmental promotion exam · all scales",
    "price": 499,
    "ready": true,
-   "also_in": "pe_all",
-   "mocks": 13,
-   "updated": "2026-11-30",
-   "version": 2
-  },
-  {
-   "id": "PETP",
-   "code": "PE-Motor TP",
-   "name": "Motor Third Party Claims",
-   "level": "Promotion Exam",
-   "group": "Departmental promotion exam · all scales",
-   "price": 499,
-   "ready": true,
-   "mocks": 6,
-   "also_in": "pe_all",
-   "updated": "2026-11-30",
-   "version": 2
+   "also_in": [
+    "pe_all",
+    "PETP"
+   ],
+   "mocks": 21,
+   "updated": "2026-12-06",
+   "version": 3,
+   "titles": {
+    "14": "Mock 14 · TP claims",
+    "15": "Mock 15 · TP claims",
+    "16": "Mock 16 · TP claims",
+    "17": "Mock 17 · TP claims",
+    "18": "Mock 18 · TP claims",
+    "19": "Mock 19 · TP claims",
+    "20": "Mock 20 · MV Act & legal",
+    "21": "Mock 21 · TP process & OD numericals"
+   }
   },
   {
    "id": "PEFIRE",
@@ -391,21 +391,8 @@
    "ready": true,
    "mocks": 11,
    "also_in": "pe_all",
-   "updated": "2026-11-30",
-   "version": 2
-  },
-  {
-   "id": "PEMARINE",
-   "code": "PE-Marine",
-   "name": "Marine Insurance",
-   "level": "Promotion Exam",
-   "group": "Departmental promotion exam · all scales",
-   "price": 499,
-   "ready": true,
-   "mocks": 5,
-   "also_in": "pe_all",
-   "updated": "2026-11-30",
-   "version": 2
+   "updated": "2026-12-06",
+   "version": 3
   },
   {
    "id": "PERI",
@@ -417,32 +404,84 @@
    "ready": true,
    "also_in": "pe_all",
    "mocks": 10,
-   "updated": "2026-11-30",
-   "version": 2
+   "updated": "2026-12-06",
+   "version": 3
+  },
+  {
+   "id": "PEMARINE",
+   "code": "PE-Marine",
+   "name": "Marine & Aviation Insurance",
+   "level": "Promotion Exam",
+   "group": "Departmental promotion exam · all scales",
+   "price": 499,
+   "ready": true,
+   "mocks": 7,
+   "also_in": "pe_all",
+   "updated": "2026-12-06",
+   "version": 3,
+   "titles": {
+    "6": "Mock 6 · cargo cases",
+    "7": "Mock 7 · aviation"
+   }
   },
   {
    "id": "PEACC",
-   "code": "PE-Accounts",
-   "name": "Accounts & Finance",
+   "code": "PE-Finance",
+   "name": "Finance: Accounts, Investment & IT",
    "level": "Promotion Exam",
    "group": "Departmental promotion exam · all scales",
    "price": 499,
    "ready": true,
    "also_in": "pe_all",
-   "updated": "2026-11-30",
-   "version": 2
+   "updated": "2026-12-06",
+   "version": 3,
+   "mocks": 8,
+   "titles": {
+    "6": "Mock 6 · investment",
+    "7": "Mock 7 · IT basics",
+    "8": "Mock 8 · office tools & cyber"
+   }
   },
   {
    "id": "PELEGAL",
-   "code": "PE-Legal",
-   "name": "Legal Framework",
+   "code": "PE-HR",
+   "name": "HR & Legal Framework",
    "level": "Promotion Exam",
    "group": "Departmental promotion exam · all scales",
    "price": 499,
    "ready": true,
    "also_in": "pe_all",
-   "updated": "2026-11-30",
-   "version": 2
+   "updated": "2026-12-06",
+   "version": 3,
+   "mocks": 5,
+   "titles": {
+    "1": "Mock 1 · legal framework",
+    "2": "Mock 2 · legal framework",
+    "3": "Mock 3 · vigilance & CDA",
+    "4": "Mock 4 · HRM",
+    "5": "Mock 5 · Labour Codes"
+   }
+  },
+  {
+   "id": "PEMISC",
+   "code": "PE-Misc",
+   "name": "Miscellaneous Insurance",
+   "level": "Promotion Exam",
+   "group": "Departmental promotion exam · all scales",
+   "price": 499,
+   "ready": true,
+   "also_in": "pe_all",
+   "mocks": 6,
+   "titles": {
+    "1": "Mock 1 · health regulation",
+    "2": "Mock 2 · health products & numericals",
+    "3": "Mock 3 · PA, burglary, money, fidelity",
+    "4": "Mock 4 · liability, EC & CPA",
+    "5": "Mock 5 · legal (CPA, EC, PLI Act)",
+    "6": "Mock 6 · mixed misc"
+   },
+   "updated": "2026-12-06",
+   "version": 3
   }
  ]
 }
