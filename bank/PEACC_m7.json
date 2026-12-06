@@ -1,0 +1,702 @@
+[
+{
+"topic": "Computer basics – components",
+"t": "The main components of a computer system are:",
+"o": [
+"CPU, primary memory, secondary memory, input devices and output devices",
+"Keyboard and mouse only",
+"Monitor and printer only",
+"Internet and e-mail"
+],
+"a": 0,
+"e": "The CPU executes instructions; primary memory (RAM/ROM) holds data the CPU is working on; secondary memory (hard disk, SSD, tape) stores data permanently; input devices bring data in and output devices present results. Every other feature – networking, software, security – builds on these five.",
+"d": "e",
+"n": 1
+},
+{
+"topic": "RAM",
+"t": "RAM in a computer specification (\"8 GB RAM\") stands for:",
+"o": [
+"Read and Manage",
+"Random Access Memory – the volatile primary memory in which programs and data are held while in use",
+"Randomly Arranged Memory",
+"Read and Memorise"
+],
+"a": 1,
+"e": "RAM is fast, directly accessible by the processor, and volatile – its contents vanish when power is switched off. More RAM lets a computer run more programs simultaneously. ROM, by contrast, holds firmware that does not change, and the hard disk is non-volatile secondary storage.",
+"d": "e",
+"n": 2
+},
+{
+"topic": "Primary vs secondary memory",
+"t": "Which statement correctly distinguishes primary from secondary memory?",
+"o": [
+"Primary memory is slower and cheaper",
+"Primary memory is faster, costlier, volatile and directly accessed by the CPU; secondary memory is slower, cheaper, non-volatile and holds data permanently",
+"Secondary memory is volatile",
+"There is no difference"
+],
+"a": 1,
+"e": "Data on a disk must first be loaded into RAM before the processor can work on it, which is why \"saving a file\" means writing it to secondary storage and why a power cut loses unsaved work. Cost per unit of storage is lowest for tape and disk and highest for RAM.",
+"d": "m",
+"n": 3
+},
+{
+"topic": "Saving a file",
+"t": "When a file is saved, it is stored:",
+"o": [
+"In RAM",
+"In ROM",
+"On the secondary storage device (hard disk, SSD, cloud storage)",
+"In the printer"
+],
+"a": 2,
+"e": "Saving writes the file from volatile RAM to non-volatile secondary storage so that it survives power-off. Until saved, the document exists only in RAM; auto-save features write periodic copies to disk to limit loss. Cloud storage is secondary storage on a remote server.",
+"d": "e",
+"n": 4
+},
+{
+"topic": "Units of data",
+"t": "One kilobyte (KB) equals:",
+"o": [
+"1,000 bytes",
+"1,024 bytes",
+"100 bytes",
+"10 bytes"
+],
+"a": 1,
+"e": "Computers count in powers of two: 1 KB = 2^10 = 1,024 bytes, 1 MB = 1,024 KB, 1 GB = 1,024 MB, 1 TB = 1,024 GB. Eight bits make a byte, and a byte stores one character. Storage vendors sometimes use decimal thousands, which is why a \"1 TB\" drive shows slightly less in the operating system.",
+"d": "e",
+"n": 5
+},
+{
+"topic": "Odd one out",
+"t": "Which of the following is NOT a unit of storage?",
+"o": [
+"80 GB",
+"512 MB",
+"1 GHz",
+"2 KB"
+],
+"a": 2,
+"e": "GB, MB and KB measure storage capacity. GHz (gigahertz) measures frequency – the clock speed of a processor, i.e. how many cycles per second it performs. Processor speed and storage size are independent; a bigger hard disk does not make a computer faster.",
+"d": "m",
+"n": 6
+},
+{
+"topic": "Hard disk size and speed",
+"t": "\"A computer with a 160 GB hard disk is twice as fast as one with an 80 GB hard disk, other configuration being the same.\" This statement is:",
+"o": [
+"Correct",
+"Wrong – disk capacity determines how much can be stored, not processing speed",
+"Correct only for large files",
+"Correct only for games"
+],
+"a": 1,
+"e": "Speed depends on the processor, RAM and the type of storage (an SSD is faster than a spinning disk), not on capacity. Confusing size with speed is a common error; the exam uses it to test whether candidates understand what each specification means.",
+"d": "m",
+"n": 7
+},
+{
+"topic": "Input devices",
+"t": "Which of the following is an input device?",
+"o": [
+"Monitor",
+"Keyboard",
+"Printer",
+"Speaker"
+],
+"a": 1,
+"e": "Input devices send data and commands to the computer – keyboard, mouse, scanner, barcode reader, microphone, digital camera, touch screen. Output devices present results – monitor, printer, speaker, projector. A touch screen does both.",
+"d": "e",
+"n": 8
+},
+{
+"topic": "Operating system",
+"t": "An operating system (such as Windows, Linux or Android) is:",
+"o": [
+"An application for writing letters",
+"System software that manages the hardware, runs applications, and provides the user interface and file system",
+"A type of printer",
+"A programming language"
+],
+"a": 1,
+"e": "The OS sits between hardware and applications: it allocates memory and processor time, handles input/output, manages files and users, and enforces security. Application software (Word, Excel, the core insurance system) runs on top of it. Oracle is a database system, not an operating system.",
+"d": "e",
+"n": 9
+},
+{
+"topic": "Database management system",
+"t": "Oracle, MySQL and SQL Server are examples of:",
+"o": [
+"Operating systems",
+"Database management systems (DBMS) that store, organise and retrieve structured data",
+"Word processors",
+"Antivirus programs"
+],
+"a": 1,
+"e": "A DBMS stores data in tables with defined relationships and allows many users and applications to read and update it consistently. Insurance core systems keep policies, claims and customer data in such databases. An advantage of a DBMS is controlled redundancy – data is stored once and shared.",
+"d": "e",
+"n": 10
+},
+{
+"topic": "DBMS advantage",
+"t": "An advantage of using a database management system over separate files is:",
+"o": [
+"Data isolation",
+"Controlling redundancy – the same data is not stored in many places, reducing inconsistency",
+"Data loss",
+"Slower retrieval"
+],
+"a": 1,
+"e": "When each department keeps its own customer file, addresses diverge and reports disagree. A DBMS centralises data, enforces integrity rules, controls access by user rights, supports backup and recovery, and allows ad hoc queries – the foundation of a single customer view.",
+"d": "m",
+"n": 11
+},
+{
+"topic": "Data warehouse",
+"t": "A data warehouse in an insurance company should NOT be used for:",
+"o": [
+"Data analysis",
+"Day-to-day policy administration and transaction processing",
+"Data mining",
+"Management reporting"
+],
+"a": 1,
+"e": "A warehouse is a copy of historical transaction data, organised for analysis and reporting, refreshed periodically. Running live operations on it would corrupt the analytical copy and slow both. Transaction processing belongs to the operational (OLTP) system; analysis belongs to the warehouse (OLAP).",
+"d": "t",
+"n": 12
+},
+{
+"topic": "OLAP",
+"t": "The most significant advantage of implementing OLAP (online analytical processing) is that:",
+"o": [
+"The IT department prints standard reports faster",
+"Business users can analyse data online themselves – slicing and dicing across dimensions such as region, product and period – without waiting for programmers",
+"Transactions become faster",
+"Backups are not needed"
+],
+"a": 1,
+"e": "OLAP tools let a manager drill from company to region to branch, compare quarters, and pivot by product in seconds. It shifts analysis from IT to the business, which is the point of business intelligence. Transaction speed and backup are unrelated.",
+"d": "m",
+"n": 13
+},
+{
+"topic": "Business intelligence",
+"t": "Business intelligence software is software that:",
+"o": [
+"Makes employees intelligent",
+"Uses statistical and analytical techniques on data to reveal useful patterns and support decision-making",
+"Speeds up transactions",
+"Integrates payroll with accounts"
+],
+"a": 1,
+"e": "BI combines data warehousing, reporting, dashboards and analytics. For an insurer it reveals which branches have rising loss ratios, which agents bring profitable business, and which customers are likely to lapse. It describes and explains; data mining and predictive models go a step further.",
+"d": "m",
+"n": 14
+},
+{
+"topic": "Data mining",
+"t": "Data mining is NOT used for:",
+"o": [
+"Finding patterns in existing data",
+"Updating transaction records",
+"Classifying new data into existing groups",
+"Clustering data into similar groups"
+],
+"a": 1,
+"e": "Data mining discovers knowledge – associations (customers who buy motor also buy health), classifications (likely fraud / not fraud), clusters (customer segments) and predictions. It reads data; it does not update operational records, which is the job of transaction systems.",
+"d": "m",
+"n": 15
+},
+{
+"topic": "Variance",
+"t": "Data relating to a variable with a high level of uncertainty will show:",
+"o": [
+"High average",
+"High variance",
+"Low average",
+"Low variance"
+],
+"a": 1,
+"e": "Variance (and standard deviation) measure how widely values are spread around the average. Uncertain outcomes – claim sizes in a liability portfolio – scatter widely and so have high variance; predictable outcomes cluster tightly. The average says nothing about uncertainty, which is why insurers look at both.",
+"d": "t",
+"n": 16
+},
+{
+"topic": "Reports – rate of change",
+"t": "To show the relative rate of increase or decrease in premium collection across months in several regions, the preferred presentation is:",
+"o": [
+"A tabular report",
+"A bar chart",
+"A pie chart",
+"A line graph"
+],
+"a": 3,
+"e": "A line graph plots values over time and makes trends and rates of change visible at a glance, with one line per region for comparison. Pie charts show composition at a point in time; bar charts compare magnitudes; tables give exact figures but hide trends.",
+"d": "m",
+"n": 17
+},
+{
+"topic": "Report design",
+"t": "For effective information processing from a tabular report, the number of columns should be:",
+"o": [
+"As many as can be accommodated",
+"About five",
+"About ten",
+"At least fifteen"
+],
+"a": 1,
+"e": "Human working memory handles a handful of items at once; beyond five to seven columns a table becomes a data dump rather than information. Good report design shows the few measures that matter and relegates detail to drill-down or appendices.",
+"d": "t",
+"n": 18
+},
+{
+"topic": "Spreadsheet",
+"t": "A spreadsheet such as MS Excel is normally used for:",
+"o": [
+"Editing photographs",
+"Data analysis, calculations and charts",
+"Sending e-mail",
+"Preparing presentations"
+],
+"a": 1,
+"e": "Spreadsheets hold data in cells of rows and columns, apply formulas and functions, sort and filter, and produce charts and pivot tables. In an insurance office they serve for premium computations, claim registers, reconciliation and MIS. Word processors handle documents and presentation software handles slides.",
+"d": "e",
+"n": 19
+},
+{
+"topic": "Word processor",
+"t": "To write and edit a letter to customers, you would use:",
+"o": [
+"A word processor",
+"A spreadsheet",
+"An internet browser",
+"A COBOL compiler"
+],
+"a": 0,
+"e": "Word processors (MS Word, LibreOffice Writer) create, format and edit text documents with tables, pictures and mail-merge for personalised letters. A compiler translates program code; a browser displays web pages.",
+"d": "e",
+"n": 20
+},
+{
+"topic": "File extension – presentation",
+"t": "A file with the extension .pps or .ppsx is used for:",
+"o": [
+"Creating an e-mail",
+"A presentation that opens directly in slide-show mode",
+"Preparing a graph",
+"Storing a database"
+],
+"a": 1,
+"e": ".ppt/.pptx are editable PowerPoint presentations; .pps/.ppsx open straight into the slide show. Other common extensions: .docx (Word), .xlsx (Excel), .pdf (portable document), .csv (comma-separated data), .jpg/.png (images), .zip (compressed archive).",
+"d": "m",
+"n": 21
+},
+{
+"topic": "Read-only document",
+"t": "To send a document to colleagues so that they cannot alter it in normal circumstances, you would:",
+"o": [
+"Make it a read-only file",
+"Convert it to PDF and send that",
+"Either of the above will serve the purpose",
+"Neither will serve the purpose"
+],
+"a": 2,
+"e": "Marking a file read-only or distributing a PDF both discourage editing; a PDF is the stronger choice because it preserves formatting across devices and is not editable in ordinary viewers. For legal authentication, a digital signature is added.",
+"d": "m",
+"n": 22
+},
+{
+"topic": "Digital signature",
+"t": "An electronic record can be legally authenticated by:",
+"o": [
+"Inserting the company logo",
+"Affixing a digital signature (or electronic signature) as recognised under the Information Technology Act 2000",
+"Naming the directors in the document",
+"Printing it in colour"
+],
+"a": 1,
+"e": "The IT Act gives legal recognition to electronic records and to digital signatures issued by licensed Certifying Authorities, and to Aadhaar-based e-sign. A digital signature uses public-key cryptography to prove who signed and that the content has not changed – the basis of e-policies and e-proposals.",
+"d": "m",
+"n": 23
+},
+{
+"topic": "IT Act – intermediaries",
+"t": "Under the Information Technology Act 2000, a network service provider (intermediary) is:",
+"o": [
+"Fully liable for all data made available through its service",
+"Not liable for third-party information if it exercises due diligence and had no knowledge of the offence (safe-harbour under section 79)",
+"Not mentioned in the Act",
+"Liable only to the Government"
+],
+"a": 1,
+"e": "Section 79 shields intermediaries that merely transmit or host third-party content, provided they follow due-diligence rules and act on takedown notices. The statement that they are \"fully liable\" is wrong. The Act also defines cyber offences (hacking, identity theft, phishing) and gives legal status to electronic records.",
+"d": "t",
+"n": 24
+},
+{
+"topic": "E-mail – Bcc",
+"t": "If you put a person's address in the Bcc field of an e-mail:",
+"o": [
+"The person will not receive the mail",
+"The person will receive the mail but not the attachment",
+"The person will not know about the other recipients",
+"The other recipients will not know that this person received the mail"
+],
+"a": 3,
+"e": "\"Blind carbon copy\" hides the Bcc recipient from everyone else; the Bcc recipient sees the To and Cc recipients but not other Bcc addresses. It is used for bulk mail to customers so that their addresses are not exposed to each other – a privacy practice insurers should follow.",
+"d": "m",
+"n": 25
+},
+{
+"topic": "Compressing attachments",
+"t": "Large files are compressed before attaching to e-mail because:",
+"o": [
+"Compression removes viruses",
+"It reduces size and therefore the load on the communication infrastructure and mailbox limits",
+"The file deletes itself later",
+"Compression encrypts the file"
+],
+"a": 1,
+"e": "Compression (zip) shrinks files by encoding repeated data, so they travel faster and fit within attachment limits. It neither secures nor cleans the file – encryption and antivirus scanning are separate steps.",
+"d": "m",
+"n": 26
+},
+{
+"topic": "Networking – ring topology",
+"t": "If n devices are connected in a ring topology, the number of cable links required is:",
+"o": [
+"n",
+"n – 1",
+"n(n – 1)/2",
+"2n"
+],
+"a": 0,
+"e": "In a ring each device connects to two neighbours, closing a loop – n devices need n links. A bus uses one shared cable; a star connects each device to a central switch (n links to the hub); a full mesh needs n(n – 1)/2 links, the most cable but the most fault-tolerant.",
+"d": "t",
+"n": 27
+},
+{
+"topic": "Network types",
+"t": "A network confined to a single office building is a:",
+"o": [
+"WAN",
+"LAN",
+"MAN",
+"Internet"
+],
+"a": 1,
+"e": "A Local Area Network spans a limited area with high speed and no leased lines; a Metropolitan Area Network spans a city; a Wide Area Network links cities or countries over leased or public telecom links. An insurer's branch LAN connects through a WAN to the data centre.",
+"d": "e",
+"n": 28
+},
+{
+"topic": "OSI model",
+"t": "The OSI reference model for networks has how many layers?",
+"o": [
+"4",
+"5",
+"7",
+"9"
+],
+"a": 2,
+"e": "Physical, Data Link, Network, Transport, Session, Presentation and Application. Switches work at layer 2 (data link, using MAC addresses); routers and gateways at layer 3 (network, using IP addresses). The model lets equipment from different makers interoperate.",
+"d": "m",
+"n": 29
+},
+{
+"topic": "Networking devices",
+"t": "A router is a device that:",
+"o": [
+"Joins computers within one LAN only",
+"Forwards data packets between networks by reading address information and consulting a routing table",
+"Prints documents over the network",
+"Stores backups"
+],
+"a": 1,
+"e": "Routers direct traffic between networks and form the backbone of the internet; switches connect devices within a LAN; gateways connect networks using different protocols; hubs simply repeat signals. A home \"Wi-Fi router\" combines router, switch and wireless access point.",
+"d": "t",
+"n": 30
+},
+{
+"topic": "IP address",
+"t": "An IPv4 address is written as:",
+"o": [
+"Four numbers (octets) separated by dots, such as 192.168.2.10",
+"A single 10-digit number",
+"A word",
+"An e-mail address"
+],
+"a": 0,
+"e": "Every device on a network has a unique IP address; IPv4 uses four 8-bit numbers (0–255), giving about four billion addresses – which ran out, hence IPv6 with 128-bit addresses written in hexadecimal groups. Domain names (www.example.com) map to IP addresses through DNS.",
+"d": "m",
+"n": 31
+},
+{
+"topic": "Bandwidth",
+"t": "Bits per second (bps), kbps and Mbps are units of:",
+"o": [
+"Bandwidth – data transfer rate of a network connection",
+"Monitor resolution",
+"Typing speed",
+"Printer speed"
+],
+"a": 0,
+"e": "Bandwidth is how much data a link can carry per second; a 100 Mbps leased line moves 100 million bits each second. Resolution is measured in pixels, printer speed in pages per minute, and storage in bytes – note bits (b) versus bytes (B), a factor of eight.",
+"d": "e",
+"n": 32
+},
+{
+"topic": "Corporate website – requirements",
+"t": "Which of the following is NOT necessary to start a corporate website?",
+"o": [
+"A domain name",
+"Web space (hosting)",
+"Web pages (content)",
+"A fax machine"
+],
+"a": 3,
+"e": "A website needs a registered domain name (bimaprep.in style), hosting space on a server, and the pages themselves; visitors need an internet connection, but the organisation's own connection is needed only to upload and manage. A fax machine has nothing to do with it.",
+"d": "m",
+"n": 33
+},
+{
+"topic": "Virus spread",
+"t": "The most common way a computer virus spreads is:",
+"o": [
+"By installing hardware",
+"Through e-mail attachments containing malicious code and infected downloads",
+"Through data files containing only numbers",
+"Through printers"
+],
+"a": 1,
+"e": "Viruses are executable code that replicate; they ride on attachments, downloads, infected USB drives and compromised websites. Never open unexpected attachments, keep antivirus updated, and apply patches – the basic hygiene that most IT security policies prescribe.",
+"d": "m",
+"n": 34
+},
+{
+"topic": "Malware",
+"t": "Malware is:",
+"o": [
+"Software used by stock exchanges",
+"Software created to harm, disrupt or gain unauthorised access to computers or networks – including viruses, worms, Trojans, ransomware and spyware",
+"Software used by forensic experts",
+"A type of hardware"
+],
+"a": 1,
+"e": "\"Malicious software\" is the umbrella term. A virus attaches to files and replicates; a worm spreads by itself across networks; a Trojan hides inside apparently useful software; ransomware encrypts data for ransom; spyware steals information. Antivirus, firewalls and user awareness defend against them.",
+"d": "e",
+"n": 35
+},
+{
+"topic": "Trojan",
+"t": "A Trojan horse differs from a virus in that it:",
+"o": [
+"Replicates itself",
+"Appears to perform a useful function while secretly enabling unauthorised access or harm, and does not replicate by injecting itself into other files",
+"Is always harmless",
+"Only affects printers"
+],
+"a": 1,
+"e": "The name comes from the Greek legend – the danger is hidden inside something welcomed. A free \"PDF converter\" that installs a key-logger is a Trojan. Because it does not self-replicate, it depends on users installing it, which is why downloads from untrusted sources are prohibited by security policy.",
+"d": "m",
+"n": 36
+},
+{
+"topic": "Phishing",
+"t": "Phishing is:",
+"o": [
+"A method of backing up data",
+"Fraudulent messages that appear to come from a legitimate organisation, designed to trick recipients into revealing passwords, OTPs or card details",
+"A network cable",
+"A type of firewall"
+],
+"a": 1,
+"e": "Phishing attacks people rather than machines. Insurers warn customers that they never ask for OTPs or passwords by mail or phone. Variants include spear-phishing (targeted), vishing (voice) and smishing (SMS). Verifying the sender and never clicking unknown links are the defences.",
+"d": "e",
+"n": 37
+},
+{
+"topic": "Social engineering",
+"t": "In information security, \"social engineering\" means:",
+"o": [
+"Building social networks",
+"Manipulating people into performing actions or divulging confidential information – a confidence trick rather than a technical attack",
+"Engineering of social media sites",
+"Designing office buildings"
+],
+"a": 1,
+"e": "A caller pretending to be from the IT help desk who asks for your password is social engineering. Technical controls cannot stop it; awareness and procedures (verify identity, never share credentials, report suspicious requests) can.",
+"d": "m",
+"n": 38
+},
+{
+"topic": "Firewall",
+"t": "A firewall is:",
+"o": [
+"An antivirus program",
+"A network security device or software that controls incoming and outgoing traffic according to predetermined rules, separating a trusted internal network from an untrusted external one",
+"An internet browser",
+"A backup device"
+],
+"a": 1,
+"e": "A firewall inspects packets and allows or blocks them by rule – it is a gatekeeper, not a virus scanner. Antivirus detects malicious code on the machine; the two are complementary layers. Neither replaces user vigilance.",
+"d": "m",
+"n": 39
+},
+{
+"topic": "CIA triad",
+"t": "The three objectives of information security – the \"CIA triad\" – are:",
+"o": [
+"Cost, Infrastructure, Applications",
+"Confidentiality, Integrity and Availability",
+"Central, Internal, Audit",
+"Computer, Internet, Access"
+],
+"a": 1,
+"e": "Confidentiality: only authorised persons can see the data; Integrity: the data is accurate and unaltered; Availability: systems and data are accessible when needed. Every control – passwords, encryption, backups, firewalls – serves one or more of the three.",
+"d": "m",
+"n": 40
+},
+{
+"topic": "User IDs",
+"t": "Which is more harmful to information security?",
+"o": [
+"Giving multiple user-IDs to the same person",
+"Giving the same user-ID to many persons",
+"Both are equally harmful",
+"Neither affects security"
+],
+"a": 1,
+"e": "A shared ID destroys accountability – no one can tell who approved a claim or changed a record, and the password is known to many. Multiple IDs for one person are wasteful and should be avoided, but each action is still traceable to that person. Audit trails depend on \"one person, one ID\".",
+"d": "t",
+"n": 41
+},
+{
+"topic": "Password confidentiality",
+"t": "Under an IT security policy, responsibility for safeguarding an individual's password rests with:",
+"o": [
+"The IT department",
+"The individual user",
+"The vendor",
+"The branch manager"
+],
+"a": 1,
+"e": "The password is the user's identity in the system; sharing it makes the user answerable for whatever is done with it. Policies require strong passwords, periodic change, no writing down or sharing, and immediate reporting of suspected compromise.",
+"d": "e",
+"n": 42
+},
+{
+"topic": "Disaster recovery site",
+"t": "The disaster recovery site for an information system should be located:",
+"o": [
+"In the same premises to minimise recovery time",
+"In a nearby building",
+"At a geographically distant location that would not be affected by the same disaster",
+"In the DR manager's house"
+],
+"a": 2,
+"e": "A DR site exists to keep operations going when the primary data centre is lost – to fire, flood, earthquake or power failure. If it shares the same risk zone it will be lost too. Hence DR sites are placed in different seismic and flood zones, with data replicated across them and periodic DR drills.",
+"d": "m",
+"n": 43
+},
+{
+"topic": "Backup",
+"t": "Backups of critical data should be:",
+"o": [
+"Taken once a year",
+"Taken regularly, verified by restoration tests, and stored at a separate location (or in the cloud) so that data can be recovered after loss or ransomware",
+"Kept on the same disk as the original",
+"Avoided to save space"
+],
+"a": 1,
+"e": "A backup that was never tested, or that sits on the same server, is no backup. Good practice is the \"3-2-1\" rule – three copies, on two media, one off-site – with retention periods matching regulatory record-keeping requirements (for instance, policy records for the prescribed years).",
+"d": "m",
+"n": 44
+},
+{
+"topic": "SDLC – user role",
+"t": "In the system development life cycle, end users have the least role during:",
+"o": [
+"System requirement determination",
+"System development (coding)",
+"System testing",
+"System implementation"
+],
+"a": 1,
+"e": "Users define what the system must do (requirements), test whether it does it (user acceptance testing) and use it after implementation. The actual programming is the developers' job. Projects fail when users are absent from the first and third stages, not when they are absent from coding.",
+"d": "t",
+"n": 45
+},
+{
+"topic": "User acceptance testing",
+"t": "User acceptance testing (UAT) should be performed by:",
+"o": [
+"The programmers",
+"The likely users of the new system",
+"The software vendor",
+"An unrelated third party only"
+],
+"a": 1,
+"e": "UAT checks whether the system meets business needs in real scenarios – can a branch user issue a policy, settle a claim, print a receipt? Developers test for defects; users test for fitness. Sign-off by users is the gate to going live.",
+"d": "m",
+"n": 46
+},
+{
+"topic": "Training on software",
+"t": "To use an application software effectively, a user should be trained on:",
+"o": [
+"The programming language it was written in",
+"The hardware features",
+"The functional features of the software – what it does and how to do the work in it",
+"Soft skills only"
+],
+"a": 2,
+"e": "A claims officer needs to know how to register, assess and settle a claim in the system, not how the code works. Functional training, with practice on a test environment and quick-reference guides, is what makes an implementation succeed.",
+"d": "e",
+"n": 47
+},
+{
+"topic": "Project management – completion time",
+"t": "In managing an IT implementation project, the project completion time is generally:",
+"o": [
+"Equal to the sum of all activity times",
+"Less than the sum of all activity times, because many activities run in parallel; it equals the length of the critical path",
+"Greater than the sum of all activity times",
+"Unrelated to activity times"
+],
+"a": 1,
+"e": "Network techniques (PERT/CPM) show activities that can proceed simultaneously – hardware procurement while software is developed. The project takes as long as its longest chain of dependent activities (the critical path), which is shorter than the total of all activities.",
+"d": "t",
+"n": 48
+},
+{
+"topic": "Project management – float",
+"t": "When allocating scarce resources in a project, priority should go to the activity with the:",
+"o": [
+"Highest activity time",
+"Lowest activity time",
+"Highest delay allowed",
+"Lowest float (slack) – delaying it would delay the whole project"
+],
+"a": 3,
+"e": "Float is the time an activity can slip without delaying the project. Critical-path activities have zero float; starving them of resources extends the project. Activities with large float can wait. This is the practical use of CPM in IT rollouts.",
+"d": "t",
+"n": 49
+},
+{
+"topic": "Cloud computing",
+"t": "\"Cloud computing\" means:",
+"o": [
+"Storing data in the sky",
+"Using computing resources – servers, storage, software – delivered over the internet by a provider on a pay-per-use basis, instead of owning and running them in-house",
+"Weather forecasting",
+"A type of virus"
+],
+"a": 1,
+"e": "Cloud services come as infrastructure (IaaS), platform (PaaS) or software (SaaS). Insurers use them for scalability and disaster recovery, subject to IRDAI's outsourcing and data-localisation requirements, which require policyholder data to be stored in India and the insurer to retain control and audit rights.",
+"d": "m",
+"n": 50
+}
+]

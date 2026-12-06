@@ -1,0 +1,702 @@
+[
+{
+"topic": "Misc – nature of class",
+"t": "Miscellaneous insurance (burglary, money, fidelity, PA, package policies) is today:",
+"o": [
+"Tariff-rated under a statutory tariff",
+"Non-tariff – rates and terms are set by each insurer under the file-and-use / use-and-file framework",
+"Governed by a market agreement between PSU insurers only",
+"Rated by IRDAI each year"
+],
+"a": 1,
+"e": "Unlike fire and motor OD of the past, the miscellaneous class was never under a detailed tariff, and since 2007 no general insurance class except motor TP has tariff rates. Each insurer files its own product and rates; underwriting discretion and board-approved guidelines decide pricing.",
+"d": "e",
+"n": 1
+},
+{
+"topic": "Misc – subject matter",
+"t": "The subject matter of miscellaneous insurance policies may be:",
+"o": [
+"Property only",
+"Liability only",
+"Human lives, animals and birds only",
+"Property, liability, and human, animal and bird lives – all of these"
+],
+"a": 3,
+"e": "\"Miscellaneous\" is the residual class: it includes property covers (burglary, money, all risks, baggage), liability covers (public liability, professional indemnity), person covers (personal accident, health) and livestock covers (cattle, poultry, pets). That breadth is why its principles vary – PA is a benefit cover while burglary is pure indemnity.",
+"d": "e",
+"n": 2
+},
+{
+"topic": "PA – accident definition",
+"t": "For a personal accident policy, \"accident\" means bodily injury caused solely and directly by:",
+"o": [
+"Disease",
+"Outward, violent and visible means",
+"Mental shock",
+"Natural ageing"
+],
+"a": 1,
+"e": "The three words – outward (external cause), violent (not gradual) and visible (an event that can be identified) – separate an accident from illness. A heart attack or a nervous breakdown is not an accident; a fall, a road crash, a snake bite or drowning is. This definition drives every PA claim decision.",
+"d": "e",
+"n": 3
+},
+{
+"topic": "PA – benefits",
+"t": "Which benefit is normally NOT payable under a standard personal accident policy?",
+"o": [
+"Death",
+"Permanent total disablement",
+"Temporary total disablement",
+"Temporary partial disablement"
+],
+"a": 3,
+"e": "PA tables pay for death, permanent total disablement (PTD), permanent partial disablement (PPD, as a percentage of capital sum) and temporary total disablement (TTD, a weekly benefit). Temporary partial disablement – where the person can still do part of their work for a while – is not a standard benefit.",
+"d": "e",
+"n": 4
+},
+{
+"topic": "PA – TTD limit",
+"t": "Temporary total disablement benefit under a PA policy is normally payable for a maximum of:",
+"o": [
+"52 weeks",
+"100 weeks",
+"104 weeks",
+"Until recovery, without limit"
+],
+"a": 2,
+"e": "TTD is a weekly benefit (typically 1% of capital sum insured, capped per week) to replace income while the insured is totally unable to work. It is limited to 104 weeks (two years) per accident; if the disability is still total after that, it is in substance permanent and is assessed as PTD.",
+"d": "e",
+"n": 5
+},
+{
+"topic": "PA – PPD",
+"t": "Loss of one limb and one eye in the same accident is treated under a PA policy as:",
+"o": [
+"Permanent partial disablement – 50% of capital sum",
+"Permanent total disablement – 100% of capital sum",
+"Temporary total disablement",
+"Two separate PPD claims of 25% each"
+],
+"a": 1,
+"e": "The PA schedule equates loss of two limbs, two eyes, or one limb and one eye with permanent total disablement, because the person is effectively prevented from earning. Loss of a single limb or single eye is PPD at 50%. Lesser losses (fingers, toes, hearing in one ear) carry smaller percentages.",
+"d": "t",
+"n": 6
+},
+{
+"topic": "PA – exclusions",
+"t": "Which of the following is excluded under a standard PA policy?",
+"o": [
+"Snake bite",
+"Death by terrorism",
+"Suicide or intentional self-injury",
+"Drowning"
+],
+"a": 2,
+"e": "Suicide, attempted suicide and intentional self-injury are excluded, as are injuries under the influence of liquor or drugs, while engaged in aviation other than as a fare-paying passenger, breach of law with criminal intent, pregnancy-related conditions and war risks. Snake bite and drowning satisfy the \"outward, violent, visible\" test, and terrorism is normally covered.",
+"d": "e",
+"n": 7
+},
+{
+"topic": "PA – risk classification",
+"t": "Personal accident risk groups are classified on the basis of:",
+"o": [
+"Age of the insured",
+"Income of the insured",
+"Risk associated with the occupation of the insured",
+"Sum insured chosen"
+],
+"a": 2,
+"e": "PA pricing depends on how likely an accident is at work. Occupations are grouped into three classes: Risk Group I (clerks, teachers, bankers – low risk), Group II (builders, contractors, engineers on site, motor drivers – moderate), and Group III (mine workers, electricians, explosives handlers, jockeys – high risk). Age matters for eligibility, income for the sum insured, not for the rate.",
+"d": "m",
+"n": 8
+},
+{
+"topic": "PA – risk groups",
+"t": "The number of risk classifications (groups) under a PA policy is:",
+"o": [
+"2",
+"3",
+"4",
+"5"
+],
+"a": 1,
+"e": "Three groups – normal, medium and high risk – each with its own rate. The proposal form captures occupation precisely for this reason, and a change of occupation to a higher-risk group is a material change that the insured must notify.",
+"d": "e",
+"n": 9
+},
+{
+"topic": "PA – cumulative bonus",
+"t": "Cumulative bonus under an individual PA policy:",
+"o": [
+"Increases the capital sum insured by a percentage for each claim-free renewal, up to a maximum",
+"Reduces the premium at renewal",
+"Is not available in PA at all",
+"Is available only in group PA"
+],
+"a": 0,
+"e": "The individual PA policy rewards claim-free years by increasing the capital sum insured (commonly 5% per year up to 50%) without extra premium, applicable to death and PTD. Cumulative bonus, education fund and some free extensions are features of the individual policy and are not available in group PA.",
+"d": "m",
+"n": 10
+},
+{
+"topic": "PA – education fund",
+"t": "The education fund benefit under a PA policy is paid for dependent children in the event of:",
+"o": [
+"Any claim",
+"Death or permanent total disablement of the insured",
+"Temporary total disablement",
+"Permanent partial disablement"
+],
+"a": 1,
+"e": "Education fund is a compassionate extension: if the insured dies or is permanently and totally disabled, a fixed amount per dependent child (usually up to age 25, for up to two children) is paid towards education. It does not respond to partial or temporary disablement because the insured's earning capacity survives.",
+"d": "e",
+"n": 11
+},
+{
+"topic": "PA – worldwide",
+"t": "Which policy has worldwide geographical scope by default?",
+"o": [
+"Burglary policy",
+"Money insurance",
+"Personal accident policy",
+"Fidelity guarantee policy"
+],
+"a": 2,
+"e": "A person can meet with an accident anywhere, and a PA policy follows the person, so it operates 24 hours a day, worldwide. Property covers such as burglary, money and fidelity are tied to the premises or business in India named in the policy.",
+"d": "e",
+"n": 12
+},
+{
+"topic": "PA – indemnity",
+"t": "Personal accident insurance is not a strict contract of indemnity because:",
+"o": [
+"Human life cannot be valued in money, so the policy pays an agreed benefit rather than a measured loss",
+"Premium is low",
+"It has no exclusions",
+"It is compulsory"
+],
+"a": 0,
+"e": "Indemnity means restoring the insured to the pre-loss financial position; a lost limb or life has no measurable rupee value, so PA pays a pre-agreed capital sum (a benefit). Consequences: a person can hold multiple PA policies and claim under all, contribution does not apply, and subrogation does not apply except for the medical-expense extension.",
+"d": "m",
+"n": 13
+},
+{
+"topic": "PA – war risk",
+"t": "War and allied risks cover under a PA policy can be granted to:",
+"o": [
+"Nobody",
+"Indian personnel or experts working abroad on civilian duties in war-like situations, at extra premium",
+"Only armed forces personnel",
+"All policyholders free of cost"
+],
+"a": 1,
+"e": "War is a standard exclusion, but the extension is available for civilians – engineers, technicians, contract workers – posted in disturbed areas abroad, on payment of additional premium and often with reinsurance support. Armed forces personnel on active service are not insurable under commercial PA for war risk.",
+"d": "m",
+"n": 14
+},
+{
+"topic": "PA – group discount",
+"t": "Under a group PA policy, group discount is normally allowed when the group size is:",
+"o": [
+"More than 10 persons",
+"More than 100 persons",
+"More than 500 persons",
+"More than 1,000 persons"
+],
+"a": 1,
+"e": "Group PA covers employees or members of an association under one policy. Economies in administration justify a group discount, conventionally once the group exceeds 100 persons, rising in slabs with size. An \"on-duty only\" cover can be issued at a reduced rate, and death may be excluded where a group life policy already exists.",
+"d": "m",
+"n": 15
+},
+{
+"topic": "PA – on duty",
+"t": "An \"on-duty\" group PA policy covers accidents:",
+"o": [
+"Anywhere, 24 hours",
+"Arising out of and in the course of employment only",
+"While the employee is on leave",
+"While commuting only"
+],
+"a": 1,
+"e": "On-duty cover is restricted to working hours and duties, like the Employees' Compensation trigger. It is cheaper because exposure is limited. An \"off-duty\" policy covers the reverse – the hours when the employee is not at work. A 24-hour policy covers both.",
+"d": "m",
+"n": 16
+},
+{
+"topic": "Travel – air travel coupon",
+"t": "Under air travel (flight coupon) insurance, the cover runs:",
+"o": [
+"From home to home",
+"From embarking on the aircraft until disembarking",
+"For the full day of travel",
+"For 30 days"
+],
+"a": 1,
+"e": "Flight coupon insurance is a short-term PA cover bought with the ticket, protecting the passenger only while aboard the aircraft – boarding to alighting. It pays a fixed sum for death or permanent total disablement caused by an aviation accident.",
+"d": "m",
+"n": 17
+},
+{
+"topic": "Overseas travel",
+"t": "Under an overseas travel policy, the medical expense section is usually written on a:",
+"o": [
+"Benefit basis",
+"Indemnity basis, with the insurer or its assistance company arranging treatment and cashless settlement abroad",
+"Valued policy basis",
+"First-loss basis"
+],
+"a": 1,
+"e": "The core of overseas travel insurance is medical expenses abroad, reimbursed or settled cashless through an international assistance provider. Standard definitions of hospital, hospitalisation and medically necessary treatment are not applied to overseas travel policies because foreign hospitals cannot meet Indian criteria. Other sections – loss of baggage, passport, trip cancellation, PA – are benefit or indemnity according to their nature.",
+"d": "m",
+"n": 18
+},
+{
+"topic": "Burglary – covered peril",
+"t": "A burglary (business premises) policy covers loss of property by:",
+"o": [
+"Theft without any forcible entry",
+"Shortage discovered at stock-taking",
+"Theft following actual forcible and violent entry into or exit from the premises, and hold-up",
+"Larceny by employees"
+],
+"a": 2,
+"e": "Burglary insurance requires evidence of force – broken locks, smashed doors or windows – or robbery by violence (hold-up). Simple theft without force (larceny), inventory shortage and employee dishonesty are excluded; the last is the province of fidelity guarantee. Damage to the premises caused by burglars is also covered.",
+"d": "e",
+"n": 19
+},
+{
+"topic": "Burglary – key clause",
+"t": "The \"key clause\" in a burglary or money policy excludes losses where entry or opening of a safe was effected by:",
+"o": [
+"Use of the original or a duplicate key, unless the key was obtained by violence or threat",
+"Breaking the safe",
+"Explosives",
+"Cutting the wall"
+],
+"a": 0,
+"e": "If a thief opens the safe with the genuine key, there is no \"forcible entry\" – and it suggests negligence or collusion inside. So such losses are excluded unless the key itself was taken by violence or threat of violence, in which case the loss is a hold-up and is covered.",
+"d": "m",
+"n": 20
+},
+{
+"topic": "Burglary – first loss",
+"t": "A first-loss burglary policy is issued when:",
+"o": [
+"There is a high probability of total loss",
+"The probability of total loss is low because of the bulk or nature of the stock, so only a percentage of the total value is insured as the first loss",
+"The insured wants a floating cover",
+"The premises are unoccupied"
+],
+"a": 1,
+"e": "Nobody can carry away 1,000 tonnes of iron ore in one night. Where the stock is bulky (cotton, jute, iron), the insured covers only the maximum likely loss – say 20% of total stock value – declares the full value, and pays premium on the first-loss amount. It is not suitable for small valuable stock such as diamonds, which can be stolen in full.",
+"d": "t",
+"n": 21
+},
+{
+"topic": "Burglary – average",
+"t": "Under a standard burglary policy, if the sum insured is less than the value of the property, the claim is:",
+"o": [
+"Paid in full",
+"Reduced proportionately under the condition of average",
+"Rejected",
+"Paid at 50%"
+],
+"a": 1,
+"e": "Burglary is a contract of indemnity with the condition of average, like fire. Under-insurance means the insured bears the uninsured proportion. Where stock fluctuates, a declaration policy (premium adjusted on monthly declarations) or a floating policy (one sum insured over several locations) avoids the under-insurance trap.",
+"d": "e",
+"n": 22
+},
+{
+"topic": "Burglary – damage to premises",
+"t": "Damage to the building or safe caused by burglars while committing or attempting burglary is:",
+"o": [
+"Excluded",
+"Covered under the burglary policy, within the sum insured",
+"Covered only under the fire policy",
+"Covered only if the building is also insured"
+],
+"a": 1,
+"e": "The policy pays for the damage done in breaking in – smashed windows, broken locks, damaged safes – provided the insured is responsible for the damage (owner or liable tenant). A broken window is paid including the glass and the frame repair.",
+"d": "m",
+"n": 23
+},
+{
+"topic": "All risks",
+"t": "An \"all risks\" policy on jewellery and valuables covers:",
+"o": [
+"Only fire and theft",
+"Accidental loss or damage from any cause not specifically excluded, worldwide if so agreed",
+"Only burglary with forcible entry",
+"Only loss while in a bank locker"
+],
+"a": 1,
+"e": "\"All risks\" reverses the burden: the insured need show only an accidental loss, and the insurer must then bring it within an exclusion. Excluded are wear and tear, inherent defect, mechanical or electrical breakdown, moth and vermin, breakage of brittle articles unless caused by an accident, and consequential loss. Valuation is normally by jeweller's valuation certificate, and agreed value is possible for paintings and antiques.",
+"d": "e",
+"n": 24
+},
+{
+"topic": "All risks – pair and set",
+"t": "The \"pair and set\" clause provides that where one item of a pair or set is lost:",
+"o": [
+"The whole set is paid for",
+"The insurer pays only the value of the lost item without regard to any special value of the complete set",
+"Nothing is paid",
+"Half the set value is paid"
+],
+"a": 1,
+"e": "One lost earring does not entitle the insured to the price of the pair. The clause limits the claim to the proportionate value of the lost part – a standard condition in all risks, baggage and jewellers' block policies, but not in fire insurance.",
+"d": "m",
+"n": 25
+},
+{
+"topic": "Baggage",
+"t": "A baggage insurance policy covers:",
+"o": [
+"Unaccompanied baggage sent by rail",
+"Accompanied personal baggage of the insured while on tour, against accidental loss or damage, excluding cash and valuables unless specifically covered",
+"Commercial consignments",
+"Samples carried by salesmen only"
+],
+"a": 1,
+"e": "Baggage insurance is for the traveller's own luggage while travelling. Money, securities, tickets and jewellery are excluded (or limited) because they are better insured under money or all-risks covers; unaccompanied consignments belong to marine/transit insurance.",
+"d": "e",
+"n": 26
+},
+{
+"topic": "Money – cover",
+"t": "A money insurance policy covers:",
+"o": [
+"Only cash in the safe",
+"Loss of money in transit (by robbery, theft or any fortuitous cause) and money in safe/till at the premises by burglary or hold-up, up to the stated limits",
+"Trading losses",
+"Money at the proprietor's residence"
+],
+"a": 1,
+"e": "Money insurance has two sections – in transit (between bank and premises, to pay wages, collections) and in premises (in safe, strong room or till during business hours). Money kept at the insured's residence and shortage due to error or omission are excluded; the fraud or dishonesty of the carrying employee is covered only if discovered within 48 hours.",
+"d": "e",
+"n": 27
+},
+{
+"topic": "Money – definition",
+"t": "Under a money policy, \"money\" normally does NOT include:",
+"o": [
+"Currency notes and coins",
+"Cheques and postal orders",
+"Share certificates",
+"Bank drafts"
+],
+"a": 2,
+"e": "Money means cash, bank and currency notes, cheques, postal orders, money orders, current postage stamps and similar negotiable instruments. Securities such as share certificates, bonds and title deeds are not \"money\" – they are insured, if at all, under an all-risks or bankers' indemnity policy.",
+"d": "m",
+"n": 28
+},
+{
+"topic": "Money – premium basis",
+"t": "Premium for the cash-in-transit section is based on:",
+"o": [
+"The number of employees",
+"The estimated annual amount of cash in transit, with a limit per carrying, adjusted at expiry on actual turnover",
+"The value of the safe",
+"The distance to the bank"
+],
+"a": 1,
+"e": "The rate is applied to the estimated annual carryings (turnover), subject to a single-carrying limit which is the maximum in any one loss. Because the annual figure is an estimate, the policy is adjustable – the insured declares actual carryings at year end and premium is adjusted. The transit limit and the cash-in-safe limit are separate.",
+"d": "t",
+"n": 29
+},
+{
+"topic": "Money – disbursement",
+"t": "Loss of wages while they are being disbursed to employees at the premises is:",
+"o": [
+"Covered under the basic transit section",
+"Not covered unless the \"disbursement risk\" extension is taken at extra premium",
+"Covered under the fidelity policy",
+"Never insurable"
+],
+"a": 1,
+"e": "Transit cover ends when the money reaches the premises; cash in premises cover applies only in a locked safe or during business hours in the till. The gap – cash on the table while wages are paid out – is covered by a specific extension for disbursement risk, usually for a limited number of hours.",
+"d": "t",
+"n": 30
+},
+{
+"topic": "Money – infidelity",
+"t": "If the cash-carrying employee stages a robbery or raises a false alarm of snatching, the loss is:",
+"o": [
+"Covered under the standard money policy",
+"Excluded unless the infidelity extension is taken, or unless the fraud is discovered within 48 hours as provided in the policy",
+"Covered under the burglary policy",
+"Covered under the PA policy"
+],
+"a": 1,
+"e": "Dishonesty of the person entrusted with cash is a fidelity risk, not an accident of transit. Money policies cover it narrowly – only where discovered within 48 hours of the loss – and a wider infidelity extension can be bought at extra premium. Otherwise a fidelity guarantee policy on that employee is the right product.",
+"d": "t",
+"n": 31
+},
+{
+"topic": "Fidelity guarantee",
+"t": "A fidelity guarantee policy indemnifies the employer against:",
+"o": [
+"Burglary at the premises",
+"Direct pecuniary loss caused by fraud or dishonesty of employees in the course of employment",
+"Negligence of employees causing injury to third parties",
+"Loss of goodwill"
+],
+"a": 1,
+"e": "Fidelity guarantee is about trust in employees – embezzlement, forgery, misappropriation of money or goods. It is an indemnity cover for the employer's own loss; liability to outsiders is covered under liability policies, and physical theft by outsiders under burglary.",
+"d": "e",
+"n": 32
+},
+{
+"topic": "Fidelity – discovery period",
+"t": "Under a fidelity guarantee policy, the loss must be discovered within:",
+"o": [
+"12 months of the policy expiry, or 12 months of the death, dismissal, resignation or retirement of the employee, whichever is earlier",
+"7 days of occurrence",
+"The policy period only",
+"5 years"
+],
+"a": 0,
+"e": "Fraud is concealed by its nature and often comes to light only after the employee leaves. The policy therefore allows a discovery period of 12 months after the policy expires or after the employee's exit, whichever is earlier. Losses occurring during the policy and discovered within that window are covered.",
+"d": "t",
+"n": 33
+},
+{
+"topic": "Fidelity – re-engagement",
+"t": "An employee found guilty of misappropriation is re-engaged by the insured without the insurer's consent. A subsequent loss caused by that employee is:",
+"o": [
+"Payable in full",
+"Not payable – the insurer may repudiate because re-engaging a known dishonest employee without consent breaches the policy",
+"Payable at 50%",
+"Payable only if the amount is below ₹1 lakh"
+],
+"a": 1,
+"e": "The underwriter guarantees the employee's honesty on the information given; once dishonesty is proved, the guarantee for that person ends. Re-employing the person without the insurer's consent is a breach of a policy condition and frees the insurer from liability for that employee.",
+"d": "m",
+"n": 34
+},
+{
+"topic": "Fidelity – after claim",
+"t": "After a claim is paid under an individual fidelity guarantee policy, the sum insured:",
+"o": [
+"Is automatically reinstated",
+"Is reduced by the amount of the claim unless reinstated by payment of additional premium",
+"Doubles",
+"Is unaffected"
+],
+"a": 1,
+"e": "Fidelity sums insured are per-employee or floating limits that are exhausted by payment. Reinstatement for the balance of the period requires additional premium and the insurer's agreement. The insurer also has the right to require prosecution of the guilty employee and takes over recovery rights by subrogation.",
+"d": "m",
+"n": 35
+},
+{
+"topic": "Fidelity – bonds",
+"t": "Court bonds and customs/excise bonds are variants of:",
+"o": [
+"Fidelity guarantee insurance (surety-type guarantees)",
+"Money insurance",
+"Burglary insurance",
+"Personal accident insurance"
+],
+"a": 0,
+"e": "A bond is a guarantee that a person will perform an obligation – an administrator will account for an estate (court bond), an importer will pay duty (customs bond). They are written on fidelity guarantee principles, with the insurer standing as surety for a fee and holding a counter-indemnity from the principal.",
+"d": "m",
+"n": 36
+},
+{
+"topic": "Bankers' indemnity",
+"t": "A bankers' indemnity (blanket) policy covers a bank against loss of money and securities by:",
+"o": [
+"Fire only",
+"Dishonesty of employees and by burglary, hold-up, forgery and loss in transit – i.e. acts of employees and of the public",
+"Credit default of borrowers",
+"Trading losses"
+],
+"a": 1,
+"e": "The bankers' blanket policy is a package for banks: on-premises (burglary, hold-up, fire of cash), in-transit, forgery or alteration of cheques, dishonesty of employees, hypothecated goods, registered postal sendings, appraisers and janata agents. It excludes trading losses and loans gone bad. Rating considers the number of branches, employees and claims experience.",
+"d": "m",
+"n": 37
+},
+{
+"topic": "Jewellers' block",
+"t": "The jewellers' block policy is divided into:",
+"o": [
+"2 sections",
+"3 sections",
+"4 sections",
+"6 sections"
+],
+"a": 2,
+"e": "Section I – property in the premises (fire, burglary, hold-up); Section II – property in transit with the insured, employees, \"angadias\" or by registered post; Section III – property in the custody of brokers, cutters and goldsmiths; Section IV – trade and office furniture, fixtures and fittings. Valuation is at the insured's cost (not selling price), and security measures earn discounts.",
+"d": "t",
+"n": 38
+},
+{
+"topic": "Jewellers' block – angadia",
+"t": "In the jewellers' trade, the person who carries accompanied jewellery from one place to another is known as:",
+"o": [
+"Jangad",
+"Angadia",
+"Aadhti",
+"Bicholia"
+],
+"a": 1,
+"e": "Angadias are the trusted couriers who physically carry parcels of diamonds and jewellery between dealers and cities; Section II of the jewellers' block policy covers property in their custody. \"Jangad\" is the memo on which goods are sent on approval, and \"bicholia\" is a broker.",
+"d": "t",
+"n": 39
+},
+{
+"topic": "Plate glass",
+"t": "A plate glass policy covers:",
+"o": [
+"Loose sheets of glass in a godown",
+"Accidental breakage of fixed plate glass in display windows, show cases and doors of commercial premises, excluding fire, explosion and earthquake",
+"Glass in transit",
+"Breakage from any cause including fire"
+],
+"a": 1,
+"e": "The policy is for fixed glass at the insured's premises and pays replacement cost on accidental breakage. Fire, explosion and earthquake are excluded because they belong to the fire policy; scratching, cracking before inception and frames (unless specified) are also out.",
+"d": "m",
+"n": 40
+},
+{
+"topic": "Neon sign",
+"t": "A neon sign policy does NOT cover loss or damage due to:",
+"o": [
+"Storm and cyclone",
+"Riot and strike",
+"Malicious damage",
+"Wear and tear, gradual deterioration and weathering"
+],
+"a": 3,
+"e": "The policy covers accidental external damage, fire, lightning, theft and storm, with riot and malicious damage usually included. As with every property policy, gradual causes – wear, tear, weathering, defective workmanship – are excluded because they are certainties, not risks.",
+"d": "m",
+"n": 41
+},
+{
+"topic": "Special contingency",
+"t": "A special contingency policy is issued when:",
+"o": [
+"The insured wants a policy at a special rate",
+"The coverage required is not available under any standard product, so a tailor-made policy is drafted",
+"Only for government bodies",
+"Only for exhibitions"
+],
+"a": 1,
+"e": "\"Tailor-made\" means designed for a particular need – an exhibition, a sporting event, cash prizes, a film shoot. The insurer drafts terms from the first principles of the nearest standard cover. Overloading or strain, and losses that the standard products would exclude, remain excluded unless specifically agreed.",
+"d": "m",
+"n": 42
+},
+{
+"topic": "Householders' package",
+"t": "A householders' package policy typically includes all of the following sections EXCEPT:",
+"o": [
+"Fire and allied perils on building and contents",
+"Burglary and all-risks on valuables",
+"Employer's liability to domestic servants and personal accident",
+"Money in transit for the insured's business"
+],
+"a": 3,
+"e": "The householders' policy bundles personal covers: fire, burglary, all risks for jewellery, plate glass, breakdown of domestic appliances, TV, pedal cycle, baggage, personal accident, employer's liability for servants and public liability. Business cash in transit is a commercial cover and belongs to the money policy. Discounts apply when several sections are taken.",
+"d": "m",
+"n": 43
+},
+{
+"topic": "Shopkeepers' package",
+"t": "A shopkeepers' package policy would normally NOT cover:",
+"o": [
+"Building and contents against fire perils",
+"Contents against burglary",
+"Marine transit of goods purchased from abroad",
+"Money in transit"
+],
+"a": 2,
+"e": "The shopkeepers' package covers the retail premises – fire, burglary, money, plate glass, neon sign, electronic equipment, PA, fidelity, public liability and limited loss of profits. Import and ocean transit of stock is a marine cargo exposure and is written separately.",
+"d": "m",
+"n": 44
+},
+{
+"topic": "Package – larceny",
+"t": "Which policy covers \"larceny\" (theft without forcible entry) of contents?",
+"o": [
+"Standard burglary policy",
+"Householders' package – contents section, which extends burglary to include larceny and theft",
+"Money policy",
+"Fire policy"
+],
+"a": 1,
+"e": "The commercial burglary policy insists on forcible entry. Household contents are exposed to opportunistic theft, so the householders' package extends the burglary section to larceny and theft as well, subject to the exclusions of theft by family members or servants.",
+"d": "t",
+"n": 45
+},
+{
+"topic": "Pet and livestock",
+"t": "Pedigree records are essential for underwriting:",
+"o": [
+"Cattle insurance",
+"Pet dog and bloodstock (race horse) insurance",
+"Poultry insurance",
+"Hut insurance"
+],
+"a": 1,
+"e": "Dogs and race horses are valued by breed and lineage, so pedigree and breed certificates establish identity and value. Cattle insurance uses ear tags for identification, poultry is insured by flock size and age bands, and huts are insured on an agreed-value basis.",
+"d": "m",
+"n": 46
+},
+{
+"topic": "Rural – cattle",
+"t": "In cattle insurance, the \"tag number\" refers to:",
+"o": [
+"The policy number",
+"The ear-tag fixed on the animal as its identification, which must be produced at the time of a death claim",
+"The veterinary doctor's registration number",
+"The claim number"
+],
+"a": 1,
+"e": "Identification is the chief fraud control in livestock insurance. The animal is ear-tagged (or tattooed) at inception; at a death claim the tag must be surrendered with the carcass, along with a veterinary post-mortem certificate. \"No tag, no claim\" is the working rule.",
+"d": "m",
+"n": 47
+},
+{
+"topic": "Rural – poultry",
+"t": "Under poultry insurance, \"exotic birds\" are those:",
+"o": [
+"Whose parents are both of Indian breed",
+"Whose parents are both of foreign breed",
+"With one Indian and one foreign parent",
+"Kept as pets"
+],
+"a": 1,
+"e": "Poultry (layers, broilers, hatchery birds) is classified by breed because mortality and value differ. Exotic birds are of foreign parentage; crossbreds have mixed parentage; indigenous birds are of Indian breeds. Minimum flock sizes, age bands and an initial waiting period apply.",
+"d": "t",
+"n": 48
+},
+{
+"topic": "Rural – pump set",
+"t": "An agricultural pump-set policy covers pumps up to:",
+"o": [
+"25 HP, against fire, lightning, riot, theft and mechanical/electrical breakdown",
+"100 HP",
+"5 HP only",
+"Any horsepower"
+],
+"a": 0,
+"e": "The pump-set policy is a small engineering-cum-burglary cover for farmers – centrifugal pumps up to 25 HP against unforeseen physical loss, including breakdown, fire, riot and theft (burglary from a locked room). Both a franchise and an excess can apply to keep small claims out.",
+"d": "m",
+"n": 49
+},
+{
+"topic": "Rural – hut insurance",
+"t": "Hut insurance for rural dwellings is written on:",
+"o": [
+"Market value basis with average",
+"Agreed value basis, with separate limits for the structure and the contents, so that claims are settled without valuation disputes",
+"Reinstatement value basis",
+"First-loss basis"
+],
+"a": 1,
+"e": "Huts have little market value and no reliable valuation, so the policy fixes an agreed sum for the structure and a smaller sum for contents at inception. On total loss by fire, flood or storm the agreed amounts are paid outright, which suits the low-premium, mass-scheme nature of rural insurance.",
+"d": "m",
+"n": 50
+}
+]

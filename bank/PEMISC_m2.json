@@ -1,0 +1,702 @@
+[
+{
+"topic": "Hospitalisation – definition",
+"t": "\"Hospitalisation\" under the standard definitions means admission as an in-patient for a minimum period of:",
+"o": [
+"12 consecutive hours",
+"24 consecutive hours, except for specified day-care procedures",
+"48 consecutive hours",
+"One calendar day"
+],
+"a": 1,
+"e": "The 24-hour rule separates true in-patient treatment from OPD visits. The exception is day-care treatment – procedures done under anaesthesia in less than 24 hours because technology has made a longer stay unnecessary (cataract, dialysis, chemotherapy, lithotripsy). Those are covered even though the stay is short.",
+"d": "e",
+"n": 1
+},
+{
+"topic": "Day care – definition",
+"t": "Which of the following is a defining feature of \"day care treatment\"?",
+"o": [
+"Treatment taken at home",
+"Treatment under general or local anaesthesia in a hospital or day-care centre in less than 24 hours, which would otherwise have needed hospitalisation of more than 24 hours",
+"Any OPD consultation",
+"Treatment that lasts more than 24 hours"
+],
+"a": 1,
+"e": "Three elements make a day-care treatment: anaesthesia, a hospital or day-care centre, and a procedure that earlier required a longer stay. Routine OPD consultations and investigations are expressly outside the definition, so an OPD visit cannot be dressed up as day care.",
+"d": "e",
+"n": 2
+},
+{
+"topic": "Domiciliary hospitalisation",
+"t": "Domiciliary hospitalisation covers treatment at home when:",
+"o": [
+"The patient prefers home comfort",
+"The patient's condition does not allow removal to a hospital, or no hospital room is available",
+"The treatment costs less at home",
+"The treating doctor is a family member"
+],
+"a": 1,
+"e": "Domiciliary hospitalisation is a narrow concept: treatment that would normally need a hospital but is taken at home only because the patient cannot be moved or because no hospital bed is available. Patient preference or cost saving does not qualify, and the standard exclusions still exclude it unless the policy specifically covers it.",
+"d": "m",
+"n": 3
+},
+{
+"topic": "Pre and post hospitalisation",
+"t": "Pre-hospitalisation medical expenses are payable only if:",
+"o": [
+"They are for the same condition for which the hospitalisation was needed, and the in-patient claim is admissible",
+"They were incurred in the same hospital",
+"They were incurred within 7 days",
+"The sum insured has not been exhausted"
+],
+"a": 0,
+"e": "Pre- and post-hospitalisation expenses ride on the main claim. Two tests apply: the expenses must relate to the same illness or injury, and the hospitalisation claim itself must be admissible. The number of days covered (for example 30 before and 60 after) is fixed by the product; Arogya Sanjeevani uses 30/60.",
+"d": "e",
+"n": 4
+},
+{
+"topic": "Deductible vs co-payment",
+"t": "Which statement correctly distinguishes a deductible from a co-payment?",
+"o": [
+"A deductible is a percentage of the claim; a co-payment is a fixed amount",
+"A deductible is a fixed amount (or number of days for hospital cash) that the insurer will not pay before benefits start; a co-payment is a specified percentage of the admissible claim borne by the insured – neither reduces the sum insured",
+"Both reduce the sum insured",
+"Co-payment applies only to group policies"
+],
+"a": 1,
+"e": "Think of the deductible as a threshold – the first ₹X (or first N days of hospital cash) is the insured's. Co-payment is a sharing ratio – the insured bears, say, 10% of every admissible claim. Importantly, neither of them reduces the sum insured available; they only reduce what is paid on a given claim.",
+"d": "m",
+"n": 5
+},
+{
+"topic": "Co-payment – numerical",
+"t": "Sum insured ₹1 lakh. Bill ₹1.50 lakh. Non-payable items ₹20,000. Co-payment 10%. The amount payable is:",
+"o": [
+"₹1,17,000",
+"₹1,30,000",
+"₹1,00,000",
+"₹90,000"
+],
+"a": 2,
+"e": "Work in order: bill ₹1,50,000 less non-payables ₹20,000 = ₹1,30,000 admissible; less 10% co-pay ₹13,000 = ₹1,17,000. But the policy can never pay more than the sum insured, so the payment is capped at ₹1,00,000. The rule of thumb: claimed amount – hospital discount – deductions (non-payables, proportionate deduction) – co-payment, then cap at sum insured.",
+"d": "t",
+"n": 6
+},
+{
+"topic": "Co-payment – numerical",
+"t": "Sum insured ₹1 lakh. Bill ₹1.25 lakh. Non-payable items ₹25,000. Co-payment 10%. Payable amount:",
+"o": [
+"₹1,00,000",
+"₹90,000",
+"₹1,12,500",
+"₹75,000"
+],
+"a": 1,
+"e": "₹1,25,000 – ₹25,000 = ₹1,00,000 admissible; 10% co-pay = ₹10,000; payable ₹90,000. Here the result is within the sum insured, so no capping is needed. Candidates sometimes apply co-pay before removing non-payables – always deduct non-payables first, because co-pay is a share of the admissible amount.",
+"d": "m",
+"n": 7
+},
+{
+"topic": "Proportionate deduction",
+"t": "If an insured occupies a room costlier than the eligible category, the proportionate deduction applies to:",
+"o": [
+"All expenses including medicines and implants",
+"Associated medical expenses only – it cannot be applied to pharmacy, consumables, implants and diagnostics",
+"Room rent only",
+"Nothing – proportionate deduction is prohibited"
+],
+"a": 1,
+"e": "Proportionate deduction reduces \"associated medical expenses\" (surgeon fee, OT charges, nursing) in the ratio of eligible room rent to actual room rent. The standardisation rules exempt items whose price does not change with the room – medicines, consumables, implants and diagnostics. And it may be applied only where the hospital actually follows differential billing by room category.",
+"d": "m",
+"n": 8
+},
+{
+"topic": "Proportionate deduction – numerical",
+"t": "Eligible room rent ₹5,000 per day; patient opts for a ₹10,000 room. Surgeon's fee billed ₹60,000; medicines ₹20,000. The admissible amount for these two heads is:",
+"o": [
+"₹40,000",
+"₹50,000",
+"₹60,000",
+"₹80,000"
+],
+"a": 1,
+"e": "The ratio of eligible to actual room rent is 5,000:10,000 = 50%. Surgeon's fee, an associated medical expense, is reduced to 50% = ₹30,000. Medicines are exempt from proportionate deduction, so ₹20,000 is allowed in full. Total ₹50,000. (The room rent itself is paid only up to the eligible ₹5,000 per day.)",
+"d": "t",
+"n": 9
+},
+{
+"topic": "Top-up vs super top-up",
+"t": "A super top-up policy differs from a top-up policy in that:",
+"o": [
+"It has no deductible",
+"The deductible applies to the aggregate of all claims in the policy year, not to each hospitalisation separately",
+"It covers only critical illness",
+"It is available only to senior citizens"
+],
+"a": 1,
+"e": "Both products pay only above a threshold (deductible). In a plain top-up the threshold must be crossed by a single hospitalisation, so several medium-sized claims may never trigger it. A super top-up adds up all admissible expenses in the year and pays once the aggregate crosses the deductible – which is why it is more useful and slightly costlier.",
+"d": "m",
+"n": 10
+},
+{
+"topic": "Cumulative bonus",
+"t": "Under the Arogya Sanjeevani standard product, cumulative bonus accrues at:",
+"o": [
+"10% of sum insured per claim-free year, compounded, up to 100%",
+"5% of sum insured per claim-free year (simple, not compounded), up to a maximum of 50%",
+"25% flat after three years",
+"No cumulative bonus is available"
+],
+"a": 1,
+"e": "Cumulative bonus is a reward for claim-free years, added to the sum insured. In the standard product it is 5% per year on a simple basis, capped at 50%, and it continues to accrue if renewal premium is paid within the grace period. If a claim is made, the accrued bonus reduces by the same 5% step; it never goes below zero.",
+"d": "t",
+"n": 11
+},
+{
+"topic": "Cumulative bonus – change of plan",
+"t": "A family floater of ₹10 lakh with 10% cumulative bonus (₹1 lakh) is split at renewal into five individual policies of ₹2 lakh each. The cumulative bonus credited to each individual policy is:",
+"o": [
+"₹1 lakh each",
+"₹20,000 each – apportioned in the proportion of the sum insured of each renewed policy",
+"₹50,000 each",
+"Nil, because the plan has changed"
+],
+"a": 1,
+"e": "When a floater is split into individual policies, the earned bonus is apportioned in proportion to the sum insured of each new policy – ₹1 lakh spread over five equal policies gives ₹20,000 each. Conversely, when individual policies merge into a floater, the credit carried is that of the member with the lowest bonus. If sum insured is reduced at renewal, the bonus reduces proportionately.",
+"d": "t",
+"n": 12
+},
+{
+"topic": "Arogya Sanjeevani – basics",
+"t": "Arogya Sanjeevani Policy is:",
+"o": [
+"A benefit-based critical illness product",
+"A mandatory standard indemnity health product with uniform wording across all insurers",
+"A government scheme for BPL families",
+"An optional product sold only by standalone health insurers"
+],
+"a": 1,
+"e": "Arogya Sanjeevani was mandated by IRDAI so that a customer could buy a basic hospitalisation cover with identical terms from any insurer and compare only price and service. It is indemnity-based, available as individual and floater, sold through all channels including PoSP, and cannot be bundled with critical illness or benefit covers.",
+"d": "e",
+"n": 13
+},
+{
+"topic": "Arogya Sanjeevani – limits",
+"t": "Under Arogya Sanjeevani, room rent is limited to:",
+"o": [
+"1% of sum insured per day with no cap",
+"2% of sum insured per day subject to a maximum of ₹5,000; ICU/ICCU 5% of sum insured subject to a maximum of ₹10,000",
+"Actuals",
+"₹2,000 per day flat"
+],
+"a": 1,
+"e": "The standard product uses percentage-of-sum-insured sub-limits with rupee caps: 2%/₹5,000 for a normal room and 5%/₹10,000 for ICU. Cataract is limited to 25% of sum insured or ₹40,000 per eye, whichever is lower. A mandatory 5% co-payment applies on every claim, and there is no deductible.",
+"d": "m",
+"n": 14
+},
+{
+"topic": "Arogya Sanjeevani – family",
+"t": "Under Arogya Sanjeevani, dependent children can be covered from 3 months up to the age of:",
+"o": [
+"18 years",
+"21 years",
+"25 years",
+"30 years"
+],
+"a": 2,
+"e": "The family under the standard product is self, spouse, dependent children aged 3 months to 25 years, and parents and parents-in-law. Adult entry age is 18 to 65 years. Children beyond 25 must take their own policy – and migration lets them carry over their credits.",
+"d": "e",
+"n": 15
+},
+{
+"topic": "Arogya Sanjeevani – modern treatment",
+"t": "Modern treatments (such as robotic surgery or oral chemotherapy) under Arogya Sanjeevani are covered:",
+"o": [
+"In full",
+"Up to 50% of the sum insured",
+"Up to 25% of the sum insured",
+"Not at all"
+],
+"a": 1,
+"e": "The standard product covers the listed modern treatments but caps them at 50% of the sum insured, because they are costly and the product is meant to be affordable. AYUSH treatment, by contrast, is covered without any sub-limit under the same product.",
+"d": "m",
+"n": 16
+},
+{
+"topic": "Standard exclusions – obesity",
+"t": "Surgical treatment of obesity is covered only if, among other conditions, the insured is at least 18 and has a Body Mass Index of:",
+"o": [
+"30 or more",
+"35 or more in all cases",
+"40 or more, or 35 or more with a listed severe co-morbidity such as uncontrolled type-2 diabetes or severe sleep apnoea",
+"25 or more with a doctor's advice"
+],
+"a": 2,
+"e": "Bariatric surgery is excluded unless it is medically necessary rather than cosmetic. The standard wording spells out the medical necessity: surgery on a doctor's advice supported by clinical protocols, adult patient, and BMI ≥ 40, or BMI ≥ 35 together with a serious co-morbidity (obesity-related cardiomyopathy, coronary heart disease, severe sleep apnoea, uncontrolled type-2 diabetes) after less invasive methods have failed.",
+"d": "m",
+"n": 17
+},
+{
+"topic": "Standard exclusions – refractive error",
+"t": "Correction of eyesight (refractive error) is excluded under the standard exclusions if the error is less than:",
+"o": [
+"2.5 dioptres",
+"5 dioptres",
+"7.5 dioptres",
+"10 dioptres"
+],
+"a": 2,
+"e": "Spectacle-type vision correction is a lifestyle expense, so it is excluded unless the refractive error is severe – 7.5 dioptres or more. Other standard exclusions on the same list include hazardous sports as a professional, cosmetic surgery (unless reconstructive after accident, burns or cancer), unproven treatments, sterility and infertility, and maternity (except ectopic pregnancy).",
+"d": "e",
+"n": 18
+},
+{
+"topic": "Standard exclusions – rest cure",
+"t": "Admission primarily for enforced bed rest, custodial care or respite care is:",
+"o": [
+"Covered as hospitalisation",
+"Excluded under the standard exclusion \"rest cure, rehabilitation and respite care\"",
+"Covered up to 10 days",
+"Covered only in ICU"
+],
+"a": 1,
+"e": "Health insurance pays for active treatment, not for being looked after. Admissions whose main purpose is rest, help with daily living (bathing, dressing, moving about), or end-of-life comfort care fall under this exclusion. The companion exclusion \"investigation and evaluation\" removes admissions whose only purpose is diagnostic tests.",
+"d": "e",
+"n": 19
+},
+{
+"topic": "Any one illness",
+"t": "\"Any one illness\" means a continuous period of illness including a relapse within how many days of the last consultation at the hospital where treatment was taken?",
+"o": [
+"30 days",
+"45 days",
+"60 days",
+"90 days"
+],
+"a": 1,
+"e": "The 45-day relapse rule prevents a single spell of illness being split into multiple claims to defeat per-illness limits – or being merged to defeat the insured. A relapse within 45 days is the same illness; a recurrence after 45 days is treated as a fresh illness.",
+"d": "m",
+"n": 20
+},
+{
+"topic": "Reasonable and customary charges",
+"t": "\"Reasonable and customary charges\" means:",
+"o": [
+"The lowest charge in the city",
+"Charges standard for the provider and consistent with prevailing charges in the geographical area for identical or similar services, taking into account the nature of the illness",
+"Whatever the hospital bills",
+"Charges approved by the TPA"
+],
+"a": 1,
+"e": "The definition protects the insurer from paying inflated bills, while recognising that charges legitimately vary by city and by the complexity of the illness. It is the benchmark against which \"medically necessary\" expenses are measured, and the reason network package rates matter.",
+"d": "m",
+"n": 21
+},
+{
+"topic": "Network provider",
+"t": "A \"network provider\" is a hospital or health-care provider:",
+"o": [
+"Owned by the insurer",
+"Enlisted by the insurer, the TPA, or jointly, to provide cashless treatment to insured persons",
+"Registered with the Medical Council",
+"Located within 10 km of the insured's residence"
+],
+"a": 1,
+"e": "Cashless treatment works because the insurer (or its TPA) has a pre-agreed arrangement with the hospital. The Master Circular pushes insurers towards 100% cashless and towards empanelling all categories of hospitals so that policyholders at every affordability level can find a network provider.",
+"d": "e",
+"n": 22
+},
+{
+"topic": "TPA – functions",
+"t": "Which of the following can a Third Party Administrator do?",
+"o": [
+"Repudiate a claim directly",
+"Pay the claim from its own account",
+"Pre-authorise cashless treatment and process reimbursement claims on behalf of the insurer, under an agreement",
+"Solicit insurance business"
+],
+"a": 2,
+"e": "A TPA is a service provider to the insurer for claims and health services – pre-authorisation, claim processing, pre-insurance medical examinations, and servicing of hospitalisation covers under PA and travel policies. It cannot pay claims, cannot reject or repudiate claims (only the insurer may communicate repudiation), and cannot solicit business.",
+"d": "m",
+"n": 23
+},
+{
+"topic": "TPA – choice",
+"t": "Where an insurer has engaged more than one TPA for a product, the policyholder:",
+"o": [
+"Has no say in TPA selection",
+"May choose a TPA at the point of sale from those engaged by the insurer, and may change it at renewal",
+"May change the TPA at any time mid-term",
+"Must use the TPA nearest to the hospital"
+],
+"a": 1,
+"e": "Choice of TPA is a policyholder right since the 2020 TPA Regulations. The insurer must list the TPAs at the point of sale; the policyholder chooses, and can switch only at renewal. If the policyholder does not choose, the insurer allots one; if only one TPA is engaged, no option need be offered; if a TPA's services are terminated mid-term, an alternative must be offered.",
+"d": "m",
+"n": 24
+},
+{
+"topic": "TPA – registration",
+"t": "The minimum paid-up equity capital and minimum net worth required of a TPA are respectively:",
+"o": [
+"₹1 crore and ₹50 lakh",
+"₹4 crore and ₹1 crore",
+"₹10 crore and ₹5 crore",
+"₹100 crore and ₹50 crore"
+],
+"a": 1,
+"e": "A TPA must be a company under the Companies Act 2013 with \"Insurance TPA\" in its name, exclusively in the business of health services, with paid-up capital of at least ₹4 crore and net worth never falling below ₹1 crore. Fees: ₹1 lakh non-refundable processing fee, ₹2 lakh registration fee for three years, and ₹1.5 lakh renewal fee every three years.",
+"d": "m",
+"n": 25
+},
+{
+"topic": "TPA – PA policies",
+"t": "A TPA may service claims under a personal accident policy:",
+"o": [
+"For all benefits including death and disablement",
+"Only for the hospitalisation cover, if any, under the PA policy",
+"Not at all",
+"Only for group PA policies"
+],
+"a": 1,
+"e": "A TPA's remit is health services. Under a personal accident policy, the only health-type benefit is the hospitalisation (medical expense) extension, so that is all a TPA may handle; death and disablement benefits are assessed by the insurer. The TPA Regulations say this both as a permitted service and as a prohibition.",
+"d": "t",
+"n": 26
+},
+{
+"topic": "NHCX",
+"t": "The National Health Claim Exchange (NHCX) is:",
+"o": [
+"A new health insurer owned by the government",
+"A digital platform launched by the National Health Authority with IRDAI to exchange claim information between hospitals, insurers and TPAs on one standardised, paperless hub",
+"A court for health insurance disputes",
+"A pricing authority for hospitals"
+],
+"a": 1,
+"e": "NHCX removes the need for a hospital to log into a dozen insurer and TPA portals. All cashless claim messages flow through one exchange with standard data formats, which speeds up authorisation, cuts paperwork and helps detect fraud through centralised validation. It supports the regulator's goal of \"Insurance for All by 2047\".",
+"d": "m",
+"n": 27
+},
+{
+"topic": "PM-JAY – cover",
+"t": "Ayushman Bharat PM-JAY provides a health cover per family per year of:",
+"o": [
+"₹1 lakh",
+"₹2 lakh",
+"₹5 lakh",
+"₹10 lakh"
+],
+"a": 2,
+"e": "PM-JAY gives ₹5 lakh per family per year on a floater basis for secondary and tertiary hospitalisation, cashless at empanelled public and private hospitals anywhere in India. There is no cap on family size, age or gender, and all pre-existing conditions are covered from day one.",
+"d": "e",
+"n": 28
+},
+{
+"topic": "PM-JAY – launch",
+"t": "PM-JAY was launched on:",
+"o": [
+"15 August 2018 at New Delhi",
+"23 September 2018 at Ranchi",
+"26 January 2019 at Mumbai",
+"2 October 2017 at Ahmedabad"
+],
+"a": 1,
+"e": "The scheme was launched at Ranchi, Jharkhand on 23 September 2018, replacing the earlier Rashtriya Swasthya Bima Yojana and the proposed National Health Protection Scheme. Beneficiaries are identified from the Socio-Economic Caste Census 2011 – rural households by deprivation criteria and urban households by occupational categories.",
+"d": "m",
+"n": 29
+},
+{
+"topic": "PM-JAY – pre and post",
+"t": "PM-JAY covers pre-hospitalisation and post-hospitalisation expenses for up to:",
+"o": [
+"30 and 60 days",
+"3 and 15 days",
+"7 and 30 days",
+"15 and 45 days"
+],
+"a": 1,
+"e": "Compared with commercial products (typically 30/60 days), PM-JAY's windows are shorter – 3 days before admission and 15 days after discharge – but the hospitalisation itself, including implants, ICU, diagnostics, food and accommodation, is fully covered within the ₹5 lakh floater.",
+"d": "e",
+"n": 30
+},
+{
+"topic": "PM-JAY – models",
+"t": "Under PM-JAY, in the \"trust\" or \"assurance\" model the financial risk of the scheme is borne by:",
+"o": [
+"An insurance company selected by tender",
+"The State Health Agency / Government directly, without an insurer",
+"The empanelled hospitals",
+"The beneficiaries through co-payment"
+],
+"a": 1,
+"e": "States may run PM-JAY in three ways. In the insurance model the State Health Agency pays a tendered premium to an insurer, which then carries the risk and settles claims. In the trust (assurance) model the SHA pays hospitals directly and the government carries the risk. The mixed model combines both, typically in States that already had their own schemes.",
+"d": "t",
+"n": 31
+},
+{
+"topic": "Ayushman Bharat – components",
+"t": "The two components of Ayushman Bharat are:",
+"o": [
+"PM-JAY and the Health and Wellness Centres",
+"PM-JAY and RSBY",
+"Health and Wellness Centres and ESIC",
+"PM-JAY and CGHS"
+],
+"a": 0,
+"e": "Ayushman Bharat follows a \"continuum of care\": Health and Wellness Centres deliver comprehensive primary care close to home (including free essential drugs and diagnostics), while PM-JAY funds secondary and tertiary hospitalisation. Both were recommended by the National Health Policy 2017 to move towards universal health coverage.",
+"d": "m",
+"n": 32
+},
+{
+"topic": "Survival period",
+"t": "In a critical illness policy, the \"survival period\" is:",
+"o": [
+"The waiting period before the policy starts",
+"The period (typically 15–30 days) the insured must survive after diagnosis before the lump sum becomes payable",
+"The number of years the policy can be renewed",
+"The period of hospitalisation"
+],
+"a": 1,
+"e": "Because a critical illness policy pays a lump sum on diagnosis, insurers add a survival period so that the benefit goes to a living policyholder for treatment and rehabilitation rather than becoming a death benefit. It runs from the date of diagnosis, after any initial waiting period has been served.",
+"d": "m",
+"n": 33
+},
+{
+"topic": "Restoration benefit",
+"t": "A \"restoration\" or \"reset\" benefit in a health policy:",
+"o": [
+"Restores the premium if no claim is made",
+"Reinstates the sum insured after it is exhausted (partly or fully) during the policy year for subsequent hospitalisation",
+"Restores the No Claim Bonus after a claim",
+"Extends the policy period by one month"
+],
+"a": 1,
+"e": "Restoration answers the fear of running out of cover after one big claim. Once the sum insured is used up, it is reset for the next hospitalisation in the same year. Products differ on whether the reset works on partial exhaustion or only total exhaustion, and on whether the restored amount can be used for the same illness.",
+"d": "m",
+"n": 34
+},
+{
+"topic": "Accumulation period",
+"t": "The \"accumulation period\" in health insurance refers to:",
+"o": [
+"The period over which cumulative bonus accumulates",
+"The initial period (commonly 30 days) during which a new policyholder cannot claim except for accidents, and expenses incurred count towards the deductible if any",
+"The period for which pre-hospitalisation expenses accumulate",
+"The time taken to settle a claim"
+],
+"a": 1,
+"e": "This is the initial waiting period of a new policy, usually 30 days, during which illness claims are not admitted; accidental injury is covered from day one because it cannot be anticipated. In deductible-based products, expenses incurred in this period still count towards satisfying the deductible.",
+"d": "t",
+"n": 35
+},
+{
+"topic": "Hospital cash",
+"t": "A hospital daily cash policy is a:",
+"o": [
+"Indemnity policy",
+"Benefit policy paying a fixed amount per day of hospitalisation, where the deductible is expressed in days",
+"Policy covering only OPD expenses",
+"Policy available only to employees"
+],
+"a": 1,
+"e": "Hospital cash pays a pre-agreed sum for each day in hospital, regardless of the bill – so it is a benefit product that supplements an indemnity policy by covering incidental costs and loss of income. Because the unit is \"days\", its deductible is a number of days (or hours) rather than rupees.",
+"d": "e",
+"n": 36
+},
+{
+"topic": "Group health – conversion",
+"t": "On leaving a group health policy, a member:",
+"o": [
+"Loses all continuity",
+"Can migrate to an individual policy of the same insurer with credits for waiting periods served, subject to the insurer's underwriting policy",
+"Must wait 36 months before buying any policy",
+"Can only buy Arogya Sanjeevani"
+],
+"a": 1,
+"e": "Migration applies to group members too. Those who leave the group (retirement, resignation) can move to an individual product of the same insurer and carry their credits. Insurers must offer the option in the group policy terms, which is why employees are advised to keep a parallel individual cover.",
+"d": "m",
+"n": 37
+},
+{
+"topic": "Health – tax benefit",
+"t": "Under the direct-tax law, deduction for health insurance premium paid for self, spouse and dependent children is up to ₹25,000, and for senior-citizen parents an additional:",
+"o": [
+"₹25,000",
+"₹50,000",
+"₹75,000",
+"₹1,00,000"
+],
+"a": 1,
+"e": "The structure is ₹25,000 for the family unit, rising to ₹50,000 where the proposer is a senior citizen, plus ₹50,000 for senior-citizen parents – so a maximum of ₹1,00,000 in a year. The section number changed with the Income-tax Act 2025 (it was section 80D under the 1961 Act), but the limits were retained.",
+"d": "m",
+"n": 38
+},
+{
+"topic": "Illness – acute vs chronic",
+"t": "A \"chronic condition\" is one that:",
+"o": [
+"Responds quickly to treatment and leads to full recovery",
+"Needs long-term monitoring or control, continues indefinitely, recurs, or needs rehabilitation",
+"Is always excluded from health insurance",
+"Arises only from accidents"
+],
+"a": 1,
+"e": "The standard definitions distinguish acute conditions (likely to respond quickly to treatment and return the person to prior health) from chronic ones (needing ongoing monitoring, control of symptoms or rehabilitation; continuing indefinitely or recurring). Chronic conditions are not excluded – they are relevant to PED, waiting periods and underwriting.",
+"d": "m",
+"n": 39
+},
+{
+"topic": "Medically necessary treatment",
+"t": "Which is NOT a requirement for a treatment to be \"medically necessary\"?",
+"o": [
+"Required for the medical management of the illness or injury",
+"Prescribed by a medical practitioner",
+"Conforms to accepted professional standards in India or international practice",
+"Taken at the most expensive hospital available"
+],
+"a": 3,
+"e": "Medical necessity has four limbs: required for management of the condition, not exceeding the level of care needed in scope, duration or intensity, prescribed by a medical practitioner, and conforming to professional standards. Cost or choice of hospital is irrelevant to necessity, though it affects reasonable and customary charges.",
+"d": "m",
+"n": 40
+},
+{
+"topic": "OPD treatment",
+"t": "OPD treatment is treatment where the insured:",
+"o": [
+"Is admitted for less than 24 hours under anaesthesia",
+"Visits a clinic or hospital for diagnosis and treatment on a doctor's advice without being admitted as a day-care or in-patient",
+"Is treated at home",
+"Is treated in ICU"
+],
+"a": 1,
+"e": "OPD is the ordinary doctor's visit – consultation, tests, medicines – without admission. It is outside the scope of a hospitalisation policy unless an OPD rider or product is bought. The Master Circular encourages insurers to offer OPD products so that every treatment setting has an insurance solution.",
+"d": "e",
+"n": 41
+},
+{
+"topic": "Compassionate visit",
+"t": "A \"compassionate visit\" benefit pays for:",
+"o": [
+"The insured's travel to hospital",
+"Travel of an immediate family member (other than the travel companion) to the hospital where the insured is admitted for a life-threatening emergency away from their recorded residence, provided the hospitalisation claim is admissible",
+"Hotel stay of the insured after discharge",
+"Ambulance charges"
+],
+"a": 1,
+"e": "This add-on recognises that a serious emergency away from home leaves the patient without family support. It pays the fare of one close relative to reach the hospital. Two conditions matter: the admission must be away from the residence recorded in the policy, and the underlying hospitalisation claim must be admissible.",
+"d": "t",
+"n": 42
+},
+{
+"topic": "Convalescence benefit",
+"t": "A convalescence benefit under a health policy is:",
+"o": [
+"Reimbursement of physiotherapy bills",
+"A lump-sum cash payment pre-defined in the schedule when the insured's hospital stay exceeds a stated number of days",
+"An extension of the policy period",
+"Payment for a recuperation holiday"
+],
+"a": 1,
+"e": "Prolonged hospitalisation brings costs that bills do not capture – lost income, attendant expenses. The convalescence benefit meets this with a fixed lump sum once the stay crosses the threshold (for example 10 days). Being a fixed sum, it is a benefit, not an indemnity.",
+"d": "m",
+"n": 43
+},
+{
+"topic": "Material facts",
+"t": "\"Material facts\" in the health proposal are facts that:",
+"o": [
+"Only the doctor knows",
+"Would influence a prudent insurer in deciding whether to accept the risk and on what terms",
+"Relate only to income",
+"Are listed in the Customer Information Sheet"
+],
+"a": 1,
+"e": "A fact is material if it affects the underwriter's judgement – past illnesses, surgeries, habits, family history. The proposal form asks for them; concealment lets the insurer avoid the policy, subject to the 60-month moratorium after which only established fraud can be raised.",
+"d": "e",
+"n": 44
+},
+{
+"topic": "Guaranteed renewal",
+"t": "A guaranteed renewal feature means the insurer:",
+"o": [
+"Cannot increase premium at renewal",
+"Cannot refuse renewal because the insured's health has deteriorated or a claim was made",
+"Must renew without premium",
+"Must offer a free health check-up every year"
+],
+"a": 1,
+"e": "Health policies in India are renewable for life; the insurer cannot refuse renewal on account of the insured's changed health or claims history, only for established fraud, non-disclosure or misrepresentation. Premium may change at renewal, but at the portfolio level, not because an individual claimed.",
+"d": "e",
+"n": 45
+},
+{
+"topic": "Portability – credits",
+"t": "If a portability proposal is accepted by the acquiring insurer, which credits transfer to the extent of the previous sum insured?",
+"o": [
+"Only waiting periods for PED",
+"Sum insured, No Claim Bonus, specific waiting periods, PED waiting period and moratorium period",
+"Only the sum insured",
+"Only the moratorium period"
+],
+"a": 1,
+"e": "All five continuity credits travel on portability, just as they do on migration and on renewal within the grace period. The transfer is \"to the extent of the sum insured and benefits available in the previous policy\" – any enhancement at the time of porting is underwritten afresh and the waiting periods on the enhanced portion run from the port date.",
+"d": "m",
+"n": 46
+},
+{
+"topic": "Claims – fraud",
+"t": "Which of the following is the only ground on which a health claim can be denied after completion of the 60-month moratorium?",
+"o": [
+"Non-disclosure of a PED",
+"Misrepresentation of age",
+"Established fraud",
+"Late intimation of claim"
+],
+"a": 2,
+"e": "After the moratorium, the contract is incontestable on non-disclosure and misrepresentation. Fraud – a deliberate false statement or concealment with intent to deceive, which the insurer must prove – remains available because no law protects deceit. Note that late intimation by itself cannot be a ground for rejection where the delay is explained and does not prejudice the insurer, as the policyholder-protection rules say.",
+"d": "t",
+"n": 47
+},
+{
+"topic": "Health – break in policy",
+"t": "A \"break in policy\" occurs when:",
+"o": [
+"The policy is ported",
+"Premium due for renewal or an instalment is not paid on or before the due date or within the grace period",
+"A claim is made",
+"The TPA is changed"
+],
+"a": 1,
+"e": "A break is the gap that opens when premium is not paid within the due date plus grace period. Its consequence is loss of continuity – waiting periods restart and the moratorium clock resets – which is why the grace period and the right to condone delay within it are so valuable to policyholders.",
+"d": "e",
+"n": 48
+},
+{
+"topic": "Health – cumulative bonus withdrawal",
+"t": "A claim arose in the previous policy year but was intimated only after renewal, by which time cumulative bonus had been credited. The correct treatment is:",
+"o": [
+"The bonus stands since renewal is complete",
+"The bonus credited for that year is withdrawn, because the year was not claim-free",
+"The claim is rejected",
+"The policy is cancelled"
+],
+"a": 1,
+"e": "Cumulative bonus is earned only for a claim-free year. If a claim belonging to the earlier year surfaces after renewal, the condition for the bonus was never met, so the credit is reversed. The claim itself remains payable on its merits under the earlier year's policy.",
+"d": "t",
+"n": 49
+},
+{
+"topic": "Health – disability act",
+"t": "Insurers are required to offer health products to persons with disabilities, persons with HIV and persons with mental illness because:",
+"o": [
+"IRDAI issued a specific standard product mandate and the Mental Healthcare Act, RPwD Act and HIV Act prohibit discrimination",
+"These groups have lower claims",
+"Only government insurers are required to do so",
+"It is optional"
+],
+"a": 0,
+"e": "Beyond the general principle of inclusion, the regulator issued a specific standard product for persons with disabilities, persons with HIV/AIDS and persons with mental illness, and the three statutes make exclusion of these groups unlawful. Underwriting and pricing may vary; refusal to insure may not.",
+"d": "m",
+"n": 50
+}
+]

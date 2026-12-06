@@ -1,0 +1,702 @@
+[
+{
+"topic": "MS Word – shortcuts",
+"t": "In MS Word, the shortcut Ctrl+S performs:",
+"o": [
+"Select all",
+"Save the open document",
+"Spell check",
+"Strike-through"
+],
+"a": 1,
+"e": "Ctrl+S saves; Ctrl+A selects all; F7 runs spelling and grammar; Ctrl+P prints; Ctrl+Z undoes and Ctrl+Y redoes; Ctrl+X, Ctrl+C and Ctrl+V cut, copy and paste. These shortcuts are common to most Windows applications, which is why examiners test them.",
+"d": "e",
+"n": 1
+},
+{
+"topic": "MS Word – find",
+"t": "To open the Find box in MS Word you press:",
+"o": [
+"Ctrl+F",
+"Ctrl+B",
+"Ctrl+I",
+"Ctrl+U"
+],
+"a": 0,
+"e": "Ctrl+F finds; Ctrl+H opens Find and Replace; Ctrl+B, Ctrl+I and Ctrl+U apply bold, italic and underline to the selection. Ctrl+E, Ctrl+L, Ctrl+R and Ctrl+J align text centre, left, right and justified.",
+"d": "e",
+"n": 2
+},
+{
+"topic": "MS Word – undo",
+"t": "Ctrl+Z in MS Word:",
+"o": [
+"Zooms the page",
+"Undoes the last action",
+"Closes the document",
+"Opens a new document"
+],
+"a": 1,
+"e": "Undo (Ctrl+Z) reverses the last change and can be repeated for several steps; Redo (Ctrl+Y) reapplies it. Ctrl+N opens a new blank document, Ctrl+O opens an existing file, and Ctrl+W closes the current document. Zoom is Ctrl plus the mouse wheel.",
+"d": "e",
+"n": 3
+},
+{
+"topic": "MS Word – Save As",
+"t": "The function key that opens \"Save As\" in MS Word is:",
+"o": [
+"F1",
+"F5",
+"F7",
+"F12"
+],
+"a": 3,
+"e": "F12 saves under a new name or format (for example as PDF); Shift+F12 is a plain save. F1 opens help, F5 opens Find/Replace/Go To, F7 runs the spell check, F4 repeats the last action, and Shift+F3 toggles the case of selected text.",
+"d": "m",
+"n": 4
+},
+{
+"topic": "MS Word – track changes",
+"t": "To turn revision tracking (Track Changes) on or off in MS Word, the shortcut is:",
+"o": [
+"Ctrl+Shift+E",
+"Ctrl+Shift+A",
+"Ctrl+Shift+D",
+"Ctrl+Shift+L"
+],
+"a": 0,
+"e": "Track Changes records insertions and deletions so that reviewers can accept or reject them – useful when drafting policy wordings or circulars jointly. Ctrl+Shift+A sets all capitals, Ctrl+Shift+D double underline, Ctrl+Shift+L creates a bullet.",
+"d": "t",
+"n": 5
+},
+{
+"topic": "MS Word – mail merge",
+"t": "To send a personalised renewal-notice letter to 500 policyholders from a list, the appropriate MS Word feature is:",
+"o": [
+"Track Changes",
+"Mail Merge, which combines a letter template with a data source (Excel list) to produce individual letters, envelopes or e-mails",
+"Table of Contents",
+"Footnotes"
+],
+"a": 1,
+"e": "Mail merge inserts fields (name, policy number, expiry date) from a data source into a template, generating one document per record. It is the standard way to produce bulk personalised correspondence without retyping.",
+"d": "e",
+"n": 6
+},
+{
+"topic": "MS Word – soft break",
+"t": "Pressing Shift+Enter in MS Word creates:",
+"o": [
+"A new paragraph",
+"A line break within the same paragraph (soft break), keeping paragraph formatting",
+"A page break",
+"A section break"
+],
+"a": 1,
+"e": "Enter starts a new paragraph with its own formatting; Shift+Enter moves to a new line inside the same paragraph – useful in addresses and headings. Ctrl+Enter inserts a page break. Knowing the difference keeps bullet lists and spacing tidy.",
+"d": "t",
+"n": 7
+},
+{
+"topic": "MS Word – mouse",
+"t": "Triple-clicking in a paragraph of MS Word text:",
+"o": [
+"Selects a word",
+"Selects the whole paragraph",
+"Selects the whole document",
+"Deletes the paragraph"
+],
+"a": 1,
+"e": "One click places the cursor, double-click selects a word, triple-click selects the paragraph; Ctrl+A selects the entire document. Click-and-drag selects any range. Double-clicking in a blank line's left, centre or right sets alignment.",
+"d": "m",
+"n": 8
+},
+{
+"topic": "MS Excel – new workbook",
+"t": "In MS Excel, the shortcut to create a new workbook is:",
+"o": [
+"Ctrl+N",
+"Ctrl+W",
+"Ctrl+F4",
+"Ctrl+O"
+],
+"a": 0,
+"e": "Ctrl+N new, Ctrl+O open, Ctrl+S save, Ctrl+W close the workbook, Ctrl+F4 or Alt+F4 close Excel. The same Ctrl+N/O/S/W set applies in Word, which makes these easy to remember.",
+"d": "e",
+"n": 9
+},
+{
+"topic": "MS Excel – edit cell",
+"t": "To edit the contents of the active cell in Excel without retyping, press:",
+"o": [
+"F1",
+"F2",
+"F5",
+"F7"
+],
+"a": 1,
+"e": "F2 enters edit mode with the cursor at the end of the cell's contents; Enter confirms and Esc cancels. F5 opens Go To, F7 spelling, F4 toggles absolute references ($A$1) while editing a formula – a key skill when copying formulas.",
+"d": "e",
+"n": 10
+},
+{
+"topic": "MS Excel – sheets",
+"t": "To move to the next worksheet in an Excel workbook, press:",
+"o": [
+"Ctrl+PageDown",
+"Ctrl+PageUp",
+"Tab",
+"Shift+Tab"
+],
+"a": 0,
+"e": "Ctrl+PageDown moves to the next sheet and Ctrl+PageUp to the previous; Tab and Shift+Tab move to the next and previous cell in a row; Enter moves down. Ctrl+arrow jumps to the edge of a data region and Ctrl+Shift+arrow selects to that edge.",
+"d": "m",
+"n": 11
+},
+{
+"topic": "MS Excel – filter",
+"t": "To activate AutoFilter on a data range in Excel, the shortcut is:",
+"o": [
+"Ctrl+Shift+L",
+"Ctrl+H",
+"Ctrl+K",
+"Ctrl+;"
+],
+"a": 0,
+"e": "Filters let you show only rows meeting criteria – claims above ₹1 lakh, policies expiring next month. Ctrl+H is Find and Replace, Ctrl+K inserts a hyperlink, Ctrl+; inserts today's date and Ctrl+Shift+: the current time.",
+"d": "t",
+"n": 12
+},
+{
+"topic": "MS Excel – formats",
+"t": "In Excel, Ctrl+Shift+$ and Ctrl+Shift+% apply respectively:",
+"o": [
+"Currency format and percentage format",
+"Bold and italic",
+"Date and time",
+"Borders and fill"
+],
+"a": 0,
+"e": "Format shortcuts: Ctrl+Shift+$ currency with two decimals, Ctrl+Shift+% percentage, Ctrl+Shift+# date, Ctrl+Shift+& outline border, Ctrl+Shift+_ remove border. Formatting changes display, not the stored value.",
+"d": "m",
+"n": 13
+},
+{
+"topic": "MS Excel – rows and columns",
+"t": "To select the entire row and the entire column of the active cell in Excel, press respectively:",
+"o": [
+"Shift+Space and Ctrl+Space",
+"Ctrl+Space and Shift+Space",
+"Ctrl+A and Ctrl+B",
+"Alt+R and Alt+C"
+],
+"a": 0,
+"e": "Shift+Space selects the row, Ctrl+Space the column, Ctrl+A the whole sheet (or current region). Ctrl+9 hides the selected row and Ctrl+0 the column; Ctrl+Shift+9 and Ctrl+Shift+0 unhide them. Ctrl+– deletes the selection and Ctrl++ inserts.",
+"d": "t",
+"n": 14
+},
+{
+"topic": "MS Excel – formulas",
+"t": "Which Excel formula adds the values in cells B2 to B50?",
+"o": [
+"=ADD(B2:B50)",
+"=SUM(B2:B50)",
+"=TOTAL(B2,B50)",
+"=B2+B50"
+],
+"a": 1,
+"e": "SUM is the basic aggregation function; the colon denotes a range. Related functions: AVERAGE, COUNT, MAX, MIN, SUMIF/COUNTIF (conditional), IF (logic), VLOOKUP/XLOOKUP (look up a value in a table) and ROUND. =B2+B50 adds only two cells.",
+"d": "e",
+"n": 15
+},
+{
+"topic": "MS Excel – absolute reference",
+"t": "In an Excel formula, the reference $B$2 means:",
+"o": [
+"The cell B2 contains currency",
+"An absolute reference – the row and column stay fixed when the formula is copied to other cells",
+"The cell is protected",
+"The value is in dollars"
+],
+"a": 1,
+"e": "A relative reference (B2) shifts when copied; an absolute reference ($B$2) does not – essential when every row must multiply by a single rate held in one cell. Mixed references ($B2 or B$2) fix only the column or the row. F4 cycles through these while editing.",
+"d": "t",
+"n": 16
+},
+{
+"topic": "MS Excel – pivot table",
+"t": "A PivotTable in Excel is used to:",
+"o": [
+"Rotate the screen",
+"Summarise large tables of data – totals, counts, averages – by categories such as branch, product and month, with drag-and-drop rearrangement",
+"Draw pictures",
+"Send e-mail"
+],
+"a": 1,
+"e": "Pivot tables turn a claims register of thousands of rows into a summary of claims by branch and month in seconds, and can be refreshed when data changes. They are the spreadsheet equivalent of OLAP analysis and the most powerful everyday MIS tool for an office.",
+"d": "m",
+"n": 17
+},
+{
+"topic": "MS Excel – chart",
+"t": "To compare the premium collected by six branches in one month, the most suitable chart is:",
+"o": [
+"A bar or column chart",
+"A line graph",
+"A scatter plot",
+"A radar chart"
+],
+"a": 0,
+"e": "Bars compare magnitudes across categories at a point in time; lines show trends over time; pie charts show shares of a whole; scatter plots show the relationship between two variables. Choosing the chart to match the question is the essence of clear reporting.",
+"d": "e",
+"n": 18
+},
+{
+"topic": "MS Excel – comment",
+"t": "To add a comment (note) to a cell in Excel, press:",
+"o": [
+"Shift+F2",
+"Ctrl+F2",
+"Alt+F2",
+"F3"
+],
+"a": 0,
+"e": "Shift+F2 inserts or edits a comment on the active cell – handy for recording why a figure was adjusted. Ctrl+F2 is print preview in Word; F3 pastes a defined name. Comments show a small marker in the cell corner.",
+"d": "m",
+"n": 19
+},
+{
+"topic": "MS PowerPoint – purpose",
+"t": "MS PowerPoint is used for:",
+"o": [
+"Preparing slide presentations with text, pictures, charts and animation",
+"Managing databases",
+"Writing letters",
+"Browsing the internet"
+],
+"a": 0,
+"e": "Presentations communicate to groups – training sessions, business reviews, product launches. Good slides use few words, one idea per slide, readable fonts and consistent design. F5 starts the slide show from the beginning and Shift+F5 from the current slide.",
+"d": "e",
+"n": 20
+},
+{
+"topic": "MS PowerPoint – slide show",
+"t": "To start a PowerPoint slide show from the first slide, press:",
+"o": [
+"F5",
+"F7",
+"F12",
+"Ctrl+S"
+],
+"a": 0,
+"e": "F5 starts from the beginning, Shift+F5 from the current slide, Esc ends the show, and N/P or arrow keys move to the next or previous slide. Pressing B blacks out the screen to bring attention back to the speaker.",
+"d": "m",
+"n": 21
+},
+{
+"topic": "Office – PDF",
+"t": "The main advantage of distributing a document as a PDF is that:",
+"o": [
+"It can be edited by anyone",
+"It preserves formatting and layout on any device and is not easily altered, and it can be digitally signed",
+"It is always smaller than a Word file",
+"It cannot be printed"
+],
+"a": 1,
+"e": "Portable Document Format renders identically everywhere, supports digital signatures and passwords, and is the standard for policy documents, circulars and forms. Insurers issue e-policies as PDFs signed digitally under the IT Act.",
+"d": "e",
+"n": 22
+},
+{
+"topic": "E-mail etiquette",
+"t": "Which is good practice when sending official e-mail?",
+"o": [
+"Writing the whole message in capital letters",
+"A clear subject line, concise body, correct recipients (To for action, Cc for information), and checking attachments before sending",
+"Marking every mail as high importance",
+"Forwarding chain messages"
+],
+"a": 1,
+"e": "E-mail is a record. Clear subjects aid retrieval; the To/Cc distinction tells recipients what is expected of them; capitals read as shouting; unnecessary \"reply all\" clutters inboxes. Official mail should not be sent from personal accounts, and sensitive data should be encrypted or password-protected.",
+"d": "e",
+"n": 23
+},
+{
+"topic": "Internet – browser",
+"t": "Software used to view web pages on the internet is called a:",
+"o": [
+"Compiler",
+"Browser (such as Chrome, Edge or Firefox)",
+"Spreadsheet",
+"Router"
+],
+"a": 1,
+"e": "A browser requests pages from web servers using HTTP/HTTPS and renders them. The padlock and \"https\" indicate an encrypted connection – customers should look for it before entering card or policy details on an insurer's portal.",
+"d": "e",
+"n": 24
+},
+{
+"topic": "Internet – URL",
+"t": "In the address https://www.example.com/claims, \"https\" indicates:",
+"o": [
+"The page is in Hindi",
+"The connection uses the secure version of the web protocol, encrypting data between browser and server",
+"The site is hosted in India",
+"The page is a spreadsheet"
+],
+"a": 1,
+"e": "HTTPS adds TLS encryption to HTTP so that data in transit – passwords, premium payments – cannot be read or altered. Payment gateways and customer portals must use it. \"www.example.com\" is the domain name and \"/claims\" the path to the page.",
+"d": "m",
+"n": 25
+},
+{
+"topic": "Internet – search",
+"t": "To find web pages that contain the exact phrase \"Standard Fire and Special Perils Policy\", you should:",
+"o": [
+"Type the words without any punctuation",
+"Enclose the phrase in double quotation marks in the search box",
+"Use capital letters",
+"Add the word \"exact\""
+],
+"a": 1,
+"e": "Quotation marks force the search engine to match the phrase as a whole rather than the individual words. Other operators: a minus sign excludes a word, \"site:\" restricts results to a domain (site:irdai.gov.in), and \"filetype:pdf\" finds documents.",
+"d": "m",
+"n": 26
+},
+{
+"topic": "E-insurance",
+"t": "An e-Insurance Account (eIA) opened with an Insurance Repository allows a policyholder to:",
+"o": [
+"Pay premium in cash",
+"Hold all insurance policies in electronic form in one account, with a single KYC, easy servicing and nomination updates",
+"Trade policies on the stock exchange",
+"Avoid paying premium"
+],
+"a": 1,
+"e": "Insurance repositories (licensed by IRDAI) hold policies electronically, like a demat account for securities. Benefits: no loss of documents, one-time KYC, consolidated view of all policies, online servicing. Insurers must issue policies electronically where the policyholder has an eIA.",
+"d": "m",
+"n": 27
+},
+{
+"topic": "Core insurance system",
+"t": "A \"core insurance system\" in an insurer is the application that:",
+"o": [
+"Manages only HR records",
+"Handles the policy lifecycle end to end – proposal, underwriting, policy issuance, endorsements, renewals, claims and accounting – across all branches on a central database",
+"Runs the website only",
+"Replaces the auditors"
+],
+"a": 1,
+"e": "Core systems replaced branch-wise stand-alone software with a single centralised platform, enabling anywhere servicing, uniform rating and real-time MIS. Integration with payment gateways, portals, agents' apps, IIB and the GST network is built around it.",
+"d": "m",
+"n": 28
+},
+{
+"topic": "Digital channels",
+"t": "Which of the following is an example of digital transformation in Indian general insurance?",
+"o": [
+"Manual cover notes",
+"Online policy purchase and renewal, e-KYC, UPI premium payment, WhatsApp servicing, video-based motor claim surveys and cashless health claims through NHCX",
+"Typewritten policies",
+"Cash collection at counters only"
+],
+"a": 1,
+"e": "Digital channels cut cost, speed service and reach customers directly. Regulators enabled them through e-policies, e-KYC, video KYC and digital signatures, while requiring data protection, grievance mechanisms and accessibility for those without digital access.",
+"d": "m",
+"n": 29
+},
+{
+"topic": "Cyber security – ransomware",
+"t": "Ransomware is malware that:",
+"o": [
+"Speeds up the computer",
+"Encrypts the victim's files or locks the system and demands payment for the key, often spreading through phishing mails and unpatched systems",
+"Prints documents",
+"Deletes e-mail only"
+],
+"a": 1,
+"e": "Ransomware has become the most damaging cyber threat to organisations, including insurers and hospitals. Defences: offline backups, patching, least-privilege access, e-mail filtering, user awareness and an incident-response plan. Paying the ransom is discouraged and does not guarantee recovery.",
+"d": "e",
+"n": 30
+},
+{
+"topic": "Cyber security – two-factor",
+"t": "Two-factor (or multi-factor) authentication means:",
+"o": [
+"Using two passwords",
+"Verifying identity with two different kinds of evidence – something you know (password), something you have (OTP on phone or token), or something you are (fingerprint)",
+"Logging in twice",
+"Having two user-IDs"
+],
+"a": 1,
+"e": "A stolen password alone is useless if a second factor is required. OTP on a registered mobile for premium payment or portal login is the common Indian example; biometric login on apps is another. Policies increasingly mandate MFA for all privileged and remote access.",
+"d": "m",
+"n": 31
+},
+{
+"topic": "Cyber security – encryption",
+"t": "Encryption protects data by:",
+"o": [
+"Compressing it",
+"Converting it into unreadable form using a key, so that only authorised holders of the key can read it – whether the data is stored or in transit",
+"Deleting it",
+"Printing it in code"
+],
+"a": 1,
+"e": "Encryption serves confidentiality: HTTPS encrypts data in transit; disk and database encryption protect data at rest; digital signatures use encryption techniques for integrity and authentication. Loss of the key means loss of the data, so key management is critical.",
+"d": "m",
+"n": 32
+},
+{
+"topic": "Cyber security – access control",
+"t": "The \"principle of least privilege\" in access control states that:",
+"o": [
+"Every employee should have administrator rights",
+"Users should be given only the access rights necessary for their job – a claims clerk should not be able to approve high-value claims or change rates",
+"Access should be granted by seniority",
+"All data should be public within the office"
+],
+"a": 1,
+"e": "Limiting rights limits damage from error, fraud or a compromised account. In insurers it underpins maker–checker controls, authority limits for underwriting and claims, and segregation of duties between front, mid and back office in investments.",
+"d": "t",
+"n": 33
+},
+{
+"topic": "Cyber security – incident",
+"t": "If an employee notices that their system is behaving abnormally after opening an attachment, the correct first step is to:",
+"o": [
+"Ignore it",
+"Disconnect the system from the network and report immediately to the IT security team, without attempting to fix it alone",
+"Forward the attachment to colleagues for help",
+"Switch off the antivirus"
+],
+"a": 1,
+"e": "Isolation stops malware spreading across the LAN; prompt reporting lets the security team contain and investigate. Forwarding the attachment spreads the infection. Security policies require reporting of incidents and suspected phishing within a defined time.",
+"d": "m",
+"n": 34
+},
+{
+"topic": "Data protection – DPDP Act",
+"t": "The Digital Personal Data Protection Act 2023 requires a \"data fiduciary\" such as an insurer to:",
+"o": [
+"Sell customer data freely",
+"Process personal data only for a lawful purpose with the individual's consent (or other permitted grounds), give notice, keep data secure, report breaches and erase data when the purpose is served",
+"Store data outside India only",
+"Share data with all agents"
+],
+"a": 1,
+"e": "The DPDP Act gives individuals rights of access, correction, erasure and grievance, and imposes obligations and penalties on organisations that process personal data. For insurers, who hold health, financial and identity data, consent management, purpose limitation and breach reporting to the Data Protection Board are now statutory duties alongside IRDAI's cyber security guidelines.",
+"d": "t",
+"n": 35
+},
+{
+"topic": "IRDAI cyber security",
+"t": "IRDAI's Information and Cyber Security Guidelines require every insurer to:",
+"o": [
+"Have no IT policy",
+"Have a board-approved information and cyber security policy, a Chief Information Security Officer, periodic risk assessment and audits, incident reporting to IRDAI and CERT-In, and employee awareness",
+"Outsource all security to agents",
+"Keep passwords in a register"
+],
+"a": 1,
+"e": "The guidelines (revised in 2023) set a governance framework – board oversight, CISO, risk assessment, vulnerability testing, vendor risk, business continuity and incident response – with reporting of cyber incidents to IRDAI and CERT-In within prescribed timelines. Compliance is audited annually.",
+"d": "m",
+"n": 36
+},
+{
+"topic": "Business continuity",
+"t": "A business continuity plan (BCP) differs from a disaster recovery plan in that:",
+"o": [
+"They are the same",
+"BCP covers how the whole business continues to operate during a disruption (people, premises, processes, communication), while DR specifically restores IT systems and data",
+"DR covers people",
+"BCP is only for IT"
+],
+"a": 1,
+"e": "DR is a component of BCP. A fire at the head office needs an alternate work site, staff communication and manual processes (BCP) as well as restored systems from the DR site (DR). Both are tested through drills and reviewed after incidents.",
+"d": "m",
+"n": 37
+},
+{
+"topic": "Biometrics",
+"t": "Among biometric templates, the one that generally requires the largest storage per record is:",
+"o": [
+"Fingerprint",
+"Retina or iris scan",
+"Signature",
+"Voice"
+],
+"a": 1,
+"e": "Retina and iris templates capture detailed vascular or iris patterns at high resolution, producing larger templates than a fingerprint minutiae set or a signature. Biometrics provide \"something you are\" authentication; Aadhaar e-KYC uses fingerprint or iris for customer identification.",
+"d": "t",
+"n": 38
+},
+{
+"topic": "Data structures – stack",
+"t": "In data structures, a stack is a list that follows:",
+"o": [
+"First in, first out (FIFO)",
+"Last in, first out (LIFO)",
+"In from one end, out from the other",
+"Random order"
+],
+"a": 1,
+"e": "A stack is like a pile of plates – the last placed is the first removed (push and pop). A queue is FIFO, like a line at a counter. Undo functions use a stack; print jobs use a queue. Such basics appear in the IT portion of the syllabus.",
+"d": "t",
+"n": 39
+},
+{
+"topic": "Storage cost",
+"t": "Which storage has the lowest cost per unit of data?",
+"o": [
+"RAM",
+"ROM",
+"Hard disk",
+"Magnetic tape cartridge"
+],
+"a": 3,
+"e": "Cost falls as speed falls: RAM is fastest and most expensive per gigabyte, then SSD, hard disk, and finally tape, which is slow but very cheap and durable – still used for archival backups of large volumes. Insurers keep long-retention records on such media or in cold cloud storage.",
+"d": "m",
+"n": 40
+},
+{
+"topic": "Information systems – MIS",
+"t": "A management information system (MIS) provides:",
+"o": [
+"Only transaction processing",
+"Regular, structured reports and summaries from operational data to help middle management monitor performance and take decisions",
+"Entertainment",
+"Programming tools"
+],
+"a": 1,
+"e": "Transaction processing systems capture data; MIS summarises it (premium by branch, claims ratio by product); decision support systems and BI allow ad hoc analysis and modelling; executive information systems present dashboards for top management. The hierarchy mirrors the organisation.",
+"d": "m",
+"n": 41
+},
+{
+"topic": "ERP",
+"t": "An ERP (Enterprise Resource Planning) system is:",
+"o": [
+"A single database",
+"Integrated software that connects the functional systems of an organisation – finance, HR, procurement, operations – on a common database so that data flows across departments",
+"An antivirus",
+"A spreadsheet"
+],
+"a": 1,
+"e": "ERP removes silos: a purchase order in procurement updates accounts and inventory automatically. Insurers typically run a core insurance system for business and an ERP for finance and HR, integrated through interfaces.",
+"d": "m",
+"n": 42
+},
+{
+"topic": "Software licensing",
+"t": "Using software without a valid licence in an office is:",
+"o": [
+"Acceptable if the software is old",
+"A violation of copyright law and of the organisation's IT policy, exposing it to legal and security risk",
+"Encouraged to save cost",
+"Legal for government bodies"
+],
+"a": 1,
+"e": "Unlicensed (\"pirated\") software is illegal under the Copyright Act, carries no updates or support, and is a common carrier of malware. IT policies require installation only by the IT department from licensed sources, and periodic software audits.",
+"d": "m",
+"n": 43
+},
+{
+"topic": "Open source",
+"t": "\"Open-source software\" is software:",
+"o": [
+"That has no licence",
+"Whose source code is publicly available and can be used, modified and distributed under its licence terms (such as Linux, LibreOffice, MySQL)",
+"That is always insecure",
+"That cannot be used commercially"
+],
+"a": 1,
+"e": "Open source does not mean unlicensed – licences such as GPL and Apache set conditions. Many enterprise systems run on open-source components. Governments encourage open source for cost and transparency, while organisations must still manage security updates.",
+"d": "m",
+"n": 44
+},
+{
+"topic": "Networking – Wi-Fi security",
+"t": "Office Wi-Fi networks should be:",
+"o": [
+"Open, without password, for convenience",
+"Secured with strong encryption (WPA2/WPA3) and passwords, with guest networks separated from the internal network",
+"Shared with neighbouring offices",
+"Named after the branch manager"
+],
+"a": 1,
+"e": "An open wireless network lets anyone outside the office onto the LAN. Encryption, strong keys, hidden or managed SSIDs and a separate guest network protect internal systems. Employees should also avoid using public Wi-Fi for official work without a VPN.",
+"d": "e",
+"n": 45
+},
+{
+"topic": "VPN",
+"t": "A Virtual Private Network (VPN) is used to:",
+"o": [
+"Speed up the internet",
+"Create an encrypted tunnel over the public internet so that remote users or branches can securely access the organisation's internal network",
+"Block all websites",
+"Replace the firewall"
+],
+"a": 1,
+"e": "VPNs extend the private network securely across public links – essential for work-from-home and for connecting branches to the data centre without leased lines. Access through VPN is normally combined with multi-factor authentication.",
+"d": "m",
+"n": 46
+},
+{
+"topic": "Spam",
+"t": "Unsolicited bulk e-mail is called:",
+"o": [
+"Spam",
+"Ham",
+"Phishing",
+"Firewall"
+],
+"a": 0,
+"e": "Spam clogs mailboxes and often carries phishing links or malware. Spam filters, not clicking \"unsubscribe\" on suspicious mail, and never replying are the responses. Phishing is a subset of malicious mail that specifically seeks credentials.",
+"d": "e",
+"n": 47
+},
+{
+"topic": "Artificial intelligence in insurance",
+"t": "Which of the following is an application of artificial intelligence and analytics in insurance?",
+"o": [
+"Manual filing of proposals",
+"Fraud detection through pattern analysis, chatbots for customer service, image-based motor damage assessment, and predictive underwriting",
+"Typing policy schedules",
+"Counting cash"
+],
+"a": 1,
+"e": "AI models learn patterns from large data sets – flagging claims that resemble past frauds, estimating repair costs from photographs, answering routine queries round the clock. Regulators require that such models be fair, explainable and used with human oversight, especially in claim decisions.",
+"d": "m",
+"n": 48
+},
+{
+"topic": "Information and cyber security – social media",
+"t": "An employee posting internal circulars or customer details on social media is:",
+"o": [
+"Permitted as freedom of speech",
+"A breach of confidentiality and the conduct rules, and may violate data protection law",
+"Encouraged for publicity",
+"Harmless if the post is deleted later"
+],
+"a": 1,
+"e": "Information acquired in the course of employment is confidential; customer data is protected by the policyholder-protection regulations and the DPDP Act. Social-media policies require that only authorised spokespersons speak for the organisation and that no internal or customer information is disclosed.",
+"d": "m",
+"n": 49
+},
+{
+"topic": "MS Excel – VLOOKUP",
+"t": "In Excel, the function used to find a value in the first column of a table and return a value from another column of the same row is:",
+"o": [
+"SUMIF",
+"VLOOKUP (or XLOOKUP)",
+"COUNT",
+"ROUND"
+],
+"a": 1,
+"e": "VLOOKUP(lookup_value, table, column_index, FALSE) matches, for example, a policy number against a master list and returns the customer's name or premium. XLOOKUP is the newer, more flexible version. SUMIF adds conditionally, COUNT counts numbers and ROUND limits decimals.",
+"d": "t",
+"n": 50
+}
+]

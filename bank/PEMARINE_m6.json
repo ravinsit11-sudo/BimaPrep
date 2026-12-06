@@ -1,0 +1,702 @@
+[
+{
+"topic": "Origin of marine insurance",
+"t": "Modern marine insurance traces its origin to the coffee house in Lombard Street, London, to which Edward Lloyd moved in:",
+"o": [
+"1591",
+"1691",
+"1791",
+"1891"
+],
+"a": 1,
+"e": "Ship-owners, merchants and underwriters met at Lloyd's coffee house to share shipping news and place risks – the beginning of Lloyd's of London. Marine insurance is the oldest class of insurance, going back to the sixteenth century and earlier, and its principles (indemnity, insurable interest, utmost good faith, subrogation) were later borrowed by every other class.",
+"d": "e",
+"n": 1
+},
+{
+"topic": "Why cargo insurance",
+"t": "Why does a cargo owner need transit insurance when the carrier is responsible for the goods?",
+"o": [
+"Carriers are never liable",
+"International conventions (Hague-Visby, Warsaw/Montreal, CMR) let carriers limit their liability to amounts far below the cargo value, or escape it entirely for causes beyond their control",
+"Insurance is compulsory by law",
+"Carriers refuse to carry uninsured goods"
+],
+"a": 1,
+"e": "A shipping line's liability per package under the Hague-Visby Rules is a small fixed sum; air carriers are limited per kilogram; and perils like storm or fire may free the carrier altogether. The owner's only sure protection is a cargo policy, under which the insurer pays and then pursues the carrier by subrogation.",
+"d": "m",
+"n": 2
+},
+{
+"topic": "Marine Insurance Act – definition",
+"t": "Section 1 of the Marine Insurance Act defines a contract of marine insurance as one in which the insurer undertakes to indemnify the assured against:",
+"o": [
+"All losses whatsoever",
+"Marine losses – losses incident to a marine adventure – in the manner and to the extent agreed",
+"Loss of profit only",
+"Liability only"
+],
+"a": 1,
+"e": "The definition contains three ideas: indemnity (not a benefit), marine adventure (property, freight or liability exposed to maritime perils) and \"in the manner and to the extent agreed\" (the policy terms govern). Section 2 allows the contract to extend to inland waters and land risks incidental to a sea voyage – the basis of warehouse-to-warehouse cover.",
+"d": "m",
+"n": 3
+},
+{
+"topic": "Marine adventure",
+"t": "Under section 3 of the Marine Insurance Act, a \"marine adventure\" exists where:",
+"o": [
+"Only a ship is at sea",
+"Ship, goods or other movables are exposed to maritime perils; or freight, commission or profit is endangered by that exposure; or a liability to third parties may be incurred by reason of maritime perils",
+"The cargo is fully paid for",
+"The voyage is within India"
+],
+"a": 1,
+"e": "The three limbs explain the three families of marine covers – hull and cargo (property), freight and disbursements (pecuniary interest), and collision liability or P&I (liability). The adventure must be lawful; a voyage prohibited by law cannot be insured.",
+"d": "e",
+"n": 4
+},
+{
+"topic": "Maritime perils",
+"t": "\"Maritime perils\" under the Act include:",
+"o": [
+"Only storms",
+"Perils of the seas, fire, war perils, pirates, thieves, jettison, barratry, capture and seizure, and other like perils",
+"Only piracy",
+"Ordinary wear and tear"
+],
+"a": 1,
+"e": "The list is illustrative – \"perils consequent on or incidental to the navigation of the sea\". Note that ordinary wear and tear, leakage, inherent vice and delay are not perils but certainties or exclusions. \"Perils of the seas\" means fortuitous accidents of the sea, not the ordinary action of wind and waves.",
+"d": "e",
+"n": 5
+},
+{
+"topic": "Insurable interest – when",
+"t": "Under the Institute Cargo Clauses (Clause 11), the assured must have an insurable interest in the subject matter:",
+"o": [
+"At the time the policy is issued",
+"At the time of the loss",
+"At the time premium is paid",
+"At the time the claim is lodged"
+],
+"a": 1,
+"e": "Marine insurance is unusual: interest need not exist when the contract is made (goods may be bought mid-voyage), but it must exist when the loss occurs. Clause 11.2 even allows recovery for a loss that occurred before the contract was concluded, unless the assured knew of the loss and the insurer did not – the \"lost or not lost\" principle.",
+"d": "m",
+"n": 6
+},
+{
+"topic": "Insurable interest – pilferage before loading",
+"t": "Containers were pilfered before loading on the vessel, unknown to the CFR buyer, who discovered the theft at the destination warehouse. Under the buyer's ICC policy:",
+"o": [
+"The claim fails because the loss occurred before the voyage",
+"The claim is recoverable under Clause 11.2 – loss occurring before the contract is concluded is covered unless the assured knew of it and the insurer did not – provided the buyer had an insurable interest at the time of loss under the sale terms",
+"The claim is payable by the carrier only",
+"The claim is barred as the buyer was not the owner"
+],
+"a": 1,
+"e": "Two questions arise: did the buyer have interest when the theft happened, and does the policy respond to a pre-contract loss? Under CFR, risk passes to the buyer on loading; theft before loading is at the seller's risk, so the buyer's insurable interest is doubtful and the seller should claim. But where the buyer did bear risk (for example under FCA with delivery at the seller's premises), Clause 11.2 saves the claim because the buyer was unaware of the loss.",
+"d": "m",
+"n": 7
+},
+{
+"topic": "Utmost good faith – section 17",
+"t": "Section 17 of the Marine Insurance Act provides that if utmost good faith is not observed by either party:",
+"o": [
+"The contract is automatically void",
+"The contract may be avoided by the other party",
+"Premium is doubled",
+"The claim is paid at 50%"
+],
+"a": 1,
+"e": "The remedy is avoidance at the option of the innocent party – not automatic nullity. The duty is mutual: the assured must disclose material facts (section 18) and avoid misrepresentation (section 20); the insurer must not, for instance, accept a risk it knows has already terminated safely or withdraw cover without informing the assured.",
+"d": "e",
+"n": 8
+},
+{
+"topic": "Utmost good faith – case",
+"t": "An open policy covered goods during intermediate storage. The insurer's reinsurers withdrew storage cover before inception; the insurer issued an endorsement deleting it but could not prove the assured ever received it. Fire destroyed goods in storage. The insurer:",
+"o": [
+"May repudiate, since the endorsement was issued",
+"Cannot rely on the deletion – utmost good faith binds the insurer too, and a restriction not communicated to the assured before the loss does not bind the assured",
+"Pays 50%",
+"Is liable only if the agent is liable"
+],
+"a": 1,
+"e": "Good faith is a two-way street. An insurer cannot induce a proposer into a contract it knows to be defective, nor silently cut down cover. Delivery of an endorsement to the agent is not proof of notice to the assured; the burden of proving communication is on the insurer. The storage cover stood and the fire claim was payable.",
+"d": "t",
+"n": 9
+},
+{
+"topic": "Non-disclosure – voyage already commenced",
+"t": "A buyer insured a machine from Japan to India under FOB on 10 August; the vessel had sailed on 5 August and the buyer did not disclose this. The machine was damaged on arrival when the trailer overturned. The insurer repudiated for non-disclosure. The better view is:",
+"o": [
+"Repudiation is justified in all cases",
+"Non-disclosure of a material fact gives a right to avoid; but the insurer must show the fact was material and would have influenced a prudent underwriter – where the risk accepted was unchanged and the insurer would have covered a sailed vessel at the same terms, avoidance is questionable and the \"lost or not lost\" principle supports the assured",
+"The claim is payable only by the carrier",
+"The claim is payable only if premium is refunded"
+],
+"a": 1,
+"e": "The fact that a vessel had sailed is material if the underwriter would have wanted to know whether a casualty had already occurred. Where no loss had occurred at inception and the assured was unaware of any, the equities favour the assured, and policies commonly cover \"lost or not lost\". The example shows that repudiation for non-disclosure must rest on materiality and inducement, not on a technical omission.",
+"d": "m",
+"n": 10
+},
+{
+"topic": "Valued policy – section 27",
+"t": "Under the Marine Insurance Act, a cargo policy is a \"valued policy\", which means:",
+"o": [
+"The claim is always the market value at the time of loss",
+"The value fixed by the policy is conclusive between insurer and assured as the insurable value, whether the loss is total or partial, in the absence of fraud",
+"The value may be reopened after any loss",
+"Only total losses are paid at the agreed value"
+],
+"a": 1,
+"e": "Cargo is usually insured for CIF plus 10% (or more by agreement) to cover the buyer's anticipated profit and expenses. Once agreed, the value cannot be reopened merely because actual cost was lower, unless gross over-valuation with fraudulent intent is proved. Partial losses are paid in the same proportion that the damage bears to the agreed value.",
+"d": "e",
+"n": 11
+},
+{
+"topic": "Valued policy – CIF plus 10%",
+"t": "A consignment insured for ₹2.20 crore (CIF + 10%) became a total loss by sea-water entry after grounding. The insurer offered ₹2 crore, arguing the 10% mark-up was \"not incurred\". The correct position is:",
+"o": [
+"The insurer is right – only incurred costs are payable",
+"The insurer is wrong – under a valued policy the agreed value of ₹2.20 crore is conclusive and payable on total loss, absent fraud",
+"The claim is ₹2 crore plus interest",
+"The claim is the invoice value only"
+],
+"a": 1,
+"e": "The agreed value is the insurable value; the extra 10% represents the assured's expected profit and incidental expenses, which section 27 makes conclusive. \"Not incurred\" is irrelevant to a valued policy – that logic belongs to unvalued policies, where insurable value is cost plus charges actually incurred.",
+"d": "t",
+"n": 12
+},
+{
+"topic": "Valued policy – failure to export",
+"t": "DI pipes insured at CIF + 10% were destroyed when the truck overturned on the way to the port of loading. Surveyors allowed cost and insurance but disallowed ocean freight and the 10% mark-up because the goods never left India. The shipper's entitlement is:",
+"o": [
+"Cost only",
+"The full agreed value – a valued policy pays the agreed sum on total loss regardless of whether freight or profit was actually earned or incurred",
+"Cost plus freight only",
+"Nothing, as the loss was on land"
+],
+"a": 1,
+"e": "The transit had commenced under the warehouse-to-warehouse clause, so the loss falls within the policy, and the valued-policy rule applies from the moment the risk attaches. Whether the goods reached the ship does not change the agreed value. Surveyors sometimes assess \"actual loss\"; adjusters must apply section 27.",
+"d": "t",
+"n": 13
+},
+{
+"topic": "Warranty – section 33",
+"t": "A warranty in marine insurance (section 33) is:",
+"o": [
+"A guarantee of quality by the seller",
+"A promissory undertaking by the assured that something shall or shall not be done, or that a state of facts exists, which must be exactly complied with whether material to the risk or not; breach discharges the insurer from the date of breach",
+"A mere representation",
+"A clause that increases the premium"
+],
+"a": 1,
+"e": "Warranties are strict: exact compliance is required, materiality is irrelevant, and the insurer is off risk from the breach even if the loss has nothing to do with it. Implied warranties include seaworthiness (voyage policies) and legality; express warranties include \"warranted no deck cargo\" or \"warranted no overloading\".",
+"d": "e",
+"n": 14
+},
+{
+"topic": "Warranty – overloading case",
+"t": "A policy carried the express warranty \"warranted no overloading of cargo\". The lorry was overloaded from the outset; the cargo was damaged by rain entering through a torn tarpaulin. The claim is:",
+"o": [
+"Payable, because the rain – not the overloading – caused the loss",
+"Not payable – the warranty was breached from the start of transit, so the insurer was discharged from liability from that date, irrespective of the cause of loss",
+"Payable at 50%",
+"Payable if the overloading is rectified"
+],
+"a": 1,
+"e": "This is the harsh logic of section 33(3): breach of warranty discharges the insurer automatically from the date of breach, and causation does not matter. The assured cannot argue that the loss would have happened anyway. Underwriters should therefore word warranties carefully, and assureds should treat them as absolute conditions.",
+"d": "t",
+"n": 15
+},
+{
+"topic": "Proximate cause – section 55",
+"t": "Section 55 of the Marine Insurance Act makes the insurer liable for:",
+"o": [
+"Any loss remotely connected with a peril",
+"Loss proximately caused by a peril insured against, but not for wilful misconduct of the assured, delay, ordinary wear and tear, ordinary leakage and breakage, inherent vice, rats or vermin, or injury to machinery not proximately caused by maritime perils",
+"Loss caused by delay",
+"Any loss during the voyage"
+],
+"a": 1,
+"e": "Proximate cause means the dominant, effective cause, not the last in time. The section also preserves cover where the loss was proximately caused by an insured peril even though the master's or crew's negligence contributed – negligence of the carrier's servants is a risk the assured cannot control.",
+"d": "e",
+"n": 16
+},
+{
+"topic": "Concurrent causes – dent exclusion",
+"t": "A machine insured on all-risks terms \"excluding denting\" was severely dented when the carrying vehicle overturned. The insurer argues the exclusion applies. The correct approach is:",
+"o": [
+"The exclusion defeats the claim",
+"The proximate cause is the overturning (an insured accident); denting here is the form of damage, not the cause, and the exclusion aims at ordinary denting in handling – so the claim is payable",
+"The claim is payable only for non-dented parts",
+"The claim is payable at 50%"
+],
+"a": 1,
+"e": "Exclusions are read according to their purpose. \"Excluding denting\" (or breakage, or rust) targets minor damage from ordinary handling or the nature of the goods, not damage that results from a major accident. Where an insured peril is the proximate cause and the excluded item is merely the consequence, the loss is covered. The same reasoning applies to crockery destroyed in an accident under \"excluding breakage\", or coils rusted by sea water after a cyclone under \"excluding RODC\".",
+"d": "m",
+"n": 17
+},
+{
+"topic": "Subrogation – section 79",
+"t": "Where an insurer pays for a total loss of cargo, it is entitled to:",
+"o": [
+"Nothing more",
+"Take over the assured's interest in whatever remains of the subject matter (abandonment) and all the assured's rights and remedies from the time of the loss (subrogation)",
+"Only the salvage",
+"Only the premium"
+],
+"a": 1,
+"e": "On a total loss the insurer gets both the remains (salvage) and the rights against third parties; on a partial loss it acquires no title to the goods but is subrogated to rights to the extent it has indemnified. Subrogation prevents double recovery and funds the insurer's recovery action against carriers – which is why the assured must protect those rights (Clause 16).",
+"d": "e",
+"n": 18
+},
+{
+"topic": "Incoterms – purpose",
+"t": "Why should a cargo underwriter examine the sale contract (Incoterms) before accepting a risk?",
+"o": [
+"To fix the premium only",
+"Because the terms of sale decide when risk passes from seller to buyer and therefore who has insurable interest during each leg of the transit – a policy cannot create interest where none exists",
+"Incoterms are irrelevant to insurance",
+"To calculate GST"
+],
+"a": 1,
+"e": "Issuing a warehouse-to-warehouse policy to a buyer whose risk starts only on loading (FOB/CFR) leaves the pre-loading leg uninsured for the buyer and insured by nobody. Insurable interest must exist at the time of loss; the Incoterm shows whether it did.",
+"d": "m",
+"n": 19
+},
+{
+"topic": "Incoterms – FOB loss before loading",
+"t": "Goods sold FOB were damaged by rain at the port before loading on the vessel. The buyer's all-risks policy insurer declined. The correct explanation is:",
+"o": [
+"Rain is excluded under all risks",
+"Under FOB the seller bears the risk until the goods are on board; before loading the buyer had no insurable interest, so the buyer cannot recover – the seller should have insured the pre-shipment leg",
+"The port authority is liable",
+"The claim is payable as the policy was warehouse to warehouse"
+],
+"a": 1,
+"e": "FOB (free on board) places delivery, and the passing of risk, at loading on the vessel. The buyer's policy may be worded warehouse to warehouse, but the wording cannot give the buyer an interest in goods still at the seller's risk. Sellers should carry their own cover up to loading, or sell CIF.",
+"d": "t",
+"n": 20
+},
+{
+"topic": "Incoterms – CFR capsizing",
+"t": "50,000 bags of rice were sold CFR for shipment to Bangladesh. After 40,000 bags were loaded the vessel capsized, destroying them. Who recovers, and is the loss covered?",
+"o": [
+"The seller recovers – it still owns the goods",
+"The 40,000 bags loaded were at the buyer's risk (risk passes on loading under CFR), so the buyer – who must arrange insurance under CFR – recovers under the buyer's policy; the 10,000 bags not loaded remain the seller's risk",
+"Neither – capsizing is excluded",
+"The carrier pays in full"
+],
+"a": 1,
+"e": "Under CFR the seller pays freight but risk transfers at loading; insurance is the buyer's responsibility (unlike CIF where the seller insures for the buyer). Capsizing is a classic peril covered under ICC (A), (B) and (C). The split answer – loaded bags to the buyer, unloaded bags to the seller – tests whether candidates apply the passing-of-risk rule bag by bag.",
+"d": "t",
+"n": 21
+},
+{
+"topic": "Incoterms – FCA",
+"t": "Goods bought FCA from China were damaged at the port of loading after customs clearance but before being loaded on the vessel. The insurer says the risk had not passed to the buyer. This view is:",
+"o": [
+"Correct – risk passes on loading",
+"Incorrect – under FCA the seller delivers (and risk passes) when the goods are handed to the carrier nominated by the buyer at the named place, which precedes loading on the vessel; the buyer therefore had insurable interest and may claim",
+"Correct, because FCA is the same as FOB",
+"Irrelevant, since customs clearance ends cover"
+],
+"a": 1,
+"e": "FCA (free carrier) is designed for containerised and multimodal transport: delivery occurs when the seller hands the goods to the buyer's carrier at the agreed point (the seller's premises or a terminal). From then the goods are at the buyer's risk even while they wait at the port. Confusing FCA with FOB produces wrong claim decisions.",
+"d": "m",
+"n": 22
+},
+{
+"topic": "Incoterms – CIF insurance",
+"t": "Under a CIF sale, the seller must arrange cargo insurance for the buyer's benefit with minimum cover of:",
+"o": [
+"Institute Cargo Clauses (A)",
+"Institute Cargo Clauses (C) (or equivalent) for 110% of the contract value, unless the parties agree higher cover",
+"War risks only",
+"No insurance is required"
+],
+"a": 1,
+"e": "Incoterms 2020 kept CIF's minimum at ICC (C) – the narrowest named-perils cover – for 110% of the CIF value, while raising the minimum for CIP (the multimodal equivalent) to ICC (A). Buyers who want all-risks protection under CIF must negotiate it or buy a difference-in-conditions policy.",
+"d": "m",
+"n": 23
+},
+{
+"topic": "Duration – attachment (ICC 2009)",
+"t": "Under Clause 8 of the Institute Cargo Clauses 2009, the risk attaches from the time the goods are:",
+"o": [
+"Loaded on the vessel",
+"First moved in the warehouse or place of storage at the named place for the purpose of immediate loading into or onto the carrying vehicle for the commencement of transit",
+"Handed to the customs",
+"Paid for"
+],
+"a": 1,
+"e": "The 2009 clauses moved attachment earlier than the 1982 \"leaves the warehouse\" wording: cover now starts with the first movement for loading, so a fall during loading inside the warehouse is covered. Cover continues during the ordinary course of transit, including delay beyond the assured's control, deviation, forced discharge, reshipment and transhipment.",
+"d": "m",
+"n": 24
+},
+{
+"topic": "Duration – termination (ICC 2009)",
+"t": "Under Clause 8, cover under the Institute Cargo Clauses terminates at the earliest of four events. Which is NOT one of them?",
+"o": [
+"Completion of unloading at the final warehouse or place of storage at the named destination",
+"Completion of unloading at any other warehouse which the assured elects to use for storage other than in the ordinary course of transit, or for allocation or distribution",
+"When the assured elects to use a carrying vehicle or container for storage other than in the ordinary course of transit",
+"Expiry of 30 days after discharge from the overseas vessel at the final port"
+],
+"a": 3,
+"e": "The fourth terminating event is the expiry of 60 days (not 30) after completion of discharge overside from the overseas vessel at the final port of discharge. The clause is \"whichever shall first occur\" – so goods lying at the port for 61 days are uninsured even if they have not reached the warehouse.",
+"d": "m",
+"n": 25
+},
+{
+"topic": "Duration – inland transit clauses",
+"t": "Under the Inland Transit (Rail/Road/Air) Clauses 2010, cover terminates after arrival of the vehicle or wagon at the destination town on the expiry of:",
+"o": [
+"7 days",
+"15 days",
+"30 days",
+"60 days"
+],
+"a": 0,
+"e": "Inland transits are short, so the tail is 7 days after arrival of the railway wagon at the destination station, the vehicle at the destination town, or unloading from the aircraft – or on delivery to the consignee's warehouse, whichever is earlier. The 2010 clauses also added courier transits and the \"first moved for loading\" attachment.",
+"d": "m",
+"n": 26
+},
+{
+"topic": "Duration – termination point case",
+"t": "An invoice named the place of delivery as \"Qingdao Port, China\". The certificate of insurance described the voyage \"Kolkata to Qingdao Port\" but added \"from shipper's warehouse to buyer's warehouse\". Wet damage was found at the buyer's warehouse. Cover terminated:",
+"o": [
+"At Qingdao Port, as per the invoice",
+"At the buyer's warehouse – the contract of insurance, not the commercial invoice, defines the destination, and the certificate expressly extended cover to the buyer's warehouse",
+"On discharge from the vessel",
+"60 days after loading"
+],
+"a": 1,
+"e": "The transit clause terminates cover at \"the destination named in the contract of insurance\". The invoice is evidence of the sale terms (and of interest), but the policy or certificate governs the duration. By writing \"to buyer's warehouse\" the insurer extended the destination, and the loss discovered there is within the period – subject to proof that the damage occurred in transit.",
+"d": "m",
+"n": 27
+},
+{
+"topic": "Duration – ordinary course of transit",
+"t": "A trailer arrived at a depot after closing hours and parked outside the gate overnight, where a battery fire destroyed the container. Was the detention \"in the ordinary course of transit\"?",
+"o": [
+"No – any stoppage ends cover",
+"Yes – a short, unavoidable halt incidental to the journey (waiting for the depot to open) is within the ordinary course of transit, so the fire is covered; it is the assured's election to store that ends cover, not the carrier's operational delay",
+"Only if the depot was insured",
+"No, because the fire started in the vehicle"
+],
+"a": 1,
+"e": "The ordinary course of transit includes customary and unavoidable halts – overnight stops, awaiting customs, waiting for the consignee to open. What ends cover is the assured choosing to use a vehicle or container for storage, or diverting the goods from the journey. A fire from the truck's own battery is an accidental external cause under all-risks terms.",
+"d": "t",
+"n": 28
+},
+{
+"topic": "Duration – unloading at consignee",
+"t": "On arrival at the consignee's premises the trailer waited for de-stuffing; while unloading, the cargo was dropped and damaged. The claim is:",
+"o": [
+"Not payable, as the transit had ended on arrival",
+"Payable – cover continues until completion of unloading at the final warehouse, so damage during unloading is within the policy (where loading/unloading risks are covered under the terms)",
+"Payable only against the stevedores",
+"Payable only if a surveyor was present"
+],
+"a": 1,
+"e": "Clause 8 ends cover on \"completion of unloading\" at the destination warehouse, so unloading itself is inside the period. Under ICC (A) the dropping is an accidental cause; under ITC (B) or (C) the assured needs loading/unloading cover expressly included. Prompt notice to the carrier and a joint survey protect recovery rights.",
+"d": "t",
+"n": 29
+},
+{
+"topic": "Duration – heavy-lift case",
+"t": "A 350-ton diesel engine insured under ITC (B) with loading/unloading and supervision conditions was moved 3–5 km from the port to a college. The trailer sank the road, waited seven days, then overturned on soft ground near the installation bed. The surveyor recommended settlement. The key issues an adjuster must examine are:",
+"o": [
+"Only whether the premium was paid",
+"Whether the loss occurred within the duration of transit (the halts were forced and incidental, not storage by election), whether the overturning is a peril covered under ITC (B), and whether the supervision warranty and route-survey conditions were complied with",
+"Whether the college had a fire policy",
+"Whether the engine was new"
+],
+"a": 1,
+"e": "The case gathers the principles: duration (forced detention on the route does not end transit), coverage (overturning of the land conveyage is a named peril under ITC (B)), and warranties (supervision during loading and unloading, which were complied with). Where all three are satisfied the claim is payable even though the loss occurred almost at the destination.",
+"d": "m",
+"n": 30
+},
+{
+"topic": "ICC (C) – overturning case",
+"t": "Food products insured under ICC (C) were being carried by road when the vehicle overturned; the cargo fell on the ground and bystanders carried some of it away. Which part of the loss is recoverable under ICC (C)?",
+"o": [
+"Nothing – theft is excluded",
+"The loss or damage reasonably attributable to the overturning of the land conveyance is covered; the loss by pilferage after the accident is not a named peril under ICC (C) and is recoverable only if theft/pilferage was added or ICC (A) was taken",
+"Only the theft",
+"The whole loss, since the overturning started it"
+],
+"a": 1,
+"e": "ICC (C) is a named-perils cover: fire, explosion, stranding, sinking, capsizing, overturning or derailment of land conveyance, collision, discharge at a port of distress, general average sacrifice and jettison. Theft and pilferage are not in the list, so losses from looting after the accident need ICC (A) or a theft extension. Adjusters separate the two causes.",
+"d": "t",
+"n": 31
+},
+{
+"topic": "Open policy vs open cover",
+"t": "The difference between a marine open policy and an open cover is that:",
+"o": [
+"They are identical",
+"An open policy is a stamped, legally enforceable policy for an agreed sum insured, declared against as shipments are made; an open cover is an agreement to insure declared shipments within limits, under which certificates or policies are issued for each declaration",
+"Open cover is for imports only",
+"Open policy is for one shipment"
+],
+"a": 1,
+"e": "Both automate regular shipments. The open policy (common for inland transits) is issued for a sum insured that reduces as declarations are made and is renewed when exhausted; the open cover is typically annual, for exports and imports, with per-bottom and per-location limits, and each shipment gets its own certificate for the bank. Both require declaration of all shipments – good faith continues.",
+"d": "e",
+"n": 32
+},
+{
+"topic": "Sales turnover policy",
+"t": "A marine sales-turnover policy differs from an open policy in that:",
+"o": [
+"Premium is charged on each declaration",
+"Premium is charged on the insured's annual sales turnover (and purchases, as agreed), covering all transits incidental to the business without shipment-wise declarations",
+"It covers only exports",
+"It has no deductible"
+],
+"a": 1,
+"e": "Turnover policies suit manufacturers with thousands of small despatches. The rate is applied to projected turnover, adjusted at year end; all incidental transits – raw materials in, finished goods out, inter-factory moves – are automatically covered within per-sending limits. It is simpler to administer but needs accurate turnover and a clear description of covered transits.",
+"d": "m",
+"n": 33
+},
+{
+"topic": "Stock throughput policy",
+"t": "A stock throughput policy (STP) covers:",
+"o": [
+"Only ocean transits",
+"Goods from the raw-material stage through transit, processing and storage to final delivery, combining marine transit and storage (stock) covers under one policy to avoid gaps and disputes about where transit ended",
+"Only finished goods in a warehouse",
+"The vessel"
+],
+"a": 1,
+"e": "Disputes about whether a loss occurred \"in transit\" or \"in storage\" are eliminated when one policy covers the whole flow. STPs are placed for large corporates with distributed inventory, often on all-risks terms with agreed location limits, and are a marine market product even though much of the exposure is static stock.",
+"d": "m",
+"n": 34
+},
+{
+"topic": "Claims – notice and survey",
+"t": "On discovering damage to cargo at destination, the consignee should:",
+"o": [
+"Wait for the insurer to visit",
+"Give immediate notice to the insurer or its claims agent, lodge a monetary claim on the carrier within the time limit, call for a joint survey where possible, and preserve recovery rights against third parties",
+"Sell the goods immediately",
+"Repair without informing anyone"
+],
+"a": 1,
+"e": "The assured must minimise the loss (sue and labour) and protect subrogation rights (Clause 16). Missing the carrier's notice period – 3 days for sea carriers under Hague-Visby for non-apparent damage, 7 days for air, and the time limits under the Carriage by Road Act and Railways Act – may prejudice recovery and the claim.",
+"d": "m",
+"n": 35
+},
+{
+"topic": "Recoveries – carriers' time limits",
+"t": "Under the Carriage by Road Act 2007, a notice of loss or damage must be given to the common carrier within:",
+"o": [
+"3 days",
+"30 days of the date of receipt of goods",
+"180 days",
+"2 years"
+],
+"a": 1,
+"e": "The Carriage by Road Act (which replaced the Carriers Act 1865) requires notice within 30 days and the suit to be filed within the Limitation Act period. For sea carriage under Hague-Visby, suit must be brought within one year of delivery; for air under the Montreal Convention within two years, with written complaint within 7 days (damage) or 21 days (delay). Insurers' recovery departments track these dates.",
+"d": "t",
+"n": 36
+},
+{
+"topic": "General average",
+"t": "General average is:",
+"o": [
+"The average of all claims in a year",
+"A loss caused by an intentional and reasonable sacrifice or expenditure made for the common safety of ship and cargo in a peril, which all interests saved share proportionately",
+"Damage to one consignment only",
+"A deduction for under-insurance"
+],
+"a": 1,
+"e": "If cargo is jettisoned to refloat a stranded ship, the owner of the jettisoned cargo is compensated by contributions from the ship, the freight and all other cargo saved. The York-Antwerp Rules govern adjustment; cargo policies pay the assured's general average contribution (ICC Clause 2), and average bonds and guarantees are needed to release cargo.",
+"d": "e",
+"n": 37
+},
+{
+"topic": "Particular average",
+"t": "\"Particular average\" in marine insurance means:",
+"o": [
+"A loss shared by all interests",
+"A partial loss of the subject matter caused by an insured peril that falls on the owner of that property alone – for example sea-water damage to one consignment",
+"A total loss",
+"A deductible"
+],
+"a": 1,
+"e": "Particular average is simply partial loss; it is contrasted with general average (shared) and with total loss. Under a valued cargo policy, particular average is paid in the proportion that the depreciation bears to the sound value, applied to the insured value. Particular charges (survey fees, reconditioning) are separate from average.",
+"d": "e",
+"n": 38
+},
+{
+"topic": "Constructive total loss",
+"t": "Cargo is a constructive total loss when:",
+"o": [
+"It is slightly damaged",
+"An actual total loss appears unavoidable, or the cost of recovering, reconditioning and forwarding it to destination would exceed its value on arrival, so the assured abandons it to the insurer and claims a total loss",
+"The vessel is delayed",
+"The buyer refuses delivery"
+],
+"a": 1,
+"e": "CTL lets the assured stop throwing good money after bad. A notice of abandonment must be given to the insurer (section 62) promptly; if accepted, the insurer takes the goods and pays the insured value. Actual total loss needs no notice – the goods are destroyed or irretrievably lost.",
+"d": "e",
+"n": 39
+},
+{
+"topic": "Sue and labour",
+"t": "The \"sue and labour\" (duty of assured / minimising losses) clause requires the assured to:",
+"o": [
+"Sue the carrier before claiming",
+"Take reasonable measures to avert or minimise a loss covered by the insurance, and the insurer reimburses the reasonable expenses so incurred in addition to the claim",
+"Pay all legal costs",
+"Abandon the cargo"
+],
+"a": 1,
+"e": "Reconditioning wet cargo, re-bagging spilled goods or forwarding goods from an intermediate port after the carrier abandons the voyage are sue-and-labour expenses, recoverable even if they push the total above the sum insured. The clause (ICC Clause 16) also obliges the assured to preserve rights against carriers and bailees.",
+"d": "e",
+"n": 40
+},
+{
+"topic": "Marine – insurable value of freight",
+"t": "Freight is insurable as a marine interest because:",
+"o": [
+"It is paid by the insurer",
+"The ship-owner or charterer may lose the freight (payment for carriage) if the goods or ship are lost before delivery, where freight is payable on delivery",
+"Freight is always prepaid",
+"It is a tax"
+],
+"a": 1,
+"e": "Section 3 includes \"the earning of freight\" as a marine adventure. Where freight is at the ship-owner's risk (payable on delivery), he insures it; where it is prepaid and non-returnable, the cargo owner includes it in the cargo value. Advance freight and disbursements are insured under hull-related policies.",
+"d": "m",
+"n": 41
+},
+{
+"topic": "Marine – certificate of insurance",
+"t": "A marine certificate of insurance issued under an open cover serves to:",
+"o": [
+"Replace the bill of lading",
+"Evidence that the shipment is insured under the open cover, in a form negotiable with the shipping documents so that the bank or the buyer can claim at destination",
+"Fix the freight",
+"Prove ownership of the vessel"
+],
+"a": 1,
+"e": "Letters of credit under UCP 600 require an insurance document (policy or certificate, not a cover note) issued and signed by the insurer or its agent, for at least 110% of CIF value, in the currency of the credit, dated no later than shipment. The certificate is assignable to the consignee, who presents it with the claim.",
+"d": "m",
+"n": 42
+},
+{
+"topic": "Marine – UCP 600 insurance document",
+"t": "Under UCP 600, which insurance document is NOT acceptable under a documentary credit?",
+"o": [
+"An insurance policy",
+"An insurance certificate under an open cover",
+"A cover note",
+"A declaration under an open cover, pre-signed by the insurer"
+],
+"a": 2,
+"e": "Article 28 of UCP 600 accepts a policy, a certificate or a declaration under an open cover, but expressly rejects cover notes because they are provisional. The document must cover at least 110% of CIF/CIP value, be in the credit's currency, show the risks required, and not be dated later than the date of shipment unless it shows cover from that date.",
+"d": "m",
+"n": 43
+},
+{
+"topic": "Marine – deductible vs franchise",
+"t": "A \"franchise\" in a marine policy differs from an \"excess\" in that:",
+"o": [
+"They are the same",
+"With a franchise, once the loss exceeds the stated percentage the whole loss is paid; with an excess, the stated amount is always deducted from every claim",
+"An excess is paid by the insurer",
+"A franchise applies only to total loss"
+],
+"a": 1,
+"e": "A 3% franchise means a 2% loss is not paid but a 4% loss is paid in full; a 3% excess means a 4% loss is paid at 1%. Franchises discourage small claims without penalising larger ones; excesses reduce every claim. The old SG form used franchises for particular average; modern policies mostly use excesses.",
+"d": "e",
+"n": 44
+},
+{
+"topic": "Marine – maritime fraud",
+"t": "A common form of maritime fraud involving documents is:",
+"o": [
+"General average",
+"Presenting forged or back-dated bills of lading for goods never shipped, to obtain payment under a letter of credit or to claim on cargo insurance",
+"Jettison",
+"Salvage award"
+],
+"a": 1,
+"e": "Documentary fraud exploits the fact that banks deal in documents, not goods. Other frauds include scuttling over-insured vessels, phantom ships, cargo substitution and deviation to sell cargo. Underwriters guard against them through due diligence on assureds, vessels (age, class, flag) and the plausibility of voyage and value.",
+"d": "m",
+"n": 45
+},
+{
+"topic": "Marine – vessel classification",
+"t": "Why do cargo underwriters impose a classification clause or over-age premium on carrying vessels?",
+"o": [
+"To increase paperwork",
+"Because the risk of loss rises sharply with unclassified or old vessels; cover applies at agreed rates only for vessels classed with an approved classification society and within the age limit, otherwise an additional premium is charged",
+"Because the law requires it",
+"To favour Indian vessels"
+],
+"a": 1,
+"e": "The Institute Classification Clause ties the agreed premium to vessels classed with IACS members and not over a stated age (commonly 15 years, with extensions for liner vessels). Shipment on an unclassed or over-age vessel is not excluded but attracts additional premium – and non-disclosure of such a vessel can be a breach of good faith.",
+"d": "m",
+"n": 46
+},
+{
+"topic": "Marine – multi-transit storage",
+"t": "Under a marine open policy with \"intermediate storage\" cover, the storage leg is typically limited to:",
+"o": [
+"Unlimited duration on all-risks terms",
+"A stated number of days (for example 56) and often restricted perils (fire and allied perils), with a location limit per storage point",
+"Storage at sea only",
+"No storage is ever covered"
+],
+"a": 1,
+"e": "Storage is not a transit risk, so marine underwriters admit it only within defined limits – a maximum period, a maximum value at any one location and a narrower peril set – and often with reinsurance treaty constraints. Exceeding the period or limit leaves the goods uninsured, which is why distribution businesses prefer stock-throughput policies.",
+"d": "m",
+"n": 47
+},
+{
+"topic": "Marine – conclusion of the sale terms",
+"t": "Which Incoterm places the obligation to insure on the seller for the buyer's benefit?",
+"o": [
+"FOB",
+"CFR",
+"CIF (and CIP)",
+"EXW"
+],
+"a": 2,
+"e": "Only CIF (sea) and CIP (any mode) require the seller to procure insurance for the buyer. Under FOB and CFR the buyer insures; under EXW the buyer takes risk from the seller's door and insures everything; under DAP/DDP the seller bears risk to destination and insures for itself. The \"I\" in the acronym is the clue.",
+"d": "e",
+"n": 48
+},
+{
+"topic": "ICC (A) – exclusions",
+"t": "Which of the following is excluded even under Institute Cargo Clauses (A)?",
+"o": [
+"Theft and pilferage",
+"Loss caused by wilful misconduct of the assured, ordinary leakage or wear and tear, insufficiency of packing, inherent vice, delay, insolvency of carriers, and war and strikes (unless added)",
+"Overturning of the land conveyance",
+"Sea-water entry after a collision"
+],
+"a": 1,
+"e": "\"All risks\" covers fortuitous external causes, so theft, pilferage, non-delivery and handling damage are in. What stays out is the general exclusions of Clause 4 (misconduct, leakage, packing, inherent vice, delay, insolvency, nuclear), the unseaworthiness exclusion of Clause 5, and war and strikes of Clauses 6 and 7 – the last two being covered by the separate Institute War and Strikes Clauses at additional premium.",
+"d": "m",
+"n": 49
+},
+{
+"topic": "War and SRCC",
+"t": "War risks and strikes, riots and civil commotion (SRCC) risks on cargo are:",
+"o": [
+"Automatically included in ICC (A)",
+"Excluded from ICC (A), (B) and (C) and insured separately under the Institute War Clauses (Cargo) and Institute Strikes Clauses (Cargo), with war cover attaching only while the goods are waterborne (plus limited time on land at ports)",
+"Uninsurable",
+"Covered only by the Government"
+],
+"a": 1,
+"e": "War cover on cargo follows the \"waterborne agreement\" – it attaches when the goods are loaded on the overseas vessel and ends on discharge or 15 days after arrival, whichever first, because war risk accumulations on land are not insurable in the private market. Strikes cover follows the ordinary transit duration. Premiums are revised by the market as conflicts arise.",
+"d": "m",
+"n": 50
+}
+]
