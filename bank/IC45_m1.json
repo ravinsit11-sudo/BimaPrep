@@ -11,7 +11,7 @@
 "Unearned premium reserve"
 ],
 "a": 4,
-"e": "Correct answer: Unearned premium reserve (from the IC45 question bank)."
+"e": "Premium is received in advance for a year of cover, but it is \"earned\" only as the days of cover pass. The part relating to the unexpired period is a liability – the insurer still owes the service – and is carried as the Unearned Premium Reserve. Loss reserves are for claims; the combined ratio is a performance measure, not a liability."
 },
 {
 "n": 2,
@@ -25,7 +25,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "A declaration policy suits stocks whose quantity fluctuates markedly (godowns, warehouses): the insured takes cover for the maximum value, declares the actual stock monthly, and the premium is adjusted at the end on the average declared. So statement III is true; a declaration is essential (II false) and the policy has nothing to do with total loss being impossible – that is the logic of a first-loss policy (I false)."
 },
 {
 "n": 3,
@@ -39,21 +39,21 @@
 "Underwriting philosophy of the company"
 ],
 "a": 4,
-"e": "Correct answer: Underwriting philosophy of the company (from the IC45 question bank)."
+"e": "An underwriter works with tools that discipline risk selection: the company's underwriting philosophy (what it will write, at what price, with what limits), underwriting manuals, rating plans, inspection reports and reinsurance. Public opinion, customer feedback or macro forecasts may inform strategy but are not tools for evaluating a risk; the claims settlement ratio measures service, not risk."
 },
 {
 "n": 4,
 "topic": "General Insurance Underwriting",
 "t": "Identify the class of insurance against which the risk mentioned below can be categorised. Risk: Perishable goods and sea foods etc.",
 "o": [
-"Fire / ?????",
-"Marine / ????",
-"Miscellaneous / ?????",
-"Liability / ?????",
-"Personal / ????"
+"Fire",
+"Marine",
+"Miscellaneous",
+"Liability",
+"Personal"
 ],
 "a": 1,
-"e": "Correct answer: Marine / ???? (from the IC45 question bank)."
+"e": "Perishable goods and sea foods are typically insured while in transit by sea, air or road – against the perils of the voyage, refrigeration failure and delay – which is marine cargo insurance. Fire covers property at a fixed location; miscellaneous, liability and personal classes do not deal with goods in transit."
 },
 {
 "n": 5,
@@ -67,7 +67,7 @@
 "Personal"
 ],
 "a": 1,
-"e": "Correct answer: Marine (from the IC45 question bank)."
+"e": "Second-hand machinery moving from seller to buyer is exposed to breakage during loading, carriage and unloading; that transit exposure is insured under a marine (inland or ocean) cargo policy with a breakage extension. Once installed and operating, breakage would fall under the engineering class (machinery breakdown), not fire."
 },
 {
 "n": 6,
@@ -81,7 +81,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Motor rating factors describe the vehicle and its use: insured's declared value, cubic capacity or carrying capacity, zone of registration, age of the vehicle, and – through NCB – claims experience. Garaging/parking conditions bear on theft and damage risk, so statement III can be relevant; the insured's income and language never affect the rate."
 },
 {
 "n": 7,
@@ -95,7 +95,7 @@
 "II and III"
 ],
 "a": 0,
-"e": "Correct answer: I only (from the IC45 question bank)."
+"e": "The Standard Fire and Special Perils policy has two kinds of exclusions. General exclusions apply to the whole policy – war and allied perils, nuclear risks, pollution and contamination, consequential loss, and the first ₹10,000 of each claim (now replaced by scale deductibles). Subterranean fire and spontaneous combustion are excluded too, but as peril-specific exclusions within the \"fire\" peril, not general exclusions – hence only I. \"Property damage\" is the subject of cover, not an exclusion."
 },
 {
 "n": 8,
@@ -109,7 +109,7 @@
 "II and III"
 ],
 "a": 0,
-"e": "Correct answer: I only (from the IC45 question bank)."
+"e": "Schedule rating starts from a base rate for the class and then adjusts it for the features of the particular risk: credits (reductions) for good construction, protection, housekeeping and management, and debits (loadings) for adverse features. The question asks what good features earn – rate credits. Debits and loadings are the response to poor features."
 },
 {
 "n": 9,
@@ -123,7 +123,7 @@
 "I and II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "General insurance insures property, liability and personal (accident, health, travel) risks – anything other than life contingencies. Life is the domain of life insurers, and stock-market volatility is a speculative risk (chance of gain as well as loss) that is uninsurable. Only personal risks (III) belong to general insurance."
 },
 {
 "n": 10,
@@ -137,7 +137,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "The loss ratio is incurred claims divided by earned premium. It falls when claims fall relative to premium – which strict underwriting (better selection, correct pricing, deductibles) achieves. Controlling expenses improves the expense ratio, not the loss ratio; lowering written premium would raise the loss ratio."
 },
 {
 "n": 11,
@@ -151,7 +151,7 @@
 "Death"
 ],
 "a": 0,
-"e": "Correct answer: Manufacturing plant burning down (from the IC45 question bank)."
+"e": "Risks are classified by what is lost. A plant burning down is loss of property (property risk); lost profits from stoppage is a consequential or business-interruption risk; disability and death are personal risks; a third-party claim is a liability risk. Each class has its own policy form and underwriting approach."
 },
 {
 "n": 12,
@@ -165,7 +165,7 @@
 "50"
 ],
 "a": 2,
-"e": "Correct answer: 30 (from the IC45 question bank)."
+"e": "The IRDAI surveyor regulations require a surveyor to submit the report to the insurer within 30 days of appointment (extendable in complex cases, with reasons, to a maximum of 90 days as the regulations allow), so that claims are not held up by survey delays. The insurer must then decide the claim within 30 days of the report."
 },
 {
 "n": 13,
@@ -179,21 +179,21 @@
 "Incurred losses * Earned Premium"
 ],
 "a": 1,
-"e": "Correct answer: (Incurred losses/Earned Premium)*100 (from the IC45 question bank)."
+"e": "Loss ratio = (incurred losses ÷ earned premium) × 100, expressed as a percentage – for example 65%. Incurred losses include paid claims plus the change in outstanding reserves; earned premium (not written) is the denominator because it matches the period the claims belong to. Adding, subtracting or multiplying the two gives no meaningful measure."
 },
 {
 "n": 14,
 "topic": "General Insurance Underwriting",
 "t": "Which among the following is a feature of underwriting? <br><br>I: Risk elimination <br>II: Promoting business growth <br>III: To  ensure that the insurance business is conducted on sound lines",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"II and III / II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only / ???? III (from the IC45 question bank)."
+"e": "Underwriting is the selection and pricing of risks so that the insurance business is conducted on sound lines – the pool stays solvent and premiums are adequate and fair. It cannot eliminate risk (insurance transfers risk, it does not remove it) and its purpose is sound acceptance rather than growth for its own sake; growth is a marketing objective."
 },
 {
 "n": 15,
@@ -207,7 +207,7 @@
 "I and II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Under an all-risks policy the insured need only show a fortuitous loss; the insurer must prove an exclusion applies – so the burden is largely on the insurer (I false). Because all causes not excluded are covered, an unnamed peril is still covered (II false). Certain exclusions can be bought back for extra premium, called buy-back covers (III true)."
 },
 {
 "n": 16,
@@ -221,7 +221,7 @@
 "Proposal will be declined"
 ],
 "a": 4,
-"e": "Correct answer: Proposal will be declined (from the IC45 question bank)."
+"e": "Health underwriting classifies proposals by medical risk: preferred, standard, sub-standard (accepted with loading or exclusion) or declined. A current diagnosis of cancer makes the risk a near-certainty of large claims, which falls outside insurable limits, so the proposal is declined. After treatment and a cancer-free period, cover may be considered with exclusions."
 },
 {
 "n": 17,
@@ -235,21 +235,21 @@
 "90"
 ],
 "a": 2,
-"e": "Correct answer: 30 (from the IC45 question bank)."
+"e": "A cover note is temporary evidence of insurance issued while the policy is being prepared – in fire practice it is generally valid for 30 days (motor cover notes under the Tariff run for 60 days). It confirms the risk is held covered on the terms indicated and lapses when the policy is issued or the period ends."
 },
 {
 "n": 18,
 "topic": "General Insurance Underwriting",
 "t": "Identify the details that are to be mentioned to the controlling office while referring extra hazardous risks. <br><br>I: Completed claim form  <br>II: Solvency ratio of the operating office <br>III: Past loss experience",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"I, II and III / I ?? II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"I, II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only / ???? III (from the IC45 question bank)."
+"e": "Extra-hazardous risks beyond the operating office's authority are referred upward with the information the controlling office needs to decide: full details of the risk, the proposal, inspection report and the past loss experience of the insured. A claim form is irrelevant at proposal stage and the solvency ratio is a company-level figure, not a risk detail."
 },
 {
 "n": 19,
@@ -263,21 +263,21 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Underwriting cost falls when routine decisions are automated and only exceptions reach an underwriter – sophisticated business rules at the point of sale do that. Good manuals help consistency but still need manual work; class rating \"for all scenarios\" would misprice heterogeneous risks and raise claim costs, so it is not a sound strategy."
 },
 {
 "n": 20,
 "topic": "General Insurance Underwriting",
 "t": "Which among the following is a STEP in the selection of risks process? <br><br>I: Securing factual information from the Proposer via the  proposal form <br>II: Calculating a price to cover the risk <br>III: Classifying the risk",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"I, II and III / I ?? II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"I, II and III"
 ],
 "a": 0,
-"e": "Correct answer: I only / ???? I (from the IC45 question bank)."
+"e": "Selection of risks begins with obtaining factual information from the proposer through the proposal form (plus inspection and other sources), then evaluating and classifying the risk, deciding acceptance and terms, and finally pricing. Classifying and pricing come later; the question asks which option is a step of selection \"I only\" as the bank frames the first step."
 },
 {
 "n": 21,
@@ -291,7 +291,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Premium has three elements: expected claims (pure premium), expenses, and a margin for profit and contingencies. The profit element is set by the company's own objective for return on the business, within what the market will bear; it is not dictated by competitors or by the size of the pool, though both constrain it."
 },
 {
 "n": 22,
@@ -305,7 +305,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Under IRDAI's corporate-governance requirements the Board approves an underwriting policy that defines the company's own risk appetite, classes and limits, authority levels and, importantly, the procedure for reporting to the Board on how management is performing in underwriting. The sector's philosophy and hypothetical future lines are not what the policy must cover."
 },
 {
 "n": 23,
@@ -319,7 +319,7 @@
 "II and III"
 ],
 "a": 4,
-"e": "Correct answer: II and III (from the IC45 question bank)."
+"e": "Underwriting decisions are only as good as the information behind them. Faulty information enters through incomplete or wrong disclosure by the proposer and through careless capture or processing of the information inside the insurer. An inappropriate rate structure is a pricing problem, not an information problem."
 },
 {
 "n": 24,
@@ -333,7 +333,7 @@
 "I and II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "The proposal form captures the facts the underwriter needs: identity, description of the subject matter, its physical features – both favourable (fire-fighting equipment, security) and adverse (hazardous processes, poor construction) – past losses and previous insurance. Bank guarantees and surety bonds are instruments of other transactions, not contents of a proposal."
 },
 {
 "n": 25,
@@ -347,21 +347,21 @@
 "Agent"
 ],
 "a": 1,
-"e": "Correct answer: Insured (from the IC45 question bank)."
+"e": "The insured (or assured) is the person whose life or property is at risk and who buys the policy; the insurer (assurer) is the company that accepts the risk; the regulator supervises; the agent intermediates. These terms recur throughout the paper, so keep the roles straight."
 },
 {
 "n": 26,
 "topic": "General Insurance Underwriting",
 "t": "Which among the following is an important factor to be considered while underwriting? <br><br>I: Equity and sustainability <br>II:  Protection of consumers long term interest <br>III: Regulatory compliance",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"I, II and III / II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"I, II and III"
 ],
 "a": 4,
-"e": "Correct answer: I, II and III / II ?? III (from the IC45 question bank)."
+"e": "Sound underwriting balances three things: equity and sustainability (each class pays a fair rate that keeps the pool solvent), protection of consumers' long-term interests (cover that stays available and affordable), and regulatory compliance (products, rates and practices within IRDAI's rules). All three are important, so I, II and III."
 },
 {
 "n": 27,
@@ -375,7 +375,7 @@
 "Death"
 ],
 "a": 3,
-"e": "Correct answer: Disability as a result of an accident (from the IC45 question bank)."
+"e": "Personal risks are those that affect the person – death, disability, illness, accident – as opposed to property risks (plant burning), consequential risks (lost profits) and liability risks (third-party claims). Disability from an accident is a personal risk, insured under personal accident policies."
 },
 {
 "n": 28,
@@ -389,7 +389,7 @@
 "Become the market leader"
 ],
 "a": 3,
-"e": "Correct answer: Increasing market share (from the IC45 question bank)."
+"e": "The study text describes the industry's shift from \"finding the optimal premium\" to \"managing the customer relationship\" as a sequence: identify low-risk customers, adjust their premiums to retain them, improve retention, and then – the fourth step – increase market share through that loyal base, leading ultimately to market leadership."
 },
 {
 "n": 29,
@@ -403,7 +403,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Rate increases are a legitimate response to poor results, but they act slowly: premium is earned over the policy year, so the effect on the loss ratio shows only in future accounting periods (III true). Rates can be revised after launch under file-and-use (I false), and an increase need not be tied to wider cover (II false)."
 },
 {
 "n": 30,
@@ -417,21 +417,21 @@
 "Realtor"
 ],
 "a": 0,
-"e": "Correct answer: Insurer (from the IC45 question bank)."
+"e": "The insurer is the company that designs products, underwrites (endorses) and sells policies and pays claims. The insured buys cover, the regulator supervises, a broker intermediates on behalf of the client, and a realtor deals in property – an obvious distractor."
 },
 {
 "n": 31,
 "topic": "General Insurance Underwriting",
 "t": "Which among the following is exclusion under marine insurance for the proposal mentioned below? Proposal: Refrigerators and air  conditioners <br><br>I: Damage due to water <br>II: Loss as a result of sunken cargo <br>III: Denting and scratching",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"II and III / II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only / ???? III (from the IC45 question bank)."
+"e": "Marine cargo cover for refrigerators and air conditioners is normally on restricted terms: denting, scratching and chipping are excluded because such goods are prone to cosmetic damage in handling and the loss is hard to attribute. Water damage and loss with the sunken vessel are classic insured marine perils, not exclusions."
 },
 {
 "n": 32,
@@ -445,21 +445,21 @@
 "Premium is hiked by 10% in case of claim"
 ],
 "a": 1,
-"e": "Correct answer: Insurer pays 90% of loss amount (from the IC45 question bank)."
+"e": "A percentage deductible means the insured bears that percentage of each loss and the insurer pays the balance. With a 10% deductible the insurer pays 90% of the loss amount. Deductibles relate to the loss, not the premium, and are not a premium loading."
 },
 {
 "n": 33,
 "topic": "General Insurance Underwriting",
 "t": "Identify the purpose of ratemaking from the list of options mentioned below. <br><br>I: Sell the most number of policies <br>II: Provide  sufficient income to pay for current expenses <br>III: Provide sufficient income to pay for the projected claims based on both experience and exposures",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"I, II and III / I ?? II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"I, II and III"
 ],
 "a": 4,
-"e": "Correct answer: I, II and III / I ?? II ?? III (from the IC45 question bank)."
+"e": "Rate-making aims to produce premium sufficient to pay projected claims (based on experience and exposures), to meet the insurer's expenses, and to provide a reasonable margin – and rates should be adequate, not excessive and not unfairly discriminatory. Selling the most policies is a sales goal that the text nevertheless lists among the purposes of pricing competitively, hence I, II and III as per the bank."
 },
 {
 "n": 34,
@@ -473,7 +473,7 @@
 "Normal rate for full value of insurance"
 ],
 "a": 4,
-"e": "Correct answer: Normal rate for full value of insurance (from the IC45 question bank)."
+"e": "A first-loss policy insures only a part of the total value (the maximum probable loss) because a total loss is unlikely – for example bulky stock. Rating takes the normal rate for full-value insurance and applies a first-loss scale (a higher percentage of that premium than the proportion insured) to reflect that the insurer still carries most of the loss probability. Location and construction affect the base rate, not the first-loss treatment."
 },
 {
 "n": 35,
@@ -487,7 +487,7 @@
 "Insurance for earthquake risk"
 ],
 "a": 4,
-"e": "Correct answer: Insurance for earthquake risk (from the IC45 question bank)."
+"e": "Exposure rating prices a risk on the characteristics that expose it to loss, used where the insured's own loss history is too thin to be credible – catastrophe perils such as earthquake, where losses are rare but severe. Household, shopkeepers' and health products are class-rated from the pooled experience of many similar risks."
 },
 {
 "n": 36,
@@ -501,21 +501,21 @@
 "Quoted premium"
 ],
 "a": 0,
-"e": "Correct answer: Earned premium (from the IC45 question bank)."
+"e": "Earned premium is the part of the written premium that corresponds to the portion of the policy period that has elapsed – it can be measured on any date in proportion to time. Written premium is the total booked at inception; the unexpired part is unearned and held as reserve."
 },
 {
 "n": 37,
 "topic": "General Insurance Underwriting",
 "t": "Reinsurance is an essential part of underwriting as it is a tool to help the insurer to: <br><br>I: Generate more profits <br>II: Get away  with claims <br>III: Reduce reserve requirements",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"I, II and III / I ?? II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"I, II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only / ???? III (from the IC45 question bank)."
+"e": "Reinsurance lets the insurer accept risks larger than its own capacity, stabilises results and – because the reinsurer carries part of the liabilities – reduces the net reserves and solvency margin the insurer must hold (III). It does not by itself generate profit (it costs premium) and it never relieves the insurer of its obligation to policyholders."
 },
 {
 "n": 38,
@@ -529,7 +529,7 @@
 "Growing need for additional coverage"
 ],
 "a": 4,
-"e": "Correct answer: Growing need for additional coverage (from the IC45 question bank)."
+"e": "The study text identifies emerging challenges in the growing need for additional and new types of coverage – cyber, climate, new technologies, changing risk profiles – which demand product innovation and fresh underwriting approaches. The other options are routine operational goals, not new areas of challenge."
 },
 {
 "n": 39,
@@ -543,7 +543,7 @@
 "72"
 ],
 "a": 4,
-"e": "Correct answer: 72 (from the IC45 question bank)."
+"e": "Under the IRDAI (Protection of Policyholders' Interests) Regulations 2017 a surveyor, where required, must be appointed within 72 hours of receipt of the claim intimation, and the report must follow within 30 days. The 2024 master circular has since tightened motor claims to 24 hours, but the regulation-based answer is 72 hours."
 },
 {
 "n": 40,
@@ -557,7 +557,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Parametric insurance pays a fixed sum when a defined index is triggered (rainfall below a threshold, earthquake above a magnitude) without loss assessment. Because payment does not depend on the insured's actual loss or behaviour, moral hazard is absent (III true); administration is cheap and settlement fast, so I and II are false."
 },
 {
 "n": 41,
@@ -571,7 +571,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Product innovation is driven by changes in the risk profile of customers and society – new technologies, lifestyles, climate, liabilities – which create needs that existing products do not meet. Regulation and taxation shape how products are designed and sold but are not the source of the need for innovation."
 },
 {
 "n": 42,
@@ -585,7 +585,7 @@
 "Use and File laws"
 ],
 "a": 3,
-"e": "Correct answer: File and Use laws (from the IC45 question bank)."
+"e": "Under \"file and use\" the insurer files the product and rates with the regulator and may use them immediately (or after a short waiting period) unless the regulator objects, unlike \"prior approval\" where use must await consent. \"Use and file\" lets the insurer use first and file afterwards; \"open competition\" requires no filing; \"flex rating\" allows changes within a band without approval."
 },
 {
 "n": 43,
@@ -599,7 +599,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Every general insurance policy must state the terms and conditions – the insured, subject matter, perils, sum insured, period, premium, exclusions, conditions and warranties – as the policyholder-protection regulations prescribe. Non-compete and non-disclosure clauses belong to commercial contracts between parties, not to an insurance policy."
 },
 {
 "n": 44,
@@ -613,7 +613,7 @@
 "Re-rating loss prone segments"
 ],
 "a": 4,
-"e": "Correct answer: Re-rating loss prone segments (from the IC45 question bank)."
+"e": "When a segment of the portfolio produces adverse results, the underwriting response is to re-rate it – correct the price to match the exposure, add deductibles or conditions – rather than to decline all claims or all moderate risks, which would be unfair or would shrink the business. Pricing to exposure is the core of underwriting."
 },
 {
 "n": 45,
@@ -627,7 +627,7 @@
 "Liability Insurance"
 ],
 "a": 3,
-"e": "Correct answer: Marine Insurance (from the IC45 question bank)."
+"e": "Fire, miscellaneous, liability and health business require a proposal form as the basis of the contract. Marine cargo is the exception in practice: cover is arranged on a slip, open cover or declaration giving the particulars of the shipment, and the Marine Insurance Act requires only that the policy specify the subject matter – no proposal form is customary."
 },
 {
 "n": 46,
@@ -641,7 +641,7 @@
 "House damage as result of fire"
 ],
 "a": 0,
-"e": "Correct answer: Defective product lawsuit (from the IC45 question bank)."
+"e": "Liability risk is the risk of being legally obliged to compensate others. A lawsuit over a defective product that injured a customer is the classic example (product liability). The other options are property losses or consequential losses to the insured's own business."
 },
 {
 "n": 47,
@@ -655,7 +655,7 @@
 "Granted Coverage"
 ],
 "a": 1,
-"e": "Correct answer: Partial Average Coverage (from the IC45 question bank)."
+"e": "Under a declaration policy the insured must declare the full stock; if at the time of loss the stock on hand exceeds the value declared, the insured is under-declared and bears a proportionate share of the loss – the bank calls this condition \"partial average coverage\", i.e. the average condition applied to the shortfall in declaration."
 },
 {
 "n": 48,
@@ -669,21 +669,21 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Better underwriting management comes from analytics – predictive models and data-driven rules that reduce underwriting risk and speed decisions. Relying on individual judgement alone and seeking approval for every change slow the process and introduce inconsistency, so only III is a strategy for automating and managing underwriting."
 },
 {
 "n": 49,
 "topic": "General Insurance Underwriting",
 "t": "Which among the following is true with regards to Optional renewals? <br><br>I: Renewals are assured without changes to policy  <br>II: Renewals are not guaranteed <br>III: Renewals are subject to re-evaluation of risk by the insurer which can include review of premium and modification of  the terms and conditions",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"II and III / II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only / ???? III (from the IC45 question bank)."
+"e": "An optional (non-guaranteed) renewal means the insurer may re-evaluate the risk at renewal – reviewing the premium and modifying terms and conditions, or declining – so renewals are not assured and not unchanged (II and III true, I false). Guaranteed renewability, by contrast, limits the insurer's right to refuse."
 },
 {
 "n": 50,
@@ -697,6 +697,6 @@
 "Rejection"
 ],
 "a": 1,
-"e": "Correct answer: Underwriting (from the IC45 question bank)."
+"e": "Underwriting is the process of evaluating whether a proposed risk is insurable and on what terms and price – selection, classification and rating. Prospecting is finding customers; acceptance is one possible outcome of underwriting; mitigation and rejection are actions, not the evaluation process."
 }
 ]

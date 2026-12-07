@@ -4,14 +4,14 @@
 "topic": "Health Insurance",
 "t": "Identify the statements that are false with respect to the Health Insurance system of Thailand.<br><br>I. There are three main insurance schemes in Thailand<br>II. Establishments with more than 30 employees are covered under the SSS Scheme<br>III. The unemployed citizens of the country are not covered under any health insurance scheme",
 "o": [
-"Only I / ???? I",
-"I and II / I ??? II",
-"Only III / ???? III",
-"I, II and III / I, II ??? III",
-"II and III / II ??? III"
+"Only I",
+"I and II",
+"Only III",
+"I, II and III",
+"II and III"
 ],
 "a": 4,
-"e": "Correct answer: II and III / II ??? III (from the IC27 question bank)."
+"e": "Thailand has three main schemes (I true). The Social Security Scheme covers all private establishments (originally those with 10+ employees, later extended to all), not only those above 30 (II false, per the bank); the unemployed are covered under the Universal Coverage Scheme (III false). So II and III."
 },
 {
 "n": 2,
@@ -24,7 +24,7 @@
 "This analysis can show the distribution of number"
 ],
 "a": 1,
-"e": "Correct answer: This analysis helps in identifying the frequency and severity of claims from different age bands (from the IC27 question bank)."
+"e": "Claim analysis by age bands identifies the frequency and severity of claims from each age band – the basis for age-based pricing."
 },
 {
 "n": 3,
@@ -38,7 +38,7 @@
 "Social reinsurance"
 ],
 "a": 1,
-"e": "Correct answer: Surplus share reinsurance (from the IC27 question bank)."
+"e": "Ceding all premium above a retention line and recovering the corresponding share of claims is surplus share reinsurance – proportional sharing of the surplus above the insurer's retention."
 },
 {
 "n": 4,
@@ -52,7 +52,7 @@
 "Conventional moral hazard"
 ],
 "a": 2,
-"e": "Correct answer: Demand side moral hazard (from the IC27 question bank)."
+"e": "A consumer using and accepting more health services because insurance will pay (unnecessary tests, longer stays) is demand-side moral hazard; provider over-servicing is supply-side moral hazard."
 },
 {
 "n": 5,
@@ -66,7 +66,7 @@
 "III, I and II"
 ],
 "a": 2,
-"e": "Correct answer: II, I and III (from the IC27 question bank)."
+"e": "Size order: Sub Centre (5,000 population, no beds) < Primary Health Centre (30,000, 4–6 beds) < Community Health Centre (1,20,000, 30 beds). So II, I, III."
 },
 {
 "n": 6,
@@ -80,7 +80,7 @@
 "II and III"
 ],
 "a": 3,
-"e": "Correct answer: I, II and III (from the IC27 question bank)."
+"e": "Chile's system features Fonasa (public fund), Isapres (private insurers) and a mandatory 7% wage contribution by employees and pensioners directed to one or the other. All three."
 },
 {
 "n": 7,
@@ -94,7 +94,7 @@
 "I,II,III and IV"
 ],
 "a": 1,
-"e": "Correct answer: Only IV (from the IC27 question bank)."
+"e": "Low-severity, high-frequency business (health indemnity, hospital cash) is reinsured only at portfolio level through stop loss; high-severity risks need per-risk protection. So only IV."
 },
 {
 "n": 8,
@@ -108,7 +108,7 @@
 "This policy covers medical or non-medical expenses"
 ],
 "a": 3,
-"e": "Correct answer: The premium of this product is decided on the basis of the deductible amount selected by insured (from the IC27 question bank)."
+"e": "Daily hospital cash products are innovative, cover unexpected costs, pay a daily cash benefit for medical or non-medical use. Their premium depends on the daily benefit chosen and age – not on a deductible (that applies to top-up covers) – so that statement is false."
 },
 {
 "n": 9,
@@ -116,13 +116,13 @@
 "t": "Which one of the following is not a feature of the health insurance policy introduced in 1986?",
 "o": [
 "It provides coverage for hospitalisation expenses",
-"It has a pre-defined limit / ?? ??? ??????????????",
-"It excludes pre existing diseases / ???? ?? ??????",
-"It includes maternity / ??????? ?? ????? ???? ???",
-"The limit set is for an annual period / ??????? ??"
+"It has a pre-defined limit",
+"It excludes pre existing diseases",
+"It includes maternity",
+"The limit set is for an annual period"
 ],
 "a": 3,
-"e": "Correct answer: It includes maternity / ??????? ?? ????? ???? ??? (from the IC27 question bank)."
+"e": "Mediclaim (1986) covered hospitalisation expenses up to a pre-defined annual limit and excluded pre-existing diseases; maternity was excluded. So \"includes maternity\" is not a feature."
 },
 {
 "n": 10,
@@ -136,7 +136,7 @@
 "The portion of an insurance written premium which"
 ],
 "a": 1,
-"e": "Correct answer: Reserving for the claims which are incurred but not reported at the end of the accounting period (from the IC27 question bank)."
+"e": "IBNR claims are claims incurred (the event has happened) but not yet reported to the insurer at the accounting date; a reserve must be estimated for them."
 },
 {
 "n": 11,
@@ -150,7 +150,7 @@
 "Mediclaim"
 ],
 "a": 2,
-"e": "Correct answer: National Rural Heath Mission (from the IC27 question bank)."
+"e": "The National Rural Health Mission (2005) was launched to bridge the gap between rural and urban healthcare by strengthening rural infrastructure and manpower (ASHAs, PHCs, untied funds)."
 },
 {
 "n": 12,
@@ -164,7 +164,7 @@
 "Adverse selection"
 ],
 "a": 0,
-"e": "Correct answer: Underwriting (from the IC27 question bank)."
+"e": "Underwriting is the process of risk selection based on the characteristics of the individual or group proposed – the bank's definition."
 },
 {
 "n": 13,
@@ -178,7 +178,7 @@
 "I, II, and III"
 ],
 "a": 3,
-"e": "Correct answer: II and III (from the IC27 question bank)."
+"e": "Investment risk depends on the investment mix and the economic environment (I true). Underwriting practices/risk appetite give rise to insurance risk (II false) and cash-flow mismatch is liquidity risk (III false). So II and III are false."
 },
 {
 "n": 14,
@@ -192,7 +192,7 @@
 "Law of deviation method"
 ],
 "a": 0,
-"e": "Correct answer: Medical Underwriting (from the IC27 question bank)."
+"e": "Examining medical reports/tests before issuing the policy is medical underwriting (as opposed to non-medical underwriting from the proposal form alone)."
 },
 {
 "n": 15,
@@ -206,7 +206,7 @@
 "Business environment risk"
 ],
 "a": 2,
-"e": "Correct answer: Credit risk (from the IC27 question bank)."
+"e": "Risk of default by business associates – providers, suppliers, reinsurers, intermediaries holding premium – is credit (counterparty) risk."
 },
 {
 "n": 16,
@@ -220,7 +220,7 @@
 "Only II"
 ],
 "a": 2,
-"e": "Correct answer: I, II and III (from the IC27 question bank)."
+"e": "Information asymmetry arises because information between insurer and insured is incomplete/non-transparent, insureds often misunderstand their contract's coverage, and insurers cannot fully know a person's health risk. All three."
 },
 {
 "n": 17,
@@ -234,7 +234,7 @@
 "II and III"
 ],
 "a": 0,
-"e": "Correct answer: Only I (from the IC27 question bank)."
+"e": "Cash defalcation (premium collected but not deposited) occurs at the proposal/policy stage; false address for benefit is a claim-stage fraud; sum assured alteration is a contractual-period fraud. So only I."
 },
 {
 "n": 18,
@@ -248,7 +248,7 @@
 "II and III"
 ],
 "a": 1,
-"e": "Correct answer: Only II (from the IC27 question bank)."
+"e": "Submission of false or fabricated claims to obtain benefits occurs at the claim settlement stage, when documents are produced for payment; proposal-stage frauds concern misstatements and contractual-period frauds concern record tampering. So only II."
 },
 {
 "n": 19,
@@ -262,21 +262,21 @@
 "I,II and III"
 ],
 "a": 0,
-"e": "Correct answer: Only I (from the IC27 question bank)."
+"e": "Fixed-benefit covers pay a fixed amount, usually per day of hospitalisation (I). Paying the cost of the ailment is indemnity; paying for loss of earnings/lifestyle is critical illness/disability cover. So only I."
 },
 {
 "n": 20,
 "topic": "Health Insurance",
 "t": "Identify among the following the most dominated insurance product in the Indian market.<BR><BR>I. Hospitalisation insurance<BR>II. Overseas travel insurance<BR>III. Maternity insurance",
 "o": [
-"Both I and II / I ??? II ?????",
-"Both II and III / II ??? III ?????",
-"Only I / ???? I",
-"Only II / ???? II",
-"Only III / ???? III"
+"Both I and II",
+"Both II and III",
+"Only I",
+"Only II",
+"Only III"
 ],
 "a": 2,
-"e": "Correct answer: Only I / ???? I (from the IC27 question bank)."
+"e": "Hospitalisation (indemnity) insurance dominates the Indian health market; overseas travel and maternity covers are niche. So only I."
 },
 {
 "n": 21,
@@ -290,21 +290,21 @@
 "Group size distribution"
 ],
 "a": 4,
-"e": "Correct answer: Group size distribution (from the IC27 question bank)."
+"e": "Group size distribution analysis shows the percentage share of persons under each product category relative to the total."
 },
 {
 "n": 22,
 "topic": "Health Insurance",
 "t": "XYZ Insurance Company wishes to show the percentage completion of payments, based on selected factors, by the end of corresponding number of months for each month of claim occurrence. Suggest a suitable analysis to the insurance company",
 "o": [
-"Payment duration analysis / ?????? ???? ????????",
-"IBNR analysis / ???????? ????????",
+"Payment duration analysis",
+"IBNR analysis",
 "Analysis by diagnosis grouping and provider networ",
-"Claims probability distribution analysis / ???? ??",
-"Age distribution analysis / ??? ????? ????????"
+"Claims probability distribution analysis",
+"Age distribution analysis"
 ],
 "a": 1,
-"e": "Correct answer: IBNR analysis / ???????? ???????? (from the IC27 question bank)."
+"e": "Percentage completion of payments by the end of each subsequent month for every month of claim occurrence is the IBNR (claims development) analysis."
 },
 {
 "n": 23,
@@ -318,7 +318,7 @@
 "Principle of Proximate cause"
 ],
 "a": 3,
-"e": "Correct answer: Principle of Contribution (from the IC27 question bank)."
+"e": "Each insurer bearing the loss in proportion to its sum insured relative to the total insurance is the principle of contribution."
 },
 {
 "n": 24,
@@ -332,7 +332,7 @@
 "Rs 5000 a day"
 ],
 "a": 3,
-"e": "Correct answer: Rs 2000 a day (from the IC27 question bank)."
+"e": "Room rent limit 1% of sum insured per day: 1% of ₹2,00,000 = ₹2,000 per day; any room charged above this is borne by the insured (and proportionate deduction may apply to linked charges)."
 },
 {
 "n": 25,
@@ -346,7 +346,7 @@
 "II and III"
 ],
 "a": 4,
-"e": "Correct answer: II and III (from the IC27 question bank)."
+"e": "Social health insurance is funded by employer/employee contributions (I true). Providers are paid by the funds, not government (II false), and it is a collective, contribution-based system, not an individual purchase (III false). So II and III are false."
 },
 {
 "n": 26,
@@ -360,7 +360,7 @@
 "I,II and III"
 ],
 "a": 2,
-"e": "Correct answer: I and III (from the IC27 question bank)."
+"e": "In reserving, actuaries estimate IBNR reserves and the expected additional payments (IBNER) on claims already reserved by the claims department. Collecting premium is not a reserving function. So I and III."
 },
 {
 "n": 27,
@@ -374,7 +374,7 @@
 "I,II and III"
 ],
 "a": 1,
-"e": "Correct answer: Only III (from the IC27 question bank)."
+"e": "From the consumer protection perspective, the crux is the imbalance of power, information and resources between policyholders and insurers – which regulation seeks to redress. So only III."
 },
 {
 "n": 28,
@@ -388,21 +388,21 @@
 "Government"
 ],
 "a": 1,
-"e": "Correct answer: Insurance company (from the IC27 question bank)."
+"e": "In social reinsurance, the insurance company (acting as reinsurer) designs the product and implements underwriting controls; the NGO only distributes."
 },
 {
 "n": 29,
 "topic": "Health Insurance",
 "t": "The Pharma sector in India is regulated by ______.",
 "o": [
-"Ministry of Health / ????????? ????????",
-"Ministry of Social Welfare / ???? ?????? ????????",
-"Ministry of Labour / ???? ????????",
-"Ministry of Chemicals / ????? ????????",
-"Ministry of Rural and Urban Development / ???????"
+"Ministry of Health",
+"Ministry of Social Welfare",
+"Ministry of Labour",
+"Ministry of Chemicals",
+"Ministry of Rural and Urban Development"
 ],
 "a": 3,
-"e": "Correct answer: Ministry of Chemicals / ????? ???????? (from the IC27 question bank)."
+"e": "The pharmaceutical sector (drug pricing, Department of Pharmaceuticals) is under the Ministry of Chemicals and Fertilizers; drug quality regulation (CDSCO) is under the Health Ministry."
 },
 {
 "n": 30,
@@ -416,7 +416,7 @@
 "I and III"
 ],
 "a": 1,
-"e": "Correct answer: Only II (from the IC27 question bank)."
+"e": "The healthcare provider is the hospital delivering treatment – Gandhi Hospital. Ravi is the insured and ABC Co. the insurer. So only II."
 },
 {
 "n": 31,
@@ -430,21 +430,21 @@
 "I and III"
 ],
 "a": 2,
-"e": "Correct answer: I and II (from the IC27 question bank)."
+"e": "Myocardial infarction is diagnosed from typical clinical symptoms, new ECG changes and raised cardiac enzymes. Histological evidence of malignancy is the criterion for cancer, not MI. So I and II."
 },
 {
 "n": 32,
 "topic": "Health Insurance",
 "t": "Mr. Koshima is a citizen of Japan and aged above 75 years. Under which health programme will he be covered in?",
 "o": [
-"Society Managed Health Insurance Plans / ???? ????",
-"Government managed health insurance / ????? ??????",
-"National Health Insurance / ????????? ????????? ??",
-"Long life medical care system / ???????? ????????",
-"Senior Citizen illness insurance / ?????? ?????? ?"
+"Society Managed Health Insurance Plans",
+"Government managed health insurance",
+"National Health Insurance",
+"Long life medical care system",
+"Senior Citizen illness insurance"
 ],
 "a": 3,
-"e": "Correct answer: Long life medical care system / ???????? ???????? (from the IC27 question bank)."
+"e": "Japanese citizens aged 75 and above are covered under the Long-Life (Late-stage Elderly) Medical Care System, financed by other schemes and government."
 },
 {
 "n": 33,
@@ -458,7 +458,7 @@
 "I, II and III"
 ],
 "a": 0,
-"e": "Correct answer: Only I (from the IC27 question bank)."
+"e": "Enterprise risk management and internal controls are technology/process-interface techniques; doctor seeding and plugging process gaps are human-interface techniques in the bank's classification. So only I."
 },
 {
 "n": 34,
@@ -472,7 +472,7 @@
 "I,II and III"
 ],
 "a": 1,
-"e": "Correct answer: Only III (from the IC27 question bank)."
+"e": "Claims analysis by geographic location points out high-cost locations for revising sales and rating strategies (III); utilisation by sum insured and age-band frequency/severity are other analyses. So only III."
 },
 {
 "n": 35,
@@ -486,7 +486,7 @@
 "I and III"
 ],
 "a": 2,
-"e": "Correct answer: I and II (from the IC27 question bank)."
+"e": "The healthcare provider decides which services the patient uses and what they cost – giving it a major role in health insurance economics (supplier-induced demand). So I and II."
 },
 {
 "n": 36,
@@ -500,21 +500,21 @@
 "Either I or II can be true"
 ],
 "a": 2,
-"e": "Correct answer: Both I and II are true (from the IC27 question bank)."
+"e": "The standard initial waiting period is 30 days (I); specified diseases/procedures carry waiting periods of 12 to 48 months (PED up to 48 months in the bank's regulation, now 36) (II). Both true."
 },
 {
 "n": 37,
 "topic": "Health Insurance",
 "t": "State the term to describe the tendency of the insurer to select and insure the proposer with a low risk as compared to the one with a high risk.",
 "o": [
-"Adverse Selection / ???????? ???",
-"Cherry Picking / ???? ??????",
-"Preferential selection / ???????? ???",
-"Diverse selection / ????? ???",
-"Biased selection / ???????? ???"
+"Adverse Selection",
+"Cherry Picking",
+"Preferential selection",
+"Diverse selection",
+"Biased selection"
 ],
 "a": 1,
-"e": "Correct answer: Cherry Picking / ???? ?????? (from the IC27 question bank)."
+"e": "Cherry picking (cream skimming) is the insurer's tendency to select low-risk proposers and avoid high-risk ones; adverse selection is the opposite tendency on the insured's side."
 },
 {
 "n": 38,
@@ -528,7 +528,7 @@
 "Co-payment for using network hospitals"
 ],
 "a": 0,
-"e": "Correct answer: Introducing clause of waiting period before any benefit commences (from the IC27 question bank)."
+"e": "Room/ICU sub-limits, procedure sub-limits and co-payments contain the insurer's cost. A waiting period defers cover but is not a cost-containment (cost-sharing) mechanism – the exception."
 },
 {
 "n": 39,
@@ -542,7 +542,7 @@
 "I,II and III"
 ],
 "a": 1,
-"e": "Correct answer: Only II (from the IC27 question bank)."
+"e": "Presence of pre-existing diseases is determined from the proposer's personal medical history (past illnesses, treatments, hospitalisations); current status shows present health and financial condition is irrelevant. So only II."
 },
 {
 "n": 40,
@@ -556,7 +556,7 @@
 "I, II, and III"
 ],
 "a": 3,
-"e": "Correct answer: II and III (from the IC27 question bank)."
+"e": "Disputes are adjudicated by the Insurance Ombudsman and civil courts (and consumer fora); IRDAI does not adjudicate individual disputes. So II and III."
 },
 {
 "n": 41,
@@ -570,7 +570,7 @@
 "Either I or II can be true"
 ],
 "a": 2,
-"e": "Correct answer: Both I and II are true (from the IC27 question bank)."
+"e": "PA policies are sold standalone and also as part of packaged health/travel products (and as riders to life policies), covering accidental death and disablement. Both true."
 },
 {
 "n": 42,
@@ -584,7 +584,7 @@
 "Claims probability distribution analysis"
 ],
 "a": 3,
-"e": "Correct answer: IBNR analysis (from the IC27 question bank)."
+"e": "IBNR analysis shows total claims paid to date, estimated outstanding liability and the completion percentage of payments for each occurrence period."
 },
 {
 "n": 43,
@@ -598,7 +598,7 @@
 "High-deductible hospital indemnity covers"
 ],
 "a": 2,
-"e": "Correct answer: Daily hospital cash benefit (from the IC27 question bank)."
+"e": "Employees covered by employer schemes still face incidental costs (attendant's expenses, lost wages); a daily hospital cash benefit meets these."
 },
 {
 "n": 44,
@@ -612,7 +612,7 @@
 "No amount will be compensated as indemnity policie"
 ],
 "a": 1,
-"e": "Correct answer: Rs 30,000 (from the IC27 question bank)."
+"e": "Under an indemnity policy the insured recovers actual expenses up to the sum insured: ₹30,000 incurred within a ₹1 lakh cover → ₹30,000."
 },
 {
 "n": 45,
@@ -626,7 +626,7 @@
 "Surplus share reinsurance"
 ],
 "a": 4,
-"e": "Correct answer: Surplus share reinsurance (from the IC27 question bank)."
+"e": "Ceding all premium above a certain amount (retention) and recovering claims above the corresponding amount proportionally is surplus share reinsurance."
 },
 {
 "n": 46,
@@ -640,7 +640,7 @@
 "I, II and III"
 ],
 "a": 1,
-"e": "Correct answer: Only II (from the IC27 question bank)."
+"e": "Health insurance fraud is committed for financial gain – obtaining money or benefits not legitimately due. So only II."
 },
 {
 "n": 47,
@@ -654,7 +654,7 @@
 "Underwriting frauds"
 ],
 "a": 2,
-"e": "Correct answer: Eligibility fraud (from the IC27 question bank)."
+"e": "Benefit paid to someone not truly eligible, because of non-disclosure by the insured (e.g., a non-dependant shown as dependant), is eligibility fraud – distinct from application fraud (false health declarations) and claim fraud."
 },
 {
 "n": 48,
@@ -668,7 +668,7 @@
 "I, II, and III"
 ],
 "a": 2,
-"e": "Correct answer: I and II (from the IC27 question bank)."
+"e": "Investment risk depends on the investment mix and economic environment (I), and holding long-term debt can create liquidity problems even with good assets (II). A cash-flow mismatch despite profitability is liquidity risk, not investment risk (III). The bank keys I and II."
 },
 {
 "n": 49,
@@ -682,7 +682,7 @@
 "I,II and III"
 ],
 "a": 4,
-"e": "Correct answer: I,II and III (from the IC27 question bank)."
+"e": "The bank treats PA cover as providing for cost of treatment (medical expense extension), and modification of house and vehicle after a disabling accident. All three as keyed."
 },
 {
 "n": 50,
@@ -696,6 +696,6 @@
 "It is rating methodology of insurance sector to pa"
 ],
 "a": 0,
-"e": "Correct answer: It is used to analyse the performance of the entities that provide business to an Insurance company on periodic basis in terms of claims. (from the IC27 question bank)."
+"e": "RAG analysis periodically analyses the claims performance of business sources (agents, brokers, groups, hospitals) and grades them red, amber or green."
 }
 ]

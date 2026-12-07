@@ -4,14 +4,14 @@
 "topic": "Health Insurance",
 "t": "X has taken two hospitalisation indemnity policies, one from ABC Insurance company for a cover of Rs 1,00,000 and another from XYZ Insurance Company for a cover of Rs 1,40,000. X was once hospitalised due to heart attack and incurred hospitalisation expenses of Rs 1,80,000. Under the Principle of Contribution what will be the share of compensation payable by XYZ insurance company?",
 "o": [
-"Rs. 75,000 / ??. 75,000",
-"Rs. 1,00,000 / ??. 1,00,000",
-"Rs. 1,05,000 / ??. 1,05,000",
-"Rs. 1,40,000 / ??. 1,40,000",
-"Rs. 1,80,000 / ??. 1,80,000"
+"Rs. 75,000",
+"Rs. 1,00,000",
+"Rs. 1,05,000",
+"Rs. 1,40,000",
+"Rs. 1,80,000"
 ],
 "a": 2,
-"e": "Correct answer: Rs. 1,05,000 / ??. 1,05,000 (from the IC27 question bank)."
+"e": "Contribution by sums insured: XYZ's share = 1,80,000 × 1,40,000 ÷ (1,00,000 + 1,40,000) = 1,80,000 × 140/240 = ₹1,05,000; ABC pays ₹75,000."
 },
 {
 "n": 2,
@@ -25,7 +25,7 @@
 "Invisible fraud"
 ],
 "a": 0,
-"e": "Correct answer: Soft fraud (from the IC27 question bank)."
+"e": "Soft fraud is \"opportunity fraud\" – an otherwise honest person exaggerating a legitimate claim or bending facts when the chance arises; hard fraud is a deliberately planned or staged loss."
 },
 {
 "n": 3,
@@ -39,7 +39,7 @@
 "The Sickness Fund"
 ],
 "a": 2,
-"e": "Correct answer: National Health Insurance (from the IC27 question bank)."
+"e": "In Japan, the self-employed (along with the retired and unemployed) are covered under municipal National Health Insurance; employment-based plans cover salaried employees."
 },
 {
 "n": 4,
@@ -52,7 +52,7 @@
 "Mr. Suresh needs to pay the bill at the time of di"
 ],
 "a": 1,
-"e": "Correct answer: Mr. Suresh needs to inform his TPA about the admission of his wife in the Hospital and the TPA shall settle the bills with the Hospital. (from the IC27 question bank)."
+"e": "Under a cashless policy the insured (or hospital) intimates the TPA/insurer, obtains pre-authorisation, and the TPA settles the bill directly with the network hospital; the insured pays only non-payable items."
 },
 {
 "n": 5,
@@ -60,13 +60,13 @@
 "t": "X had taken a health insurance policy for coverage of expenses in the event of hospitalisation. The policy had a standard waiting period clause. 25 days after taking the policy, X was hospitalised for treatment of Dengue for 5 days. Can X claim reimbursement from hospital?",
 "o": [
 "Yes, as standard waiting period is of 15 days",
-"No, as standard waiting period is of 30 days / ???",
-"No, as standard waiting period is of 45 days / ???",
+"No, as standard waiting period is of 30 days",
+"No, as standard waiting period is of 45 days",
 "No, as standard waiting period is of 12 months / ?",
 "No, as standard waiting period is of 48 months / ?"
 ],
 "a": 1,
-"e": "Correct answer: No, as standard waiting period is of 30 days / ??? (from the IC27 question bank)."
+"e": "Illness claims within the standard 30-day initial waiting period are not payable. Dengue contracted 25 days after inception falls within it, so the claim is rejected (accidents are exempt from this waiting period)."
 },
 {
 "n": 6,
@@ -80,7 +80,7 @@
 "I, II and III"
 ],
 "a": 3,
-"e": "Correct answer: II and III (from the IC27 question bank)."
+"e": "Claim-stage frauds include giving a false address to divert claim benefits and submitting false claims. Changing address/contact details on the record is a contractual-period fraud. So II and III."
 },
 {
 "n": 7,
@@ -94,7 +94,7 @@
 "I, II, and III"
 ],
 "a": 1,
-"e": "Correct answer: I and II (from the IC27 question bank)."
+"e": "A health policy is a contract between the insurer and the insured, not the provider (I false); risk is judged by age, occupation, health history – not by name (II false); both parties must have legal capacity (III true). So I and II are false."
 },
 {
 "n": 8,
@@ -108,7 +108,7 @@
 "Disease Management cover"
 ],
 "a": 4,
-"e": "Correct answer: Disease Management cover (from the IC27 question bank)."
+"e": "A disease management cover is designed for persons with a known chronic condition such as diabetes – it combines monitoring, treatment support and cover for the condition that standard products exclude as pre-existing."
 },
 {
 "n": 9,
@@ -122,7 +122,7 @@
 "A structure  in which NGOs play the role of the di"
 ],
 "a": 3,
-"e": "Correct answer: A structure where the reinsurer designs the entire insurance product  i.e., pricing, underwriting and claims management process, and the insurance company acts as a distributor for the product (from the IC27 question bank)."
+"e": "White labelling: the reinsurer designs the whole product – pricing, underwriting and claims management – and the insurer merely distributes it under its own brand."
 },
 {
 "n": 10,
@@ -136,7 +136,7 @@
 "I,II and III"
 ],
 "a": 4,
-"e": "Correct answer: I,II and III (from the IC27 question bank)."
+"e": "Claims analysis yields expected claim frequency, average claim amount in each claim-size range and expected amount per claim – the inputs for pricing. All three."
 },
 {
 "n": 11,
@@ -150,7 +150,7 @@
 "Only IV"
 ],
 "a": 4,
-"e": "Correct answer: Only IV (from the IC27 question bank)."
+"e": "France's health insurance has three funds: the general scheme for most workers, one for the self-employed and one for agricultural workers. There is no separate fund for government employees (they are in the general scheme). So only IV."
 },
 {
 "n": 12,
@@ -164,7 +164,7 @@
 "I, II, and III"
 ],
 "a": 0,
-"e": "Correct answer: Only I (from the IC27 question bank)."
+"e": "Health insurance covers hospitalisation/medical expenses; death and disability benefits come from life and personal accident policies. So only I."
 },
 {
 "n": 13,
@@ -178,7 +178,7 @@
 "I,II and III"
 ],
 "a": 4,
-"e": "Correct answer: I,II and III (from the IC27 question bank)."
+"e": "Utmost good faith binds everyone in the contracting chain – the insured (disclosing material facts), the insurer (fair terms and claims) and the agent (honest representation of product and proposer). All three."
 },
 {
 "n": 14,
@@ -192,7 +192,7 @@
 "I,II and III"
 ],
 "a": 4,
-"e": "Correct answer: I,II and III (from the IC27 question bank)."
+"e": "Fire, marine hull and marine cargo are property classes with potentially large individual losses, typically reinsured on proportional (quota share/surplus) treaties. All three."
 },
 {
 "n": 15,
@@ -206,7 +206,7 @@
 "No waiting period is applicable"
 ],
 "a": 1,
-"e": "Correct answer: 30 days (from the IC27 question bank)."
+"e": "The standard initial waiting period in Indian health policies is 30 days from inception for illness; accidents are covered from day one."
 },
 {
 "n": 16,
@@ -220,7 +220,7 @@
 "I,II and III"
 ],
 "a": 1,
-"e": "Correct answer: Only III (from the IC27 question bank)."
+"e": "Indemnity health products – many small claims – are reinsured with stop-loss covers protecting the loss ratio of the whole portfolio, not proportional treaties. So only III."
 },
 {
 "n": 17,
@@ -234,7 +234,7 @@
 "Underwriting frauds"
 ],
 "a": 2,
-"e": "Correct answer: Eligibility fraud (from the IC27 question bank)."
+"e": "Falsifying records so that an ineligible person (part-time worker) appears eligible for a group plan is eligibility fraud – obtaining cover one is not entitled to."
 },
 {
 "n": 18,
@@ -248,7 +248,7 @@
 "India"
 ],
 "a": 1,
-"e": "Correct answer: Chile (from the IC27 question bank)."
+"e": "Isapres are the private health insurers of Chile; Fonasa is the public fund. Both are regulated by the Superintendence of Health under the Ministry of Health."
 },
 {
 "n": 19,
@@ -262,7 +262,7 @@
 "Veterans Health Administration programme"
 ],
 "a": 1,
-"e": "Correct answer: MEDICARE (from the IC27 question bank)."
+"e": "Medicare is the US federal insurance programme for people aged 65 and above (and certain disabled persons); Medicaid is for the poor."
 },
 {
 "n": 20,
@@ -276,21 +276,21 @@
 "I,II and III"
 ],
 "a": 0,
-"e": "Correct answer: Only I (from the IC27 question bank)."
+"e": "A school/board certificate is standard age proof; voter ID and ration card are non-standard proofs because the date of birth is self-declared. So only I."
 },
 {
 "n": 21,
 "topic": "Health Insurance",
 "t": "If X wishes to resolve a dispute seeking compensation worth Rs 20 lakh from ABC insurance company, then he should approach the ______________.",
 "o": [
-"District Forum / ???? ???",
-"State Commission / ????? ????",
-"National Commission / ????????? ????",
-"Supreme court / ?????? ????????",
-"IRDAI / ?????????"
+"District Forum",
+"State Commission",
+"National Commission",
+"Supreme court",
+"IRDAI"
 ],
 "a": 0,
-"e": "Correct answer: District Forum / ???? ??? (from the IC27 question bank)."
+"e": "₹20 lakh is within the District Forum's limit (up to ₹20 lakh under the 1986 Act; up to ₹50 lakh under the 2019 Act/2021 rules), so X approaches the District Forum."
 },
 {
 "n": 22,
@@ -304,7 +304,7 @@
 "Group size distribution"
 ],
 "a": 2,
-"e": "Correct answer: Age distribution (from the IC27 question bank)."
+"e": "Age distribution analysis describes the demographics of covered persons and hence their risk profile, since morbidity varies strongly with age."
 },
 {
 "n": 23,
@@ -318,7 +318,7 @@
 "TBA"
 ],
 "a": 0,
-"e": "Correct answer: Primary health centres (from the IC27 question bank)."
+"e": "Primary Health Centres cater to 30,000 population in plains (20,000 in hilly/tribal areas); sub-centres serve 5,000 and CHCs 1,20,000."
 },
 {
 "n": 24,
@@ -332,7 +332,7 @@
 "Daily hospital cash benefit"
 ],
 "a": 1,
-"e": "Correct answer: Mediclaim (from the IC27 question bank)."
+"e": "Mediclaim (1986) was the first hospitalisation indemnity product in India; cashless settlement, PA and critical illness are different features/products."
 },
 {
 "n": 25,
@@ -346,21 +346,21 @@
 "I,II and III"
 ],
 "a": 0,
-"e": "Correct answer: Only II (from the IC27 question bank)."
+"e": "Marine hull has large individual exposures reinsured on quota share. Motor and health – high frequency, low severity – are reinsured by stop loss. So only II."
 },
 {
 "n": 26,
 "topic": "Health Insurance",
 "t": "What are the disadvantages of medical underwriting?<br><br>I. High cost for insurer<br>II. Cream Skimming<br>III. Fewer number of people willing to provide the requisite information",
 "o": [
-"Only I / ???? I",
-"Only II / ???? II",
-"I and II / I ??? II",
-"II and III / II ??? III",
-"I,II and III / I, II ??? III"
+"Only I",
+"Only II",
+"I and II",
+"II and III",
+"I,II and III"
 ],
 "a": 4,
-"e": "Correct answer: I,II and III / I, II ??? III (from the IC27 question bank)."
+"e": "Medical underwriting is costly for the insurer, encourages cream-skimming (rejecting the less healthy), and deters proposers unwilling to undergo tests or give detailed information. All three."
 },
 {
 "n": 27,
@@ -374,7 +374,7 @@
 "IBNR analysis"
 ],
 "a": 2,
-"e": "Correct answer: Claim analysis by Geographic locations (from the IC27 question bank)."
+"e": "Claim analysis by geographic location identifies high-cost cities/regions so that zone-based rating and sales strategy can be revised."
 },
 {
 "n": 28,
@@ -388,7 +388,7 @@
 "Send the claim cheque through registered post"
 ],
 "a": 3,
-"e": "Correct answer: Ensure KYC document check on a regular basis (from the IC27 question bank)."
+"e": "Siphoning claim money by changing the address just before claim intimation is best countered by regular KYC document verification of policyholder details, so unauthorised changes are detected before payment."
 },
 {
 "n": 29,
@@ -402,7 +402,7 @@
 "II and III"
 ],
 "a": 0,
-"e": "Correct answer: Only I (from the IC27 question bank)."
+"e": "Out-of-pocket expense is direct payment by households to providers without coverage or reimbursement (I). Employer/employee contributions describe social insurance and government payment describes a tax-funded system. So only I."
 },
 {
 "n": 30,
@@ -416,7 +416,7 @@
 "Deepak's claim shall be rejected because Malaria i"
 ],
 "a": 1,
-"e": "Correct answer: Deepak's claim shall be fully rejected as he contracted the disease during the initial waiting period (from the IC27 question bank)."
+"e": "Malaria diagnosed on 29 January – within 30 days of a 1 January inception – falls in the initial waiting period, so the claim is wholly rejected; the waiting period applies to the onset of disease, not the claim date."
 },
 {
 "n": 31,
@@ -430,7 +430,7 @@
 "Social reinsurance"
 ],
 "a": 0,
-"e": "Correct answer: Quota share reinsurance (from the IC27 question bank)."
+"e": "Paying a fixed percentage of each original premium to the reinsurer and recovering the same percentage of each claim is quota share reinsurance."
 },
 {
 "n": 32,
@@ -444,7 +444,7 @@
 "Elderly"
 ],
 "a": 4,
-"e": "Correct answer: Elderly (from the IC27 question bank)."
+"e": "Japan's health care system for the elderly (75+, the long-life medical care system) is financed by contributions from the other insurance schemes plus central government funds."
 },
 {
 "n": 33,
@@ -458,7 +458,7 @@
 "Either I or II can be true"
 ],
 "a": 1,
-"e": "Correct answer: Only II is true (from the IC27 question bank)."
+"e": "A PA policy pays fixed benefits for death/disablement, not treatment cost as such (I false, though medical expense extension may be added); several PA policies cover the cost of modifying house or vehicle after a disabling accident (II true). So only II."
 },
 {
 "n": 34,
@@ -472,7 +472,7 @@
 "15th February, 2015"
 ],
 "a": 3,
-"e": "Correct answer: 30th January, 2015 (from the IC27 question bank)."
+"e": "With a 30-day initial waiting period from 1 January 2015, illness claims become admissible from 31 January; the bank keys 30 January 2015 as the date after which Prisha can claim."
 },
 {
 "n": 35,
@@ -486,35 +486,35 @@
 "Every similar risk should be classified based on g"
 ],
 "a": 1,
-"e": "Correct answer: Every similar risk should be classified equally without any prejudice (from the IC27 question bank)."
+"e": "Fairness and equity in underwriting mean that every similar risk is classified equally without prejudice – like risks get like treatment, regardless of who the proposer is."
 },
 {
 "n": 36,
 "topic": "Health Insurance",
 "t": "Identify the correct option with regards to health insurance?<br><br>I. Economists describe health insurance as highly competitive market<br>II. Health insurance does not provide coverage towards loss of income due to illness",
 "o": [
-"Only I is true / ???? I ??? ??",
-"Only II is true / ???? II ??? ??",
-"Both I and II are true / I ??? II ????? ??? ???",
-"Either I or II is true / ?? I ?? II ??? ??",
-"Both I and II are false / I ??? II ????? ??? ???"
+"Only I is true",
+"Only II is true",
+"Both I and II are true",
+"Either I or II is true",
+"Both I and II are false"
 ],
 "a": 1,
-"e": "Correct answer: Only II is true / ???? II ??? ?? (from the IC27 question bank)."
+"e": "Economists call health insurance an imperfect market, not a highly competitive one (I false). Health insurance covers medical costs, not loss of income due to illness (II true). So only II."
 },
 {
 "n": 37,
 "topic": "Health Insurance",
 "t": "Mrs. E is a resident of Thailand and a house wife. Under which Health Insurance Scheme shall she be covered?",
 "o": [
-"The Civil Servant Medical Benefits Schemes / ?????",
-"The Social Security Scheme / ??????? ??????? ?????",
-"The Universal Coverage Scheme / ????????? ???? ???",
-"The Long life medical care system / ????? ???? ???",
-"The Sickness Fund / ?????? ???"
+"The Civil Servant Medical Benefits Schemes",
+"The Social Security Scheme",
+"The Universal Coverage Scheme",
+"The Long life medical care system",
+"The Sickness Fund"
 ],
 "a": 2,
-"e": "Correct answer: The Universal Coverage Scheme / ????????? ???? ??? (from the IC27 question bank)."
+"e": "In Thailand a housewife – neither civil servant nor private employee – is covered under the Universal Coverage Scheme, which covers all residents outside the other two schemes."
 },
 {
 "n": 38,
@@ -528,7 +528,7 @@
 "Health data repository"
 ],
 "a": 1,
-"e": "Correct answer: Consumer education (from the IC27 question bank)."
+"e": "Consumer education gives the individual clarity on the risks and features of a health product (what is covered, waiting periods, exclusions)."
 },
 {
 "n": 39,
@@ -542,7 +542,7 @@
 "I,II and III"
 ],
 "a": 4,
-"e": "Correct answer: I,II and III (from the IC27 question bank)."
+"e": "A 20% co-payment for out-of-network hospitals contains the insurer's cost, acts as a cost-sharing mechanism and makes the insured share in higher spending (steering him to network hospitals). All three."
 },
 {
 "n": 40,
@@ -556,7 +556,7 @@
 "I,II and III"
 ],
 "a": 4,
-"e": "Correct answer: I,II and III (from the IC27 question bank)."
+"e": "The judicial channels under the Consumer Protection Act are the District Forum/Commission, State Commission and National Commission (and civil courts). All three."
 },
 {
 "n": 41,
@@ -570,7 +570,7 @@
 "Either I or II can be true"
 ],
 "a": 2,
-"e": "Correct answer: Both I and II are true (from the IC27 question bank)."
+"e": "Insurance shares the losses of the unfortunate few among all exposed to the same risk (I), transferring the economic consequence of a loss from one individual to many (II). Both true."
 },
 {
 "n": 42,
@@ -584,7 +584,7 @@
 "Deductibles are the amount paid by the insured to"
 ],
 "a": 0,
-"e": "Correct answer: Deductibles are the initial amount of an admissible claim which must be first borne by the insured before the insurer starts paying for the claim (from the IC27 question bank)."
+"e": "A deductible is the initial amount of an admissible claim that the insured must bear before the insurer's liability begins – it eliminates small claims and reduces premium."
 },
 {
 "n": 43,
@@ -598,7 +598,7 @@
 "30000"
 ],
 "a": 3,
-"e": "Correct answer: 20000 (from the IC27 question bank)."
+"e": "In hilly, tribal and backward areas a Primary Health Centre serves 20,000 population (30,000 in plains); sub-centres serve 3,000 in such areas."
 },
 {
 "n": 44,
@@ -611,7 +611,7 @@
 "This analysis studies the number of claims and the"
 ],
 "a": 0,
-"e": "Correct answer: This analysis will help insurer to point out the utilisation level at different sum insured ranges (from the IC27 question bank)."
+"e": "Claim analysis by sum insured points out the utilisation level – claims relative to cover – at different sum insured ranges."
 },
 {
 "n": 45,
@@ -625,7 +625,7 @@
 "The analysis estimates the full incurred claims fo"
 ],
 "a": 2,
-"e": "Correct answer: The analysis help avoiding misuse, frauds and help in contracting with providers (from the IC27 question bank)."
+"e": "IBNR analysis shows incremental and cumulative payment development, total claims paid to date and estimates full incurred claims for reserving. Avoiding misuse and fraud and contracting with providers belongs to provider-network analysis – the exception."
 },
 {
 "n": 46,
@@ -639,7 +639,7 @@
 "Medicaid"
 ],
 "a": 3,
-"e": "Correct answer: Fonasa (from the IC27 question bank)."
+"e": "Fonasa (Fondo Nacional de Salud) is Chile's National Health Fund administering the public social health insurance scheme, funded by taxes and member contributions."
 },
 {
 "n": 47,
@@ -653,7 +653,7 @@
 "Either I or II can be true"
 ],
 "a": 0,
-"e": "Correct answer: Only I is true (from the IC27 question bank)."
+"e": "Health premiums are age-based (I true). Only specified documents are legally acceptable as age proof, classified as standard and non-standard – not every document (II false). So only I."
 },
 {
 "n": 48,
@@ -667,7 +667,7 @@
 "100"
 ],
 "a": 4,
-"e": "Correct answer: 100 (from the IC27 question bank)."
+"e": "In numerical rating the applicant starts at 100 (the standard risk); debits for adverse factors and credits for favourable ones are added or subtracted to give the final rating."
 },
 {
 "n": 49,
@@ -681,20 +681,20 @@
 "1956"
 ],
 "a": 4,
-"e": "Correct answer: 1956 (from the IC27 question bank)."
+"e": "Life insurance was nationalised in 1956 with the formation of LIC, merging 245 private insurers and provident societies."
 },
 {
 "n": 50,
 "topic": "Health Insurance",
 "t": "XYZ Insurance Company wishes to show the development of cumulative payments for each month. Suggest a suitable analysis to the insurance company",
 "o": [
-"Payment duration analysis / ?????? ???? ????????",
+"Payment duration analysis",
 "Analysis by diagnosis grouping and provider networ",
-"Claims probability distribution analysis / ???? ??",
-"IBNR analysis / ???????? ????????",
-"Age distribution analysis / ??? ????? ????????"
+"Claims probability distribution analysis",
+"IBNR analysis",
+"Age distribution analysis"
 ],
 "a": 3,
-"e": "Correct answer: IBNR analysis / ???????? ???????? (from the IC27 question bank)."
+"e": "Development of cumulative payments month by month (run-off triangles) is IBNR analysis, used to estimate outstanding and unreported claims."
 }
 ]

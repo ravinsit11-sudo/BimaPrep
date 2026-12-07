@@ -4,14 +4,14 @@
 "topic": "General Insurance Underwriting",
 "t": "Identify scenarios where experience rating method can be applied.",
 "o": [
-"Previous losses are not known / ????? ???? ????? ?",
-"New line of business / ??????? ?? ?? ????",
-"Minimal representative data is available / ???????",
-"Representative data cannot be verified / ?????????",
+"Previous losses are not known",
+"New line of business",
+"Minimal representative data is available",
+"Representative data cannot be verified",
 "There is sufficient representative data for the portfolio being rated to calculate a sensible estimate of the premium"
 ],
 "a": 4,
-"e": "Correct answer: There is sufficient representative data for the portfolio being rated to calculate a sensible estimate of the premium (from the IC45 question bank)."
+"e": "Experience rating prices a risk on its own loss history, so it works only when there is sufficient, representative and verifiable data for the portfolio being rated to produce a sensible premium estimate – large fleets, industrial employers, regular cargo shippers. Unknown losses, a new line, minimal or unverifiable data all rule it out."
 },
 {
 "n": 2,
@@ -25,21 +25,21 @@
 "Competition will be low"
 ],
 "a": 0,
-"e": "Correct answer: Earned premium will be low (from the IC45 question bank)."
+"e": "Earned premium is written premium spread over the policy period. In a period of poor growth little new premium is written, so the premium earned in that period is low and the insurer's income to meet claims and expenses shrinks. Customer satisfaction and competition are not determined by growth."
 },
 {
 "n": 3,
 "topic": "General Insurance Underwriting",
 "t": "Identify the true statement(s) from the list. <br><br>I: Ratemaking is prospective <br>II: Balance should be attained at the aggregate and individual levels <br>III: Ratemaking is retrospective",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"II and III / II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"II and III"
 ],
 "a": 3,
-"e": "Correct answer: I and II / I ?? II (from the IC45 question bank)."
+"e": "Rate-making is prospective – rates are set for the future period during which the policies will run, using past data only as a guide (so III is wrong). Balance must be achieved at both the aggregate level (total premium covers total expected cost) and the individual level (each risk pays its own fair share, no cross-subsidy). So I and II."
 },
 {
 "n": 4,
@@ -53,7 +53,7 @@
 "Profit and contingencies factor"
 ],
 "a": 4,
-"e": "Correct answer: Profit and contingencies factor (from the IC45 question bank)."
+"e": "In R = (P + F) ÷ (1 − V − Q), Q is the profit and contingencies factor – the margin, as a fraction of premium, for the insurer's profit and for the chance that actual losses exceed the estimate. V is the variable expense factor; both are deducted from 1 in the denominator because they are percentages of premium."
 },
 {
 "n": 5,
@@ -67,7 +67,7 @@
 "Customer patterns"
 ],
 "a": 1,
-"e": "Correct answer: Dynamism of growth (from the IC45 question bank)."
+"e": "Written premium records the business booked in the period; earned premium is what has been \"used up\" from current and earlier policies. When written premium runs well ahead of earned, the book is growing fast; when it lags, the business is shrinking. The comparison therefore shows the dynamism (momentum) of growth."
 },
 {
 "n": 6,
@@ -81,7 +81,7 @@
 "Aviation insurance"
 ],
 "a": 4,
-"e": "Correct answer: Aviation insurance (from the IC45 question bank)."
+"e": "Aviation insurance involves very large sums insured, specialised hull and liability exposures and heavy reinsurance, so it is written only by the controlling (head) office or a specialist cell. Motor, mediclaim, health and householders' policies are standard class-rated risks within an operating office's acceptance limits."
 },
 {
 "n": 7,
@@ -95,7 +95,7 @@
 "Rs 12500"
 ],
 "a": 0,
-"e": "Correct answer: Rs 2500 (from the IC45 question bank)."
+"e": "Read the data as the examiner intends: the 10-year record shows an average of 5 thefts a year among 1,000 cars. Frequency = 5 ÷ 1,000 = 0.005; severity = ₹5,00,000 (total loss by theft). Pure premium = frequency × severity = 0.005 × ₹5,00,000 = ₹2,500 per car – equivalently, expected annual losses ₹25,00,000 ÷ 1,000 cars. Expenses and profit are then loaded on top to get the gross premium."
 },
 {
 "n": 8,
@@ -109,7 +109,7 @@
 "Analyse proposal forms and do background check on  proposer"
 ],
 "a": 4,
-"e": "Correct answer: Analyse proposal forms and do background check on  proposer (from the IC45 question bank)."
+"e": "The underwriter's job is to analyse the proposal form, verify the information with background checks, inspection and previous insurers, assess the hazard and decide acceptance and terms. Generating business, customer care, training agents and accommodating everyone who wants cover are not underwriting functions – the last would destroy selection."
 },
 {
 "n": 9,
@@ -123,7 +123,7 @@
 "II and III"
 ],
 "a": 1,
-"e": "Correct answer: II only (from the IC45 question bank)."
+"e": "Subterranean fire is a specific exclusion of the Standard Fire and Special Perils policy (along with spontaneous combustion, burning by public authority, and its own heating/fermentation). War and allied perils are a general exclusion applying to the whole policy, and property damage is what the policy covers. So II only."
 },
 {
 "n": 10,
@@ -137,7 +137,7 @@
 "Moneyback products"
 ],
 "a": 1,
-"e": "Correct answer: Innovative products (from the IC45 question bank)."
+"e": "Once computers became generally available, insurers could analyse customer data and move from the traditional product portfolio to innovative products designed for selected customer segments – targeted and personalised covers. The other options are not what the text describes."
 },
 {
 "n": 11,
@@ -151,7 +151,7 @@
 "Grants"
 ],
 "a": 1,
-"e": "Correct answer: Reinsurance Placement Slip (from the IC45 question bank)."
+"e": "The reinsurance placement slip is the temporary record of a reinsurance placement – risk details, terms and the lines signed by each reinsurer – pending the formal reinsurance contract (wording) issued later by the lead reinsurer or broker. It is the reinsurance counterpart of a cover note."
 },
 {
 "n": 12,
@@ -165,7 +165,7 @@
 "Continuous flux in the risk fields being dealt with"
 ],
 "a": 4,
-"e": "Correct answer: Continuous flux in the risk fields being dealt with (from the IC45 question bank)."
+"e": "The underwriter's continuing challenge is the constant flux in the risk fields dealt with – new technologies, materials, business practices, legal changes and climate that alter the hazards faster than data and manuals can follow. Sales, society, training and advertising are not the sources identified."
 },
 {
 "n": 13,
@@ -179,21 +179,21 @@
 "Material fact"
 ],
 "a": 0,
-"e": "Correct answer: Contingent event (from the IC45 question bank)."
+"e": "The contingent event is the uncertain future occurrence (fire, accident, theft, illness) on which the insurer's obligation to pay depends – insurance covers contingencies, never certainties. Hazard is a condition that increases the chance of loss; a material fact is information for disclosure; probability is the measure of likelihood."
 },
 {
 "n": 14,
 "topic": "General Insurance Underwriting",
 "t": "Which among the following is a STEP in the selection of risks process? <br><br>I: Deciding on a course of action in respect of acceptance  <br>II: Calculating a price to cover the risk <br>III: Classifying the risk",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"I, II and III / I ?? II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"I, II and III"
 ],
 "a": 0,
-"e": "Correct answer: I only / ???? I (from the IC45 question bank)."
+"e": "In the bank's framing of risk selection, the step asked for is deciding on a course of action in respect of acceptance – accept, accept on modified terms, or decline – after evaluating the information; classification and pricing are treated as the subsequent stages. So I only."
 },
 {
 "n": 15,
@@ -207,7 +207,7 @@
 "It does not mean that the sum insured would be automatically paid in the  event of a loss."
 ],
 "a": 4,
-"e": "Correct answer: It does not mean that the sum insured would be automatically paid in the  event of a loss. (from the IC45 question bank)."
+"e": "A floating policy covers stocks at several locations under one sum insured because the insured cannot say how much is where at any moment; it is still a contract of indemnity, so the sum insured is the maximum liability, not an amount automatically paid on loss – the actual loss (subject to average) is paid. It is annual, not 5-year, and not settled on declarations."
 },
 {
 "n": 16,
@@ -221,7 +221,7 @@
 "II and III"
 ],
 "a": 1,
-"e": "Correct answer: II only (from the IC45 question bank)."
+"e": "When filing a class-rated product under File and Use, the insurer attaches the Form A/B/C application and certificates, and must disclose any planned underwriting loss (and its justification) in its history and projections – the regulator wants to know if the product is priced to lose. Past P&L sheets and a lawyer's certificate in Form D are not prescribed. So II only."
 },
 {
 "n": 17,
@@ -235,7 +235,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Merit (individual) rating methods modify the class rate for the particular risk: schedule rating (credits and debits for specific features), experience rating and retrospective rating. Pure premium and loss-ratio methods are class-rating methods that produce the class rate itself. So III only."
 },
 {
 "n": 18,
@@ -249,7 +249,7 @@
 "Personal"
 ],
 "a": 1,
-"e": "Correct answer: Marine (from the IC45 question bank)."
+"e": "Sugar in transit is marine cargo; \"all risks\" describes the breadth of cover (ICC (A) or equivalent), which for sugar is specially agreed because of its susceptibility to water damage and shortage. The class is marine."
 },
 {
 "n": 19,
@@ -263,7 +263,7 @@
 "Incurred losses * Earned Premium"
 ],
 "a": 1,
-"e": "Correct answer: (Underwriting expenses*100)/Written premium (from the IC45 question bank)."
+"e": "Expense ratio = underwriting expenses × 100 ÷ written premium (expenses are related to the premium written in the year that generated them). Loss ratio = incurred losses ÷ earned premium. Expense ratio + loss ratio = combined ratio; below 100% means an underwriting profit."
 },
 {
 "n": 20,
@@ -277,21 +277,21 @@
 "Life and health underwriters"
 ],
 "a": 4,
-"e": "Correct answer: Life and health underwriters (from the IC45 question bank)."
+"e": "Classified by market segment, underwriters are personal-lines underwriters (individuals – life, health, personal accident, motor private) and commercial-lines underwriters (businesses). Among the options the bank treats life and health underwriters as the personal/commercial-line category; fire, marine, motor and miscellaneous are classifications by class of business."
 },
 {
 "n": 21,
 "topic": "General Insurance Underwriting",
 "t": "Which among the following is true with regards to generic rating? <br><br>I: It is based on individual experience <br>II: It is based on  analysis of exposure made by underwriter <br>III: It is applicable for risks of same class or category",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"I, II and III / I ?? II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"I, II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only / ???? III (from the IC45 question bank)."
+"e": "Generic (class) rating applies one rate to all risks of the same class or category, derived from pooled class experience, without reference to the individual insured's own loss record or a bespoke exposure analysis. Individual experience and underwriter exposure analysis belong to individual rating. So III only."
 },
 {
 "n": 22,
@@ -305,7 +305,7 @@
 "I and II and III"
 ],
 "a": 4,
-"e": "Correct answer: I and II and III (from the IC45 question bank)."
+"e": "Globalisation (foreign players, international capital and standards), de-regulation (de-tariffing, product freedom, competition) and technology (data, automation, digital distribution) are the three forces the text identifies as transforming the insurance industry together. All three."
 },
 {
 "n": 23,
@@ -319,21 +319,21 @@
 "II and III"
 ],
 "a": 3,
-"e": "Correct answer: I and II (from the IC45 question bank)."
+"e": "Underwriting is both an art – judgement, experience and intuition about the proposer and the hazard – and a science – statistics, probability and actuarial pricing. Technology is a tool that supports it, not what underwriting is. So I and II."
 },
 {
 "n": 24,
 "topic": "General Insurance Underwriting",
 "t": "Most non-life insurance covers are granted on______ basis",
 "o": [
-"Quarterly / ??????",
-"Semi-Annual / ?????????????",
-"Annual / ???????",
-"Bi-Monthly / ?????????",
-"Lifelong / ?????"
+"Quarterly",
+"Semi-Annual",
+"Annual",
+"Bi-Monthly",
+"Lifelong"
 ],
 "a": 2,
-"e": "Correct answer: Annual / ??????? (from the IC45 question bank)."
+"e": "Most non-life (general) insurance covers are annual contracts – fire, motor, health, miscellaneous – renewed each year, which lets the insurer re-underwrite and re-price. Marine cargo is voyage-based and some covers are long-term, but the norm is annual. Life insurance is the long-term class."
 },
 {
 "n": 25,
@@ -347,7 +347,7 @@
 "Personal"
 ],
 "a": 1,
-"e": "Correct answer: Marine (from the IC45 question bank)."
+"e": "Oil in second-hand drums in transit is marine cargo; leakage and contamination – the special concern with reused drums – are exclusions or specially agreed extensions within that class. The class is marine."
 },
 {
 "n": 26,
@@ -361,7 +361,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Under the File and Use guidelines IRDAI can direct withdrawal of a product whose rates, terms and conditions are not fair between the parties, or whose documentation (wordings, literature) is unsatisfactory – these are the substantive grounds. Non-availability of literature in regional languages is a service matter the regulator encourages but not a stated ground. The question-bank key marks III; for the exam, remember the two real grounds (unfair terms, unsatisfactory documentation) and that language availability is the odd one out."
 },
 {
 "n": 27,
@@ -375,7 +375,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Loss ratio = incurred losses ÷ earned premium. Careful examination of claims (preventing over-payment, fraud and leakage) reduces incurred losses and thus the ratio. Controlling expenses affects the expense ratio, not the loss ratio; lowering written premium would raise the loss ratio. So III only."
 },
 {
 "n": 28,
@@ -389,7 +389,7 @@
 "I and II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "An all-risks policy covers any fortuitous loss not specifically excluded; typical exclusions are damage caused by any process of cleaning, dyeing, bleaching, restoring, repairing or renovation, and deterioration from wear and tear, moth, vermin – gradual or self-inflicted causes. Fire and theft are covered perils, not exclusions. So III only."
 },
 {
 "n": 29,
@@ -403,7 +403,7 @@
 "Improved topline"
 ],
 "a": 0,
-"e": "Correct answer: Less business as compared to competitors (from the IC45 question bank)."
+"e": "A new entrant charging above-market rates will be undercut by established competitors and win less business – customers have no reason to pay more to an unknown insurer. Its bottom line per policy is fine but volume suffers; it is the opposite of the under-pricing route to insolvency."
 },
 {
 "n": 30,
@@ -417,7 +417,7 @@
 "Obtain surplus relief to enable growth"
 ],
 "a": 4,
-"e": "Correct answer: Obtain surplus relief to enable growth (from the IC45 question bank)."
+"e": "Reinsurance gives the ceding insurer surplus relief: by transferring part of the risk and premium, the strain on its capital (solvency margin) is reduced, allowing it to write more business and grow. It also provides capacity, catastrophe protection and stability, but it does not reduce claims, eliminate business risk or cut administration."
 },
 {
 "n": 31,
@@ -431,21 +431,21 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Class of vehicle – private car, two-wheeler, goods-carrying or passenger-carrying commercial vehicle – is a basic motor rating factor (with cubic capacity/GVW, zone, age and IDV). Annual income and language preference are irrelevant. So III only."
 },
 {
 "n": 32,
 "topic": "General Insurance Underwriting",
 "t": "None of the following is associated schedule rating system EXCEPT:-",
 "o": [
-"It is a type of class rating method / ?? ?????? ??",
+"It is a type of class rating method",
 "Cannot be used in case of entities that are too sm",
 "Does not recognise characteristics that may have n",
-"It is only used in case of large exposures / ????",
+"It is only used in case of large exposures",
 "Usually take the form of percentage credits and debits"
 ],
 "a": 4,
-"e": "Correct answer: Usually take the form of percentage credits and debits (from the IC45 question bank)."
+"e": "Schedule rating is an individual rating method that starts from the class rate and applies percentage credits and debits for specific features of the risk – construction, protection, housekeeping, management – listed in a schedule. It is not class rating, and it is used where the risk has characteristics the class rate does not capture."
 },
 {
 "n": 33,
@@ -459,7 +459,7 @@
 "60 days"
 ],
 "a": 1,
-"e": "Correct answer: 15 days (from the IC45 question bank)."
+"e": "Under the policyholder-protection regulations the insurer must process a proposal and communicate its decision – acceptance, terms or decline – within 15 days of receiving the proposal (or the last requirement). The same 15-day period applies to confirming information where no proposal form is used."
 },
 {
 "n": 34,
@@ -473,21 +473,21 @@
 "Adverse selection"
 ],
 "a": 0,
-"e": "Correct answer: Estimate of future obligations (from the IC45 question bank)."
+"e": "The price of an insurance product is the present estimate of the insurer's future obligations – expected claims and expenses for the period of cover plus profit – because the cost of the product is not known when it is sold. Inflation and growth expectations feed into that estimate; regulatory hurdles and adverse selection are constraints, not the source of price."
 },
 {
 "n": 35,
 "topic": "General Insurance Underwriting",
 "t": "The relevant elements that are used to add up the rates make the rating plan and the various specific elements in it are referred to as ______.",
 "o": [
-"Deterministic factors / ??????????? ????",
-"Considerate factors / ???????? ????",
-"Rating factors / ?? ???????? ?? ???",
-"Premium factors / ???????? ????",
-"General factors / ??????? ????"
+"Deterministic factors",
+"Considerate factors",
+"Rating factors",
+"Premium factors",
+"General factors"
 ],
 "a": 2,
-"e": "Correct answer: Rating factors / ?? ???????? ?? ??? (from the IC45 question bank)."
+"e": "A rating plan is built from the elements that together determine the rate for a risk; those specific elements – vehicle class, zone, age, construction, occupancy, sum insured, deductible – are called rating factors. The other terms are not used."
 },
 {
 "n": 36,
@@ -501,7 +501,7 @@
 "Cosmetic surgery"
 ],
 "a": 4,
-"e": "Correct answer: Cosmetic surgery (from the IC45 question bank)."
+"e": "Cosmetic or plastic surgery (unless required after an accident or for medical reasons) is a standard exclusion in health insurance, as are obesity treatment, dental treatment and infertility. Hospitalisation, cashless treatment and pre- and post-hospitalisation expenses are the core benefits."
 },
 {
 "n": 37,
@@ -515,7 +515,7 @@
 "I and II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Monitoring compliance – with underwriting guidelines, authority limits, regulatory requirements and reinsurance arrangements – is an element of the insurer's risk-management framework. Customer subsidies and agent training are commercial and HR matters. So III only."
 },
 {
 "n": 38,
@@ -529,7 +529,7 @@
 "II and III"
 ],
 "a": 1,
-"e": "Correct answer: II only (from the IC45 question bank)."
+"e": "The proposal form and personal statement reveal moral hazard – the proposer's honesty and attitude, past claims, previous declinatures, financial position – which the underwriter weighs along with the physical hazard. Behavioural tendencies and personal ambitions are not what the documents are designed to determine. So II only."
 },
 {
 "n": 39,
@@ -543,7 +543,7 @@
 "Engineering"
 ],
 "a": 1,
-"e": "Correct answer: Cargo insurance (from the IC45 question bank)."
+"e": "Marine insurance is categorised into cargo insurance (goods in transit by sea, air, rail or road) and hull insurance (the vessel), with freight and liability as associated interests. Rural, project, engineering and liability are other classes."
 },
 {
 "n": 40,
@@ -557,7 +557,7 @@
 "Personal"
 ],
 "a": 1,
-"e": "Correct answer: Marine (from the IC45 question bank)."
+"e": "Galvanised iron sheets in transit are marine cargo; cover wider than the Institute Cargo Clauses – extensions for bending, denting, rust and oxidation – is a matter of agreed terms within the marine class."
 },
 {
 "n": 41,
@@ -571,7 +571,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Exception-based underwriting lets standard risks that meet set rules be accepted automatically by the system, with underwriters examining only the exceptions – the biggest saving in underwriting cost. Manuals aid consistency but do not cut cost much; class rating for every scenario would misprice large risks. So III only."
 },
 {
 "n": 42,
@@ -585,35 +585,35 @@
 "Model year of the vehicle"
 ],
 "a": 4,
-"e": "Correct answer: Model year of the vehicle (from the IC45 question bank)."
+"e": "Personal automobile (private car) insurance is rated on the vehicle's model year/age (which drives IDV and depreciation), cubic capacity, zone and, in some markets, driver class. Occupation class codes, specialty territory and limits of liability are factors in other lines; the bank keys model year of the vehicle."
 },
 {
 "n": 43,
 "topic": "General Insurance Underwriting",
 "t": "None of the following is true with regards to Pure Premium method EXCEPT: <br><br>I: Based on premium <br>II: Requires existing  rates <br>III: Based on exposure",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"II and III / II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only / ???? III (from the IC45 question bank)."
+"e": "The pure premium method builds the rate from exposure data – losses per exposure unit – and needs no existing rates, so it can price a new class; the loss-ratio method is premium-based and modifies existing rates. So III only."
 },
 {
 "n": 44,
 "topic": "General Insurance Underwriting",
 "t": "Which among the following is exclusion under marine insurance for the proposal mentioned below? Proposal: Transformers <br><br>I:  Damage due to water <br>II: Loss as a result of sunken cargo <br>III: Breakage",
 "o": [
-"I only / ???? I",
-"II only / ???? II",
-"III only / ???? III",
-"I and II / I ?? II",
-"II and III / II ?? III"
+"I only",
+"II only",
+"III only",
+"I and II",
+"II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only / ???? III (from the IC45 question bank)."
+"e": "Transformers are heavy, delicate electrical equipment prone to internal damage from shock and handling, so marine cover excludes breakage unless specially agreed (often with impact-recorder warranties). Water damage and loss by sinking remain covered perils. So III only."
 },
 {
 "n": 45,
@@ -627,7 +627,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "Regulators require rates to be adequate, not excessive and not unfairly discriminatory. A rate is inadequate if, together with the investment income attributable to it, it will not cover projected losses and expenses (III is a correct concern). A rate is not excessive merely because it yields a profit (I is wrong), and classification must be reasonable, not \"traditional\" (II is wrong). So III only."
 },
 {
 "n": 46,
@@ -641,7 +641,7 @@
 "Cover note"
 ],
 "a": 3,
-"e": "Correct answer: Proposal form (from the IC45 question bank)."
+"e": "Nomination at inception is made by filling in the nominee's details in the proposal form, which becomes part of the policy; later it can be added or changed by endorsement. Cover notes and promissory notes have no nomination; \"white\" and \"black\" paper are distractors."
 },
 {
 "n": 47,
@@ -655,7 +655,7 @@
 "First loss policy is not issued for less than 25% of value"
 ],
 "a": 4,
-"e": "Correct answer: First loss policy is not issued for less than 25% of value (from the IC45 question bank)."
+"e": "A first-loss burglary policy insures only a percentage of the total stock value because a thief cannot remove everything; to prevent abuse the underwriting safeguard is that a first-loss policy is not issued for less than 25% of the total value (and the full value must be declared, with average applying on the declared value). The other options describe no safeguard."
 },
 {
 "n": 48,
@@ -669,7 +669,7 @@
 "II and III"
 ],
 "a": 2,
-"e": "Correct answer: III only (from the IC45 question bank)."
+"e": "An effective product proposal contains an overview of the proposal (purpose, target segment, cover, pricing basis, expected results), the product's features, actuarial support and compliance aspects. Claims experience of other products and an \"issue list\" are not components. So III only."
 },
 {
 "n": 49,
@@ -683,7 +683,7 @@
 "Agent Supervisor"
 ],
 "a": 3,
-"e": "Correct answer: Compliance Officer (from the IC45 question bank)."
+"e": "Under the File and Use guidelines the insurer appoints a senior officer as Compliance Officer to ensure that products are filed, approved and sold in accordance with the guidelines and that the Authority's requirements are met; the CEO carries overall responsibility and the appointed actuary certifies pricing."
 },
 {
 "n": 50,
@@ -697,6 +697,6 @@
 "Personal"
 ],
 "a": 1,
-"e": "Correct answer: Marine (from the IC45 question bank)."
+"e": "Salt in transit is marine cargo; salt is highly susceptible to water damage and shortage, so standard cover is restricted and \"terms wider than ICC\" means specially agreed extended cover. The class remains marine."
 }
 ]

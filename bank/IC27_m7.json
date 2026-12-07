@@ -4,14 +4,14 @@
 "topic": "Health Insurance",
 "t": "Identify the technique that is not a technology and process interface technique of fraud detection in Insurance Sector.",
 "o": [
-"Audits / ?????????????",
-"Controls through insurance covers / ???? ?????? ??",
-"RAG Analysis / ????? ????????",
-"Propensity Modeling / ??? ????? ???? ?? ?????????",
-"Doctor seeding / ????????? ?????? ???? ???? ???? ("
+"Audits",
+"Controls through insurance covers",
+"RAG Analysis",
+"Propensity Modeling",
+"Doctor seeding"
 ],
 "a": 4,
-"e": "Correct answer: Doctor seeding / ????????? ?????? ???? ???? ???? ( (from the IC27 question bank)."
+"e": "Audits, controls through insurance covers, RAG analysis and propensity modelling are technology/process-interface techniques. Doctor seeding (placing trusted doctors in panels to detect collusion) is a human-interface technique – the exception."
 },
 {
 "n": 2,
@@ -25,7 +25,7 @@
 "Would require a stop loss type of reinsurance stru"
 ],
 "a": 1,
-"e": "Correct answer: Would require a quota share reinsurance structure (from the IC27 question bank)."
+"e": "High-frequency, high-severity claims expose the insurer on every policy, so the reinsurer must share each one proportionally – the bank keys a quota share structure."
 },
 {
 "n": 3,
@@ -39,7 +39,7 @@
 "I and III"
 ],
 "a": 1,
-"e": "Correct answer: Only I (from the IC27 question bank)."
+"e": "Fraudulent claims (forged bills) and non-disclosure of a pre-existing disease are valid grounds for cancelling a health policy. Losing a job is not – cover continues as long as premium is paid. So only I."
 },
 {
 "n": 4,
@@ -53,7 +53,7 @@
 "I and III"
 ],
 "a": 0,
-"e": "Correct answer: Only I (from the IC27 question bank)."
+"e": "Health insurance covers medical expenses; accident benefits, death and disability are the domain of PA and life policies. So only I."
 },
 {
 "n": 5,
@@ -67,21 +67,21 @@
 "I, II and III"
 ],
 "a": 2,
-"e": "Correct answer: Only I (from the IC27 question bank)."
+"e": "The benefit of cashless settlement is that the insured need not arrange a large sum at the hospital (I). It is not cheaper (II false), and a pre-authorisation/claim form is still required (III false). So only I."
 },
 {
 "n": 6,
 "topic": "Health Insurance",
 "t": "What are the reasons for asking so many questions instead of a simple question about an individualâ€™s overall health for a health insurance?<BR><BR>I. To record the facts in detail which forms the basis of the contract.<BR>II. To enable the customer to think through various diseases so that he can provide the necessary information<BR>III. To arrange for further medical examination if any needed to estimate the severity of the disease etc.",
 "o": [
-"Only I / ???? I",
-"Only II / ???? II",
-"II and III / II ??? III",
-"Only III / ???? III",
-"I, II, and III / I, II ??? III"
+"Only I",
+"Only II",
+"II and III",
+"Only III",
+"I, II, and III"
 ],
 "a": 4,
-"e": "Correct answer: I, II, and III / I, II ??? III (from the IC27 question bank)."
+"e": "Detailed questions in the proposal record facts that form the basis of the contract, prompt the proposer to recall specific diseases, and let the insurer arrange further medical examination where needed. All three."
 },
 {
 "n": 7,
@@ -95,7 +95,7 @@
 "II and III"
 ],
 "a": 3,
-"e": "Correct answer: I, II and III (from the IC27 question bank)."
+"e": "India's public health sector suffers from poorly motivated manpower, inadequate funding (public health spending around 1–2% of GDP) and skewed geographical distribution of facilities favouring urban areas. All three."
 },
 {
 "n": 8,
@@ -109,7 +109,7 @@
 "I,II and III"
 ],
 "a": 4,
-"e": "Correct answer: I,II and III (from the IC27 question bank)."
+"e": "Whether medical reports are required depends on the insurer's norms, the proposer's age (older ages need tests) and the amount of cover sought (higher sums insured need tests). All three."
 },
 {
 "n": 9,
@@ -123,7 +123,7 @@
 "Medicaid"
 ],
 "a": 1,
-"e": "Correct answer: Fonasa (from the IC27 question bank)."
+"e": "Fonasa (National Health Fund) was established to administer Chile's public social health insurance scheme; Isapres are the private alternative, and workers choose between them with their 7% contribution."
 },
 {
 "n": 10,
@@ -137,7 +137,7 @@
 "Either I or II can be true"
 ],
 "a": 0,
-"e": "Correct answer: Only I is true (from the IC27 question bank)."
+"e": "Where several causes operate, the proximate cause is the dominant/most forceful one (I true). The burden of proving that the loss was caused by an insured peril lies on the insured/claimant, not the insurer – the insurer must prove an exclusion (II false). So only I."
 },
 {
 "n": 11,
@@ -151,7 +151,7 @@
 "Invisible fraud"
 ],
 "a": 0,
-"e": "Correct answer: Soft fraud (from the IC27 question bank)."
+"e": "Deliberately giving false information about pre-existing illness to influence underwriting is treated in the bank's classification as soft fraud – misrepresentation by an otherwise genuine applicant (hard fraud involves staged or wholly fabricated events)."
 },
 {
 "n": 12,
@@ -165,7 +165,7 @@
 "I, II and III"
 ],
 "a": 4,
-"e": "Correct answer: I, II and III (from the IC27 question bank)."
+"e": "An effective fraud management system needs easy data capture, comprehensive claims information and the ability to detect fraud effectively through analytics. All three."
 },
 {
 "n": 13,
@@ -179,7 +179,7 @@
 "Would require a stop loss type of reinsurance stru"
 ],
 "a": 0,
-"e": "Correct answer: Are not reinsured (from the IC27 question bank)."
+"e": "Low-severity, low-frequency claims pose no threat to the insurer's results – neither individually large nor collectively volatile – and are retained without reinsurance."
 },
 {
 "n": 14,
@@ -193,7 +193,7 @@
 "The Sickness Fund"
 ],
 "a": 0,
-"e": "Correct answer: Society Managed Health Insurance Plans (from the IC27 question bank)."
+"e": "In the bank's description of Japan, companies with 700 or more employees must create and operate their own Society-Managed Health Insurance plans within government regulations."
 },
 {
 "n": 15,
@@ -207,7 +207,7 @@
 "Insurance Agents"
 ],
 "a": 2,
-"e": "Correct answer: TPAs (from the IC27 question bank)."
+"e": "Third Party Administrators (TPAs), licensed by IRDAI, process health claims (cashless and reimbursement) on behalf of insurers and maintain the provider network."
 },
 {
 "n": 16,
@@ -221,35 +221,35 @@
 "I, II, and III"
 ],
 "a": 3,
-"e": "Correct answer: Only III (from the IC27 question bank)."
+"e": "Insurance contracts rest on uberrima fides (utmost good faith) – full disclosure by both parties – not on caveat emptor (buyer beware); ambiguity is construed against the drafter but is not a founding principle. So only III."
 },
 {
 "n": 17,
 "topic": "Health Insurance",
 "t": "Which committee suggested the establishment of an insurance regulator in India?",
 "o": [
-"Malhotra Committee / ????????? ???????",
-"Bhore Committee / ???? ???????",
-"Public Accounts Committee / ??? ???? ?????",
-"Tariff Advisory Committee / ???????? ??????? ?????",
-"L C Gupta Committee / ?? ?? ?????? ?????"
+"Malhotra Committee",
+"Bhore Committee",
+"Public Accounts Committee",
+"Tariff Advisory Committee",
+"L C Gupta Committee"
 ],
 "a": 0,
-"e": "Correct answer: Malhotra Committee / ????????? ??????? (from the IC27 question bank)."
+"e": "The Malhotra Committee (1994) recommended opening the insurance sector and setting up an independent regulator, leading to the IRDA Act 1999."
 },
 {
 "n": 18,
 "topic": "Health Insurance",
 "t": "X has taken a health insurance product from ABC ltd which provides the insured with a daily cash benefit ranging from Rs. 500 to Rs. 2000 for each 24 hours spent in the hospital, which can be availed as per the specific needs of the insured. Which health insurance product has been availed by X?",
 "o": [
-"Hospitalisation indemnity policy / ??????????? ???",
-"Critical Illness benefit products / ????? ?????? ?",
-"High-deductible hospital indemnity covers / ????-?",
-"Daily hospital cash benefit / ????? ??????? ???? ?",
-"Disease Management cover / ??? ??????? ????"
+"Hospitalisation indemnity policy",
+"Critical Illness benefit products",
+"High-deductible hospital indemnity covers",
+"Daily hospital cash benefit",
+"Disease Management cover"
 ],
 "a": 3,
-"e": "Correct answer: Daily hospital cash benefit / ????? ??????? ???? ? (from the IC27 question bank)."
+"e": "A daily hospital cash benefit policy pays a fixed amount (₹500–₹2,000) per 24 hours of hospitalisation, usable for any purpose, regardless of actual expenses."
 },
 {
 "n": 19,
@@ -263,7 +263,7 @@
 "I and III"
 ],
 "a": 1,
-"e": "Correct answer: Only II (from the IC27 question bank)."
+"e": "Supply-side moral hazard is provider-induced demand – healthcare providers recommending more or costlier services to insured patients than needed (II). Over-use by the consumer is demand-side (I); collusion (III) is fraud."
 },
 {
 "n": 20,
@@ -277,7 +277,7 @@
 "Underwriting frauds"
 ],
 "a": 0,
-"e": "Correct answer: Claim frauds (from the IC27 question bank)."
+"e": "Claiming an excluded maternity event disguised as a hysterectomy with fabricated papers is a claim fraud – a false claim to obtain a benefit not payable."
 },
 {
 "n": 21,
@@ -291,21 +291,21 @@
 "Health savings or investments linked Plan"
 ],
 "a": 4,
-"e": "Correct answer: Health savings or investments linked Plan (from the IC27 question bank)."
+"e": "A health savings/investment-linked plan splits the premium into a risk premium (for health cover) and an investment component in unit-linked funds that can pay future health costs or non-covered expenses like OPD."
 },
 {
 "n": 22,
 "topic": "Health Insurance",
 "t": "Identify the statements that are false with respect to the Health Insurance system of Chile.<br><br>I. The healthcare system in Chile is working on dual structure, both public and private sector<br>II. People of Chile need not incur out of pocket expenses for healthcare needs<br>III. Fonasa is fully funded by the government tax revenues",
 "o": [
-"Only I / ???? I",
-"I and II / I ??? II",
-"Only III / ???? III",
-"I, II and III / I, II ??? III",
-"II and III / II ??? III"
+"Only I",
+"I and II",
+"Only III",
+"I, II and III",
+"II and III"
 ],
 "a": 4,
-"e": "Correct answer: II and III / II ??? III (from the IC27 question bank)."
+"e": "Chile has a dual public (Fonasa)/private (Isapres) structure (I true). Out-of-pocket co-payments exist (II false), and Fonasa is funded roughly half by taxes and half by member contributions, not fully by government (III false). So II and III."
 },
 {
 "n": 23,
@@ -319,21 +319,21 @@
 "PA policy is more relevant where the accident resu"
 ],
 "a": 1,
-"e": "Correct answer: A life insurance policy will cover the risk associated with accidents not necessarily resulting in death. (from the IC27 question bank)."
+"e": "Life insurance pays on death (and may add accident riders), but does not by itself cover accidents not resulting in death – that is PA cover. The statement attributing non-fatal accident cover to life insurance is false."
 },
 {
 "n": 24,
 "topic": "Health Insurance",
 "t": "Hema is a 30 year old lady. She slipped in the bathroom and fractured her elbow. She was admitted in the hospital for the treatment of her elbow but also got her whole body check-up done as her medical bills were going to be reimbursed by her health insurance provider. This is an example of which of the following?<br><br>I. Demand Side Moral Hazard<br>II. Supply Side Moral Hazard<br>III. Combined Moral Hazard",
 "o": [
-"Only I / ???? I",
-"Only II / ???? II",
-"I and II / I ??? II",
-"I, II and III / I, II ??? III",
-"I and III / I ??? III"
+"Only I",
+"Only II",
+"I and II",
+"I, II and III",
+"I and III"
 ],
 "a": 0,
-"e": "Correct answer: Only I / ???? I (from the IC27 question bank)."
+"e": "Hema getting a full-body check-up done only because insurance would pay is the consumer over-using services – demand-side moral hazard (I). No provider inducement or collusion is described."
 },
 {
 "n": 25,
@@ -347,7 +347,7 @@
 "Underwriting"
 ],
 "a": 1,
-"e": "Correct answer: Propensity Modeling (from the IC27 question bank)."
+"e": "Propensity modelling uses past experience and data analytics to predict which proposals/sources are likely to be fraudulent, keeping those channels on high alert so fraudulent business does not enter the books."
 },
 {
 "n": 26,
@@ -361,7 +361,7 @@
 "Group size distribution"
 ],
 "a": 0,
-"e": "Correct answer: Written premium (from the IC27 question bank)."
+"e": "Written premium analysis by underwriting office shows the effect of rate actions (increases/decreases) taken by each office on premium volumes and average premium."
 },
 {
 "n": 27,
@@ -375,7 +375,7 @@
 "The principle is applied to determine as to whethe"
 ],
 "a": 0,
-"e": "Correct answer: In a contract both the parties are obliged to disclose all material information which may be of importance whether or not it is requested (from the IC27 question bank)."
+"e": "Utmost good faith requires both parties to disclose all material information that may influence the contract, whether or not specifically asked for."
 },
 {
 "n": 28,
@@ -389,7 +389,7 @@
 "Rs 2,00,000"
 ],
 "a": 0,
-"e": "Correct answer: Rs 52,500 (from the IC27 question bank)."
+"e": "Contribution by sums insured: XYZ's share = 1,40,000 × 1,20,000 ÷ (2,00,000 + 1,20,000) = 1,40,000 × 120/320 = ₹52,500; ABC pays ₹87,500."
 },
 {
 "n": 29,
@@ -403,7 +403,7 @@
 "Maternity Expenses"
 ],
 "a": 4,
-"e": "Correct answer: Maternity Expenses (from the IC27 question bank)."
+"e": "Pre-existing diseases, diseases in the initial waiting period, war injuries and naturopathy are standard exclusions. Maternity, though excluded in basic Mediclaim, is covered by many products and add-ons – the odd one out."
 },
 {
 "n": 30,
@@ -417,7 +417,7 @@
 "Claims probability distribution"
 ],
 "a": 0,
-"e": "Correct answer: Written premium (from the IC27 question bank)."
+"e": "Written premium analysis by product, office and policy year shows where business is coming from, helping the insurer decide where to focus sales and marketing effort for a new product."
 },
 {
 "n": 31,
@@ -431,7 +431,7 @@
 "Issuing of Life Insurance Corporation Act"
 ],
 "a": 0,
-"e": "Correct answer: Issuing of IRDAI Act (from the IC27 question bank)."
+"e": "The Insurance Regulatory and Development Authority Act was passed in 1999, establishing IRDA (now IRDAI) and opening the sector to private and foreign participation."
 },
 {
 "n": 32,
@@ -445,7 +445,7 @@
 "Adverse selection"
 ],
 "a": 2,
-"e": "Correct answer: Underwriting (from the IC27 question bank)."
+"e": "Underwriting is the process of assessing the risk and deciding the terms (rate, conditions, exclusions) on which cover is granted; risk selection and assessment are parts of it."
 },
 {
 "n": 33,
@@ -459,7 +459,7 @@
 "The Sickness Fund"
 ],
 "a": 2,
-"e": "Correct answer: The Civil Servant Medical Benefits Schemes (from the IC27 question bank)."
+"e": "Thai government employees (and their dependants and pensioners) are covered under the tax-funded Civil Servant Medical Benefit Scheme (CSMBS); private employees are under the Social Security Scheme."
 },
 {
 "n": 34,
@@ -473,7 +473,7 @@
 "Catastrophe"
 ],
 "a": 2,
-"e": "Correct answer: Contrahere (from the IC27 question bank)."
+"e": "\"Contract\" derives from the Latin contrahere, \"to draw together\" – parties drawing together into a binding agreement."
 },
 {
 "n": 35,
@@ -487,21 +487,21 @@
 "I,II and III"
 ],
 "a": 0,
-"e": "Correct answer: Only I (from the IC27 question bank)."
+"e": "In social reinsurance, NGOs distribute the product and outsource its design and administration to an insurance company, which effectively acts as reinsurer. So only I."
 },
 {
 "n": 36,
 "topic": "Health Insurance",
 "t": "X had filed his grievance complaint against ABC insurance company with District Forum. He is dissatisfied with the decision and now wish to appeal against the District forum order. Suggest a suitable course of action for X.",
 "o": [
-"Appeal against the order with Ombudsman / ?????? ?",
+"Appeal against the order with Ombudsman",
 "Appeal against the order with State Commission / ?",
 "Appeal against the order with National Commission",
 "Appeal against the order with Grievance cell of in",
-"Appeal against the order with supreme court / ????"
+"Appeal against the order with supreme court"
 ],
 "a": 1,
-"e": "Correct answer: Appeal against the order with State Commission / ? (from the IC27 question bank)."
+"e": "An appeal against a District Forum/Commission order lies to the State Commission (within 45 days under the 2019 Act), not to the Ombudsman or directly to the National Commission."
 },
 {
 "n": 37,
@@ -515,7 +515,7 @@
 "1908"
 ],
 "a": 2,
-"e": "Correct answer: 1954 (from the IC27 question bank)."
+"e": "The Central Government Health Scheme was introduced in 1954 in Delhi for central government employees and pensioners."
 },
 {
 "n": 38,
@@ -529,7 +529,7 @@
 "Only I"
 ],
 "a": 4,
-"e": "Correct answer: Only I (from the IC27 question bank)."
+"e": "Early references to insurance-like pooling in India are found in Manu (Manusmriti), Yagnavalkya and Kautilya – not in the Vedas. So only I."
 },
 {
 "n": 39,
@@ -543,7 +543,7 @@
 "I,II and III"
 ],
 "a": 4,
-"e": "Correct answer: I,II and III (from the IC27 question bank)."
+"e": "Claims analysis shows the amount of each claim, the total paid and the amounts paid under different benefit heads (room, surgery, medicines). All three."
 },
 {
 "n": 40,
@@ -557,21 +557,21 @@
 "Either I or II can be true"
 ],
 "a": 2,
-"e": "Correct answer: Both I and II are true (from the IC27 question bank)."
+"e": "The underwriter classifies the risk and sets terms at the appropriate price (I); accepting a risk is a promise to settle future claims (II). Both true."
 },
 {
 "n": 41,
 "topic": "Health Insurance",
 "t": "The State Health Directorate comprises of:-<br><br>I. State Director of Health & Family Welfare<br>II. The State Director of Medical education<br>III. The State Director for ISM&H",
 "o": [
-"I and II / I ??? II",
-"II and III / II ??? III",
-"Only I / ???? I",
-"Only II / ???? II",
-"I, II and III / I, II ??? III"
+"I and II",
+"II and III",
+"Only I",
+"Only II",
+"I, II and III"
 ],
 "a": 4,
-"e": "Correct answer: I, II and III / I, II ??? III (from the IC27 question bank)."
+"e": "A State Health Directorate typically comprises the Director of Health & Family Welfare, the Director of Medical Education and the Director for Indian Systems of Medicine & Homoeopathy (AYUSH). All three."
 },
 {
 "n": 42,
@@ -585,7 +585,7 @@
 "I, II and III"
 ],
 "a": 0,
-"e": "Correct answer: I and II (from the IC27 question bank)."
+"e": "A PHC is the referral unit for about six sub-centres and serves 30,000 population (I, II true); it does provide OPD services and has 4–6 beds (III false). So I and II."
 },
 {
 "n": 43,
@@ -599,7 +599,7 @@
 "I,II and III"
 ],
 "a": 3,
-"e": "Correct answer: II and III (from the IC27 question bank)."
+"e": "Motor and health – high-frequency, low-severity books – are protected by stop-loss covers on the aggregate loss ratio. Fire is reinsured proportionally/per risk. So II and III."
 },
 {
 "n": 44,
@@ -613,7 +613,7 @@
 "Mediclaim was the first hospital indemnity product"
 ],
 "a": 2,
-"e": "Correct answer: In some cases, it includes some expenses not involving hospitalisation as well (from the IC27 question bank)."
+"e": "Hospital indemnity products reimburse hospitalisation expenses, usually with pre- and post-hospitalisation days, dominate the Indian market and began with Mediclaim. They do not cover expenses not involving hospitalisation (OPD) – that statement is the exception."
 },
 {
 "n": 45,
@@ -627,7 +627,7 @@
 "I,II and III"
 ],
 "a": 2,
-"e": "Correct answer: I and II (from the IC27 question bank)."
+"e": "Hospitalisation indemnity products cover in-patient expenses and expenses for a specified number of days before and after hospitalisation (e.g., 30/60 days); OPD expenses without hospitalisation are not covered. So I and II."
 },
 {
 "n": 46,
@@ -640,8 +640,8 @@
 "Supreme court",
 "IRDAI"
 ],
-"a": 1,
-"e": "Correct answer: State Commission (from the IC27 question bank)."
+"a": 0,
+"e": "Under the Consumer Protection Act 2019 and the 2021 rules, the District Commission handles claims up to ₹50 lakh, so a ₹35 lakh dispute now goes to the District Commission. (Under the earlier 1986 Act the District limit was ₹20 lakh, which is why the original key said State Commission.)"
 },
 {
 "n": 47,
@@ -655,7 +655,7 @@
 "Age distribution analysis"
 ],
 "a": 3,
-"e": "Correct answer: Payment duration analysis (from the IC27 question bank)."
+"e": "Payment duration analysis measures the time from claim intimation to settlement by type of claim, hospital and city, revealing where and why settlement delays occur."
 },
 {
 "n": 48,
@@ -669,34 +669,34 @@
 "To benchmark the performance of underwriting offic"
 ],
 "a": 2,
-"e": "Correct answer: To study the pattern indicated by the data to decide the acceptance or denial of a risk (from the IC27 question bank)."
+"e": "Underwriters use data to study the patterns it reveals (claims by age, occupation, disease) in deciding whether to accept or decline a risk and on what terms."
 },
 {
 "n": 49,
 "topic": "Health Insurance",
 "t": "Which of the following products can be particularly useful for persons who are either covered by their employers, or are already holding a hospitalisation policy but with low sum insured?",
 "o": [
-"Mediclaim / ?????????",
-"Critical Illness cover / ????? ?????? ????",
-"Daily hospital cash benefit / ????? ??????? ???? ?",
-"Disease Management cover / ??? ??????? ????",
-"High-deductible hospital indemnity covers / ????-?"
+"Mediclaim",
+"Critical Illness cover",
+"Daily hospital cash benefit",
+"Disease Management cover",
+"High-deductible hospital indemnity covers"
 ],
 "a": 4,
-"e": "Correct answer: High-deductible hospital indemnity covers / ????-? (from the IC27 question bank)."
+"e": "High-deductible (top-up) hospital indemnity covers suit those with employer cover or a low sum insured: they add protection above the deductible at low premium."
 },
 {
 "n": 50,
 "topic": "Health Insurance",
 "t": "Who are the contributors to the ESIS scheme introduced in 1948 in India?<br><br>I. Employers<br>II. Employees<br>III. Central and State Governments",
 "o": [
-"I and II / I ??? II",
-"II and III / II ??? III",
-"Only I / ???? I",
-"Only II / ???? II",
-"I, II and III / I, II ??? III"
+"I and II",
+"II and III",
+"Only I",
+"Only II",
+"I, II and III"
 ],
 "a": 4,
-"e": "Correct answer: I, II and III / I, II ??? III (from the IC27 question bank)."
+"e": "ESIS is financed by contributions from employers and employees, with State governments sharing medical care expenditure (and central support). The bank keys all three."
 }
 ]
