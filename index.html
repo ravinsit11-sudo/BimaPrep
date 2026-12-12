@@ -2906,11 +2906,12 @@ async function _loadUser(){
   const [{data:p},{data:e},{data:r},{data:o}]=await Promise.all([
     sb.from('profiles').select('*').eq('id',uid).single(),
     sb.from('active_entitlements').select('*').eq('user_id',uid),
-    sb.from('attempts').select('mock_id,title,correct,total,pct,created_at,answers').eq('user_id',uid).order('created_at',{ascending:false}).limit(50),
+    sb.from('attempts').select('mock_id,title,correct,total,pct,created_at,answers').eq('user_id',uid).order('created_at',{ascending:false}).limit(2000),
     sb.from('orders').select('id,pack,final_amount,status,utr,created_at,submitted_at,review_note').eq('user_id',uid).in('status',['pending','rejected']).order('created_at',{ascending:false}).limit(20)]);
   user=p||{id:uid,email:session.user.email,name:session.user.user_metadata?.name||'',is_admin:false,phone:session.user.user_metadata?.phone||''};
   if(p&&!p.welcome_sent_at&&!window._welcomeTried){window._welcomeTried=true;api('send-welcome',{}).catch(()=>{})}
   ents=e||[]; results=(r||[]).map(x=>{const m=/^PETP_m(\d+)$/.exec(x.mock_id||'');return m?{...x,mock_id:'PEMOTOR_m'+(13+ +m[1])}:x}); pending=o||[];
+  try{const q=pendingAttempts().filter(a=>a.user_id===uid);q.forEach(a=>{if(!results.some(x=>x.created_at===a.created_at&&x.mock_id===a.mock_id))results.unshift(a)});if(q.length)flushAttempts()}catch(e){}
 }
 function owned(testId){
   const sub=SUBJECTS.find(x=>x.mocks.some(m=>m.id===testId));
@@ -2922,6 +2923,31 @@ function packFor(testId){return PLANS.find(p=>p.id===QUICKPACK[testId])}
 function mistakesIdx(sub){const out={};sub.mocks.forEach(m=>{const r=results.find(x=>x.mock_id===m.id&&Array.isArray(x.answers));const bank=bankCache[m.id];if(!r||!bank)return;const idx=[];r.answers.forEach((a,i)=>{if(bank[i]&&a!==bank[i].a)idx.push(i)});if(idx.length)out[m.id]=idx});return out}
 function mistakesFor(sub){let n=0;sub.mocks.forEach(m=>{const r=results.find(x=>x.mock_id===m.id&&Array.isArray(x.answers));if(r)n+=Math.max(0,r.total-r.correct)});return n?Array(n).fill(0):[]}
 function hasPack(sub){const al=Array.isArray(sub.also_in)?sub.also_in:(sub.also_in?[sub.also_in]:[]);return ents.some(e=>e.pack===sub.pack||al.includes(e.pack))}
+// ---- attempt persistence (queue locally, retry until the server confirms) ----
+function pendingAttempts(){try{return JSON.parse(localStorage.getItem('bp_pending_attempts')||'[]')}catch(e){return []}}
+function setPendingAttempts(a){try{localStorage.setItem('bp_pending_attempts',JSON.stringify(a))}catch(e){}}
+async function saveAttempt(row){
+  const q=pendingAttempts(); if(!q.some(x=>x.created_at===row.created_at&&x.mock_id===row.mock_id)) q.push(row); setPendingAttempts(q);
+  setSaveNote('Saving your score…'); await flushAttempts(); 
+}
+let _flushing=false;
+async function flushAttempts(){
+  if(_flushing||!sb) return; _flushing=true;
+  try{
+    let q=pendingAttempts(); if(!q.length){_flushing=false;return}
+    try{const {data}=await sb.auth.getSession(); if(data&&data.session){const exp=(data.session.expires_at||0)*1000; if(exp-Date.now()<5*60*1000){const r=await sb.auth.refreshSession(); if(r&&r.data&&r.data.session) session=r.data.session}}}catch(e){}
+    for(const row of q.slice()){
+      try{
+        const {error}=await sb.from('attempts').insert(row);
+        if(!error||/duplicate|unique/i.test(error.message||'')){q=q.filter(x=>x!==row); setPendingAttempts(q)}
+        else{console.warn('attempt save failed',error); break}
+      }catch(e){console.warn('attempt save failed',e); break}
+    }
+    setSaveNote(pendingAttempts().length?'Score not yet saved — will retry automatically (check your connection).':'Score saved to your account ✓');
+  }finally{_flushing=false}
+}
+function setSaveNote(t){const el=document.getElementById('saveNote'); if(el){el.textContent=t; el.style.color=/not yet/.test(t)?'var(--bad)':'var(--ok)'}}
+window.addEventListener('online',()=>flushAttempts()); document.addEventListener('visibilitychange',()=>{if(!document.hidden)flushAttempts()}); setInterval(()=>{if(pendingAttempts().length)flushAttempts()},30000);
 function best(id){const r=results.filter(x=>x.mock_id===id);return r.length?Math.max(...r.map(x=>x.pct)):null}
 
 // ================= routing =================
@@ -2968,7 +2994,7 @@ function renderMine(){
     const mistakes=mistakesFor(sub); const upd=sub.updated?` · bank updated ${new Date(sub.updated).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}${sub.version?' (v'+esc(String(sub.version))+')':''}`:'';
     return `<div class="card c-${colorOf(sub.code)}" style="margin-bottom:1rem"><div style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:flex-start"><div><div class="eyebrow">${esc(sub.code)} · ${esc(sub.level)}</div><h3 style="margin:.2rem 0">${esc(sub.name)}</h3><p style="margin:.2rem 0 .6rem;opacity:.8">50 questions · 60 minutes per mock${till?' · valid till '+till:''}${upd}</p></div><div style="text-align:right;min-width:150px"><div class="eyebrow">Readiness ${trend?'· '+trend:''}</div><div style="font-size:1.6rem;font-weight:700;color:${col};line-height:1.1">${ready===null?'—':ready+'%'}</div><div style="font-size:.85rem;color:${col}">${label}</div><div style="height:38px;margin-top:.3rem">${spark}</div></div></div>
       <div style="display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0 .7rem"><button class="btn sm" data-random="${sub.id}" style="background:var(--navy)">🎲 Random mock · 50 Q drawn from every mock</button><button class="btn sm ghost" data-tough="${sub.id}">Tough-only drill · 25 Q</button><button class="btn sm ghost" data-mist="${sub.id}" ${mistakes.length?'':'disabled'}>Revise my mistakes${mistakes.length?' · '+mistakes.length+' Q':''}</button></div>
-      <div class="eyebrow" style="margin-bottom:.3rem">Mocks</div><div style="display:flex;flex-wrap:wrap;gap:.5rem">${sub.mocks.map(m=>{const b=best(m.id);return `<span style="display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden"><button class="btn sm" data-mock="${m.id}" style="background:var(--saffron);border-radius:0">${m.title}${b===null?'':' · best '+b+'%'}</button><button class="btn sm ghost" data-study="${m.id}" title="Untimed, answer shown as you go" style="border-radius:0;border:0;padding-inline:.6rem">Study</button></span>`}).join('')}</div></div>`}).join('');
+      <div class="eyebrow" style="margin-bottom:.3rem">Mocks</div><div style="display:flex;flex-wrap:wrap;gap:.5rem">${sub.mocks.map(m=>{const b=best(m.id);return `<span style="display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden"><button class="btn sm" data-mock="${m.id}" style="background:${b===null?'var(--saffron)':'var(--ok)'};border-radius:0" title="${b===null?'Not attempted yet':'Completed · best '+b+'%'}">${b===null?'':'✓ '}${m.title}${b===null?'':' · best '+b+'%'}</button><button class="btn sm ghost" data-study="${m.id}" title="Untimed, answer shown as you go" style="border-radius:0;border:0;padding-inline:.6rem">Study</button></span>`}).join('')}</div></div>`}).join('');
   const loadBank=async m=>{if(!bankCache[m.id]){const r=await fetch(m.file);bankCache[m.id]=await r.json()}return bankCache[m.id]};
   const findM=id=>{const sub=SUBJECTS.find(x=>x.mocks.some(m=>m.id===id));return [sub,sub.mocks.find(m=>m.id===id)]};
   box.querySelectorAll('[data-mock]').forEach(b=>b.addEventListener('click',async()=>{const [sub,m]=findM(b.dataset.mock);b.textContent='Loading…';try{const q=await loadBank(m);startTest(m.id,{id:m.id,paper:`${sub.code} · ${sub.name}`,title:`${sub.code} ${m.title}`,minutes:m.minutes||60,q})}catch(e){b.textContent='Could not load, retry'}}));
@@ -3226,7 +3252,7 @@ function renderTests(){
   document.getElementById('subjectList').innerHTML=levels.map(L=>{const subs=SUBJECTS.filter(x=>x.level===L);if(!subs.length)return '';
     return `<h2 style="margin-top:1.6rem">${L} · subject-wise mock papers</h2><p style="color:var(--muted);font-size:.93rem">50 questions · 60 minutes · 60% to pass. Several full-syllabus mocks per subject; each mock covers the whole syllabus of that paper. The paper's key facts recur across its mocks, and the regulatory basics common to all III papers recur across papers — by design, so they stick.${L==='Licentiate'?'':L==='Promotion Exam'?' Sold per paper or as the 7-paper pack.':' Sold per subject.'}</p><div class="grid g2">${subs.map(sub=>{const pk=PLANS.find(p=>p.id===sub.pack);const ok=hasPack(sub);
       const body=!sub.ready?`<p class="note" style="margin-top:.5rem">Mock papers for this subject are being prepared. ${pk?`<button class="btn ghost sm" data-unlock="${sub.pack}">Notify me</button>`:''}</p>`:
-        `<div style="display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem">${sub.mocks.map(m=>{const b=best(m.id);return ok?`<button class="btn sm ghost" data-mock="${m.id}" ${user?'':'disabled'}>${m.title}${b===null?'':' · '+b+'%'}</button>`:`<span class="pill tag-paid">${m.title} · locked</span>`}).join('')}</div>${ok?'':`<div style="margin-top:.9rem"><button class="btn sm" data-unlock="${sub.pack}" style="background:var(--saffron)">${live?'Unlock':'Coming soon ·'} ${esc(pk?pk.name:'')} · ₹${pk?pk.price:''}</button></div>`}`;
+        `<div style="display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem">${sub.mocks.map(m=>{const b=best(m.id);return ok?`<button class="btn sm ghost" data-mock="${m.id}" ${user?'':'disabled'} style="${b===null?'':'background:var(--ok);color:#fff;border-color:var(--ok)'}">${b===null?'':'✓ '}${m.title}${b===null?'':' · '+b+'%'}</button>`:`<span class="pill tag-paid">${m.title} · locked</span>`}).join('')}</div>${ok?'':`<div style="margin-top:.9rem"><button class="btn sm" data-unlock="${sub.pack}" style="background:var(--saffron)">${live?'Unlock':'Coming soon ·'} ${esc(pk?pk.name:'')} · ₹${pk?pk.price:''}</button></div>`}`;
       const freeBtn=sub.level==='Promotion Exam'?`<div style="margin-top:.5rem"><button class="btn sm" data-free="${sub.id}" style="background:var(--saffron)">Free sample · 30 Q, best 25 count</button> <span class="note" style="display:inline">no sign-in needed</span></div>`:'';
       return `<div class="card c-${colorOf(sub.code)}" id="sub-${sub.id}"><div class="eyebrow">${sub.code}${sub.group?' · '+esc(sub.group):''}${sub.updated?' · updated '+new Date(sub.updated).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}):''}</div><h3>${esc(sub.name)}</h3>${freeBtn}${body}</div>`}).join('')}</div>`}).join('');
   document.querySelectorAll('[data-free]').forEach(b=>b.addEventListener('click',()=>startFree(b.dataset.free)));
@@ -3248,7 +3274,7 @@ function startTest(id,obj){
 function drawTimer(){const m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');const el=document.getElementById('timer');el.textContent=`${m}:${s}`;el.classList.toggle('low',left<=60)}
 function drawQ(){
   const q=T.q[cur];
-  const dq=T.q[cur].d?` · ${({e:'Easy',m:'Moderate',t:'Tough'})[T.q[cur].d]||''}`:''; document.getElementById('qNo').textContent=`Question ${cur+1} of ${T.q.length}${dq}${flags[cur]?' · flagged':''}${skips[cur]?' · SKIPPED (not counted)':''}`;
+  const dq=''; document.getElementById('qNo').textContent=`Question ${cur+1} of ${T.q.length}${dq}${flags[cur]?' · flagged':''}${skips[cur]?' · SKIPPED (not counted)':''}`;
   if(T.skipMax){const used=skips.filter(Boolean).length;const sk=document.getElementById('btnSkip');sk.textContent=skips[cur]?'Undo skip':`Skip (not counted) · ${T.skipMax-used} left`;sk.disabled=!skips[cur]&&used>=T.skipMax}
   document.getElementById('qText').textContent=q.t;
   const reveal=T.study&&ans[cur]>=0;
@@ -3275,10 +3301,10 @@ async function finish(){
   const counted=T.q.map((q,i)=>!skips[i]);
   const total=counted.filter(Boolean).length,correct=T.q.filter((q,i)=>counted[i]&&ans[i]===q.a).length,pct=Math.round(correct/total*100),un=ans.filter((a,i)=>counted[i]&&a<0).length;
   const rec={mock_id:T.id,title:T.title,correct,total,pct,created_at:new Date().toISOString(),answers:ans.slice()}; if(!T.noSave) results.unshift(rec);
-  try{if(sb&&user&&!T.noSave) Promise.resolve(sb.from('attempts').insert({user_id:user.id,mock_id:T.id,title:T.title,correct,total,pct,seconds_used:T.minutes*60-left,answers:ans})).catch(()=>{})}catch(e){}
+  if(sb&&user&&!T.noSave) saveAttempt({user_id:user.id,mock_id:T.id,title:T.title,correct,total,pct,seconds_used:T.minutes*60-left,answers:ans.slice(),created_at:rec.created_at});
   document.getElementById('testRun').hidden=true; document.getElementById('testResult').hidden=false;
   document.getElementById('resTitle').textContent=`${T.title}: ${pct>=60?'Pass':'Below pass mark'}`;
-  document.getElementById('scoreTiles').innerHTML=`<div class="card"><div class="big">${pct}%</div><div class="eyebrow">Score</div></div><div class="card"><div class="big">${correct}</div><div class="eyebrow">Correct of ${total}</div></div><div class="card"><div class="big">${total-correct-un}</div><div class="eyebrow">Wrong</div></div><div class="card"><div class="big">${un}</div><div class="eyebrow">Unanswered</div></div><div class="card"><div class="big">${Math.floor((T.minutes*60-left)/60)}m</div><div class="eyebrow">Time used</div></div>`+(T.q.some(q=>q.d)?['e','m','t'].map(d=>{const qs=T.q.map((q,i)=>[q,i]).filter(([q,i])=>q.d===d&&counted[i]);if(!qs.length)return'';const c=qs.filter(([q,i])=>ans[i]===q.a).length;return `<div class="card"><div class="big">${c}/${qs.length}</div><div class="eyebrow">${({e:'Easy',m:'Moderate',t:'Tough'})[d]}</div></div>`}).join(''):'');
+  document.getElementById('scoreTiles').innerHTML=`<div class="card"><div class="big">${pct}%</div><div class="eyebrow">Score</div></div><div class="card"><div class="big">${correct}</div><div class="eyebrow">Correct of ${total}</div></div><div class="card"><div class="big">${total-correct-un}</div><div class="eyebrow">Wrong</div></div><div class="card"><div class="big">${un}</div><div class="eyebrow">Unanswered</div></div><div class="card"><div class="big">${Math.floor((T.minutes*60-left)/60)}m</div><div class="eyebrow">Time used</div></div>`+(T.noSave?'':`<div class="card" style="flex:1 1 100%;padding:.5rem .9rem"><span id="saveNote" class="note" style="display:inline">Saving your score…</span></div>`);
   // topic-wise analysis
   const topics={}; T.q.forEach((q,i)=>{if(!counted[i])return;const k=q.topic||'General';topics[k]=topics[k]||{c:0,n:0};topics[k].n++;if(ans[i]===q.a)topics[k].c++});
   const trows=Object.entries(topics).sort((a,b)=>(a[1].c/a[1].n)-(b[1].c/b[1].n)||b[1].n-a[1].n);
