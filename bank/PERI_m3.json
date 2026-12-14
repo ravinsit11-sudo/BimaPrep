@@ -1,707 +1,702 @@
 [
-{
-"n": 1,
-"topic": "Development of reinsurance",
-"t": "The reinsurance pools of 1966 in India covered which classes of business?",
-"o": [
-"Fire and Hull",
-"Motor and Fire",
-"Marine Cargo and Aviation",
-"Engineering and Misc"
-],
-"a": 0,
-"e": "Before nationalisation, Indian insurers reinsured abroad; to retain premium in the country the Indian Insurance Companies Association started voluntary market pools in Fire and Hull in 1966. These were followed by the India Reinsurance Corporation (1956) and the Indian Guarantee and General Insurance Company as statutory reinsurers, and after 1973 by GIC.",
-"d": "e"
-},
-{
-"n": 2,
-"topic": "Development of reinsurance",
-"t": "The Financial Strength Rating (FSR) of GIC Re by A.M. Best, as cited, is",
-"o": [
-"BBB (Good)",
-"A- (Excellent)",
-"aaa (Exceptional)",
-"A+ (Superior)"
-],
-"a": 1,
-"e": "A.M. Best assigns GIC Re an FSR of A- (Excellent) and a long-term ICR of A- (Excellent); aaa is its national scale rating.",
-"d": "m"
-},
-{
-"n": 3,
-"topic": "Pools managed by GIC Re",
-"t": "For which pool is GIC Re the designated manager along with the Fertilizer pool?",
-"o": [
-"Motor Third Party Pool",
-"FAIR Natural Catastrophe Reinsurance Pool",
-"Indian Market Terrorism Risk Insurance Pool",
-"India Nuclear Insurance Pool (INIP)"
-],
-"a": 3,
-"e": "GIC Re is the designated manager of the India Nuclear Insurance Pool (INIP) and the Fertilizer pool, and it also manages the Indian Market Terrorism Risk Insurance Pool (IMTRIP) and the FAIR Natural Catastrophe Reinsurance Pool (FNCRIP). The Motor Third Party Pool, by contrast, was a declined-risk pool that was dismantled in 2012.",
-"d": "e"
-},
-{
-"n": 4,
-"topic": "Facultative reinsurance",
-"t": "A new cyber-risk product that does not fit any existing treaty terms is best reinsured",
-"o": [
-"under the stop loss cover",
-"under the fire surplus treaty",
-"under the obligatory cession",
-"facultatively, risk by risk"
-],
-"a": 3,
-"e": "Treaties cover classes of business described in their wording; a new product that does not fit – cyber liability, a novel parametric cover – cannot be ceded to them. Facultative reinsurance, negotiated risk by risk, is the stated route for unfamiliar, hazardous or emerging risks and for amounts above treaty capacity; once the class matures, a treaty can be arranged.",
-"d": "m"
-},
-{
-"n": 5,
-"topic": "Rating agencies",
-"t": "A 'Developing' credit watch on a reinsurer indicates that its rating",
-"o": [
-"has been withdrawn",
-"may be raised or lowered",
-"will certainly be lowered",
-"will certainly be raised"
-],
-"a": 1,
-"e": "Credit watch highlights the potential direction: positive (may be raised), negative (may be lowered), developing (may be raised or lowered).",
-"d": "m"
-},
-{
-"n": 6,
-"topic": "Facultative obligatory treaty",
-"t": "Fac-oblig treaties are typically placed",
-"o": [
-"only through GIC Re",
-"during a weak (soft) reinsurance market",
-"only during a hard reinsurance market",
-"only for catastrophe risks"
-],
-"a": 1,
-"e": "Because of their high exposure and low premium, fac-oblig covers can be placed when the reinsurance market is weak.",
-"d": "e"
-},
-{
-"n": 7,
-"topic": "Facultative obligatory treaty",
-"t": "Though uncommon in general insurance, fac-oblig reinsurance can be seen in",
-"o": [
-"crop insurance",
-"motor TP insurance",
-"aviation insurance",
-"life insurance"
-],
-"a": 3,
-"e": "Facultative-obligatory (\"fac-oblig\") arrangements let the cedant choose which risks to cede while the reinsurer must accept them – an asymmetry reinsurers dislike because of anti-selection. It is therefore rare in general insurance, but it appears in life reinsurance, where underwriting is standardised and the cedant's selection risk is lower.",
-"d": "e"
-},
-{
-"n": 8,
-"topic": "IRDAI reinsurance regulations",
-"t": "A cedant may not seek reinsurance terms from IIOs or CBRs whose credit rating is below",
-"o": [
-"BBB (S&P) or equivalent",
-"AA (S&P) or equivalent",
-"A- (S&P) or equivalent",
-"A+ (S&P) or equivalent"
-],
-"a": 2,
-"e": "IRDAI regulations bar cedants from seeking terms from IIOs/CBRs rated below A- on the S&P scale or equivalent.",
-"d": "m"
-},
-{
-"n": 9,
-"topic": "Surplus reinsurance",
-"t": "Surplus reinsurance is ideal for",
-"o": [
-"classes with wide variation in sums insured",
-"aggregate loss ratio protection",
-"catastrophe accumulation",
-"a new company with a small, uniform portfolio"
-],
-"a": 0,
-"e": "Surplus allows the cedant to retain small risks fully and cede large risks in proportion, which suits classes with wide SI variation.",
-"d": "e"
-},
-{
-"n": 10,
-"topic": "Surplus reinsurance",
-"t": "Retention is ₹5 lakh and a risk has sum insured ₹30 lakh. How many lines are ceded to the surplus treaty?",
-"o": [
-"5 lines",
-"4 lines",
-"6 lines",
-"25 lines"
-],
-"a": 0,
-"e": "Surplus = sum insured – retention = ₹30 lakh – ₹5 lakh = ₹25 lakh; lines = surplus ÷ retention = 25 ÷ 5 = 5 lines. Cedant's share 1/6, treaty's share 5/6 of premium and claims. The same arithmetic, with different numbers, is asked in every reinsurance paper.",
-"r": "key",
-"d": "m"
-},
-{
-"n": 11,
-"topic": "Surplus reinsurance",
-"t": "A risk of sum insured ₹2 crore has a PML of 40%. With a retention of ₹20 lakh and cession on PML basis, the amount reinsured is",
-"o": [
-"₹40 lakh",
-"₹1.8 crore",
-"₹60 lakh",
-"₹80 lakh"
-],
-"a": 2,
-"e": "Where cession is on a PML basis, the cedant measures the risk by the probable maximum loss rather than the full sum insured, retaining more premium. PML = 40% of ₹2 crore = ₹80 lakh; retention ₹20 lakh; reinsured = ₹60 lakh, i.e. 3 lines of ₹20 lakh. The danger is PML error – if the loss exceeds the PML, the PML excess clause limits the reinsurer's additional liability.",
-"d": "m"
-},
-{
-"n": 12,
-"topic": "Surplus reinsurance",
-"t": "A stated disadvantage of the surplus treaty compared with quota share is",
-"o": [
-"the reinsurer takes a fixed share of every risk",
-"variability in the premium ceded each month",
-"it offers no capital efficiency",
-"the cedant cannot retain small risks"
-],
-"a": 1,
-"e": "Quota share cedes a fixed percentage of everything, so the reinsurer's premium is predictable; a surplus treaty cedes only the portion above the retention of each risk, so the amount ceded varies from month to month with the mix of large and small risks written. That variability, and the administrative effort of calculating cessions risk by risk, are the surplus treaty's disadvantages – the price of keeping small risks net.",
-"d": "m"
-},
-{
-"n": 13,
-"topic": "Quota share reinsurance",
-"t": "In the variable quota share example, the reinsurer's share on a sum insured of ₹5,00,000 at 10% retention is",
-"o": [
-"₹4,00,000",
-"₹5,00,000",
-"₹50,000",
-"₹4,50,000"
-],
-"a": 3,
-"e": "Variable quota share: at 10% retention the cedant keeps ₹50,000 of a ₹5,00,000 risk and the reinsurer takes ₹4,50,000; premium and claims are split 10:90. On a larger risk the retention percentage might fall to 5%, which is what makes the quota share \"variable\".",
-"d": "m"
-},
-{
-"n": 14,
-"topic": "Quota share reinsurance",
-"t": "A disadvantage of quota share for the ceding insurer is that",
-"o": [
-"the reinsurer cannot decline poor risks",
-"each risk must be negotiated",
-"it provides no ceding commission",
-"profitable and unprofitable risks are ceded alike"
-],
-"a": 3,
-"e": "Quota share cedes a fixed share of every risk regardless of quality, and is inefficient when the portfolio matures.",
-"d": "e"
-},
-{
-"n": 15,
-"topic": "Combined quota share and surplus",
-"t": "A risk of SI ₹20 lakh is reinsured by a 20% quota share, net retention ₹4 lakh and the balance to a surplus treaty. On a claim of ₹5 lakh the total reinsurance recovery (QS + surplus) is",
-"o": [
-"₹4 lakh",
-"₹5 lakh",
-"₹3 lakh",
-"₹1 lakh"
-],
-"a": 0,
-"e": "QS 20% of SI = ₹4L; retention ₹4L; surplus ₹12L. Shares of the claim: QS 20% = ₹1L, surplus 60% = ₹3L; total recovery ₹4L, cedant bears ₹1L.",
-"d": "t"
-},
-{
-"n": 16,
-"topic": "Reinsurance programme table",
-"t": "For a ₹50 crore risk in the programme table (4% statutory cession, ₹5 crore retention, 20% quota share, 1st surplus 10 lines max ₹40 crore), the 1st surplus absorbs",
-"o": [
-"₹23 crore",
-"₹35 crore",
-"₹33 crore",
-"₹40 crore"
-],
-"a": 2,
-"e": "2 + 5 + 10 = ₹17 crore; the remaining ₹33 crore fits within the 1st surplus limit, so the 2nd surplus and facultative get nil.",
-"d": "t"
-},
-{
-"n": 17,
-"topic": "Treaty document",
-"t": "A cedant's fire treaty is on a risk attaching basis and expires on 31 December. A policy issued in November suffers a fire the following March. The officer should",
-"o": [
-"treat the loss as fully retained",
-"split the claim equally between both treaties",
-"recover from the expired treaty's reinsurers since the policy attached during its period",
-"recover from the renewing treaty's reinsurers"
-],
-"a": 2,
-"e": "Under risk attaching basis the reinsurer remains liable for policies incepting in the treaty period even after the treaty expires.",
-"d": "t"
-},
-{
-"n": 18,
-"topic": "Bordereaux",
-"t": "Which of the following is NOT a detail normally included in a bordereau?",
-"o": [
-"Name of insured",
-"Ceding insurer's retention",
-"Amount reinsured and period of insurance",
-"The reinsurer's security rating"
-],
-"a": 3,
-"e": "The bordereau lists insured, class of risk, SI, premium rate, retention, amount reinsured and period of insurance.",
-"d": "m"
-},
-{
-"n": 19,
-"topic": "Risk excess of loss",
-"t": "A per-risk XL treaty has a priority of ₹50 lakh and a limit of ₹2 crore. A single loss of ₹1.5 crore occurs. The reinsurer pays",
-"o": [
-"₹2 crore",
-"₹1 crore",
-"₹1.5 crore",
-"₹50 lakh"
-],
-"a": 1,
-"e": "★ Key fact (repeated across the mocks of this paper). The reinsurer pays the loss above the priority up to the limit: 1.5 − 0.5 = ₹1 crore.",
-"r": "key",
-"d": "t"
-},
-{
-"n": 20,
-"topic": "Premium under proportional treaty",
-"t": "Under a proportional treaty, the percentage of premium paid to the reinsurer",
-"o": [
-"is fixed at the rate on line",
-"is the same as the percentage of sum insured ceded",
-"depends on the burning cost",
-"is a percentage of GNPI agreed in advance"
-],
-"a": 1,
-"e": "In proportional treaties premium follows the sum insured – if 80% of the sum insured is ceded, 80% of the original premium (less ceding commission) goes to the reinsurer. In non-proportional (XL) covers the reinsurer's premium is a separately negotiated percentage of GNPI, unrelated to any individual sum insured.",
-"d": "m"
-},
-{
-"n": 21,
-"topic": "Ceding commission",
-"t": "Compared with a surplus treaty, the ceding commission under a quota share treaty is",
-"o": [
-"higher",
-"the same",
-"lower",
-"nil"
-],
-"a": 0,
-"e": "Quota share receives a higher rate of ceding commission because the reinsurer participates in every risk without selection against it.",
-"d": "m"
-},
-{
-"n": 22,
-"topic": "Original net rate",
-"t": "The ORC concept is used mainly in which class of business?",
-"o": [
-"Motor",
-"Marine",
-"Fire",
-"Health"
-],
-"a": 1,
-"e": "Original net rate, where premium is ceded net of original commission and only a small ORC is allowed, is used for certain lines such as marine.",
-"d": "m"
-},
-{
-"n": 23,
-"topic": "Inception and termination",
-"t": "At termination of a proportional treaty, unless a portfolio withdrawal is made, the reinsurer",
-"o": [
-"must pay a portfolio entry premium",
-"is liable only for 50% of outstanding losses",
-"is released from all liability immediately",
-"remains liable for all ceded policies yet to expire"
-],
-"a": 3,
-"e": "The reinsurer continues on run-off for unexpired policies unless it cuts off cover by paying a portfolio withdrawal premium.",
-"d": "m"
-},
-{
-"n": 24,
-"topic": "Inception and termination",
-"t": "Under an underwriting year basis treaty, the reinsurer covers",
-"o": [
-"only policies issued or renewed on or after the treaty inception date",
-"only policies renewed before inception",
-"all policies in force on the inception date",
-"all losses occurring after inception irrespective of policy date"
-],
-"a": 0,
-"e": "Underwriting year basis excludes policies already in force at inception unless a portfolio entry premium is paid.",
-"d": "e"
-},
-{
-"n": 25,
-"topic": "Quota share and surplus combined",
-"t": "In a combined QS and surplus arrangement, the 'net line' refers to",
-"o": [
-"the facultative placement",
-"the ceding insurer's retention under the quota share treaty",
-"the surplus treaty capacity",
-"the whole quota share treaty"
-],
-"a": 1,
-"e": "Net line is the cedant's own retention within the quota share; the entire QS treaty is the gross line for the surplus.",
-"d": "e"
-},
-{
-"n": 26,
-"topic": "Sliding scale commission",
-"t": "Premiums ceded during the year are ₹1,00,000, incoming premium reserve ₹55,000 and outgoing premium reserve ₹20,000. The earned premium is",
-"o": [
-"₹65,000",
-"₹1,20,000",
-"₹1,35,000",
-"₹1,75,000"
-],
-"a": 2,
-"e": "★ Key fact (repeated across the mocks of this paper). Earned premium = premium ceded + unexpired premium reserve at the beginning − unexpired premium reserve at the end = 1,00,000 + 55,000 − 20,000.",
-"r": "key",
-"d": "t"
-},
-{
-"n": 27,
-"topic": "Slip",
-"t": "Which of the following appears on a reinsurance slip?",
-"o": [
-"Retention, commission and profit commission",
-"Sliding scale loss ratio for the year",
-"The reinsurer's audited accounts",
-"The hours clause duration only"
-],
-"a": 0,
-"e": "The slip sets out reassured, period, business, exclusions, territory, retention, commission, profit commission and reinsurer.",
-"d": "m"
-},
-{
-"n": 28,
-"topic": "Catastrophe excess of loss",
-"t": "Cat XL is designed to protect against",
-"o": [
-"gaps in other reinsurance arrangements",
-"large individual losses on a single risk",
-"accumulation of losses from events such as earthquake, flood, cyclone and riots",
-"a deteriorating annual loss ratio"
-],
-"a": 2,
-"e": "Catastrophe XL responds to accumulation of many losses from one event; it is essential in Indian cyclone belts and Himalayan EQ zones.",
-"d": "e"
-},
-{
-"n": 29,
-"topic": "OICL XL cover",
-"t": "An earthquake causes a public-sector insurer a net loss of ₹1,000 crore. Under its Cat XL (EQ peril) of ₹2,900 crore xs ₹50 crore, the recovery is",
-"o": [
-"₹1,000 crore",
-"₹2,900 crore",
-"₹950 crore",
-"₹900 crore"
-],
-"a": 2,
-"e": "Catastrophe XL responds to the aggregate net loss from one event above the priority: ₹1,000 crore – ₹50 crore = ₹950 crore, which is within the ₹2,900 crore limit, so it is recovered in full. The ₹50 crore priority is the insurer's event retention; the limit is sized to its PML for an earthquake in its most exposed zone.",
-"d": "t"
-},
-{
-"n": 30,
-"topic": "Risk excess of loss",
-"t": "Risk XL is typically sought when",
-"o": [
-"the cedant wants ceding commission",
-"the loss ratio of a class exceeds 80%",
-"a treaty is written on worldwide basis",
-"retention is increased beyond capacity following adverse underwriting results"
-],
-"a": 3,
-"e": "Per-risk XL is bought when a cedant raises its retention (to keep more premium) beyond what it is comfortable holding on a single large loss – often after adverse results – so that individual large claims are capped. It is mainly used in property classes, where single-risk losses can be severe.",
-"d": "e"
-},
-{
-"n": 31,
-"topic": "Catastrophe excess of loss",
-"t": "A per-risk XL of ₹20 lakh xs ₹20 lakh has an event limit of three times the per-risk limit. Four risks in one event produce claims of ₹45L, ₹50L, ₹30L and ₹38L. The reinsurer pays in all",
-"o": [
-"₹68 lakh",
-"₹60 lakh",
-"₹80 lakh",
-"₹83 lakh"
-],
-"a": 1,
-"e": "Per-risk recoveries: ₹45L – 20 = 20 (capped at limit), ₹50L – 20 = 20 (capped), ₹30L – 20 = 10, ₹38L – 20 = 18; total ₹68 lakh. But the event limit of three times the per-risk limit (3 × ₹20 lakh = ₹60 lakh) caps the reinsurer's total for one event at ₹60 lakh. Event limits stop a per-risk cover from becoming an unpriced catastrophe cover.",
-"d": "t"
-},
-{
-"n": 32,
-"topic": "Stop loss",
-"t": "In the stop loss example (90% of loss ratio xs 80%, max 130%), with a loss ratio of 140% the reinsurer pays",
-"o": [
-"45% and the cedant retains 95%",
-"54% and the cedant retains 86%",
-"50% and the cedant retains 90%",
-"45% and the cedant retains 80%"
-],
-"a": 0,
-"e": "The cover tops out at 130%, so the excess is 50% and the reinsurer pays 90% = 45%; the cedant keeps 80% + 5% + the 10% above 130%.",
-"d": "m"
-},
-{
-"n": 33,
-"topic": "Stop loss",
-"t": "Stop loss covers are commonly used for",
-"o": [
-"fire facultative risks",
-"marine cargo per voyage",
-"motor OD, health and crop portfolios",
-"aviation hull"
-],
-"a": 2,
-"e": "Stop loss caps the loss ratio of a whole class in a year rather than individual losses, so it suits portfolios of many small, correlated claims – motor own damage, health, crop (weather) – where no single claim is large but a bad year can be ruinous. Fire or aviation, with few large claims, are better protected by per-risk or catastrophe XL.",
-"d": "e"
-},
-{
-"topic": "Health insurance norms",
-"t": "The maximum waiting period for pre-existing diseases in health insurance, after the 2024 IRDAI changes, is:",
-"o": [
-"24 months",
-"36 months",
-"48 months",
-"60 months"
-],
-"a": 1,
-"e": "★ Core fact (asked across III papers). Reduced from 48 to 36 months; the moratorium period after which claims cannot be contested (except fraud) is 60 months.",
-"r": "core",
-"n": 34,
-"d": "m"
-},
-{
-"n": 35,
-"topic": "Whole account excess of loss",
-"t": "A whole account excess of loss cover is",
-"o": [
-"a proportional cover of the whole account",
-"a single composite cover protecting all classes of business",
-"a per-risk cover for property only",
-"a cover for the reinsurer's own retrocession"
-],
-"a": 1,
-"e": "A whole-account excess of loss protects the cedant's entire net retained portfolio across all classes under one cover, usually per event, with the priority set at the overall net retention. It is common for the miscellaneous classes and for smaller insurers, and avoids gaps between class-specific covers.",
-"d": "e"
-},
-{
-"n": 36,
-"topic": "NPR features",
-"t": "Which of the following is NOT one of the listed factors affecting the rate of an excess of loss cover?",
-"o": [
-"Level of excess point",
-"The past experience of the treaty",
-"The ceding insurer's agency commission rates",
-"The limit and exposure to the reinsurer"
-],
-"a": 2,
-"e": "Rating factors are the excess point, limit and exposure, class of business, exclusions, underwriting limits of the reinsured and past experience.",
-"d": "t"
-},
-{
-"n": 37,
-"topic": "NPR features",
-"t": "The two main factors in rating a catastrophe cover are",
-"o": [
-"the number of policies and agency strength",
-"the ceding commission and profit commission",
-"the amount of retention and the degree of exposure to natural perils",
-"the loss ratio and earned premium"
-],
-"a": 2,
-"e": "Catastrophe covers respond to rare, severe events, so past losses (burning cost) are a poor guide – there may be none in the cedant's history. Rating therefore turns on exposure: how much the cedant retains per event and how exposed its portfolio is to natural perils (earthquake zones, flood plains, cyclone coasts), typically measured by catastrophe models.",
-"d": "e"
-},
-{
-"n": 38,
-"topic": "NPR features",
-"t": "Over five years an insurer paid and reserved losses of ₹7 crore to the XL layer on a total GNPI of ₹200 crore. The pure burning cost is",
-"o": [
-"14%",
-"7%",
-"3.5%",
-"0.7%"
-],
-"a": 2,
-"e": "Burning cost = losses to the layer ÷ GNPI, over the experience period: ₹7 crore ÷ ₹200 crore = 3.5%. Because this covers only past losses, it is loaded for expenses, profit and IBNR – commonly by 100/70 (i.e. ÷ 0.7), giving 5% – and expressed as a rate on GNPI with minimum and maximum rates.",
-"d": "m"
-},
-{
-"n": 39,
-"topic": "NPR features",
-"t": "Under the payback method, recoupment of a catastrophe loss over 100 years corresponds to a probability of",
-"o": [
-"0.1%",
-"1%",
-"10%",
-"0.4%"
-],
-"a": 1,
-"e": "The payback (return period) method prices a catastrophe layer by asking how many years of premium it would take to pay for one full-limit loss. A 100-year payback implies the layer is expected to be hit once in 100 years – a 1% annual probability; a 250-year payback implies 0.4%. Rate on line is roughly the inverse of the payback period.",
-"d": "m"
-},
-{
-"n": 40,
-"topic": "NPR features",
-"t": "The Pareto curve is useful to the XL underwriter because it shows that",
-"o": [
-"all claims are of equal size",
-"there are many small claims and few large claims, with most loss cost in the lower SI range",
-"losses are evenly spread across layers",
-"80% of claims come from the largest risks"
-],
-"a": 1,
-"e": "The 80/20 rule: a large number of small claims and a small number of large ones; the curve helps price a layer such as ₹10 crore xs ₹43 crore.",
-"d": "m"
-},
-{
-"n": 41,
-"topic": "NPR features",
-"t": "The negative features of a risk attaching basis for XL contracts are",
-"o": [
-"long run-off and difficulty in assigning a claim to the correct contract year",
-"no cover for losses after termination",
-"the reinsurer can cancel mid-term leaving no cover",
-"need for portfolio transfers"
-],
-"a": 0,
-"e": "Risk attaching avoids the cedant being left without cover, but causes long run-off and allocation difficulties; marine and aviation XL use it.",
-"d": "m"
-},
-{
-"n": 42,
-"topic": "Retentions",
-"t": "Which of the following is NOT listed as a factor affecting reinsurance retention?",
-"o": [
-"The number of branches of the reinsurer",
-"Assets, capital and free reserves",
-"State of the reinsurance market (soft or hard)",
-"Corporate liquidity"
-],
-"a": 0,
-"e": "Factors include assets and reserves, portfolio fluctuation, liquidity, competition, inflation, market state and legal imposition.",
-"d": "t"
-},
-{
-"n": 43,
-"topic": "Retentions",
-"t": "For motor, workmen's compensation and burglary, retention is protected through",
-"o": [
-"facultative placements",
-"surplus treaties",
-"quota share treaties",
-"excess of loss cover rated on burning cost"
-],
-"a": 3,
-"e": "Motor/WC/Burglary are protected by XL rated on burning cost; miscellaneous uses surplus; engineering uses combined QS and surplus.",
-"d": "m"
-},
-{
-"n": 44,
-"topic": "Clauses",
-"t": "The operative clause of a treaty",
-"o": [
-"describes the business within scope, the method of cession, maximum liability and territory",
-"sets the period of notice for termination",
-"gives the reinsurer access to records",
-"limits event losses to 72 hours"
-],
-"a": 0,
-"e": "The operative clause defines scope (excluding retrocession of inward business), method of cession, maximum liability and territorial scope.",
-"d": "e"
-},
-{
-"topic": "Intermediaries",
-"t": "The qualifying examination for an individual insurance agent conducted by the Insurance Institute of India is:",
-"o": [
-"IC-01",
-"IC-38",
-"IC-14",
-"IC-33"
-],
-"a": 1,
-"e": "★ Core fact (asked across III papers). IC-38 is the agents' pre-recruitment examination; IC-01/02/11/14 are Licentiate papers.",
-"r": "core",
-"n": 45,
-"d": "m"
-},
-{
-"n": 46,
-"topic": "Clauses",
-"t": "A treaty provides that it may be terminated as at 31st December by giving notice of not less than",
-"o": [
-"180 days in writing",
-"90 days in writing",
-"60 days in writing",
-"30 days in writing"
-],
-"a": 1,
-"e": "The standard commencement and termination clause allows either party to terminate as at 31 December with not less than 90 days' written notice.",
-"d": "m"
-},
-{
-"n": 47,
-"topic": "Clauses",
-"t": "A reinsurer sends a Provisional Notice of Cancellation (PNC). The ceding insurer should understand that",
-"o": [
-"the reinsurer is reserving its position and must follow up with a definite notice to actually cancel",
-"the treaty stands cancelled immediately",
-"cover continues automatically for three more years",
-"the reinsurer has become insolvent"
-],
-"a": 0,
-"e": "A PNC is a notice of termination made provisional so the reinsurer can review and decide; it must be followed by a definite notice of cancellation.",
-"d": "m"
-},
-{
-"n": 48,
-"topic": "Clauses",
-"t": "Where the PML estimate on a risk proves wrong, the PML excess clause limits the reinsurer's additional liability to",
-"o": [
-"25% of the sum insured",
-"100% of the shortfall",
-"the original PML amount only",
-"50% of the amount that would have been payable had the PML not gone wrong"
-],
-"a": 3,
-"e": "When a surplus treaty cedes on a PML basis and the PML is under-estimated, the loss can exceed what was reinsured. The PML excess (PML error) clause limits the reinsurer's additional liability to 50% of the amount that would have been payable had the PML not gone wrong, so the cedant bears half the cost of its own estimation error.",
-"d": "m"
-},
-{
-"n": 49,
-"topic": "RI accounting",
-"t": "Premiums ceded ₹1,00,000, incoming premium reserve ₹55,000, outgoing premium reserve ₹20,000; losses paid ₹80,000, outgoing loss reserve ₹15,000, incoming loss reserve ₹30,000. The loss ratio is approximately",
-"o": [
-"59%",
-"65%",
-"80%",
-"48%"
-],
-"a": 3,
-"e": "Earned premium = 1,35,000; incurred losses = 80,000 + 15,000 − 30,000 = 65,000; loss ratio = 65,000 ÷ 1,35,000 ≈ 48%.",
-"d": "t"
-},
-{
-"n": 50,
-"topic": "IRDAI reinsurance regulations",
-"t": "Every Indian reinsurer must maintain a minimum retention of its Indian business of",
-"o": [
-"25%",
-"10%",
-"50%",
-"75%"
-],
-"a": 2,
-"e": "To ensure that Indian reinsurers (GIC Re and the Indian branches of foreign reinsurers) actually carry risk rather than fronting it abroad, IRDAI requires them to retain at least 50% of the Indian business they write. This retention requirement sits alongside the obligatory cession and the order-of-preference rules.",
-"d": "e"
-}
+ {
+  "n": 1,
+  "topic": "NPR features",
+  "t": "On a loss occurring basis XL contract, at termination the reinsurer",
+  "o": [
+   "is not liable for losses occurring after termination, with no portfolio taken or withdrawn",
+   "is relieved of losses occurred but unsettled",
+   "remains liable until all policies expire",
+   "must pay a portfolio withdrawal premium"
+  ],
+  "a": 0,
+  "e": "Loss occurring XL covers losses in the contract period only; it remains liable for losses occurred but not settled, and there is no portfolio transfer.",
+  "d": "m"
+ },
+ {
+  "n": 2,
+  "topic": "XL nature",
+  "t": "Non-proportional reinsurance: (I) shares sum insured, premium and loss proportionately; (II) protects losses as incurred rather than risk exposure; (III) cover depletes on payment of a loss; (IV) retention is a specified monetary amount.",
+  "o": [
+   "II, III and IV",
+   "I, II and III",
+   "I, III and IV",
+   "All four"
+  ],
+  "a": 0,
+  "e": "Correct answer: II, III and IV. There is no proportionate sharing – the reinsurer pays the loss above the priority up to the limit.",
+  "d": "m"
+ },
+ {
+  "n": 3,
+  "topic": "Quarterly account numeric",
+  "t": "Quarterly account (Rs crore): premium 100; commission 25%; claims 65; premium reserve retained 40%; reserve released from last year 40 with 2% interest. Balance due to reinsurers and reinsurer X's 45% share:",
+  "o": [
+   "10.8 and 4.86",
+   "10 and 4.5",
+   "50.8 and 22.86",
+   "−29.2 and −13.14"
+  ],
+  "a": 0,
+  "e": "Credits 100 + 40 + 0.8 = 140.8; debits 25 + 65 + 40 = 130; balance 10.8; X = 4.86 crore (plus refund of any cash loss already paid).",
+  "d": "t"
+ },
+ {
+  "n": 4,
+  "topic": "Lines of business",
+  "t": "Match the line with its usual reinsurance: (A) Motor / WC / burglary (B) Aviation (C) Engineering (D) Miscellaneous — (1) Facultative (2) Surplus treaties (3) Excess of loss on burning cost (4) Combined quota share and surplus",
+  "o": [
+   "A-3, B-1, C-4, D-2",
+   "A-1, B-3, C-4, D-2",
+   "A-3, B-4, C-1, D-2",
+   "A-3, B-1, C-2, D-4"
+  ],
+  "a": 0,
+  "e": "Correct answer: A-3, B-1, C-4, D-2. Marine uses quota share (clustered values) or surplus (varied values) with working XL per voyage/event.",
+  "d": "m"
+ },
+ {
+  "n": 5,
+  "topic": "Illustrative XL programme",
+  "t": "A single non-marine fire loss of ₹100 crore is suffered by a public-sector insurer. Under its Risk XL of ₹575 crore xs ₹25 crore, the recovery is",
+  "o": [
+   "₹50 crore",
+   "₹25 crore",
+   "₹100 crore",
+   "₹75 crore"
+  ],
+  "a": 3,
+  "e": "★ Key fact (repeated across the mocks of this paper). The reinsurer pays the loss above the ₹25 crore deductible: 100 − 25 = ₹75 crore, within the ₹575 crore limit.",
+  "d": "t"
+ },
+ {
+  "n": 6,
+  "topic": "Quota share reinsurance",
+  "t": "A quota share treaty is particularly suitable for",
+  "o": [
+   "individual very large risks",
+   "a newly established company or a new portfolio",
+   "catastrophe accumulation protection",
+   "a mature portfolio where retention could be higher"
+  ],
+  "a": 1,
+  "e": "Quota share stabilises results, improves solvency and suits new companies or new portfolios, but is inefficient for a mature book.",
+  "d": "e"
+ },
+ {
+  "n": 7,
+  "topic": "Inception and termination",
+  "t": "The facility of portfolio entry and withdrawal premium does not apply to",
+  "o": [
+   "motor reinsurance",
+   "engineering reinsurance",
+   "fire reinsurance",
+   "marine and aviation reinsurance"
+  ],
+  "a": 3,
+  "e": "Marine and aviation treaties are written on an underwriting year basis, with premium and losses accounted retrospectively to the treaty year, so portfolio transfers are not used.",
+  "d": "m"
+ },
+ {
+  "n": 8,
+  "topic": "Cession limits",
+  "t": "An insurer cedes ₹500 crore of reinsurance premium outside India. The maximum it may place with a single CBR rated 'A' (S&P) is",
+  "o": [
+   "₹75 crore",
+   "₹100 crore",
+   "₹25 crore",
+   "₹50 crore"
+  ],
+  "a": 0,
+  "e": "★ Key fact (repeated across the mocks of this paper). A rating above BBB+ and up to A+ carries a 15% limit: 15% of ₹500 crore = ₹75 crore.",
+  "d": "t"
+ },
+ {
+  "n": 9,
+  "topic": "Co-participation numeric",
+  "t": "The insurer bears 80% of losses between loss ratios 80% and 90%; premium Rs 20 crore; loss ratio 95% (layer above 90% fully reinsured). Amount borne by the insurer:",
+  "o": [
+   "Rs 16 crore",
+   "Rs 17.6 crore",
+   "Rs 18 crore",
+   "Rs 19 crore"
+  ],
+  "a": 1,
+  "e": "Correct answer: Rs 17.6 crore. 80% of premium = 16; 80% of the 2-crore band = 1.6; total 17.6 crore; reinsurers pay 0.4 + 1 = 1.4 crore.",
+  "d": "t"
+ },
+ {
+  "n": 10,
+  "topic": "Liability XL - one loss",
+  "t": "Under a liability XL treaty all claims arising from the manufacture or distribution of one faulty batch of a product are",
+  "o": [
+   "treated as separate losses, each subject to the priority",
+   "treated as one loss only if reported within 72 hours",
+   "excluded as a series loss",
+   "aggregated and treated as one loss occurrence"
+  ],
+  "a": 3,
+  "e": "Liability treaties define one occurrence to include all claims from one faulty batch or lot, just as occupational disease claims in one policy period are aggregated.",
+  "d": "m"
+ },
+ {
+  "n": 11,
+  "topic": "Pools managed by GIC Re",
+  "t": "FNCRIP stands for",
+  "o": [
+   "Fertilizer and Nuclear Combined Risk Insurance Pool",
+   "Federal Nuclear Catastrophe Reinsurance Insurance Pool",
+   "FAIR Natural Catastrophe Reinsurance Pool",
+   "Fire and Natural Calamity Reinsurance Indian Pool"
+  ],
+  "a": 2,
+  "e": "FNCRIP is the FAIR Natural Catastrophe Reinsurance Pool – FAIR being the Federation of Afro-Asian Insurers and Reinsurers – managed by GIC Re to provide catastrophe capacity to member markets. IMTRIP (terrorism) and INIP (nuclear) are the other Indian pools under GIC Re's management.",
+  "d": "e"
+ },
+ {
+  "n": 12,
+  "topic": "Clauses",
+  "t": "Under a set-off clause each party",
+  "o": [
+   "may inspect the other party's records",
+   "may net amounts due against amounts payable before making payment",
+   "may cancel on a rating downgrade",
+   "must pay gross amounts within 15 days"
+  ],
+  "a": 1,
+  "e": "Set-off (offset) allows each party to net what it owes against what it is owed before paying – premium due to the reinsurer against claims due from it. Its real importance arises on insolvency: without set-off a cedant might have to pay premium in full to a liquidator while receiving only a dividend on its claims.",
+  "d": "e"
+ },
+ {
+  "n": 13,
+  "topic": "Facultative obligatory treaty",
+  "t": "Under a facultative obligatory treaty the ceding insurer",
+  "o": [
+   "must cede every risk and the reinsurer must accept",
+   "must cede but the reinsurer may refuse",
+   "may cede at its discretion and the reinsurer may refuse",
+   "may cede at its discretion and, if it cedes, the reinsurer must accept"
+  ],
+  "a": 3,
+  "e": "Fac-oblig is facultative for the cedant (option to cede) and obligatory for the reinsurer (must accept), which is why it attracts lower commission and few reinsurers.",
+  "d": "e"
+ },
+ {
+  "n": 14,
+  "topic": "Quota share reinsurance",
+  "t": "An insurer with a 10% retention under a fixed quota share treaty writes a risk of sum insured ₹10,00,000. The amount ceded is",
+  "o": [
+   "₹5,00,000",
+   "₹1,00,000",
+   "₹9,00,000",
+   "₹10,00,000"
+  ],
+  "a": 2,
+  "e": "In a fixed quota share the cession percentage is constant: 10% retention means 90% ceded – ₹9,00,000 of a ₹10,00,000 risk. Premium and losses follow the same 10:90 split, and the reinsurer pays a ceding commission to reimburse the cedant's acquisition costs. The treaty gives capital relief but cedes even the small risks.",
+  "d": "t"
+ },
+ {
+  "n": 15,
+  "topic": "Clauses",
+  "t": "The operative clause of a treaty",
+  "o": [
+   "describes the business within scope, the method of cession, maximum liability and territory",
+   "sets the period of notice for termination",
+   "gives the reinsurer access to records",
+   "limits event losses to 72 hours"
+  ],
+  "a": 0,
+  "e": "The operative clause defines scope (excluding retrocession of inward business), method of cession, maximum liability and territorial scope.",
+  "d": "e"
+ },
+ {
+  "n": 16,
+  "topic": "Facultative obligatory treaty",
+  "t": "Fac-oblig treaties are typically placed",
+  "o": [
+   "only through GIC Re",
+   "during a weak (soft) reinsurance market",
+   "only during a hard reinsurance market",
+   "only for catastrophe risks"
+  ],
+  "a": 1,
+  "e": "Because of their high exposure and low premium, fac-oblig covers can be placed when the reinsurance market is weak.",
+  "d": "e"
+ },
+ {
+  "n": 17,
+  "topic": "Minimum rating",
+  "t": "The minimum rating of reinsurers stipulated by IRDAI is:",
+  "o": [
+   "A-",
+   "A",
+   "BBB",
+   "AA"
+  ],
+  "a": 2,
+  "e": "Correct answer: BBB. BBB; lead terms require A-; cession caps of 20/15/10% apply by rating band.",
+  "d": "e"
+ },
+ {
+  "n": 18,
+  "topic": "Pools managed by GIC Re",
+  "t": "A branch issues a fire policy with terrorism cover. For the terrorism portion, the correct reinsurance treatment is",
+  "o": [
+   "4% obligatory cession and the balance to the fire surplus",
+   "100% to the terrorism pool with no obligatory cession",
+   "retention of 5% of net worth and the balance facultative",
+   "100% to the FAIR nat-cat pool"
+  ],
+  "a": 1,
+  "e": "Terrorism cover is pooled: the whole terrorism premium of every policy is ceded to the Indian Market Terrorism Risk Insurance Pool, which shares losses among members, and no obligatory cession applies to it; nuclear risks likewise go wholly to the nuclear pool. The fire portion of the policy follows the normal path – obligatory cession, retention, treaties.",
+  "d": "m"
+ },
+ {
+  "n": 19,
+  "topic": "Reinsurance accounting - earned premium",
+  "t": "Premiums ceded ₹5,00,000; premium reserve brought forward ₹1,80,000; premium reserve carried forward ₹2,10,000. Earned premium is",
+  "o": [
+   "₹4,70,000",
+   "₹5,30,000",
+   "₹5,00,000",
+   "₹8,90,000"
+  ],
+  "a": 0,
+  "e": "★ Key fact (repeated across the mocks of this paper). Earned premium = 5,00,000 + 1,80,000 − 2,10,000 = ₹4,70,000.",
+  "d": "m"
+ },
+ {
+  "n": 20,
+  "topic": "Clauses - commutation",
+  "t": "A workmen's compensation XL treaty has run off for ten years but several claims involving lifetime benefits remain open. To settle all future obligations by a single payment the parties invoke the",
+  "o": [
+   "commutation clause",
+   "arbitration clause",
+   "cut-through clause",
+   "intermediary clause"
+  ],
+  "a": 0,
+  "e": "A commutation clause provides for estimation, payment and complete discharge of all future obligations on outstanding losses of a continuing nature.",
+  "d": "m"
+ },
+ {
+  "n": 21,
+  "topic": "Underwriting year",
+  "t": "Assertion (A): Under the underwriting-year basis the first profit-commission statement is deferred at least a year after the underwriting year ends.\nReason (R): Marine premiums and losses are booked retrospectively to the treaty year, so results are not known at year end.",
+  "o": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "a": 0,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"Under the underwriting-year basis the first profit-commission statement is deferred at least a year after the underwriting year ends.\" – true; \"Marine premiums and losses are booked retrospectively to the treaty year, so results are not known at year end.\" – true.",
+  "d": "m"
+ },
+ {
+  "n": 22,
+  "topic": "Premium under proportional treaty",
+  "t": "A risk with original premium ₹1,50,000 is ceded 60% to the surplus treaty, which allows 30% ceding commission. The net premium payable to the surplus reinsurers is",
+  "o": [
+   "₹90,000",
+   "₹1,05,000",
+   "₹27,000",
+   "₹63,000"
+  ],
+  "a": 3,
+  "e": "Premium ceded to the surplus treaty = 60% × ₹1,50,000 = ₹90,000; the treaty allows ceding commission of 30% of ceded premium = ₹27,000, which the cedant deducts to cover its acquisition and administration costs; net premium remitted = ₹63,000. The reinsurer's share of any claim remains 60%, undiminished by the commission.",
+  "d": "m"
+ },
+ {
+  "n": 23,
+  "topic": "Quota share reinsurance",
+  "t": "In the variable quota share example, retention on a sum insured of ₹1,50,00,000 is 5%. The ceding insurer's share is",
+  "o": [
+   "₹15,00,000",
+   "₹1,42,50,000",
+   "₹7,50,000",
+   "₹3,75,000"
+  ],
+  "a": 2,
+  "e": "Variable quota share: 5% retention on ₹1.5 crore = ₹7,50,000 kept by the cedant, ₹1,42,50,000 ceded. As the risk gets larger, the retention percentage falls so that the retained amount stays within the cedant's appetite.",
+  "d": "m"
+ },
+ {
+  "n": 24,
+  "topic": "Policyholder protection",
+  "t": "An insurer must resolve a policyholder's grievance within how many days of receipt?",
+  "o": [
+   "7 days",
+   "14 days",
+   "30 days",
+   "45 days"
+  ],
+  "a": 1,
+  "e": "★ Core fact (asked across III papers). 14 days under the 2024 regulations; thereafter the policyholder may approach Bima Bharosa or the Ombudsman.",
+  "d": "e"
+ },
+ {
+  "n": 25,
+  "topic": "Treaty account",
+  "t": "Treaty account (100%): premium ₹6,00,000; portfolio premium entry ₹2,40,000; portfolio loss entry ₹60,000; commission 42.5%; taxes ₹9,000; claims paid ₹2,10,000; premium reserve retained 40%; loss reserve retained 100% of outstanding losses ₹80,000. The balance due to a reinsurer with a 20% share is",
+  "o": [
+   "₹1,06,000",
+   "₹37,200",
+   "₹21,200",
+   "₹18,000"
+  ],
+  "a": 2,
+  "e": "Credits: 6,00,000 + 2,40,000 + 60,000 = 9,00,000. Debits: 2,55,000 + 9,000 + 2,10,000 + 2,40,000 + 80,000 = 7,94,000. Balance ₹1,06,000 due to reinsurers; 20% = ₹21,200.",
+  "d": "t"
+ },
+ {
+  "n": 26,
+  "topic": "Benefit to cost ratio",
+  "t": "The benefit-to-cost ratio of a reinsurance programme is calculated as",
+  "o": [
+   "total loss recovered divided by net cost of reinsurance",
+   "ceded premium divided by paid losses",
+   "paid losses divided by ceded premium",
+   "net retention divided by ceded premium"
+  ],
+  "a": 0,
+  "e": "Benefit-to-cost ratio = total recoveries ÷ net cost of reinsurance (ceded premium less commissions and recoveries) and measures the value obtained from the programme.",
+  "d": "e"
+ },
+ {
+  "n": 27,
+  "topic": "Catastrophe excess of loss - hours clause",
+  "t": "A cat XL cover of ₹1 crore xs ₹25 lakh per loss occurrence has a 72-hours clause for earthquake. The main shock causes ₹90 lakh of losses in the first 72 hours and aftershocks cause ₹40 lakh in the following 72 hours. The recovery is",
+  "o": [
+   "₹1.05 crore",
+   "₹80 lakh",
+   "₹65 lakh",
+   "₹1 crore"
+  ],
+  "a": 1,
+  "e": "Two separate loss occurrences: 90 − 25 = ₹65 lakh and 40 − 25 = ₹15 lakh, each within the ₹1 crore limit; total ₹80 lakh. Had both fallen within one 72-hour period the recovery would be ₹1.05 crore.",
+  "d": "t"
+ },
+ {
+  "n": 28,
+  "topic": "Reinsurance programme table",
+  "t": "For a ₹150 crore risk in the programme table (4% statutory cession, ₹5 crore retention, 20% QS, 1st surplus max ₹40 crore, 2nd surplus max ₹35 crore), the facultative requirement is",
+  "o": [
+   "₹72 crore",
+   "nil",
+   "₹34 crore",
+   "₹45 crore"
+  ],
+  "a": 2,
+  "e": "Fill the programme in order: obligatory cession 4% of ₹150 crore = ₹6 crore; retention ₹5 crore; quota share 20% = ₹30 crore; first surplus up to ₹40 crore; second surplus up to ₹35 crore – total capacity ₹116 crore. The balance ₹34 crore must be placed facultatively before the risk is accepted.",
+  "d": "t"
+ },
+ {
+  "n": 29,
+  "topic": "Profit commission",
+  "t": "Earned premium under a treaty is ₹10 crore, incurred claims ₹6 crore and ceding commission ₹2.5 crore. With profit commission at 20%, the reinsurer pays",
+  "o": [
+   "₹1.5 crore",
+   "₹80 lakh",
+   "₹30 lakh",
+   "₹50 lakh"
+  ],
+  "a": 2,
+  "e": "Profit commission rewards the cedant for a profitable treaty. Treaty profit = earned premium – incurred claims – ceding commission – (management expense allowance, if any) = ₹10 – ₹6 – ₹2.5 = ₹1.5 crore. Profit commission at 20% = ₹30 lakh. Losses carried forward from earlier years and a reinsurer's expense allowance would reduce the figure where the treaty provides for them.",
+  "d": "t"
+ },
+ {
+  "n": 30,
+  "topic": "Inward reinsurance - cash loss",
+  "t": "A reinsurer receives a cash loss call of ₹2 crore from a cedant on its inward treaty. The purpose of the reinsurer's cash loss register is to",
+  "o": [
+   "record the advance paid so that it is set against the claim when it appears in the periodical account",
+   "refuse all cash calls",
+   "calculate profit commission",
+   "compute stamp duty"
+  ],
+  "a": 0,
+  "e": "Cash losses are paid in advance of the account; the register ensures the reinsurer credits itself when the claim is later included in the treaty account.",
+  "d": "m"
+ },
+ {
+  "n": 31,
+  "topic": "Retrospective rating",
+  "t": "A plan permitting adjustment of the final reinsurance premium or commission on the basis of actual loss experience, subject to minimum and maximum limits, is",
+  "o": [
+   "flat rating",
+   "payback rating",
+   "exposure rating",
+   "retrospective rating"
+  ],
+  "a": 3,
+  "e": "Retrospective rating (as in burning cost with min/max, or sliding scale commission) ties the final price to the treaty's own results.",
+  "d": "m"
+ },
+ {
+  "n": 32,
+  "topic": "NPR features",
+  "t": "A reinsurer provides a Cat XL limit of ₹100 crore for a premium of ₹5 crore. The rate on line is",
+  "o": [
+   "5%",
+   "0.5%",
+   "50%",
+   "20%"
+  ],
+  "a": 0,
+  "e": "★ Key fact (repeated across the mocks of this paper). Rate on line = premium ÷ limit of cover = 5 ÷ 100 = 5%; it reduces for each successive higher layer.",
+  "d": "m"
+ },
+ {
+  "n": 33,
+  "topic": "Surplus reinsurance",
+  "t": "When the surplus cession is decided on a PML basis rather than sum insured, the effect on the ceding insurer is that",
+  "o": [
+   "the ceding commission is doubled",
+   "the reinsurer's liability becomes unlimited",
+   "more premium is ceded",
+   "more premium is retained"
+  ],
+  "a": 3,
+  "e": "On PML basis the cedant retains a larger share of the risk and hence more premium, and its need for surplus protection reduces; PML is not a limit of liability.",
+  "d": "m"
+ },
+ {
+  "n": 34,
+  "topic": "Excess of loss - recovery",
+  "t": "A risk excess of loss cover is ₹40 lakh in excess of ₹10 lakh, shared by reinsurer A 70% and reinsurer B 30%. A ground-up loss of ₹65 lakh occurs. The amount finally borne by the ceding insurer is",
+  "o": [
+   "₹10 lakh",
+   "₹15 lakh",
+   "₹25 lakh",
+   "₹55 lakh"
+  ],
+  "a": 2,
+  "e": "Loss above the priority is ₹55 lakh but the cover limit is ₹40 lakh, so reinsurers pay ₹40 lakh (A ₹28 lakh, B ₹12 lakh). The cedant bears the ₹10 lakh priority plus the ₹15 lakh above the layer = ₹25 lakh.",
+  "d": "m"
+ },
+ {
+  "n": 35,
+  "topic": "Index clause",
+  "t": "Index (stability) clause: (I) keeps the priority and limit at their relative monetary value; (II) uses the IMF wage index; (III) applies only if the index moves 10% or more; (IV) time of payment is the date of the appeal-court award where the case goes to appeal.",
+  "o": [
+   "All four",
+   "I, II and III",
+   "I, III and IV",
+   "II, III and IV"
+  ],
+  "a": 0,
+  "e": "Where no court award is made the actual payment date applies; for instalment settlements the index at the final payment governs all payments to that claimant.",
+  "d": "t"
+ },
+ {
+  "n": 36,
+  "topic": "Reserve deposits",
+  "t": "A premium reserve deposit retained by the ceding company under a proportional treaty",
+  "o": [
+   "belongs to the cedant and is never released",
+   "is held as security for the reinsurer's share of unearned premium and released with interest in the following year",
+   "is paid over to the broker",
+   "is a fine for late accounts"
+  ],
+  "a": 1,
+  "e": "The cedant withholds an agreed percentage of premium (and sometimes of outstanding losses) as a guarantee of the reinsurer's performance, usually paying interest on it and releasing it in the next year's account.",
+  "d": "e"
+ },
+ {
+  "n": 37,
+  "topic": "Profit commission - three-year average",
+  "t": "Profit commission is 25% on the three-year average. Results: 2022-23 profit ₹15 lakh; 2023-24 profit ₹6 lakh; 2024-25 loss ₹9 lakh. The profit commission for 2024-25 is",
+  "o": [
+   "nil, because the current year is a loss",
+   "₹1 lakh",
+   "₹3 lakh",
+   "₹1.5 lakh"
+  ],
+  "a": 1,
+  "e": "Average = (15 + 6 − 9)/3 = ₹4 lakh; 25% = ₹1 lakh. Under the average system a loss year reduces but does not necessarily eliminate the commission.",
+  "d": "m"
+ },
+ {
+  "n": 38,
+  "topic": "Inception and termination",
+  "t": "At termination of a proportional treaty, unless a portfolio withdrawal is made, the reinsurer",
+  "o": [
+   "must pay a portfolio entry premium",
+   "is liable only for 50% of outstanding losses",
+   "is released from all liability immediately",
+   "remains liable for all ceded policies yet to expire"
+  ],
+  "a": 3,
+  "e": "The reinsurer continues on run-off for unexpired policies unless it cuts off cover by paying a portfolio withdrawal premium.",
+  "d": "m"
+ },
+ {
+  "n": 39,
+  "topic": "Motor – statutory",
+  "t": "Third-party insurance is compulsory for a motor vehicle used in a public place under which section of the Motor Vehicles Act 1988?",
+  "o": [
+   "Section 140",
+   "Section 146",
+   "Section 163A",
+   "Section 166"
+  ],
+  "a": 1,
+  "e": "★ Core fact (asked across III papers). Section 146 makes TP cover compulsory; Section 164 fixes no-fault compensation (₹5 lakh death / ₹2.5 lakh grievous hurt).",
+  "d": "m"
+ },
+ {
+  "n": 40,
+  "topic": "Profit commission - first year",
+  "t": "A treaty in its first year shows: premium ₹20 lakh, commission 30%, claims paid ₹9 lakh, outstanding claims ₹2 lakh, management expenses 5%, clean-cut portfolio withdrawal at 40% of premium and 90% of outstanding losses. Profit commission at 20% is",
+  "o": [
+   "₹1.16 lakh",
+   "₹0.80 lakh",
+   "nil, as the statement shows a loss of ₹5.8 lakh",
+   "₹2.2 lakh"
+  ],
+  "a": 2,
+  "e": "Outgo = commission 6 + claims 9 + ME 1 + premium withdrawal 8 + loss withdrawal 1.8 = ₹25.8 lakh against income ₹20 lakh. No portfolio entry arises in the first year. Result is a loss, so no profit commission is payable.",
+  "d": "t"
+ },
+ {
+  "n": 41,
+  "topic": "Marine reinsurance",
+  "t": "For marine cargo reinsurance the arrangement frequently used is",
+  "o": [
+   "facultative placement only",
+   "a combination of quota share and surplus treaty",
+   "stop loss only",
+   "a pool arrangement"
+  ],
+  "a": 1,
+  "e": "Cargo portfolios have many small-to-medium risks, so a quota share plus surplus combination is common; hull business more commonly uses surplus treaties.",
+  "d": "e"
+ },
+ {
+  "n": 42,
+  "topic": "Sliding scale commission",
+  "t": "Under a sliding scale commission the rate of ceding commission",
+  "o": [
+   "varies inversely with the loss ratio, between a minimum and a maximum",
+   "rises as the loss ratio rises",
+   "is fixed for the life of the treaty",
+   "depends on the volume of gross premium"
+  ],
+  "a": 0,
+  "e": "A sliding scale rewards good results: as the loss ratio falls the commission rises, subject to a floor and a ceiling; the scale is not always one-to-one.",
+  "d": "e"
+ },
+ {
+  "n": 43,
+  "topic": "Premium under proportional treaty",
+  "t": "Under a quota share treaty with 90% cession, original premium on a risk is ₹2,00,000 and agency commission paid is ₹30,000. The premium ceded is",
+  "o": [
+   "₹1,50,000",
+   "₹1,80,000",
+   "₹1,53,000",
+   "₹1,70,000"
+  ],
+  "a": 1,
+  "e": "Proportional cessions are made on the original gross premium charged to the insured, before agents' commission – the reinsurer pays the cedant a ceding commission to cover such acquisition costs. 90% of ₹2,00,000 = ₹1,80,000 is ceded. Deducting agency commission first would understate the reinsurer's premium.",
+  "d": "t"
+ },
+ {
+  "n": 44,
+  "topic": "Rating agencies",
+  "t": "In India, credit rating agencies are required to obtain a licence from",
+  "o": [
+   "GIC Re",
+   "IRDAI",
+   "RBI",
+   "SEBI"
+  ],
+  "a": 3,
+  "e": "Credit rating agencies in India are licensed by SEBI; an individual insurer's rating is subordinate to its country rating.",
+  "d": "m"
+ },
+ {
+  "n": 45,
+  "topic": "Treaty document",
+  "t": "A cedant's fire treaty is on a risk attaching basis and expires on 31 December. A policy issued in November suffers a fire the following March. The officer should",
+  "o": [
+   "treat the loss as fully retained",
+   "split the claim equally between both treaties",
+   "recover from the expired treaty's reinsurers since the policy attached during its period",
+   "recover from the renewing treaty's reinsurers"
+  ],
+  "a": 2,
+  "e": "Under risk attaching basis the reinsurer remains liable for policies incepting in the treaty period even after the treaty expires.",
+  "d": "t"
+ },
+ {
+  "n": 46,
+  "topic": "Taxation",
+  "t": "Deduction for life insurance premium under Section 80C of the Income Tax Act is available up to an overall limit of:",
+  "o": [
+   "₹1 lakh",
+   "₹1.5 lakh",
+   "₹2 lakh",
+   "₹2.5 lakh"
+  ],
+  "a": 1,
+  "e": "★ Core fact (asked across III papers). ₹1,50,000 aggregate for all 80C items; premium qualifies only up to 10% of the sum assured for policies issued after 1 April 2012.",
+  "d": "e"
+ },
+ {
+  "n": 47,
+  "topic": "Proportional facultative reinsurance",
+  "t": "Under proportional facultative reinsurance",
+  "o": [
+   "the reinsurer receives its proportionate share of premium and pays the same share of losses to the cedant",
+   "all losses on the risk are transferred to the reinsurer",
+   "the reinsurer pays the original insured directly",
+   "the cedant retains nothing"
+  ],
+  "a": 0,
+  "e": "The facultative reinsurer takes a proportion of the risk, premium and losses; it has no contract with, and makes no payment to, the original insured.",
+  "d": "e"
+ },
+ {
+  "n": 48,
+  "topic": "Retentions",
+  "t": "Which of the following is NOT listed as a factor affecting reinsurance retention?",
+  "o": [
+   "The number of branches of the reinsurer",
+   "Assets, capital and free reserves",
+   "State of the reinsurance market (soft or hard)",
+   "Corporate liquidity"
+  ],
+  "a": 0,
+  "e": "Factors include assets and reserves, portfolio fluctuation, liquidity, competition, inflation, market state and legal imposition.",
+  "d": "t"
+ },
+ {
+  "n": 49,
+  "topic": "Stop loss",
+  "t": "A stop loss treaty pays 90% of the loss ratio above 80% up to a maximum loss ratio of 130%. In a year with loss ratio 120%, the reinsurer pays",
+  "o": [
+   "36% of premium",
+   "30% of premium",
+   "45% of premium",
+   "40% of premium"
+  ],
+  "a": 0,
+  "e": "Loss ratio 120% exceeds the 80% retention by 40 points, all within the 130% limit; the reinsurer pays 90% of 40 = 36% of premium and the cedant retains 80% plus 4% co-participation. Had the ratio been 140%, the reinsurer's payment would stop at 90% of 50 = 45%.",
+  "d": "t"
+ },
+ {
+  "n": 50,
+  "topic": "Cancellation basis",
+  "t": "A proportional treaty is cancelled on a 'cut-off' basis. For policies that commenced before the cancellation date the reinsurer",
+  "o": [
+   "remains liable until each policy expires",
+   "is liable only for outstanding claims already advised",
+   "remains liable for a further 12 months",
+   "ceases to be liable for losses occurring on or after the cancellation date and normally returns the unearned premium portfolio"
+  ],
+  "a": 3,
+  "e": "Under cut-off the reinsurer's liability stops at the cancellation date and the unearned premium portfolio is returned; under run-off the reinsurer stays on risk until natural expiry of each policy.",
+  "d": "m"
+ }
 ]
