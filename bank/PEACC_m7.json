@@ -1,702 +1,702 @@
 [
-{
-"topic": "Computer basics – components",
-"t": "The main components of a computer system are:",
-"o": [
-"CPU, primary memory, secondary memory, input devices and output devices",
-"Keyboard and mouse only",
-"Monitor and printer only",
-"Internet and e-mail"
-],
-"a": 0,
-"e": "The CPU executes instructions; primary memory (RAM/ROM) holds data the CPU is working on; secondary memory (hard disk, SSD, tape) stores data permanently; input devices bring data in and output devices present results. Every other feature – networking, software, security – builds on these five.",
-"d": "e",
-"n": 1
-},
-{
-"topic": "RAM",
-"t": "RAM in a computer specification (\"8 GB RAM\") stands for:",
-"o": [
-"Read and Manage",
-"Random Access Memory – the volatile primary memory in which programs and data are held while in use",
-"Randomly Arranged Memory",
-"Read and Memorise"
-],
-"a": 1,
-"e": "RAM is fast, directly accessible by the processor, and volatile – its contents vanish when power is switched off. More RAM lets a computer run more programs simultaneously. ROM, by contrast, holds firmware that does not change, and the hard disk is non-volatile secondary storage.",
-"d": "e",
-"n": 2
-},
-{
-"topic": "Primary vs secondary memory",
-"t": "Which statement correctly distinguishes primary from secondary memory?",
-"o": [
-"Primary memory is slower and cheaper",
-"Primary memory is faster, costlier, volatile and directly accessed by the CPU; secondary memory is slower, cheaper, non-volatile and holds data permanently",
-"Secondary memory is volatile",
-"There is no difference"
-],
-"a": 1,
-"e": "Data on a disk must first be loaded into RAM before the processor can work on it, which is why \"saving a file\" means writing it to secondary storage and why a power cut loses unsaved work. Cost per unit of storage is lowest for tape and disk and highest for RAM.",
-"d": "m",
-"n": 3
-},
-{
-"topic": "Saving a file",
-"t": "When a file is saved, it is stored:",
-"o": [
-"In RAM",
-"In ROM",
-"On the secondary storage device (hard disk, SSD, cloud storage)",
-"In the printer"
-],
-"a": 2,
-"e": "Saving writes the file from volatile RAM to non-volatile secondary storage so that it survives power-off. Until saved, the document exists only in RAM; auto-save features write periodic copies to disk to limit loss. Cloud storage is secondary storage on a remote server.",
-"d": "e",
-"n": 4
-},
-{
-"topic": "Units of data",
-"t": "One kilobyte (KB) equals:",
-"o": [
-"1,000 bytes",
-"1,024 bytes",
-"100 bytes",
-"10 bytes"
-],
-"a": 1,
-"e": "Computers count in powers of two: 1 KB = 2^10 = 1,024 bytes, 1 MB = 1,024 KB, 1 GB = 1,024 MB, 1 TB = 1,024 GB. Eight bits make a byte, and a byte stores one character. Storage vendors sometimes use decimal thousands, which is why a \"1 TB\" drive shows slightly less in the operating system.",
-"d": "e",
-"n": 5
-},
-{
-"topic": "Odd one out",
-"t": "Which of the following is NOT a unit of storage?",
-"o": [
-"80 GB",
-"512 MB",
-"1 GHz",
-"2 KB"
-],
-"a": 2,
-"e": "GB, MB and KB measure storage capacity. GHz (gigahertz) measures frequency – the clock speed of a processor, i.e. how many cycles per second it performs. Processor speed and storage size are independent; a bigger hard disk does not make a computer faster.",
-"d": "m",
-"n": 6
-},
-{
-"topic": "Hard disk size and speed",
-"t": "\"A computer with a 160 GB hard disk is twice as fast as one with an 80 GB hard disk, other configuration being the same.\" This statement is:",
-"o": [
-"Correct",
-"Wrong – disk capacity determines how much can be stored, not processing speed",
-"Correct only for large files",
-"Correct only for games"
-],
-"a": 1,
-"e": "Speed depends on the processor, RAM and the type of storage (an SSD is faster than a spinning disk), not on capacity. Confusing size with speed is a common error; the exam uses it to test whether candidates understand what each specification means.",
-"d": "m",
-"n": 7
-},
-{
-"topic": "Input devices",
-"t": "Which of the following is an input device?",
-"o": [
-"Monitor",
-"Keyboard",
-"Printer",
-"Speaker"
-],
-"a": 1,
-"e": "Input devices send data and commands to the computer – keyboard, mouse, scanner, barcode reader, microphone, digital camera, touch screen. Output devices present results – monitor, printer, speaker, projector. A touch screen does both.",
-"d": "e",
-"n": 8
-},
-{
-"topic": "Operating system",
-"t": "An operating system (such as Windows, Linux or Android) is:",
-"o": [
-"An application for writing letters",
-"System software that manages the hardware, runs applications, and provides the user interface and file system",
-"A type of printer",
-"A programming language"
-],
-"a": 1,
-"e": "The OS sits between hardware and applications: it allocates memory and processor time, handles input/output, manages files and users, and enforces security. Application software (Word, Excel, the core insurance system) runs on top of it. Oracle is a database system, not an operating system.",
-"d": "e",
-"n": 9
-},
-{
-"topic": "Database management system",
-"t": "Oracle, MySQL and SQL Server are examples of:",
-"o": [
-"Operating systems",
-"Database management systems (DBMS) that store, organise and retrieve structured data",
-"Word processors",
-"Antivirus programs"
-],
-"a": 1,
-"e": "A DBMS stores data in tables with defined relationships and allows many users and applications to read and update it consistently. Insurance core systems keep policies, claims and customer data in such databases. An advantage of a DBMS is controlled redundancy – data is stored once and shared.",
-"d": "e",
-"n": 10
-},
-{
-"topic": "DBMS advantage",
-"t": "An advantage of using a database management system over separate files is:",
-"o": [
-"Data isolation",
-"Controlling redundancy – the same data is not stored in many places, reducing inconsistency",
-"Data loss",
-"Slower retrieval"
-],
-"a": 1,
-"e": "When each department keeps its own customer file, addresses diverge and reports disagree. A DBMS centralises data, enforces integrity rules, controls access by user rights, supports backup and recovery, and allows ad hoc queries – the foundation of a single customer view.",
-"d": "m",
-"n": 11
-},
-{
-"topic": "Data warehouse",
-"t": "A data warehouse in an insurance company should NOT be used for:",
-"o": [
-"Data analysis",
-"Day-to-day policy administration and transaction processing",
-"Data mining",
-"Management reporting"
-],
-"a": 1,
-"e": "A warehouse is a copy of historical transaction data, organised for analysis and reporting, refreshed periodically. Running live operations on it would corrupt the analytical copy and slow both. Transaction processing belongs to the operational (OLTP) system; analysis belongs to the warehouse (OLAP).",
-"d": "t",
-"n": 12
-},
-{
-"topic": "OLAP",
-"t": "The most significant advantage of implementing OLAP (online analytical processing) is that:",
-"o": [
-"The IT department prints standard reports faster",
-"Business users can analyse data online themselves – slicing and dicing across dimensions such as region, product and period – without waiting for programmers",
-"Transactions become faster",
-"Backups are not needed"
-],
-"a": 1,
-"e": "OLAP tools let a manager drill from company to region to branch, compare quarters, and pivot by product in seconds. It shifts analysis from IT to the business, which is the point of business intelligence. Transaction speed and backup are unrelated.",
-"d": "m",
-"n": 13
-},
-{
-"topic": "Business intelligence",
-"t": "Business intelligence software is software that:",
-"o": [
-"Makes employees intelligent",
-"Uses statistical and analytical techniques on data to reveal useful patterns and support decision-making",
-"Speeds up transactions",
-"Integrates payroll with accounts"
-],
-"a": 1,
-"e": "BI combines data warehousing, reporting, dashboards and analytics. For an insurer it reveals which branches have rising loss ratios, which agents bring profitable business, and which customers are likely to lapse. It describes and explains; data mining and predictive models go a step further.",
-"d": "m",
-"n": 14
-},
-{
-"topic": "Data mining",
-"t": "Data mining is NOT used for:",
-"o": [
-"Finding patterns in existing data",
-"Updating transaction records",
-"Classifying new data into existing groups",
-"Clustering data into similar groups"
-],
-"a": 1,
-"e": "Data mining discovers knowledge – associations (customers who buy motor also buy health), classifications (likely fraud / not fraud), clusters (customer segments) and predictions. It reads data; it does not update operational records, which is the job of transaction systems.",
-"d": "m",
-"n": 15
-},
-{
-"topic": "Variance",
-"t": "Data relating to a variable with a high level of uncertainty will show:",
-"o": [
-"High average",
-"High variance",
-"Low average",
-"Low variance"
-],
-"a": 1,
-"e": "Variance (and standard deviation) measure how widely values are spread around the average. Uncertain outcomes – claim sizes in a liability portfolio – scatter widely and so have high variance; predictable outcomes cluster tightly. The average says nothing about uncertainty, which is why insurers look at both.",
-"d": "t",
-"n": 16
-},
-{
-"topic": "Reports – rate of change",
-"t": "To show the relative rate of increase or decrease in premium collection across months in several regions, the preferred presentation is:",
-"o": [
-"A tabular report",
-"A bar chart",
-"A pie chart",
-"A line graph"
-],
-"a": 3,
-"e": "A line graph plots values over time and makes trends and rates of change visible at a glance, with one line per region for comparison. Pie charts show composition at a point in time; bar charts compare magnitudes; tables give exact figures but hide trends.",
-"d": "m",
-"n": 17
-},
-{
-"topic": "Report design",
-"t": "For effective information processing from a tabular report, the number of columns should be:",
-"o": [
-"As many as can be accommodated",
-"About five",
-"About ten",
-"At least fifteen"
-],
-"a": 1,
-"e": "Human working memory handles a handful of items at once; beyond five to seven columns a table becomes a data dump rather than information. Good report design shows the few measures that matter and relegates detail to drill-down or appendices.",
-"d": "t",
-"n": 18
-},
-{
-"topic": "Spreadsheet",
-"t": "A spreadsheet such as MS Excel is normally used for:",
-"o": [
-"Editing photographs",
-"Data analysis, calculations and charts",
-"Sending e-mail",
-"Preparing presentations"
-],
-"a": 1,
-"e": "Spreadsheets hold data in cells of rows and columns, apply formulas and functions, sort and filter, and produce charts and pivot tables. In an insurance office they serve for premium computations, claim registers, reconciliation and MIS. Word processors handle documents and presentation software handles slides.",
-"d": "e",
-"n": 19
-},
-{
-"topic": "Word processor",
-"t": "To write and edit a letter to customers, you would use:",
-"o": [
-"A word processor",
-"A spreadsheet",
-"An internet browser",
-"A COBOL compiler"
-],
-"a": 0,
-"e": "Word processors (MS Word, LibreOffice Writer) create, format and edit text documents with tables, pictures and mail-merge for personalised letters. A compiler translates program code; a browser displays web pages.",
-"d": "e",
-"n": 20
-},
-{
-"topic": "File extension – presentation",
-"t": "A file with the extension .pps or .ppsx is used for:",
-"o": [
-"Creating an e-mail",
-"A presentation that opens directly in slide-show mode",
-"Preparing a graph",
-"Storing a database"
-],
-"a": 1,
-"e": ".ppt/.pptx are editable PowerPoint presentations; .pps/.ppsx open straight into the slide show. Other common extensions: .docx (Word), .xlsx (Excel), .pdf (portable document), .csv (comma-separated data), .jpg/.png (images), .zip (compressed archive).",
-"d": "m",
-"n": 21
-},
-{
-"topic": "Read-only document",
-"t": "To send a document to colleagues so that they cannot alter it in normal circumstances, you would:",
-"o": [
-"Make it a read-only file",
-"Convert it to PDF and send that",
-"Either of the above will serve the purpose",
-"Neither will serve the purpose"
-],
-"a": 2,
-"e": "Marking a file read-only or distributing a PDF both discourage editing; a PDF is the stronger choice because it preserves formatting across devices and is not editable in ordinary viewers. For legal authentication, a digital signature is added.",
-"d": "m",
-"n": 22
-},
-{
-"topic": "Digital signature",
-"t": "An electronic record can be legally authenticated by:",
-"o": [
-"Inserting the company logo",
-"Affixing a digital signature (or electronic signature) as recognised under the Information Technology Act 2000",
-"Naming the directors in the document",
-"Printing it in colour"
-],
-"a": 1,
-"e": "The IT Act gives legal recognition to electronic records and to digital signatures issued by licensed Certifying Authorities, and to Aadhaar-based e-sign. A digital signature uses public-key cryptography to prove who signed and that the content has not changed – the basis of e-policies and e-proposals.",
-"d": "m",
-"n": 23
-},
-{
-"topic": "IT Act – intermediaries",
-"t": "Under the Information Technology Act 2000, a network service provider (intermediary) is:",
-"o": [
-"Fully liable for all data made available through its service",
-"Not liable for third-party information if it exercises due diligence and had no knowledge of the offence (safe-harbour under section 79)",
-"Not mentioned in the Act",
-"Liable only to the Government"
-],
-"a": 1,
-"e": "Section 79 shields intermediaries that merely transmit or host third-party content, provided they follow due-diligence rules and act on takedown notices. The statement that they are \"fully liable\" is wrong. The Act also defines cyber offences (hacking, identity theft, phishing) and gives legal status to electronic records.",
-"d": "t",
-"n": 24
-},
-{
-"topic": "E-mail – Bcc",
-"t": "If you put a person's address in the Bcc field of an e-mail:",
-"o": [
-"The person will not receive the mail",
-"The person will receive the mail but not the attachment",
-"The person will not know about the other recipients",
-"The other recipients will not know that this person received the mail"
-],
-"a": 3,
-"e": "\"Blind carbon copy\" hides the Bcc recipient from everyone else; the Bcc recipient sees the To and Cc recipients but not other Bcc addresses. It is used for bulk mail to customers so that their addresses are not exposed to each other – a privacy practice insurers should follow.",
-"d": "m",
-"n": 25
-},
-{
-"topic": "Compressing attachments",
-"t": "Large files are compressed before attaching to e-mail because:",
-"o": [
-"Compression removes viruses",
-"It reduces size and therefore the load on the communication infrastructure and mailbox limits",
-"The file deletes itself later",
-"Compression encrypts the file"
-],
-"a": 1,
-"e": "Compression (zip) shrinks files by encoding repeated data, so they travel faster and fit within attachment limits. It neither secures nor cleans the file – encryption and antivirus scanning are separate steps.",
-"d": "m",
-"n": 26
-},
-{
-"topic": "Networking – ring topology",
-"t": "If n devices are connected in a ring topology, the number of cable links required is:",
-"o": [
-"n",
-"n – 1",
-"n(n – 1)/2",
-"2n"
-],
-"a": 0,
-"e": "In a ring each device connects to two neighbours, closing a loop – n devices need n links. A bus uses one shared cable; a star connects each device to a central switch (n links to the hub); a full mesh needs n(n – 1)/2 links, the most cable but the most fault-tolerant.",
-"d": "t",
-"n": 27
-},
-{
-"topic": "Network types",
-"t": "A network confined to a single office building is a:",
-"o": [
-"WAN",
-"LAN",
-"MAN",
-"Internet"
-],
-"a": 1,
-"e": "A Local Area Network spans a limited area with high speed and no leased lines; a Metropolitan Area Network spans a city; a Wide Area Network links cities or countries over leased or public telecom links. An insurer's branch LAN connects through a WAN to the data centre.",
-"d": "e",
-"n": 28
-},
-{
-"topic": "OSI model",
-"t": "The OSI reference model for networks has how many layers?",
-"o": [
-"4",
-"5",
-"7",
-"9"
-],
-"a": 2,
-"e": "Physical, Data Link, Network, Transport, Session, Presentation and Application. Switches work at layer 2 (data link, using MAC addresses); routers and gateways at layer 3 (network, using IP addresses). The model lets equipment from different makers interoperate.",
-"d": "m",
-"n": 29
-},
-{
-"topic": "Networking devices",
-"t": "A router is a device that:",
-"o": [
-"Joins computers within one LAN only",
-"Forwards data packets between networks by reading address information and consulting a routing table",
-"Prints documents over the network",
-"Stores backups"
-],
-"a": 1,
-"e": "Routers direct traffic between networks and form the backbone of the internet; switches connect devices within a LAN; gateways connect networks using different protocols; hubs simply repeat signals. A home \"Wi-Fi router\" combines router, switch and wireless access point.",
-"d": "t",
-"n": 30
-},
-{
-"topic": "IP address",
-"t": "An IPv4 address is written as:",
-"o": [
-"Four numbers (octets) separated by dots, such as 192.168.2.10",
-"A single 10-digit number",
-"A word",
-"An e-mail address"
-],
-"a": 0,
-"e": "Every device on a network has a unique IP address; IPv4 uses four 8-bit numbers (0–255), giving about four billion addresses – which ran out, hence IPv6 with 128-bit addresses written in hexadecimal groups. Domain names (www.example.com) map to IP addresses through DNS.",
-"d": "m",
-"n": 31
-},
-{
-"topic": "Bandwidth",
-"t": "Bits per second (bps), kbps and Mbps are units of:",
-"o": [
-"Bandwidth – data transfer rate of a network connection",
-"Monitor resolution",
-"Typing speed",
-"Printer speed"
-],
-"a": 0,
-"e": "Bandwidth is how much data a link can carry per second; a 100 Mbps leased line moves 100 million bits each second. Resolution is measured in pixels, printer speed in pages per minute, and storage in bytes – note bits (b) versus bytes (B), a factor of eight.",
-"d": "e",
-"n": 32
-},
-{
-"topic": "Corporate website – requirements",
-"t": "Which of the following is NOT necessary to start a corporate website?",
-"o": [
-"A domain name",
-"Web space (hosting)",
-"Web pages (content)",
-"A fax machine"
-],
-"a": 3,
-"e": "A website needs a registered domain name (bimaprep.in style), hosting space on a server, and the pages themselves; visitors need an internet connection, but the organisation's own connection is needed only to upload and manage. A fax machine has nothing to do with it.",
-"d": "m",
-"n": 33
-},
-{
-"topic": "Virus spread",
-"t": "The most common way a computer virus spreads is:",
-"o": [
-"By installing hardware",
-"Through e-mail attachments containing malicious code and infected downloads",
-"Through data files containing only numbers",
-"Through printers"
-],
-"a": 1,
-"e": "Viruses are executable code that replicate; they ride on attachments, downloads, infected USB drives and compromised websites. Never open unexpected attachments, keep antivirus updated, and apply patches – the basic hygiene that most IT security policies prescribe.",
-"d": "m",
-"n": 34
-},
-{
-"topic": "Malware",
-"t": "Malware is:",
-"o": [
-"Software used by stock exchanges",
-"Software created to harm, disrupt or gain unauthorised access to computers or networks – including viruses, worms, Trojans, ransomware and spyware",
-"Software used by forensic experts",
-"A type of hardware"
-],
-"a": 1,
-"e": "\"Malicious software\" is the umbrella term. A virus attaches to files and replicates; a worm spreads by itself across networks; a Trojan hides inside apparently useful software; ransomware encrypts data for ransom; spyware steals information. Antivirus, firewalls and user awareness defend against them.",
-"d": "e",
-"n": 35
-},
-{
-"topic": "Trojan",
-"t": "A Trojan horse differs from a virus in that it:",
-"o": [
-"Replicates itself",
-"Appears to perform a useful function while secretly enabling unauthorised access or harm, and does not replicate by injecting itself into other files",
-"Is always harmless",
-"Only affects printers"
-],
-"a": 1,
-"e": "The name comes from the Greek legend – the danger is hidden inside something welcomed. A free \"PDF converter\" that installs a key-logger is a Trojan. Because it does not self-replicate, it depends on users installing it, which is why downloads from untrusted sources are prohibited by security policy.",
-"d": "m",
-"n": 36
-},
-{
-"topic": "Phishing",
-"t": "Phishing is:",
-"o": [
-"A method of backing up data",
-"Fraudulent messages that appear to come from a legitimate organisation, designed to trick recipients into revealing passwords, OTPs or card details",
-"A network cable",
-"A type of firewall"
-],
-"a": 1,
-"e": "Phishing attacks people rather than machines. Insurers warn customers that they never ask for OTPs or passwords by mail or phone. Variants include spear-phishing (targeted), vishing (voice) and smishing (SMS). Verifying the sender and never clicking unknown links are the defences.",
-"d": "e",
-"n": 37
-},
-{
-"topic": "Social engineering",
-"t": "In information security, \"social engineering\" means:",
-"o": [
-"Building social networks",
-"Manipulating people into performing actions or divulging confidential information – a confidence trick rather than a technical attack",
-"Engineering of social media sites",
-"Designing office buildings"
-],
-"a": 1,
-"e": "A caller pretending to be from the IT help desk who asks for your password is social engineering. Technical controls cannot stop it; awareness and procedures (verify identity, never share credentials, report suspicious requests) can.",
-"d": "m",
-"n": 38
-},
-{
-"topic": "Firewall",
-"t": "A firewall is:",
-"o": [
-"An antivirus program",
-"A network security device or software that controls incoming and outgoing traffic according to predetermined rules, separating a trusted internal network from an untrusted external one",
-"An internet browser",
-"A backup device"
-],
-"a": 1,
-"e": "A firewall inspects packets and allows or blocks them by rule – it is a gatekeeper, not a virus scanner. Antivirus detects malicious code on the machine; the two are complementary layers. Neither replaces user vigilance.",
-"d": "m",
-"n": 39
-},
-{
-"topic": "CIA triad",
-"t": "The three objectives of information security – the \"CIA triad\" – are:",
-"o": [
-"Cost, Infrastructure, Applications",
-"Confidentiality, Integrity and Availability",
-"Central, Internal, Audit",
-"Computer, Internet, Access"
-],
-"a": 1,
-"e": "Confidentiality: only authorised persons can see the data; Integrity: the data is accurate and unaltered; Availability: systems and data are accessible when needed. Every control – passwords, encryption, backups, firewalls – serves one or more of the three.",
-"d": "m",
-"n": 40
-},
-{
-"topic": "User IDs",
-"t": "Which is more harmful to information security?",
-"o": [
-"Giving multiple user-IDs to the same person",
-"Giving the same user-ID to many persons",
-"Both are equally harmful",
-"Neither affects security"
-],
-"a": 1,
-"e": "A shared ID destroys accountability – no one can tell who approved a claim or changed a record, and the password is known to many. Multiple IDs for one person are wasteful and should be avoided, but each action is still traceable to that person. Audit trails depend on \"one person, one ID\".",
-"d": "t",
-"n": 41
-},
-{
-"topic": "Password confidentiality",
-"t": "Under an IT security policy, responsibility for safeguarding an individual's password rests with:",
-"o": [
-"The IT department",
-"The individual user",
-"The vendor",
-"The branch manager"
-],
-"a": 1,
-"e": "The password is the user's identity in the system; sharing it makes the user answerable for whatever is done with it. Policies require strong passwords, periodic change, no writing down or sharing, and immediate reporting of suspected compromise.",
-"d": "e",
-"n": 42
-},
-{
-"topic": "Disaster recovery site",
-"t": "The disaster recovery site for an information system should be located:",
-"o": [
-"In the same premises to minimise recovery time",
-"In a nearby building",
-"At a geographically distant location that would not be affected by the same disaster",
-"In the DR manager's house"
-],
-"a": 2,
-"e": "A DR site exists to keep operations going when the primary data centre is lost – to fire, flood, earthquake or power failure. If it shares the same risk zone it will be lost too. Hence DR sites are placed in different seismic and flood zones, with data replicated across them and periodic DR drills.",
-"d": "m",
-"n": 43
-},
-{
-"topic": "Backup",
-"t": "Backups of critical data should be:",
-"o": [
-"Taken once a year",
-"Taken regularly, verified by restoration tests, and stored at a separate location (or in the cloud) so that data can be recovered after loss or ransomware",
-"Kept on the same disk as the original",
-"Avoided to save space"
-],
-"a": 1,
-"e": "A backup that was never tested, or that sits on the same server, is no backup. Good practice is the \"3-2-1\" rule – three copies, on two media, one off-site – with retention periods matching regulatory record-keeping requirements (for instance, policy records for the prescribed years).",
-"d": "m",
-"n": 44
-},
-{
-"topic": "SDLC – user role",
-"t": "In the system development life cycle, end users have the least role during:",
-"o": [
-"System requirement determination",
-"System development (coding)",
-"System testing",
-"System implementation"
-],
-"a": 1,
-"e": "Users define what the system must do (requirements), test whether it does it (user acceptance testing) and use it after implementation. The actual programming is the developers' job. Projects fail when users are absent from the first and third stages, not when they are absent from coding.",
-"d": "t",
-"n": 45
-},
-{
-"topic": "User acceptance testing",
-"t": "User acceptance testing (UAT) should be performed by:",
-"o": [
-"The programmers",
-"The likely users of the new system",
-"The software vendor",
-"An unrelated third party only"
-],
-"a": 1,
-"e": "UAT checks whether the system meets business needs in real scenarios – can a branch user issue a policy, settle a claim, print a receipt? Developers test for defects; users test for fitness. Sign-off by users is the gate to going live.",
-"d": "m",
-"n": 46
-},
-{
-"topic": "Training on software",
-"t": "To use an application software effectively, a user should be trained on:",
-"o": [
-"The programming language it was written in",
-"The hardware features",
-"The functional features of the software – what it does and how to do the work in it",
-"Soft skills only"
-],
-"a": 2,
-"e": "A claims officer needs to know how to register, assess and settle a claim in the system, not how the code works. Functional training, with practice on a test environment and quick-reference guides, is what makes an implementation succeed.",
-"d": "e",
-"n": 47
-},
-{
-"topic": "Project management – completion time",
-"t": "In managing an IT implementation project, the project completion time is generally:",
-"o": [
-"Equal to the sum of all activity times",
-"Less than the sum of all activity times, because many activities run in parallel; it equals the length of the critical path",
-"Greater than the sum of all activity times",
-"Unrelated to activity times"
-],
-"a": 1,
-"e": "Network techniques (PERT/CPM) show activities that can proceed simultaneously – hardware procurement while software is developed. The project takes as long as its longest chain of dependent activities (the critical path), which is shorter than the total of all activities.",
-"d": "t",
-"n": 48
-},
-{
-"topic": "Project management – float",
-"t": "When allocating scarce resources in a project, priority should go to the activity with the:",
-"o": [
-"Highest activity time",
-"Lowest activity time",
-"Highest delay allowed",
-"Lowest float (slack) – delaying it would delay the whole project"
-],
-"a": 3,
-"e": "Float is the time an activity can slip without delaying the project. Critical-path activities have zero float; starving them of resources extends the project. Activities with large float can wait. This is the practical use of CPM in IT rollouts.",
-"d": "t",
-"n": 49
-},
-{
-"topic": "Cloud computing",
-"t": "\"Cloud computing\" means:",
-"o": [
-"Storing data in the sky",
-"Using computing resources – servers, storage, software – delivered over the internet by a provider on a pay-per-use basis, instead of owning and running them in-house",
-"Weather forecasting",
-"A type of virus"
-],
-"a": 1,
-"e": "Cloud services come as infrastructure (IaaS), platform (PaaS) or software (SaaS). Insurers use them for scalability and disaster recovery, subject to IRDAI's outsourcing and data-localisation requirements, which require policyholder data to be stored in India and the insurer to retain control and audit rights.",
-"d": "m",
-"n": 50
-}
+ {
+  "n": 1,
+  "topic": "Liquidity measures",
+  "t": "The two basic measures of liquidity are:",
+  "o": [
+   "Current ratio and quick ratio",
+   "Gross profit ratio and operating ratio",
+   "Current ratio and average collection period",
+   "Inventory turnover and current ratio"
+  ],
+  "a": 0,
+  "e": "Correct answer: Current ratio and quick ratio. Current ratio (CA/CL) and quick/acid-test ratio ((CA − inventory − prepaid)/CL).",
+  "d": "e"
+ },
+ {
+  "n": 2,
+  "topic": "Data warehouse",
+  "t": "A data warehouse in an insurance company should NOT be used for:",
+  "o": [
+   "Data analysis",
+   "Day-to-day policy administration and transaction processing",
+   "Data mining",
+   "Management reporting"
+  ],
+  "a": 1,
+  "e": "A warehouse is a copy of historical transaction data, organised for analysis and reporting, refreshed periodically. Running live operations on it would corrupt the analytical copy and slow both. Transaction processing belongs to the operational (OLTP) system; analysis belongs to the warehouse (OLAP).",
+  "d": "t"
+ },
+ {
+  "n": 3,
+  "topic": "Premium Recognition and UPR",
+  "t": "Net written premium of the Fire segment during the preceding twelve months is ₹400 crore. Under the percentage method the UPR for Fire is:",
+  "o": [
+   "₹100 crore",
+   "₹400 crore",
+   "₹300 crore",
+   "₹200 crore"
+  ],
+  "a": 3,
+  "e": "Segments other than Marine Hull carry UPR at 50% of net written premium: 50% × 400 = ₹200 crore. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
+  "d": "t"
+ },
+ {
+  "n": 4,
+  "topic": "Bank Reconciliation Statement",
+  "t": "Cash book shows a favourable balance of ₹5,00,000. Cheques issued but not presented ₹1,20,000; cheques deposited but not yet credited ₹80,000; bank charges debited by bank not recorded in cash book ₹2,000. Balance as per pass book is:",
+  "o": [
+   "₹4,58,000",
+   "₹5,38,000",
+   "₹4,62,000",
+   "₹5,42,000"
+  ],
+  "a": 1,
+  "e": "₹5,00,000 + ₹1,20,000 − ₹80,000 − ₹2,000 = ₹5,38,000. Concept: a bank reconciliation explains the difference between the cash book (the firm's record) and the pass book (the bank's record). Starting from the cash book balance: add cheques issued but not yet presented (the bank has not reduced the balance yet) and amounts the bank has credited that the firm has not recorded (interest, dividends, direct deposits); subtract cheques deposited but not yet collected and amounts the bank has debited that the firm has not recorded (bank charges, dishonoured cheques). For an overdraft the signs reverse. Reconciliation is a control against errors and fraud and is mandatory at every office.",
+  "d": "t"
+ },
+ {
+  "n": 5,
+  "topic": "Solvency Margin",
+  "t": "RSM 2 is determined as:",
+  "o": [
+   "30% of the higher of Gross Incurred Claims × Factor B and Net Incurred Claims",
+   "20% of Gross Incurred Claims only",
+   "30% of Net Incurred Claims only",
+   "20% of the higher of Gross Incurred Claims × Factor B and Net Incurred Claims"
+  ],
+  "a": 0,
+  "e": "RSM 2 (claims basis) is 30% of the higher of gross incurred claims multiplied by Factor B and net incurred claims.",
+  "d": "e"
+ },
+ {
+  "n": 6,
+  "topic": "GST ITC",
+  "t": "Assertion (A): GST removes the cascading effect of taxes.\nReason (R): Credit of GST paid on inputs is available to the assessee.",
+  "o": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "a": 0,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; input tax credit is the mechanism that removes cascading. In short: \"GST removes the cascading effect of taxes.\" – true; \"Credit of GST paid on inputs is available to the assessee.\" – true.",
+  "d": "m"
+ },
+ {
+  "n": 7,
+  "topic": "Taxation",
+  "t": "Deduction for life insurance premium under Section 80C of the Income Tax Act is available up to an overall limit of:",
+  "o": [
+   "₹1 lakh",
+   "₹1.5 lakh",
+   "₹2 lakh",
+   "₹2.5 lakh"
+  ],
+  "a": 1,
+  "e": "★ Core fact (asked across III papers). ₹1,50,000 aggregate for all 80C items; premium qualifies only up to 10% of the sum assured for policies issued after 1 April 2012.",
+  "d": "e"
+ },
+ {
+  "n": 8,
+  "topic": "Claims and Reserves",
+  "t": "A reported motor TP claim initially reserved at ₹5 lakh is likely to settle at ₹8 lakh based on court trends. The expected ₹3 lakh development belongs to:",
+  "o": [
+   "IBNER reserves",
+   "IBNR reserves",
+   "Premium Deficiency Reserve",
+   "Unearned Premium Reserve"
+  ],
+  "a": 0,
+  "e": "IBNER reflects expected changes in estimates of claims already reported. Concept: IBNR (incurred but not reported) provides for accidents that have happened but have not yet been intimated – including claims in transit between branch and system – while IBNER (incurred but not enough reported) provides for expected development in the estimates of claims already on the books. Both are estimated statistically by the Appointed Actuary from past reporting and settlement patterns, and are part of outstanding claims for every incurred-claims and solvency computation.",
+  "d": "m"
+ },
+ {
+  "n": 9,
+  "topic": "Financial sector",
+  "t": "Exposure to financial and insurance activities (Section K of NIC 2008) may go up to:",
+  "o": [
+   "15%",
+   "20%",
+   "25%",
+   "30%"
+  ],
+  "a": 3,
+  "e": "Correct answer: 30%. 30% for all insurers, against 15% for any other industrial sector; infrastructure is outside the sector cap.",
+  "d": "m"
+ },
+ {
+  "n": 10,
+  "topic": "Returns periodicity",
+  "t": "Investment returns in Annexure INV-III (Forms 1 to 7) are filed:",
+  "o": [
+   "Monthly within 15 days",
+   "Quarterly within 45 days",
+   "Half-yearly within 60 days",
+   "Annually within 90 days"
+  ],
+  "a": 1,
+  "e": "Correct answer: Quarterly within 45 days. All forms are quarterly, within 45 days; the principal officer for filing is the CEO.",
+  "d": "m"
+ },
+ {
+  "n": 11,
+  "topic": "IFRS and Ind AS",
+  "t": "MCA made adoption of Ind AS mandatory for all listed companies and certain others from which financial year?",
+  "o": [
+   "FY 2017-18",
+   "FY 2016-17",
+   "FY 2018-19",
+   "FY 2015-16"
+  ],
+  "a": 1,
+  "e": "In 2015 the MCA mandated Ind AS for listed companies and a few others with effect from FY 2016-17. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts.",
+  "d": "m"
+ },
+ {
+  "n": 12,
+  "topic": "Investment Valuation",
+  "t": "Real estate carried at ₹100 crore is revalued downward to ₹90 crore. The ₹10 crore reduction is:",
+  "o": [
+   "Debited to the Revaluation Reserve under equity",
+   "Debited to the Fair Value Change Account",
+   "Ignored until sale",
+   "Charged to the Profit and Loss Account"
+  ],
+  "a": 0,
+  "e": "Gains and losses from changes in the carrying amount of real estate are taken to equity under the Revaluation Reserve.",
+  "d": "e"
+ },
+ {
+  "n": 13,
+  "topic": "MS Excel – filter",
+  "t": "To activate AutoFilter on a data range in Excel, the shortcut is:",
+  "o": [
+   "Ctrl+Shift+L",
+   "Ctrl+H",
+   "Ctrl+K",
+   "Ctrl+;"
+  ],
+  "a": 0,
+  "e": "Filters let you show only rows meeting criteria – claims above ₹1 lakh, policies expiring next month. Ctrl+H is Find and Replace, Ctrl+K inserts a hyperlink, Ctrl+; inserts today's date and Ctrl+Shift+: the current time.",
+  "d": "t"
+ },
+ {
+  "n": 14,
+  "topic": "Solvency Margin",
+  "t": "Unutilised GST input credit has been outstanding for 150 days. For solvency computation it is:",
+  "o": [
+   "Admissible, as the limit is 365 days",
+   "Valued at zero, as the limit is 120 days",
+   "Admissible, as the limit is 180 days",
+   "Admissible at 75 percent"
+  ],
+  "a": 1,
+  "e": "GST unutilised credit outstanding for more than 120 days is placed at zero value. Concept: for solvency, IRDAI treats doubtful or illiquid assets as worthless so that the margin is measured prudently. The ageing limits to remember are: agents' balances and outstanding premium in India – 30 days; co-insurers' balances – 90 days; GST input credit – 120 days; balances with other reinsurers – 180 days; balances with Indian reinsurers and foreign reinsurer branches – 365 days. Deferred tax assets from accumulated losses, deferred expenses, furniture, fictitious assets, employee loans and the debit balance of the P&L appropriation account are wholly excluded, and 75% of other DTA is excluded.",
+  "d": "m"
+ },
+ {
+  "n": 15,
+  "topic": "TDS on investment income",
+  "t": "Income tax deducted at source on interest, dividend and rent receivable on investments is shown under:",
+  "o": [
+   "Current liabilities",
+   "Advance taxes paid",
+   "Investment income (net)",
+   "Provisions"
+  ],
+  "a": 1,
+  "e": "Correct answer: Advance taxes paid. Income is recognised gross and the TDS is shown under 'advance taxes paid'.",
+  "d": "m"
+ },
+ {
+  "n": 16,
+  "topic": "Books of account",
+  "t": "Which is NOT included in 'books of account' under s.2(13) of the Companies Act 2013?",
+  "o": [
+   "Sums received and expended",
+   "Sales and purchases of goods and services",
+   "Assets and liabilities",
+   "Minutes of Board meetings"
+  ],
+  "a": 3,
+  "e": "Books of account cover receipts/expenditure, sales/purchases, assets/liabilities and prescribed cost items (s.148); minutes are statutory registers, not books of account.",
+  "d": "t"
+ },
+ {
+  "n": 17,
+  "topic": "MS Excel – edit cell",
+  "t": "To edit the contents of the active cell in Excel without retyping, press:",
+  "o": [
+   "F1",
+   "F2",
+   "F5",
+   "F7"
+  ],
+  "a": 1,
+  "e": "F2 enters edit mode with the cursor at the end of the cell's contents; Enter confirms and Esc cancels. F5 opens Go To, F7 spelling, F4 toggles absolute references ($A$1) while editing a formula – a key skill when copying formulas.",
+  "d": "e"
+ },
+ {
+  "n": 18,
+  "topic": "Housing sector company",
+  "t": "A \"housing sector company\" for the purpose of the investment pattern is a company engaged in:",
+  "o": [
+   "Hotel business",
+   "Housing finance or housing-related activities (such as HUDCO, NHB and housing finance companies)",
+   "Information technology",
+   "Mining"
+  ],
+  "a": 1,
+  "e": "Housing finance is a long-duration asset class that matches insurers' long-term liabilities and serves a social purpose, which is why it is bracketed with infrastructure for the minimum-investment requirement.",
+  "d": "e"
+ },
+ {
+  "n": 19,
+  "topic": "Premium Definitions",
+  "t": "'Net Retained Premium' is another name for:",
+  "o": [
+   "Net Written Premium",
+   "Net Earned Premium",
+   "Gross Direct Premium",
+   "Gross Written Premium"
+  ],
+  "a": 0,
+  "e": "Net premium, net written premium and net retained premium are the same measure: GWP less reinsurance ceded. Concept: the premium chain runs Gross Direct Premium (excluding GST) + reinsurance accepted = Gross Written Premium; GWP − reinsurance ceded = Net Written Premium (also called net retained premium). The retention ratio (NWP/GWP) shows how much risk the insurer keeps for its own account – low retention means heavy dependence on reinsurers.",
+  "d": "e"
+ },
+ {
+  "n": 20,
+  "topic": "Supplement: Insurance Act and IRDAI Rules",
+  "t": "In the IRDAI format of insurer financial statements, Schedule 2 to the Revenue Account presents:",
+  "o": [
+   "Commission",
+   "Operating expenses related to insurance business",
+   "Premium earned (net)",
+   "Claims incurred (net)"
+  ],
+  "a": 3,
+  "e": "Schedule 1 is premium earned, Schedule 2 claims incurred, Schedule 3 commission and Schedule 4 operating expenses.",
+  "d": "e"
+ },
+ {
+  "n": 21,
+  "topic": "Principles",
+  "t": "Non-disclosure of a material fact by the proposer makes the contract:",
+  "o": [
+   "Void ab initio",
+   "Voidable at the option of the insurer",
+   "Illegal",
+   "Automatically continued on revised terms"
+  ],
+  "a": 1,
+  "e": "★ Core fact (asked across III papers). Breach of utmost good faith renders the contract voidable, not void; the insurer may elect to avoid it (subject to Section 45 for life).",
+  "d": "e"
+ },
+ {
+  "n": 22,
+  "topic": "Taxation",
+  "t": "Deduction for health insurance premium under Section 80D for an individual below 60 years (self and family) is up to:",
+  "o": [
+   "₹15,000",
+   "₹25,000",
+   "₹50,000",
+   "₹75,000"
+  ],
+  "a": 1,
+  "e": "★ Core fact (asked across III papers). ₹25,000; ₹50,000 where the insured is a senior citizen; an additional ₹25,000/₹50,000 for parents.",
+  "d": "e"
+ },
+ {
+  "n": 23,
+  "topic": "Classification – three categories",
+  "t": "Under the IRDAI investment regulations, an insurer's investments are classified as:",
+  "o": [
+   "Short-term and long-term",
+   "Approved investments, deemed approved investments (meeting specified conditions) and other investments",
+   "Domestic and foreign",
+   "Safe and risky"
+  ],
+  "a": 1,
+  "e": "\"Approved\" investments are those specifically recognised (government securities, qualifying equity and debt); \"deemed approved\" are instruments treated as approved when they satisfy prescribed rating and other conditions; \"other investments\" are everything else permitted within limits. The classification drives the pattern-of-investment percentages.",
+  "d": "m"
+ },
+ {
+  "n": 24,
+  "topic": "Preparation of Financial Statements",
+  "t": "For all items in the Balance Sheet, Revenue Account and Profit and Loss Account, insurers must show:",
+  "o": [
+   "Budgeted amounts for the next financial year",
+   "Corresponding amounts for the immediately preceding financial year",
+   "Only current year figures",
+   "Five-year averages"
+  ],
+  "a": 1,
+  "e": "The general instructions require comparative figures for the immediately preceding financial year. Concept: IRDAI prescribes the format of a general insurer's accounts: Form B-RA (Revenue Account, one for each of fire, marine and miscellaneous, showing policyholders' results), Form B-PL (Profit and Loss Account, the shareholders' account) and Form B-BS (Balance Sheet), with schedules for premium, claims, commission, expenses and investments, and segment-wise reporting (motor OD and TP, health, PA and travel, crop, workmen's compensation and so on). Comparative figures for the previous year and rounding to the nearest lakh are required by the general instructions.",
+  "d": "m"
+ },
+ {
+  "n": 25,
+  "topic": "Accounting Standards",
+  "t": "Financial reporting for interim periods is covered by:",
+  "o": [
+   "AS 26",
+   "AS 24",
+   "AS 25",
+   "AS 17"
+  ],
+  "a": 2,
+  "e": "AS 25 is Financial Reporting for Interim Reporting Periods. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts.",
+  "d": "m"
+ },
+ {
+  "n": 26,
+  "topic": "Topology",
+  "t": "In an office network every workstation is cabled to a central switch and all data passes through it. The topology is:",
+  "o": [
+   "Bus",
+   "Ring",
+   "Star",
+   "Mesh"
+  ],
+  "a": 2,
+  "e": "Star – point-to-point to a hub/switch; bus – single backbone; ring – closed loop with token; mesh – every node to every other.",
+  "d": "m"
+ },
+ {
+  "n": 27,
+  "topic": "Solvency ratio numeric",
+  "t": "ASM Rs 900 crore; RSM Rs 500 crore. Solvency ratio and status:",
+  "o": [
+   "180% – above the control level",
+   "1.8 – below control level",
+   "56% – below",
+   "150% – at control level"
+  ],
+  "a": 0,
+  "e": "Correct answer: 180% – above the control level. 900 ÷ 500 = 1.80 = 180%, above the 150% control level.",
+  "d": "m"
+ },
+ {
+  "n": 28,
+  "topic": "Network types",
+  "t": "Match: (A) LAN (B) MAN (C) WAN (D) Internet — (1) Global network of networks on TCP/IP (2) City or campus, links LANs over fibre (3) Limited area, high speed, no leased lines (4) Across regional or national boundaries",
+  "o": [
+   "A-3, B-2, C-4, D-1",
+   "A-2, B-3, C-4, D-1",
+   "A-3, B-4, C-2, D-1",
+   "A-3, B-2, C-1, D-4"
+  ],
+  "a": 0,
+  "e": "Correct answer: A-3, B-2, C-4, D-1. As described in the IT material.",
+  "d": "e"
+ },
+ {
+  "n": 29,
+  "topic": "FD cap",
+  "t": "Assertion (A): An insurer may keep 25% of its investment assets in bank fixed deposits.\nReason (R): Fixed and certificate deposits of scheduled banks are capped at 15% of investment assets.",
+  "o": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "a": 3,
+  "e": "The assertion is wrong; the reason states the correct legal position. A false, R true. In short: \"An insurer may keep 25% of its investment assets in bank fixed deposits.\" – false; \"Fixed and certificate deposits of scheduled banks are capped at 15% of investment assets.\" – true.",
+  "d": "m"
+ },
+ {
+  "n": 30,
+  "topic": "Final Accounts and Segments",
+  "t": "An insurer's gross direct premium is ₹2,000 crore, of which Marine Cargo contributes ₹230 crore. Is a separate segment schedule required for Marine Cargo?",
+  "o": [
+   "No, because only the listed segments need separate schedules",
+   "No, because the threshold is 15%",
+   "Yes, because it contributes 11.5%, more than 10% of gross direct premium",
+   "Yes, because every segment above ₹100 crore is shown separately"
+  ],
+  "a": 2,
+  "e": "Any other sub-segment contributing more than 10% of total gross direct premium must be shown separately; 230/2,000 = 11.5%.",
+  "d": "m"
+ },
+ {
+  "n": 31,
+  "topic": "Net retention numeric",
+  "t": "Gross direct premium Rs 5,000 crore; RI accepted Rs 500 crore; RI ceded Rs 1,650 crore. Net retention ratio:",
+  "o": [
+   "67%",
+   "70%",
+   "77%",
+   "60%"
+  ],
+  "a": 1,
+  "e": "Correct answer: 70%. Net premium = 5,500 − 1,650 = 3,850; ÷ (5,000 + 500) = 70%.",
+  "d": "m"
+ },
+ {
+  "n": 32,
+  "topic": "Insurance Act – 2025 amendment",
+  "t": "Which sections of the Insurance Act were omitted by the Insurance Laws (Amendment) Act 2025?",
+  "o": [
+   "Sections 27 and 27E",
+   "Sections 27A, 27B, 27C and 27D",
+   "Sections 28 and 29",
+   "Sections 30 and 31"
+  ],
+  "a": 1,
+  "e": "The detailed investment prescriptions in sections 27A–27D were removed so that the pattern of investment is now entirely set by IRDAI regulations under a simplified section 27, which also expressly permits investment in eligible private limited companies. Section 27E – the ban on investing policyholders' funds outside India – and section 28 (returns) were retained.",
+  "d": "m"
+ },
+ {
+  "n": 33,
+  "topic": "Companies Act 2013",
+  "t": "Corporate Social Responsibility (CSR) is governed by which section of the Companies Act, 2013?",
+  "o": [
+   "Section 135",
+   "Section 138",
+   "Section 149",
+   "Section 177"
+  ],
+  "a": 0,
+  "e": "Section 135 of the Companies Act, 2013 deals with CSR; 138 is internal audit, 149 Board of Directors and 177 Audit Committee.",
+  "d": "e"
+ },
+ {
+  "n": 34,
+  "topic": "E-mail – Bcc",
+  "t": "If you put a person's address in the Bcc field of an e-mail:",
+  "o": [
+   "The person will not receive the mail",
+   "The person will receive the mail but not the attachment",
+   "The person will not know about the other recipients",
+   "The other recipients will not know that this person received the mail"
+  ],
+  "a": 3,
+  "e": "\"Blind carbon copy\" hides the Bcc recipient from everyone else; the Bcc recipient sees the To and Cc recipients but not other Bcc addresses. It is used for bulk mail to customers so that their addresses are not exposed to each other – a privacy practice insurers should follow.",
+  "d": "m"
+ },
+ {
+  "n": 35,
+  "topic": "Solvency Margin",
+  "t": "Match the solvency ageing limit: the 120-day limit applies to:",
+  "o": [
+   "Agents' balances",
+   "Co-insurers' balances",
+   "Foreign reinsurers without branches in India",
+   "GST unutilised credit"
+  ],
+  "a": 3,
+  "e": "GST unutilised credit is placed at zero beyond 120 days. Concept: for solvency, IRDAI treats doubtful or illiquid assets as worthless so that the margin is measured prudently. The ageing limits to remember are: agents' balances and outstanding premium in India – 30 days; co-insurers' balances – 90 days; GST input credit – 120 days; balances with other reinsurers – 180 days; balances with Indian reinsurers and foreign reinsurer branches – 365 days. Deferred tax assets from accumulated losses, deferred expenses, furniture, fictitious assets, employee loans and the debit balance of the P&L appropriation account are wholly excluded, and 75% of other DTA is excluded.",
+  "d": "m"
+ },
+ {
+  "n": 36,
+  "topic": "Expenses of Management",
+  "t": "Allowable expenses of management computed under the regulations are ₹1,500 crore. The additional allowance for Insurtech and Insurance Awareness expenses is:",
+  "o": [
+   "₹225 crore",
+   "₹150 crore",
+   "₹50 crore",
+   "₹75 crore"
+  ],
+  "a": 3,
+  "e": "5% of the allowable expenses is additionally permitted: 5% × 1,500 = ₹75 crore. Concept: IRDAI caps the expenses of management of a general insurer at 30% of gross premium written in India, with additional allowances of 15% of the incremental premium from rural business and from PMFBY/government schemes, and a further 5% of allowable expenses for Insurtech and insurance awareness spending. The limit keeps acquisition and administration costs from eroding policyholders' funds; excess expenses must be borne by shareholders and reported to the regulator.",
+  "d": "m"
+ },
+ {
+  "n": 37,
+  "topic": "AS numbers",
+  "t": "Match: (A) AS 3 (B) AS 13 (C) AS 17 (D) AS 29 — (1) Segment reporting (2) Cash flow statements (3) Provisions, contingent liabilities and contingent assets (4) Accounting for investments",
+  "o": [
+   "A-2, B-4, C-1, D-3",
+   "A-4, B-2, C-1, D-3",
+   "A-2, B-1, C-4, D-3",
+   "A-2, B-4, C-3, D-1"
+  ],
+  "a": 0,
+  "e": "Correct answer: A-2, B-4, C-1, D-3. AS 3 cash flow; AS 13 investments; AS 17 segment reporting; AS 29 provisions and contingencies.",
+  "d": "m"
+ },
+ {
+  "n": 38,
+  "topic": "Expenses of Management",
+  "t": "Rural sector premium was ₹400 crore in the previous year and ₹600 crore in the current year. The additional allowable expenses of management on this account are:",
+  "o": [
+   "₹15 crore",
+   "₹90 crore",
+   "₹30 crore",
+   "₹60 crore"
+  ],
+  "a": 2,
+  "e": "15% of the incremental rural premium: 15% × (600 − 400) = ₹30 crore. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
+  "d": "t"
+ },
+ {
+  "n": 39,
+  "topic": "MACT TDS",
+  "t": "From 1 April 2026, TDS on interest on MACT awards is:",
+  "o": [
+   "10%",
+   "20%",
+   "Not applicable",
+   "5%"
+  ],
+  "a": 2,
+  "e": "Correct answer: Not applicable. The presentation highlights that no TDS applies to interest on MACT awards from 01.04.2026.",
+  "d": "m"
+ },
+ {
+  "n": 40,
+  "topic": "Committee functions",
+  "t": "The Investment Committee: (I) recommends the Investment Policy and operational framework; (II) implements the Board-approved policy; (III) approves SOPs for investment operations; (IV) reports to the Board on portfolio performance, safety and soundness.",
+  "o": [
+   "All four",
+   "I, II and III",
+   "I, III and IV",
+   "II, III and IV"
+  ],
+  "a": 0,
+  "e": "Correct answer: All four. All four; any appointment or removal of a member needs Board approval.",
+  "d": "t"
+ },
+ {
+  "n": 41,
+  "topic": "Business continuity",
+  "t": "A business continuity plan (BCP) differs from a disaster recovery plan in that:",
+  "o": [
+   "They are the same",
+   "BCP covers how the whole business continues to operate during a disruption (people, premises, processes, communication), while DR specifically restores IT systems and data",
+   "DR covers people",
+   "BCP is only for IT"
+  ],
+  "a": 1,
+  "e": "DR is a component of BCP. A fire at the head office needs an alternate work site, staff communication and manual processes (BCP) as well as restored systems from the DR site (DR). Both are tested through drills and reviewed after incidents.",
+  "d": "m"
+ },
+ {
+  "n": 42,
+  "topic": "Credit rating agencies",
+  "t": "Which of the following is a SEBI-registered credit rating agency in India?",
+  "o": [
+   "CRISIL Ratings, ICRA, CARE Ratings, India Ratings, Brickwork, Acuite and Infomerics",
+   "The Reserve Bank of India",
+   "The Life Insurance Corporation",
+   "The Bombay Stock Exchange"
+  ],
+  "a": 0,
+  "e": "Seven agencies are registered with SEBI. Their ratings determine whether a debt instrument qualifies as approved (typically AA and above), deemed approved or other investment, and a downgrade must be reported in Form 2. Insurers must not rely on ratings alone but conduct their own credit assessment.",
+  "d": "e"
+ },
+ {
+  "n": 43,
+  "topic": "Employee loans",
+  "t": "Loans to employees under Schedule IV: (I) only to full-time employees; (II) purposes include vehicle, computer, furniture, house, children's education, festival advance; (III) aggregate per employee not above Rs 1 crore linked to fixed remuneration; (IV) admissible for ASM.",
+  "o": [
+   "I, II and III",
+   "I, II and IV",
+   "II, III and IV",
+   "All four"
+  ],
+  "a": 0,
+  "e": "Correct answer: I, II and III. Such loans and advances are not admissible for the Available Solvency Margin.",
+  "d": "m"
+ },
+ {
+  "n": 44,
+  "topic": "SEZ",
+  "t": "A supply to a unit in a Special Economic Zone is treated as:",
+  "o": [
+   "Intra-State – CGST + SGST",
+   "Inter-State – IGST (zero-rated)",
+   "Exempt",
+   "Non-taxable"
+  ],
+  "a": 1,
+  "e": "Correct answer: Inter-State – IGST (zero-rated). SEZs are treated as foreign territory; supplies to/from them are inter-State and zero-rated.",
+  "d": "m"
+ },
+ {
+  "n": 45,
+  "topic": "Internet – browser",
+  "t": "Software used to view web pages on the internet is called a:",
+  "o": [
+   "Compiler",
+   "Browser (such as Chrome, Edge or Firefox)",
+   "Spreadsheet",
+   "Router"
+  ],
+  "a": 1,
+  "e": "A browser requests pages from web servers using HTTP/HTTPS and renders them. The padlock and \"https\" indicate an encrypted connection – customers should look for it before entering card or policy details on an insurer's portal.",
+  "d": "e"
+ },
+ {
+  "n": 46,
+  "topic": "IRDAI AFI Regulations 2024",
+  "t": "Under the IRDAI (Actuarial, Finance and Investment Functions of Insurers) Regulations, 2024, loans and advances by insurance companies are covered in:",
+  "o": [
+   "Schedule III",
+   "Schedule V",
+   "Schedule IV",
+   "Schedule II"
+  ],
+  "a": 2,
+  "e": "Schedule I is actuarial, II finance, III investment, IV loans and advances, and V inspection and supply of returns.",
+  "d": "e"
+ },
+ {
+  "n": 47,
+  "topic": "DBMS advantage",
+  "t": "An advantage of using a database management system over separate files is:",
+  "o": [
+   "Data isolation",
+   "Controlling redundancy – the same data is not stored in many places, reducing inconsistency",
+   "Data loss",
+   "Slower retrieval"
+  ],
+  "a": 1,
+  "e": "When each department keeps its own customer file, addresses diverge and reports disagree. A DBMS centralises data, enforces integrity rules, controls access by user rights, supports backup and recovery, and allows ad hoc queries – the foundation of a single customer view.",
+  "d": "m"
+ },
+ {
+  "n": 48,
+  "topic": "Solvency Margin",
+  "t": "Reinsurers' balances, other than Indian reinsurers and foreign reinsurers with branches in India, are inadmissible if outstanding beyond:",
+  "o": [
+   "30 days",
+   "365 days",
+   "180 days",
+   "90 days"
+  ],
+  "a": 2,
+  "e": "Other reinsurers' balances are placed at zero after 180 days; Indian/FRB balances after 365 days. Concept: for solvency, IRDAI treats doubtful or illiquid assets as worthless so that the margin is measured prudently. The ageing limits to remember are: agents' balances and outstanding premium in India – 30 days; co-insurers' balances – 90 days; GST input credit – 120 days; balances with other reinsurers – 180 days; balances with Indian reinsurers and foreign reinsurer branches – 365 days. Deferred tax assets from accumulated losses, deferred expenses, furniture, fictitious assets, employee loans and the debit balance of the P&L appropriation account are wholly excluded, and 75% of other DTA is excluded.",
+  "d": "m"
+ },
+ {
+  "n": 49,
+  "topic": "Final Accounts and Segments",
+  "t": "The Revenue Account (Policyholders' Account) of a general insurer is prepared in:",
+  "o": [
+   "Form B-BS",
+   "Form A-RA",
+   "Form B-RA",
+   "Form B-PL"
+  ],
+  "a": 2,
+  "e": "Form B-RA is the Revenue Account, B-PL the Profit and Loss Account and B-BS the Balance Sheet. Concept: IRDAI prescribes the format of a general insurer's accounts: Form B-RA (Revenue Account, one for each of fire, marine and miscellaneous, showing policyholders' results), Form B-PL (Profit and Loss Account, the shareholders' account) and Form B-BS (Balance Sheet), with schedules for premium, claims, commission, expenses and investments, and segment-wise reporting (motor OD and TP, health, PA and travel, crop, workmen's compensation and so on). Comparative figures for the previous year and rounding to the nearest lakh are required by the general instructions.",
+  "d": "m"
+ },
+ {
+  "n": 50,
+  "topic": "Classification",
+  "t": "An investment that does not fulfil the eligibility for Approved or Deemed Approved status but is permitted within limits is classified as:",
+  "o": [
+   "Restricted investment",
+   "Other investment",
+   "Non-performing asset",
+   "Unapproved investment"
+  ],
+  "a": 1,
+  "e": "Three classes: approved, deemed approved (e.g. rated corporate bonds) and other investments (max 15% of investment assets).",
+  "d": "m"
+ }
 ]
