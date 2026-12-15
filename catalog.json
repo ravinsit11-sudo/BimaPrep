@@ -379,10 +379,10 @@
    "group": "Departmental promotion exam · all scales",
    "price": 499,
    "ready": true,
-   "mocks": 11,
+   "mocks": 16,
    "also_in": "pe_all",
-   "updated": "2026-12-06",
-   "version": 3
+   "updated": "2026-12-15",
+   "version": 4
   },
   {
    "id": "PERI",
@@ -405,14 +405,10 @@
    "group": "Departmental promotion exam · all scales",
    "price": 499,
    "ready": true,
-   "mocks": 7,
+   "mocks": 20,
    "also_in": "pe_all",
-   "updated": "2026-12-06",
-   "version": 3,
-   "titles": {
-    "6": "Mock 6 · cargo cases",
-    "7": "Mock 7 · aviation"
-   }
+   "updated": "2026-12-15",
+   "version": 4
   },
   {
    "id": "PEACC",
@@ -449,17 +445,9 @@
    "price": 499,
    "ready": true,
    "also_in": "pe_all",
-   "mocks": 6,
-   "titles": {
-    "1": "Mock 1 · health regulation",
-    "2": "Mock 2 · health products & numericals",
-    "3": "Mock 3 · PA, burglary, money, fidelity",
-    "4": "Mock 4 · liability, EC & CPA",
-    "5": "Mock 5 · legal (CPA, EC, PLI Act)",
-    "6": "Mock 6 · mixed misc"
-   },
-   "updated": "2026-12-06",
-   "version": 3
+   "mocks": 11,
+   "updated": "2026-12-15",
+   "version": 4
   }
  ]
 }
