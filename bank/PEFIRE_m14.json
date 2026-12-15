@@ -18,9 +18,9 @@
   "topic": "Boiler & pressure plant",
   "t": "Which warranty is attached to a Boiler and Pressure Plant policy?",
   "o": [
-   "The boiler is kept idle for at least 30 days a year",
-   "The boiler is operated only in a single shift",
-   "The insured maintains a stand-by boiler",
+   "The boiler is kept idle for at least 30 days in a year",
+   "The boiler is operated in a single shift only",
+   "The insured maintains a stand-by boiler of equal capacity",
    "The boiler is inspected annually by boiler inspectors and operated by attendants holding valid certificates of competency"
   ],
   "a": 3,
@@ -33,12 +33,12 @@
   "t": "If damage is manifested during the EAR policy period but its proximate cause is traced to an event before inception,",
   "o": [
    "The insurer is liable for 50%",
-   "The insurer is not liable, as cover attaches only from commencement of insurance",
+   "The insurer is not liable",
    "The insurer is liable in full",
    "The insurer is liable if premium was paid in advance"
   ],
   "a": 1,
-  "e": "The insurer is not liable for damage that occurred prior to commencement of the insurance; cover runs from arrival of the first consignment or start of work, subject to premium.",
+  "e": "The insurer is not liable for damage that occurred prior to commencement of the insurance; cover runs from arrival of the first consignment or start of work, subject to premium. Full answer: The insurer is not liable, as cover attaches only from commencement of insurance.",
   "d": "m"
  },
  {
@@ -74,10 +74,10 @@
   "topic": "Conditions",
   "t": "Under the contribution condition, if the same property is insured with two insurers:",
   "o": [
-   "The insured can recover in full from both",
+   "The insured can recover the full loss from both the insurers",
    "Each insurer pays its rateable proportion",
-   "The first insurer pays all",
-   "The policy is void"
+   "The first insurer pays the whole loss and recovers from the other",
+   "The policy becomes void because of double insurance"
   ],
   "a": 1,
   "e": "Correct answer: Each insurer pays its rateable proportion. Condition 11 – rateable contribution; double insurance does not void the policy but must be disclosed.",
@@ -88,10 +88,10 @@
   "topic": "Deductibles",
   "t": "Under the deductibles circular, an IAR policy is available to industrial risks (including petrochemical) with overall sum insured of at least",
   "o": [
-   "₹500 crore in one location",
-   "₹50 crore at a single location",
+   "₹500 crore in one location in India",
+   "₹50 crore at a single location in India",
    "₹100 crore in one or more locations in India",
-   "₹10 crore in one or more locations"
+   "₹10 crore in one or more locations in India"
   ],
   "a": 2,
   "e": "The circular makes industrial risks with overall SI of ₹100 crore and above (one or more locations) eligible for IAR; the trainers note that eligibility is now ₹50 crore under products filed with IRDAI.",
@@ -102,10 +102,10 @@
   "topic": "Proposal",
   "t": "Cover notes in engineering insurance:",
   "o": [
-   "Are issued by any employee",
+   "Can be issued by any employee of the insurer pending the policy",
    "Can be issued only by an authorised representative and operate for a limited period pending the policy",
-   "Replace the policy permanently",
-   "Are not permitted"
+   "Replace the policy permanently for the period of insurance",
+   "Are not permitted under engineering insurance at all"
   ],
   "a": 1,
   "e": "Correct answer: Can be issued only by an authorised representative and operate for a limited period pending the policy. The stamped policy plus endorsements constitute the contract; deductibles are stated in the schedule.",
@@ -117,12 +117,12 @@
   "t": "In a thermal power project, steam was introduced into the turbine on 1 March and the TG set was synchronised with the grid on 6 March. The testing period commences on",
   "o": [
    "6 March, the date of synchronisation",
-   "1 March, since synchronisation occurred more than 72 hours after introduction of steam",
+   "1 March",
    "The date of expiry of the erection period",
    "The date the TG set first runs at full load"
   ],
   "a": 1,
-  "e": "Testing starts on the date of synchronisation only if it is within 72 hours of introduction of steam; otherwise the date of introduction of steam is taken.",
+  "e": "Testing starts on the date of synchronisation only if it is within 72 hours of introduction of steam; otherwise the date of introduction of steam is taken. Full answer: 1 March, since synchronisation occurred more than 72 hours after introduction of steam.",
   "d": "m"
  },
  {
@@ -142,15 +142,15 @@
  {
   "n": 11,
   "topic": "Exclusions",
-  "t": "Assertion (A): Spontaneous combustion of coal in an insured stockyard is not covered under the basic SFSP fire peril.\nReason (R): Spontaneous combustion can be covered by an add-on at extra premium.",
+  "t": "Consider the following statements:\n(I) Spontaneous combustion of coal in an insured stockyard is not covered under the basic SFSP fire peril.\n(II) Spontaneous combustion can be covered by an add-on at extra premium.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 1,
-  "e": "Both true, but R does not explain why the basic cover excludes it (the fire peril expressly excludes own fermentation, natural heating and spontaneous combustion).",
+  "a": 2,
+  "e": "See the statements above.",
   "d": "m"
  },
  {
@@ -158,10 +158,10 @@
   "topic": "Basis of settlement",
   "t": "Under EAR/CAR, in the case of a total loss the basis of settlement is",
   "o": [
-   "The replacement value of the item as new",
-   "The actual value of the item immediately before the loss, less salvage",
-   "The contract value of the item plus escalation",
-   "The sum insured for the item"
+   "The replacement value of the item as new at the date of loss",
+   "The actual value of the item immediately before the loss",
+   "The contract value of the item plus the escalation provided",
+   "The sum insured for the item as stated in the schedule"
   ],
   "a": 1,
   "e": "Repairable damage: cost of repairs to restore to the pre-loss condition less salvage; total loss: actual value immediately before the loss less salvage, to the extent included in the SI.",
@@ -186,10 +186,10 @@
   "topic": "Bharat products",
   "t": "A forklift owned and driven by the insured's employee collides with the insured's own factory wall. Under which policy is this impact damage covered?",
   "o": [
-   "SFSP, BSUS and BLUS alike",
-   "None of the Bharat products",
+   "SFSP, BSUS and BLUS alike, since impact by own vehicles is covered under all",
+   "None of the Bharat products, since impact by own vehicles is excluded",
    "Bharat Griha Raksha only, since it covers impact by any external physical object including the insured's own items",
-   "Bharat Laghu Udyam Suraksha only"
+   "Bharat Laghu Udyam Suraksha only, since it has in-built impact cover"
   ],
   "a": 2,
   "e": "SFSP covers impact by rail/road vehicles or animals not belonging to the insured; BSUS and BLUS cover impact by any external object except vehicles, animals or aircraft owned by the insured or employees; only BGR includes the insured's own items.",
@@ -242,10 +242,10 @@
   "topic": "Sum insured",
   "t": "Under Bharat Laghu Udyam Suraksha, a building valued at Rs 10 crore is insured for Rs 8.8 crore. A loss of Rs 1 crore is paid as:",
   "o": [
-   "Rs 88 lakh (average applies)",
+   "Rs 88 lakh, as the condition of average applies in full",
    "Rs 1 crore (under-insurance of 12% waived)",
-   "Rs 50 lakh",
-   "Rs 85 lakh"
+   "Rs 50 lakh, as the loss is shared equally with the insured",
+   "Rs 85 lakh, after deducting the 15% waiver from the loss"
   ],
   "a": 1,
   "e": "Laghu and Sookshma waive under-insurance up to 15%; here under-insurance is 12%, so the full loss is paid (less any excess); above 15% proportionate average applies.",
@@ -312,10 +312,10 @@
   "topic": "Deterioration of stocks",
   "t": "The DOS cover with the FOES (Failure of Electricity Supply) extension can be granted only to cold storages that",
   "o": [
-   "Have a Fire LOP policy",
+   "Have a Fire LOP policy covering the cold storage",
    "Have stand-by DG sets or oil engines coupled to the compressors",
-   "Operate below 4.4°C",
-   "Store potatoes only"
+   "Operate at temperatures below 4.4°C throughout",
+   "Store potatoes only and no other perishable goods"
   ],
   "a": 1,
   "e": "DOS with FOES extension cannot be given to a cold storage without stand-by DG sets/oil engines; with FOES the excess is 20% of claim (min ₹20,000) after an 8-hour time excess.",
@@ -354,10 +354,10 @@
   "topic": "Boiler & pressure plant",
   "t": "Under the BPP policy, the standstill discount available is",
   "o": [
-   "Up to 50% based on the standstill period, minimum 3 months",
-   "Up to 25% for any idle period",
-   "Not available",
-   "Up to 75% for a minimum of 6 months"
+   "Up to 50% based on the standstill period",
+   "Up to 25% for any period of idleness of the boiler",
+   "Not available under the BPP policy at all",
+   "Up to 75% for a minimum standstill period of 6 months"
   ],
   "a": 0,
   "e": "BPP: SI on CNRV, annual or short period, escalation can be opted, standstill discount up to 50% (minimum 3 months), excess ₹10,000 per the notes.",
@@ -368,10 +368,10 @@
   "topic": "Sum insured",
   "t": "After a loss under CAR/EAR, reinstatement of the sum insured requires:",
   "o": [
-   "No premium",
+   "No premium, as reinstatement is automatic under the policy",
    "Pro-rata premium on the claim amount from the date of loss to expiry",
-   "Full annual premium",
-   "A fresh policy"
+   "The full annual premium on the amount of the claim",
+   "A fresh policy for the reinstated sum insured"
   ],
   "a": 1,
   "e": "Correct answer: Pro-rata premium on the claim amount from the date of loss to expiry. Otherwise the sum insured stands reduced by the amount of the claim.",
@@ -382,13 +382,13 @@
   "topic": "Floater policy",
   "t": "At all times during a floater policy the insured must",
   "o": [
-   "Keep a watchman at each location",
-   "Insure each location for at least ₹25 lakh",
-   "Maintain a good internal audit and accounting procedure so that the total amount at risk and the locations can be established",
-   "Declare stock values monthly"
+   "Keep a watchman at each of the insured locations",
+   "Insure each location for a minimum of ₹25 lakh",
+   "Maintain a good internal audit and accounting procedure",
+   "Declare the stock values at each location every month"
   ],
   "a": 2,
-  "e": "Floater Clause: the aggregate SI is available for any one or all specified locations; the insured must maintain audit/accounting procedures and communicate changes of address of declared locations.",
+  "e": "Floater Clause: the aggregate SI is available for any one or all specified locations; the insured must maintain audit/accounting procedures and communicate changes of address of declared locations. Full answer: Maintain a good internal audit and accounting procedure so that the total amount at risk and the locations can be established.",
   "d": "e"
  },
  {
@@ -424,10 +424,10 @@
   "topic": "Conditions",
   "t": "Under Condition 15 of the SFSP policy, the pro-rata premium for reinstatement of the sum insured after a loss is",
   "o": [
-   "Waived if the loss is less than 10% of SI",
-   "Collected separately before the claim is paid",
+   "Waived if the loss is less than 10% of the sum insured",
+   "Collected separately from the insured before the claim is paid",
    "Deducted from the net claim amount payable for the period from date of loss to expiry",
-   "Charged at short-period scale"
+   "Charged on the short-period scale for the unexpired period"
   ],
   "a": 2,
   "e": "Condition 15: cover is maintained to the full SI; pro-rata premium from date of loss to expiry on the loss amount is deducted from the claim, unless the insured opts not to reinstate the SI.",
@@ -438,13 +438,13 @@
   "topic": "RIV vs MV",
   "t": "Which statement correctly distinguishes RIV and MV policies?",
   "o": [
-   "Under RIV the premium rate is charged on the reinstatement value, whereas under MV it is charged on market value",
+   "Under RIV the premium rate is charged on the reinstatement value",
    "Under MV policies reinstatement is mandatory within 12 months",
    "Under RIV policies depreciation is deducted at claim stage",
    "RIV policies can be issued for stocks but MV policies cannot"
   ],
   "a": 0,
-  "e": "RIV: SI and rating on reinstatement value, no depreciation if reinstated within 12 months, intimation within 6 months; MV: SI on market value, depreciation deducted, reinstatement not mandatory.",
+  "e": "RIV: SI and rating on reinstatement value, no depreciation if reinstated within 12 months, intimation within 6 months; MV: SI on market value, depreciation deducted, reinstatement not mandatory. Full answer: Under RIV the premium rate is charged on the reinstatement value, whereas under MV it is charged on market value.",
   "d": "m"
  },
  {
@@ -495,7 +495,7 @@
   "t": "Under an EAR policy the testing and commissioning risks covered include:",
   "o": [
    "Only fire and explosion",
-   "Failure of safety devices, chemical leakage, insulation failure, short circuit, fire and explosion during tests",
+   "Failure of safety devices",
    "Only mechanical breakdown",
    "Only AOG perils"
   ],
@@ -508,10 +508,10 @@
   "topic": "MBD",
   "t": "Under MBD, a complete machine such as a DG set must be insured:",
   "o": [
-   "As separate engine and alternator items",
+   "As separate items for the engine and the alternator",
    "As one item – splitting is not permitted",
-   "Only the alternator",
-   "Only the engine"
+   "As the alternator only, the engine being a motor risk",
+   "As the engine only, the alternator being an electrical risk"
   ],
   "a": 1,
   "e": "Correct answer: As one item – splitting is not permitted. The complete machine is one item with its name-plate details; no splitting into components.",
@@ -525,10 +525,10 @@
    "Payable because the fire occurred after re-occupation",
    "Payable after deducting 30 days' premium",
    "Payable in full, as unoccupancy is not a condition of the fire policy",
-   "Not payable, as the premises were unoccupied for more than 30 days without the insurer's sanction"
+   "Not payable"
   ],
   "a": 3,
-  "e": "Condition 3(c): the insurance ceases to attach if the building becomes unoccupied and so remains for more than 30 days unless the insurer's sanction is obtained by endorsement before the loss.",
+  "e": "Condition 3(c): the insurance ceases to attach if the building becomes unoccupied and so remains for more than 30 days unless the insurer's sanction is obtained by endorsement before the loss. Full answer: Not payable, as the premises were unoccupied for more than 30 days without the insurer's sanction.",
   "d": "m"
  },
  {
@@ -564,13 +564,13 @@
   "topic": "Subrogation",
   "t": "Under an EAR policy a machine was dropped and destroyed while being lifted by local labourers engaged by the contractor. The insurer pays the insured principal. Under the subrogation clause the insurer should proceed against",
   "o": [
-   "The contractor, who was contractually responsible for the erection",
+   "The contractor",
    "The labourers who lifted the machine",
    "The consultant who selected the contractor",
    "The insured principal"
   ],
   "a": 0,
-  "e": "The loss is payable (fault in erection is covered); the party legally responsible under the erection contract is the contractor, so subrogation lies against him.",
+  "e": "The loss is payable (fault in erection is covered); the party legally responsible under the erection contract is the contractor, so subrogation lies against him. Full answer: The contractor, who was contractually responsible for the erection.",
   "d": "m"
  },
  {
@@ -606,10 +606,10 @@
   "topic": "Engineering reinsurance",
   "t": "Under a quota share treaty for engineering business:",
   "o": [
-   "The reinsurer selects risks individually",
-   "The ceding company cedes and the reinsurer accepts a fixed percentage of every risk subject to a limit",
-   "Only losses above a limit are ceded",
-   "The reinsurer pays nothing below Rs 1 crore"
+   "The reinsurer selects the risks it wishes to accept individually",
+   "The ceding company cedes and the reinsurer accepts a fixed percentage of every risk",
+   "Only losses above an agreed limit are ceded to the reinsurer",
+   "The reinsurer pays nothing on losses below Rs 1 crore"
   ],
   "a": 1,
   "e": "Correct answer: The ceding company cedes and the reinsurer accepts a fixed percentage of every risk subject to a limit. Surplus cedes above net retention in lines; XL is non-proportional.",
@@ -662,13 +662,13 @@
   "topic": "Electronic equipment",
   "t": "An Electronic Equipment Insurance policy is divided into how many sections?",
   "o": [
-   "Three: material damage, external data media and increased cost of working",
+   "Three: material damage",
    "Four: material damage, data media, ICOW and loss of profit",
    "One section covering material damage only",
    "Two: material damage and third party liability"
   ],
   "a": 0,
-  "e": "EEI has Section I material damage, Section II external data media (optional) and Section III increased cost of working (optional).",
+  "e": "EEI has Section I material damage, Section II external data media (optional) and Section III increased cost of working (optional). Full answer: Three: material damage, external data media and increased cost of working.",
   "d": "e"
  },
  {
@@ -690,10 +690,10 @@
   "topic": "Case",
   "t": "A contractor completes a 24-month EAR project in 15 months with no claims and informs the insurer 20 days after testing. Refund is:",
   "o": [
-   "Available after re-rating",
+   "Available after re-rating the premium for the reduced period",
    "Not available – notice must be given within 7 days of completion of testing",
-   "Pro-rata for 9 months",
-   "50% of the balance premium"
+   "Pro-rata refund for the 9 months of unexpired period",
+   "50% of the balance premium for the unexpired period"
   ],
   "a": 1,
   "e": "Correct answer: Not available – notice must be given within 7 days of completion of testing. All refund conditions must be satisfied, including the 7-day notice.",

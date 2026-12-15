@@ -33,13 +33,13 @@
   "topic": "Marine hull",
   "t": "Under ITC Hulls, wages and maintenance of the master, officers and crew are recoverable",
   "o": [
-   "In all repair claims",
-   "Never, as they are operating expenses",
-   "Only during lay-up",
-   "Only while the vessel is moving from one port to another for repairs necessary for the safe prosecution of the voyage, or on trial trips for such repairs"
+   "In all repair claims under the hull policy",
+   "Never, as they are ordinary operating expenses of the owner",
+   "Only during the period of lay-up of the vessel",
+   "Only while the vessel is moving from one port to another for repairs necessary for the safe prosecution of the voyage"
   ],
   "a": 3,
-  "e": "Clause 16 limits wages and maintenance to the removal to the repair port and trial trips, not for the period the vessel is under repair.",
+  "e": "Clause 16 limits wages and maintenance to the removal to the repair port and trial trips, not for the period the vessel is under repair. Full answer: Only while the vessel is moving from one port to another for repairs necessary for the safe prosecution of the voyage, or on trial trips for such repairs.",
   "d": "e"
  },
  {
@@ -76,10 +76,10 @@
   "topic": "ICC duration",
   "t": "Under the ICC 2009, transit commences",
   "o": [
-   "When the goods leave the warehouse",
+   "When the goods leave the warehouse at the place named in the policy",
    "When the goods are first moved in the warehouse for the purpose of immediate loading on the conveyance",
-   "When the goods are loaded on the conveyance",
-   "When packing is completed"
+   "When the goods are loaded on the conveyance for the transit",
+   "When the packing of the goods is completed for despatch"
   ],
   "a": 1,
   "e": "The 2009 clauses advanced attachment to the first movement of the goods in the warehouse or place of storage for the purpose of immediate loading, compared with 'leave the warehouse' in the 1982 clauses.",
@@ -91,12 +91,12 @@
   "t": "\"Maritime perils\" under the Act include:",
   "o": [
    "Only storms",
-   "Perils of the seas, fire, war perils, pirates, thieves, jettison, barratry, capture and seizure, and other like perils",
+   "Perils of the seas",
    "Only piracy",
    "Ordinary wear and tear"
   ],
   "a": 1,
-  "e": "The list is illustrative – \"perils consequent on or incidental to the navigation of the sea\". Note that ordinary wear and tear, leakage, inherent vice and delay are not perils but certainties or exclusions. \"Perils of the seas\" means fortuitous accidents of the sea, not the ordinary action of wind and waves.",
+  "e": "The list is illustrative – \"perils consequent on or incidental to the navigation of the sea\". Note that ordinary wear and tear, leakage, inherent vice and delay are not perils but certainties or exclusions. \"Perils of the seas\" means fortuitous accidents of the sea, not the ordinary action of wind and waves. Full answer: Perils of the seas, fire, war perils, pirates, thieves, jettison, barratry, capture and seizure, and other like perils.",
   "d": "e"
  },
  {
@@ -104,13 +104,13 @@
   "topic": "Marine hull",
   "t": "A shipowner can insure freight at risk",
   "o": [
-   "Only as a separate freight policy",
-   "Only by inclusion in the hull policy",
-   "Not at all, as freight is not insurable",
-   "Either separately under a freight policy or by including it in the hull value, within the disbursements warranty limits"
+   "Only as a separate freight policy on the voyage",
+   "Only by inclusion of the freight in the hull policy",
+   "Not at all, as freight is not an insurable interest",
+   "Either separately under a freight policy or by including it in the hull value"
   ],
   "a": 3,
-  "e": "Clause 21 (Disbursements Warranty) permits freight/charter hire to be insured separately within limits, or the hull insured value may be fixed to include an element of freight.",
+  "e": "Clause 21 (Disbursements Warranty) permits freight/charter hire to be insured separately within limits, or the hull insured value may be fixed to include an element of freight. Full answer: Either separately under a freight policy or by including it in the hull value, within the disbursements warranty limits.",
   "d": "e"
  },
  {
@@ -162,12 +162,12 @@
   "t": "Under the Montreal Convention 1999, for passenger death or injury the carrier:",
   "o": [
    "Is liable only if negligence is proved",
-   "Is strictly liable up to the Convention limit (in SDRs) without proof of fault, and liable without limit beyond that unless it proves the damage was not due to its negligence or was solely due to a third party",
+   "Is strictly liable up to the Convention limit",
    "Has no liability",
    "Is liable for a fixed ₹20 lakh per passenger"
   ],
   "a": 1,
-  "e": "The two-tier system replaced the low Warsaw limits. The first tier (about 128,821 SDR per passenger since the 2019 review) is payable without proof of fault; the second tier is unlimited but the carrier can defend by proving absence of negligence. Baggage and cargo have separate per-passenger and per-kilogram limits. These liabilities are what the airline's liability policy insures.",
+  "e": "The two-tier system replaced the low Warsaw limits. The first tier (about 128,821 SDR per passenger since the 2019 review) is payable without proof of fault; the second tier is unlimited but the carrier can defend by proving absence of negligence. Baggage and cargo have separate per-passenger and per-kilogram limits. These liabilities are what the airline's liability policy insures. Full answer: Is strictly liable up to the Convention limit (in SDRs) without proof of fault, and liable without limit beyond that unless it proves the damage was not due to its negligence or was solely due to a third party.",
   "d": "t"
  },
  {
@@ -204,7 +204,7 @@
   "t": "A Total Loss Only (TLO) hull policy",
   "o": [
    "Pays total loss and 3/4ths collision liability",
-   "Covers total loss and general average",
+   "Covers total loss and general average contribution",
    "Pays only actual or constructive total loss of the vessel and not partial losses or collision liability",
    "Is issued only for vessels under construction"
   ],
@@ -308,9 +308,9 @@
   "t": "Which liability of the shipowner is covered by a P&I Club but NOT by the Hull & Machinery policy?",
   "o": [
    "Liability for loss of life and personal injury of crew and passengers",
-   "Three-fourths of collision liability to another vessel",
-   "General average contribution of the ship",
-   "Sue and labour expenses"
+   "Three-fourths of the collision liability to another vessel",
+   "General average contribution payable by the ship",
+   "Sue and labour expenses incurred by the owner"
   ],
   "a": 0,
   "e": "P&I cover takes in the remaining 1/4th collision liability, loss of life/injury, cargo liability, wreck removal, pollution and crew claims, which hull policies exclude.",
@@ -323,8 +323,8 @@
   "o": [
    "The seller arranges it up to the port of destination",
    "The importer arranges it, and ICC cover attaches from the seller's warehouse (warehouse to warehouse) though the buyer's risk begins only on board",
-   "The importer arranges it, and cover attaches only from loading on board",
-   "The carrier arranges it"
+   "The importer arranges it, and the cover attaches only from loading on board",
+   "The carrier arranges it as part of the contract of carriage"
   ],
   "a": 1,
   "e": "Under FOB the buyer carries the sea risk and insures; the ICC transit clause still gives warehouse-to-warehouse cover, and Indian importers are encouraged to buy FOB and insure in India.",
@@ -337,7 +337,7 @@
   "o": [
    "When the subject-matter is loaded on board the oversea vessel at the port of shipment",
    "From the time the goods leave the Port warehouse for shipment after customs clearance",
-   "On or after the loading of the goods insured on land/water conveyances or their floating at the mill, warehouse,factory,yard or premises wheresoever, from which the despatch to the oversea vessel is made",
+   "On or after the loading of the goods insured on land/water conveyances or their floating at the mill",
    "From the time the goods are loaded on the carrying conveyance inside the Insured's mill for the commencement of transit",
    "From the time the goods start floating on the water for commencement of transit"
   ],
@@ -394,13 +394,13 @@
   "topic": "Institute clauses & trade clauses",
   "t": "A second-hand machine insured under the Second-Hand Replacement Clause is a total loss. The claim is",
   "o": [
-   "The new reinstatement value",
-   "The sum insured in all cases",
-   "Market value plus 10%",
-   "Market value of the machine or the sum insured, whichever is less"
+   "The new reinstatement value of the machine",
+   "The sum insured in all cases without regard to market value",
+   "The market value of the machine plus 10%",
+   "Market value of the machine or the sum insured"
   ],
   "a": 3,
-  "e": "Second-hand machinery claims are settled on indemnity basis: in a total loss the market value (depreciated) or the sum insured, whichever is lower.",
+  "e": "Second-hand machinery claims are settled on indemnity basis: in a total loss the market value (depreciated) or the sum insured, whichever is lower. Full answer: Market value of the machine or the sum insured, whichever is less.",
   "d": "e"
  },
  {
@@ -412,7 +412,7 @@
    "The cover relates to finished products, liquidated damage, penalties",
    "The cover relates to raw materials, commission, penalties",
    "The cover relates to interset, penalties and liquidated damage",
-   "The cover relates to interest, scheduled principal payments, agency fees, commitment fees"
+   "The cover relates to interest"
   ],
   "a": 4,
   "e": "Correct answer: The cover relates to interest, scheduled principal payments, agency fees, commitment fees. Correct answer: The cover relates to interest, scheduled principal payments, agency fees, commitment fees.",
@@ -441,10 +441,10 @@
    "Was jettisoned from the ship",
    "Is held in a bonded warehouse",
    "Was rejected by the buyer",
-   "Was not loaded on the intended vessel because it arrived late or the ship was full"
+   "Was not loaded on the intended vessel"
   ],
   "a": 3,
-  "e": "Shut-out cargo remains at the port awaiting the next vessel; under an open policy it is covered within the location limit and the ordinary course of transit.",
+  "e": "Shut-out cargo remains at the port awaiting the next vessel; under an open policy it is covered within the location limit and the ordinary course of transit. Full answer: Was not loaded on the intended vessel because it arrived late or the ship was full.",
   "d": "e"
  },
  {
@@ -468,26 +468,26 @@
   "t": "A policy carried the express warranty \"warranted no overloading of cargo\". The lorry was overloaded from the outset; the cargo was damaged by rain entering through a torn tarpaulin. The claim is:",
   "o": [
    "Payable, because the rain – not the overloading – caused the loss",
-   "Not payable – the warranty was breached from the start of transit, so the insurer was discharged from liability from that date, irrespective of the cause of loss",
-   "Payable at 50%",
-   "Payable if the overloading is rectified"
+   "Not payable – the warranty was breached from the start of transit",
+   "Payable at 50% as a non-standard settlement",
+   "Payable if the overloading is rectified before the claim"
   ],
   "a": 1,
-  "e": "This is the harsh logic of section 33(3): breach of warranty discharges the insurer automatically from the date of breach, and causation does not matter. The assured cannot argue that the loss would have happened anyway. Underwriters should therefore word warranties carefully, and assureds should treat them as absolute conditions.",
+  "e": "This is the harsh logic of section 33(3): breach of warranty discharges the insurer automatically from the date of breach, and causation does not matter. The assured cannot argue that the loss would have happened anyway. Underwriters should therefore word warranties carefully, and assureds should treat them as absolute conditions. Full answer: Not payable – the warranty was breached from the start of transit, so the insurer was discharged from liability from that date, irrespective of the cause of loss.",
   "d": "t"
  },
  {
   "n": 34,
   "topic": "Valued policy",
-  "t": "Assertion (A): A duty insurance policy pays the actual duty paid or the sum insured, whichever is less.\nReason (R): A duty policy is a pure indemnity policy and not a valued policy under the Marine Insurance Act.",
+  "t": "Consider the following statements:\n(I) A duty insurance policy pays the actual duty paid or the sum insured, whichever is less.\n(II) A duty policy is a pure indemnity policy and not a valued policy under the Marine Insurance Act.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"A duty insurance policy pays the actual duty paid or the sum insured, whichever is less.\" – true; \"A duty policy is a pure indemnity policy and not a valued policy under the Marine Insurance Act.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"A duty insurance policy pays the actual duty paid or the sum insured, whichever is less.\" – true; \"A duty policy is a pure indemnity policy and not a valued policy under the Marine Insurance Act.\" – true.",
   "d": "m"
  },
  {
@@ -495,13 +495,13 @@
   "topic": "Aviation – satellite insurance",
   "t": "Satellite (space) insurance typically covers:",
   "o": [
-   "Only ground stations",
-   "Pre-launch risks (transit and storage), launch risks (from ignition to orbital placement and testing), and in-orbit risks (operational life), plus third-party liability during launch",
-   "Astronauts' health",
-   "Weather on earth"
+   "Only the ground stations controlling the satellite",
+   "Pre-launch risks (transit and storage)",
+   "The health of the astronauts on the mission",
+   "Weather conditions on earth during the launch"
   ],
   "a": 1,
-  "e": "Launch is the moment of highest risk – a single failure destroys the satellite and the policy pays the agreed value – so launch cover is expensive and placed in the global space market. India's launch vehicles and satellites are insured through the national reinsurer and international reinsurers. Third-party liability for launch is required under international space law.",
+  "e": "Launch is the moment of highest risk – a single failure destroys the satellite and the policy pays the agreed value – so launch cover is expensive and placed in the global space market. India's launch vehicles and satellites are insured through the national reinsurer and international reinsurers. Third-party liability for launch is required under international space law. Full answer: Pre-launch risks (transit and storage), launch risks (from ignition to orbital placement and testing), and in-orbit risks (operational life), plus third-party liability during launch.",
   "d": "t"
  },
  {
@@ -595,15 +595,15 @@
  {
   "n": 42,
   "topic": "Insurable interest",
-  "t": "Assertion (A): A CIF buyer can claim under the seller-arranged policy for damage occurring after loading on board.\nReason (R): Under CIF the risk passes to the buyer on loading and the policy is assigned to him with the shipping documents.",
+  "t": "Consider the following statements:\n(I) A CIF buyer can claim under the seller-arranged policy for damage occurring after loading on board.\n(II) Under CIF the risk passes to the buyer on loading and the policy is assigned to him with the shipping documents.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"A CIF buyer can claim under the seller-arranged policy for damage occurring after loading on board.\" – true; \"Under CIF the risk passes to the buyer on loading and the policy is assigned to him with the shipping documents.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"A CIF buyer can claim under the seller-arranged policy for damage occurring after loading on board.\" – true; \"Under CIF the risk passes to the buyer on loading and the policy is assigned to him with the shipping documents.\" – true.",
   "d": "e"
  },
  {
@@ -639,7 +639,7 @@
   "topic": "Cargo practice (III question bank)",
   "t": "What is Irrovacble Letter of Credit?",
   "o": [
-   "It is a Letter of credit which gives the Seller a guarantee that he/she will receive the fixed amount due, and also by the right time from the buyer. The document cannot be revoked unless all parties ask for modification.",
+   "It is a Letter of credit which gives the Seller a guarantee that he/she will receive the fixed amount due",
    "It is a Letter of Credit which can be cancelled or amended by an overseas buyer without prior notice to the exporter",
    "It is a Letter of Credit which carries confirmation of another bank , generally in the country of exporter",
    "It is a Letter of Credit which binds the confirming bank to negotiate the draft drawn under the credit provided the terms and conditions thereof are fulfilled",

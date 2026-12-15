@@ -6,11 +6,11 @@
   "o": [
    "Appeal lies to the District Court instead",
    "Appeal lies on deposit of ₹22,000",
-   "No appeal lies at all, since the amount in dispute is below ₹1,00,000",
+   "No appeal lies at all",
    "Appeal lies on deposit of ₹25,000"
   ],
   "a": 2,
-  "e": "Irrespective of the deposit arithmetic (lower of ₹25,000 or 50%), s.173(2) bars appeals where the amount in dispute is less than one lakh rupees.",
+  "e": "Irrespective of the deposit arithmetic (lower of ₹25,000 or 50%), s.173(2) bars appeals where the amount in dispute is less than one lakh rupees. Full answer: No appeal lies at all, since the amount in dispute is below ₹1,00,000.",
   "d": "t"
  },
  {
@@ -18,13 +18,13 @@
   "topic": "MISP – penalties",
   "t": "Violation of the MISP guidelines may attract, among other actions on the insurer, intermediary and MISP jointly and severally:",
   "o": [
-   "Only a warning",
-   "Restriction on performance incentives to MD/CEO/WTD/KMPs, removal of managerial personnel, direction not to underwrite new business, and graded penal action under section 102 of the Insurance Act",
-   "Cancellation of the dealer's trade licence",
-   "Suspension of the vehicle's registration"
+   "Only a warning letter from IRDAI to the insurer",
+   "Restriction on performance incentives to MD/CEO/WTD/KMPs",
+   "Cancellation of the dealer's trade licence by the RTO",
+   "Suspension of the registration of the vehicles sold by the dealer"
   ],
   "a": 1,
-  "e": "Section 102 is the Insurance Act's penalty provision. Even after such directions the insurer must continue servicing existing policyholders. The Authority may cancel an MISP appointment after a hearing if its activities harm policyholders or breach the law.",
+  "e": "Section 102 is the Insurance Act's penalty provision. Even after such directions the insurer must continue servicing existing policyholders. The Authority may cancel an MISP appointment after a hearing if its activities harm policyholders or breach the law. Full answer: Restriction on performance incentives to MD/CEO/WTD/KMPs, removal of managerial personnel, direction not to underwrite new business, and graded penal action under section 102 of the Insurance Act.",
   "d": "t"
  },
  {
@@ -35,10 +35,10 @@
    "accidental damage to any accessory fitted to the vehicle",
    "theft of accessories only when the vehicle is also stolen",
    "accessories of private cars and two wheelers alike",
-   "loss of or damage to declared accessories caused by burglary, housebreaking or theft, at 3% of value subject to a minimum of Rs 50"
+   "loss of or damage to declared accessories caused by burglary"
   ],
   "a": 3,
-  "e": "IMT 33 applies to two wheelers only and covers specifically declared accessories against burglary, housebreaking or theft at 3% premium subject to a minimum of Rs 50, overriding the normal exclusion of accessory theft unless the vehicle is stolen.",
+  "e": "IMT 33 applies to two wheelers only and covers specifically declared accessories against burglary, housebreaking or theft at 3% premium subject to a minimum of Rs 50, overriding the normal exclusion of accessory theft unless the vehicle is stolen. Full answer: loss of or damage to declared accessories caused by burglary, housebreaking or theft, at 3% of value subject to a minimum of Rs 50.",
   "d": "e"
  },
  {
@@ -46,10 +46,10 @@
   "topic": "General Regulations",
   "t": "Which of the following is eligible for the Automobile Association membership discount under GR 28?",
   "o": [
-   "Individuals only",
+   "Individuals only, and not joint owners or companies",
    "Individuals, joint owners and companies holding valid membership",
-   "Individuals and joint owners but not companies",
-   "Only vehicles registered in Zone A"
+   "Individuals and joint owners but not companies holding membership",
+   "Only vehicles registered in Zone A cities whose owners are members"
   ],
   "a": 1,
   "e": "GR 28: individuals, joint owners and companies who are members of a recognised Automobile Association are eligible for 5% of OD premium (maximum Rs 200 car / Rs 50 two wheeler) using IMT 8.",
@@ -89,12 +89,12 @@
   "t": "The endorsement on a licence to carry goods of dangerous or hazardous nature is valid for:",
   "o": [
    "1 year",
-   "3 years, renewable on Central Government conditions, with medical, transport licence and knowledge of English plus one Schedule VII language",
+   "3 years",
    "5 years",
    "Life"
   ],
   "a": 1,
-  "e": "Three years (raised from one in 2019); minimum age 20. Before the 2019 amendment the endorsement was valid for one year; the other transport-vehicle requirements (age 20, medical, transport licence) continue.",
+  "e": "Three years (raised from one in 2019); minimum age 20. Before the 2019 amendment the endorsement was valid for one year; the other transport-vehicle requirements (age 20, medical, transport licence) continue. Full answer: 3 years, renewable on Central Government conditions, with medical, transport licence and knowledge of English plus one Schedule VII language.",
   "d": "t"
  },
  {
@@ -116,10 +116,10 @@
   "topic": "IDV",
   "t": "The IDV depreciation schedule does NOT apply to",
   "o": [
-   "Two wheelers",
-   "Commercial vehicles",
+   "Two wheelers insured under the tariff for less than one year",
+   "Commercial vehicles insured under a package policy",
    "Brand new vehicles under motor trade policies",
-   "Imported vehicles"
+   "Imported vehicles insured with IMT 19"
   ],
   "a": 2,
   "e": "GR-8 provides that the IDV depreciation schedule does not apply to brand-new vehicles insured under motor trade policies – they are still unregistered stock and are insured at full value. For vehicles over five years old or obsolete models, IDV is arrived at by agreement, not by the schedule.",
@@ -173,9 +173,9 @@
   "t": "IMT 32 extends legal liability cover to:",
   "o": [
    "Soldiers, sailors and airmen employed as drivers",
-   "Non-fare-paying passengers",
-   "Mobile cranes",
-   "Trade-plate vehicles"
+   "Non-fare-paying passengers carried in the insured vehicle",
+   "Mobile cranes operated by the insured as a tool of trade",
+   "Vehicles driven under trade plates by the dealer"
   ],
   "a": 0,
   "e": "Service personnel employed as drivers have claims under Pension Regulations rather than the EC Act; IMT 32 covers the insured's liability to them at Rs 25 per driver.",
@@ -200,13 +200,13 @@
   "topic": "Book – IIB",
   "t": "The Insurance Information Bureau (IIB) is relevant to motor insurance because:",
   "o": [
-   "It licenses surveyors",
-   "It maintains industry-wide vehicle and claims data (including the MISP register) used for NCB verification, fraud control and pricing",
-   "It settles hit-and-run claims",
-   "It issues certificates of insurance"
+   "It licenses surveyors and loss assessors for motor claims",
+   "It maintains industry-wide vehicle and claims data",
+   "It settles hit-and-run claims on behalf of insurers",
+   "It issues certificates of insurance on behalf of insurers"
   ],
   "a": 1,
-  "e": "IIB (set up by IRDAI in 2009) hosts the motor data repository; the MISP guidelines require daily uploads to its portal.",
+  "e": "IIB (set up by IRDAI in 2009) hosts the motor data repository; the MISP guidelines require daily uploads to its portal. Full answer: It maintains industry-wide vehicle and claims data (including the MISP register) used for NCB verification, fraud control and pricing.",
   "d": "t"
  },
  {
@@ -215,9 +215,9 @@
   "t": "When the insured cancels the policy, premium is refunded",
   "o": [
    "After retaining premium on short period scale",
-   "Pro-rata for the unexpired period",
-   "In full if no claim has arisen",
-   "Only at renewal"
+   "Pro-rata for the unexpired period of the policy",
+   "In full, provided no claim has arisen under the policy",
+   "Only at renewal by adjustment against the renewal premium"
   ],
   "a": 0,
   "e": "Insured-initiated cancellation retains short period premium; insurer-initiated cancellation refunds pro-rata after 7 days notice.",
@@ -298,9 +298,9 @@
   "topic": "IMT 29",
   "t": "IMT 29 covers the legal liability of the insured towards",
   "o": [
-   "Fare paying passengers",
-   "Persons engaged in loading and unloading",
-   "Paid driver, cleaner and conductor",
+   "Fare paying passengers carried in the insured vehicle",
+   "Persons engaged in loading and unloading of the insured vehicle",
+   "Paid driver, cleaner and conductor employed by the insured",
    "Employees of the insured other than paid driver/cleaner travelling in or driving the employer's vehicle"
   ],
   "a": 3,
@@ -314,11 +314,11 @@
   "o": [
    "Payable in full",
    "Payable at 50% of replacement cost",
-   "Not payable, as tyres are excluded unless the vehicle is damaged at the same time",
+   "Not payable",
    "Payable after compulsory deductible"
   ],
   "a": 2,
-  "e": "Damage to tyres/tubes is excluded unless the vehicle is damaged simultaneously; when payable, only 50% of replacement cost is allowed.",
+  "e": "Damage to tyres/tubes is excluded unless the vehicle is damaged simultaneously; when payable, only 50% of replacement cost is allowed. Full answer: Not payable, as tyres are excluded unless the vehicle is damaged at the same time.",
   "d": "m"
  },
  {
@@ -329,10 +329,10 @@
    "Required to obtain a criminal conviction first",
    "Required to prove the deceased's income",
    "Required to prove negligence of the driver",
-   "Not required to plead or establish any wrongful act, neglect or default of the owner"
+   "Not required to plead or establish any wrongful act"
   ],
   "a": 3,
-  "e": "Section 164(2) provides that the claimant need not plead or establish any wrongful act, neglect or default; the compensation is on a no-fault basis.",
+  "e": "Section 164(2) provides that the claimant need not plead or establish any wrongful act, neglect or default; the compensation is on a no-fault basis. Full answer: Not required to plead or establish any wrongful act, neglect or default of the owner.",
   "d": "e"
  },
  {
@@ -396,9 +396,9 @@
   "topic": "Interest & TDS",
   "t": "Interest of ₹96,000 on an award is shared equally by two claimants, both with PAN. TDS is:",
   "o": [
-   "₹4,800 from each",
-   "₹9,600 in total",
-   "₹19,200 in total",
+   "₹4,800 from each claimant at 10% on the full interest",
+   "₹9,600 in total at 10% on the full interest",
+   "₹19,200 in total at 20% on the full interest",
    "Nil, as each claimant's share of ₹48,000 does not exceed ₹50,000"
   ],
   "a": 3,
@@ -480,9 +480,9 @@
   "topic": "Permits – s.83",
   "t": "A fleet owner replaces an old bus with a new one of the same type and wants to continue operating on his existing route. Under the MV Act:",
   "o": [
-   "The permit is personal to the vehicle and cannot be replaced",
-   "Only a temporary permit under Section 87 can be given",
-   "A fresh permit must be obtained and the old permit lapses",
+   "The permit is personal to the vehicle and cannot be replaced by another",
+   "Only a temporary permit under Section 87 can be given for the new bus",
+   "A fresh permit must be obtained and the old permit lapses on the replacement",
    "The permit can be transferred from the old vehicle to the replacement vehicle of the same nature under Section 83"
   ],
   "a": 3,
@@ -508,10 +508,10 @@
   "topic": "Commercial vehicles",
   "t": "A goods carriage tows a disabled vehicle for reward. Under the limitations as to use this is",
   "o": [
-   "Covered",
-   "Covered only within city limits",
+   "Covered, since towing a disabled vehicle is permitted under the policy",
+   "Covered only within the municipal limits of the city of registration",
    "Excluded, as towing is permitted only other than for reward and for one disabled vehicle",
-   "Covered under Section III"
+   "Covered under Section III as an extension of the liability cover"
   ],
   "a": 2,
   "e": "Limitations as to use for goods carriages exclude use while drawing a trailer, with one exception – towing (other than for reward) of any one disabled vehicle. Towing for reward is a different trade (recovery service) and is excluded; so is towing two vehicles. Use for racing, pace-making, speed testing and carrying passengers (other than up to six employees) is likewise excluded.",
@@ -523,12 +523,12 @@
   "t": "An Insurance Ombudsman is appointed for a term of:",
   "o": [
    "5 years",
-   "3 years or up to the age of 65, whichever earlier, with no reappointment",
+   "3 years or up to the age of 65",
    "2 years, renewable",
    "Till the age of 70"
   ],
   "a": 1,
-  "e": "The institution was created by Government notification of 11.11.1998 and now operates under the Insurance Ombudsman Rules 2017 through the Council for Insurance Ombudsmen; there are 17 Ombudsmen.",
+  "e": "The institution was created by Government notification of 11.11.1998 and now operates under the Insurance Ombudsman Rules 2017 through the Council for Insurance Ombudsmen; there are 17 Ombudsmen. Full answer: 3 years or up to the age of 65, whichever earlier, with no reappointment.",
   "d": "m"
  },
  {
@@ -536,10 +536,10 @@
   "topic": "Ombudsman case",
   "t": "A complainant received the insurer's final reply on 01.03.2025 and approached the Ombudsman on 15.04.2026. The complaint is:",
   "o": [
-   "Maintainable",
+   "Maintainable, since the complaint was within one year of the insurer's reply",
    "Not maintainable – more than one year after the insurer's reply",
-   "Maintainable with condonation",
-   "Referred to the consumer forum"
+   "Maintainable with condonation of delay on sufficient cause being shown",
+   "Not maintainable and the complaint is referred to the consumer forum"
   ],
   "a": 1,
   "e": "One-year limit from the insurer's reply. Apart from the one-year rule, the complainant must first have complained to the insurer and the matter must not be pending before any court, forum or arbitrator.",
@@ -576,14 +576,14 @@
  {
   "n": 42,
   "topic": "Lok Adalat",
-  "t": "Assertion (A): Cases where the insurer has a valid section 150(2) defence should not be placed before the Lok Adalat.\nReason (R): Lok Adalat compromises are meant for cases of absolute liability free of legal or documentary impediments.",
+  "t": "Consider the following statements:\n(I) Cases where the insurer has a valid section 150(2) defence should not be placed before the Lok Adalat.\n(II) Lok Adalat compromises are meant for cases of absolute liability free of legal or documentary impediments.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"Cases where the insurer has a valid section 150(2) defence should not be placed before the Lok Adalat.\" – true; \"Lok Adalat compromises are meant for cases of absolute liability free of legal or documentary impediments.\" – true.",
   "d": "m"
  },
@@ -592,10 +592,10 @@
   "topic": "Motor trade policies",
   "t": "Under a Motor Trade Road Risks (Class F) policy, loss or damage to the vehicle is covered",
   "o": [
-   "Only within the insured's premises",
+   "Only within the insured's premises or in the showroom",
    "In a public place or while temporarily garaged in the course of a journey",
-   "Anywhere in India without restriction",
-   "Only during transit by rail"
+   "Anywhere in India without any restriction as to place",
+   "Only during transit by rail or road from the manufacturer"
   ],
   "a": 1,
   "e": "Class F covers loss in a public place or when temporarily garaged in the course of a journey; loss within the insured's premises is not covered (that is Class G).",
@@ -621,12 +621,12 @@
   "t": "An insurer and the vehicle owner settle a claim between themselves and ask the Tribunal to record it without hearing the injured claimant. The Tribunal:",
   "o": [
    "Records it",
-   "Must reject it – a settlement is invalid unless the third party is a party and the Tribunal is satisfied it is bona fide and in accordance with s.164",
+   "Must reject it",
    "Reduces the amount",
    "Refers to Lok Adalat"
   ],
   "a": 1,
-  "e": "Section 153. A settlement that bypasses the victim is void; the Tribunal must also check that the compensation is in accordance with the s.164 schedule where applicable.",
+  "e": "Section 153. A settlement that bypasses the victim is void; the Tribunal must also check that the compensation is in accordance with the s.164 schedule where applicable. Full answer: Must reject it – a settlement is invalid unless the third party is a party and the Tribunal is satisfied it is bona fide and in accordance with s.164.",
   "d": "t"
  },
  {
@@ -660,14 +660,14 @@
  {
   "n": 48,
   "topic": "Short period",
-  "t": "Assertion (A): A Liability Only policy cannot be issued for six months.\nReason (R): Short-period covers and renewals are not permissible for Liability Only policies; standalone TP must be annual or long-term.",
+  "t": "Consider the following statements:\n(I) A Liability Only policy cannot be issued for six months.\n(II) Short-period covers and renewals are not permissible for Liability Only policies; standalone TP must be annual or long-term.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. GR 11/12 – correct and the reason is the rule itself. In short: \"A Liability Only policy cannot be issued for six months.\" – true; \"Short-period covers and renewals are not permissible for Liability Only policies; standalone TP must be annual or long-term.\" – true.",
   "d": "m"
  },
@@ -690,9 +690,9 @@
   "topic": "IMT endorsements",
   "t": "For the purpose of the compulsory deductible in IMT 21 and IMT 22, the expression 'event' means",
   "o": [
-   "each separate item of damage",
-   "each day on which damage occurs",
-   "each repair invoice raised",
+   "each separate item of damage to the vehicle in the same accident",
+   "each day on which damage to the vehicle occurs",
+   "each repair invoice raised by the garage for the vehicle",
    "an event or series of events arising out of one cause in connection with the vehicle insured"
   ],
   "a": 3,

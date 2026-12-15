@@ -20,11 +20,11 @@
   "o": [
    "A single uniform excess for all claims",
    "Only AOG perils",
-   "Storage and erection period (normal perils), testing period and AOG perils",
+   "Storage and erection period",
    "Only the testing period"
   ],
   "a": 2,
-  "e": "Excess differs between normal and testing periods and between normal perils and AOG/major perils; fire at unprotected sites has its own scale.",
+  "e": "Excess differs between normal and testing periods and between normal perils and AOG/major perils; fire at unprotected sites has its own scale. Full answer: Storage and erection period (normal perils), testing period and AOG perils.",
   "d": "e"
  },
  {
@@ -33,9 +33,9 @@
   "t": "Under the Explosion/Implosion peril of SFSP, loss or damage to which of the following resulting from its own explosion is excluded?",
   "o": [
    "An industrial boiler in which steam is generated",
-   "The factory roof above the boiler",
-   "Furniture in the adjoining room",
-   "A domestic boiler"
+   "The factory roof above the boiler damaged by the explosion",
+   "Furniture in the adjoining room damaged by the explosion",
+   "A domestic boiler used for heating water"
   ],
   "a": 0,
   "e": "Explosion/implosion excludes damage to boilers (other than domestic boilers), economisers and other steam-generating vessels resulting from their own explosion, and damage caused by centrifugal forces.",
@@ -47,12 +47,12 @@
   "t": "For CPM equipment of individual value up to ₹1 lakh, the minimum deductible for an AOG claim is",
   "o": [
    "5% of the sum insured subject to a minimum of ₹10,000",
-   "10% of the sum insured subject to a minimum of ₹5,000",
+   "10% of the sum insured",
    "₹2,500 flat",
    "2% of the sum insured subject to a minimum of ₹1,500"
   ],
   "a": 1,
-  "e": "CPM table: up to ₹1 lakh – AOG 10% of SI min ₹5,000, other perils 2% min ₹1,500; ₹1–5 lakh – 5% min ₹10,000 / 1.5% min ₹2,000.",
+  "e": "CPM table: up to ₹1 lakh – AOG 10% of SI min ₹5,000, other perils 2% min ₹1,500; ₹1–5 lakh – 5% min ₹10,000 / 1.5% min ₹2,000. Full answer: 10% of the sum insured subject to a minimum of ₹5,000.",
   "d": "m"
  },
  {
@@ -60,13 +60,13 @@
   "topic": "CAR",
   "t": "Under the cross-liability endorsement in a CAR/EAR policy:",
   "o": [
-   "The principal is liable for the contractor's employees",
-   "Each joint insured is treated as separately insured for third-party liability purposes, within the overall limit",
+   "The principal is liable for injury to the contractor's employees",
+   "Each joint insured is treated as separately insured for third-party liability purposes",
    "The policy pays for the contract works damaged by another contractor",
-   "Employees' injuries are covered"
+   "Injuries to the employees of the insured parties are covered"
   ],
   "a": 1,
-  "e": "Cross liability does not cover project property insured under the policy or injury to employees; the limit of indemnity is shared.",
+  "e": "Cross liability does not cover project property insured under the policy or injury to employees; the limit of indemnity is shared. Full answer: Each joint insured is treated as separately insured for third-party liability purposes, within the overall limit.",
   "d": "m"
  },
  {
@@ -75,12 +75,12 @@
   "t": "'Fire load' means:",
   "o": [
    "The weight of fire-fighting equipment",
-   "The heat liberated per unit floor area when a building and contents burn completely",
+   "The heat liberated per unit floor area",
    "The number of fire extinguishers required",
    "The fire brigade distance"
   ],
   "a": 1,
-  "e": "Fire load classifies buildings as low (residential, offices), moderate (shops, factories) and high (bulk storage godowns).",
+  "e": "Fire load classifies buildings as low (residential, offices), moderate (shops, factories) and high (bulk storage godowns). Full answer: The heat liberated per unit floor area when a building and contents burn completely.",
   "d": "e"
  },
  {
@@ -88,10 +88,10 @@
   "topic": "Design defect",
   "t": "For faulty design, the basic CAR policy provides cover equivalent to",
   "o": [
-   "DE3",
+   "DE3 – limited defective condition exclusion",
    "DE1 – outright exclusion of all design-related loss or damage",
-   "DE4",
-   "DE5"
+   "DE4 – defective part exclusion with cover for the rest",
+   "DE5 – design improvement exclusion only"
   ],
   "a": 1,
   "e": "The basic CAR excludes faulty design entirely (DE1), while for defective material and workmanship it gives the equivalent of DE4; DE2, DE3 and DE4 are available as add-ons for design.",
@@ -117,7 +117,7 @@
   "t": "Under CPM, when two insured machines collide the excess applied is:",
   "o": [
    "Both excesses added",
-   "The higher of the two excesses, as one single loss",
+   "The higher of the two excesses",
    "The lower excess",
    "No excess"
   ],
@@ -133,10 +133,10 @@
    "Payable at 50%",
    "Payable, as the breach was after inception",
    "Payable, as the breach was before the loss",
-   "Not payable, as a breach of a condition subsequent existed at the time of loss"
+   "Not payable"
   ],
   "a": 3,
-  "e": "Breach of a condition precedent voids the policy; breach of a condition subsequent subsisting at the time of loss (e.g. alteration of risk under Condition 3) defeats the claim.",
+  "e": "Breach of a condition precedent voids the policy; breach of a condition subsequent subsisting at the time of loss (e.g. alteration of risk under Condition 3) defeats the claim. Full answer: Not payable, as a breach of a condition subsequent existed at the time of loss.",
   "d": "m"
  },
  {
@@ -147,7 +147,7 @@
    "20% of the claim with an upper limit of ₹3 crore",
    "10% of the claim with an upper limit of ₹5 crore",
    "10% of the claim subject to a minimum of the testing period excess, with an upper limit of ₹2 crore",
-   "₹5,000 flat"
+   "₹5,000 flat irrespective of the claim amount"
   ],
   "a": 2,
   "e": "Fire at unprotected sites with SI below ₹50 crore: 10% of claim, minimum testing excess, cap ₹2 crore; above ₹50 crore: 20%, cap ₹3 crore.",
@@ -158,13 +158,13 @@
   "topic": "SFSP exclusions",
   "t": "Biomedical equipment in a hospital is insured under an SFSP policy. It stops working because of a short circuit, without any fire. The claim is",
   "o": [
-   "Not payable, as electrical breakdown is excluded and should be covered under an MBD/EEI policy",
+   "Not payable",
    "Payable in full as short circuit is an insured peril",
    "Payable as a compromise settlement",
    "Payable after depreciation at 10% per annum"
   ],
   "a": 0,
-  "e": "Fire policy covers only fire damage; electrical/mechanical breakdown of the equipment itself is excluded and belongs under MBD or EEI.",
+  "e": "Fire policy covers only fire damage; electrical/mechanical breakdown of the equipment itself is excluded and belongs under MBD or EEI. Full answer: Not payable, as electrical breakdown is excluded and should be covered under an MBD/EEI policy.",
   "d": "m"
  },
  {
@@ -187,9 +187,9 @@
   "t": "Under Bharat Griha Raksha, the sum insured for the home building is arrived at as",
   "o": [
    "Carpet area in square metres multiplied by the rate of cost of construction at the policy commencement date",
-   "Market value of the flat including land",
-   "Built-up area multiplied by the circle rate",
-   "Reinstatement value declared by a valuer"
+   "Market value of the flat including the value of the land",
+   "Built-up area multiplied by the circle rate of the locality",
+   "Reinstatement value declared by a licensed valuer"
   ],
   "a": 0,
   "e": "BGR building SI = carpet area × prevailing cost of construction; general contents are on replacement cost and valuable contents on agreed value.",
@@ -214,10 +214,10 @@
   "topic": "Claims",
   "t": "A riot in the city stops production for five days but no physical damage occurs at the insured premises. The claim for lost production under the fire policy is:",
   "o": [
-   "Payable under RSMD peril",
+   "Payable under the RSMD peril as loss by riot",
    "Not payable – no physical loss or damage occurred",
-   "Payable under FLOP without MD",
-   "Payable as consequential loss"
+   "Payable under FLOP without any material damage claim",
+   "Payable as consequential loss under the fire policy"
   ],
   "a": 1,
   "e": "Fire and FLOP policies require physical loss or damage by an insured peril; cessation of work is specifically excluded.",
@@ -228,7 +228,7 @@
   "topic": "Bharat products",
   "t": "Under Bharat Laghu Udyam Suraksha, the excess applicable to each claim (other than terrorism) is",
   "o": [
-   "A flat ₹5,000",
+   "A flat ₹5,000 for every claim under the policy",
    "5% of the claim amount subject to a minimum of ₹10,000",
    "Nil, as under-insurance is waived up to 15%",
    "5% of the claim amount subject to a minimum of ₹25,000"
@@ -242,9 +242,9 @@
   "topic": "Clauses",
   "t": "The Designation of Property clause provides that",
   "o": [
-   "Property can only be insured under the item 'stock'",
-   "The insured must designate a nominee for the claim",
-   "The property must be designated by a licensed valuer",
+   "Property can only be insured under the single item 'stock'",
+   "The insured must designate a nominee to receive the claim",
+   "The property must be designated and valued by a licensed valuer",
    "The insurer accepts the designation under which the property is entered in the insured's books of account"
   ],
   "a": 3,
@@ -272,7 +272,7 @@
   "o": [
    "Any fired closed vessel in which steam is generated",
    "Any machinery driven by steam",
-   "Any unfired closed container under steam, gas or fluid pressure",
+   "Any unfired closed container under steam",
    "Any furnace or flue"
   ],
   "a": 2,
@@ -284,9 +284,9 @@
   "topic": "Add-on covers",
   "t": "Spontaneous combustion add-on for Category III goods is rated at",
   "o": [
-   "₹0.50‰",
-   "₹0.25‰",
-   "₹1.00‰",
+   "₹0.50‰ on the sum insured of the relative commodity",
+   "₹0.25‰ on the sum insured of the relative commodity",
+   "₹1.00‰ on the sum insured of the relative commodity",
    "₹0.75‰ on the sum insured of the relative commodity"
   ],
   "a": 3,
@@ -298,10 +298,10 @@
   "topic": "Clauses",
   "t": "Under the Agreed Bank Clause, the insurance in favour of the bank does not cease by operation of Condition 3 (alteration of risk), except where",
   "o": [
-   "The bank has more than one mortgagor on the same property",
-   "The property is insured under more than one policy",
+   "The bank has more than one mortgagor on the same property insured",
+   "The property is insured under more than one policy with different insurers",
    "The breach of the condition has been committed by the bank or its authorised agents",
-   "The insured fails to pay premium in advance"
+   "The insured fails to pay the premium in advance before the risk commences"
   ],
   "a": 2,
   "e": "Clause (v): the bank's interest is protected notwithstanding Condition 3 unless the breach is committed by the bank itself; the bank must notify the insurer of any increase of hazard as soon as it comes to its knowledge.",
@@ -312,10 +312,10 @@
   "topic": "PML",
   "t": "Probable Maximum Loss (PML) in fire insurance is:",
   "o": [
-   "The sum insured",
+   "The sum insured declared by the insured for the risk",
    "The insurer's estimate of the largest loss likely in the worst reasonably foreseeable event",
-   "The average loss over 5 years",
-   "The deductible"
+   "The average loss suffered by the insured over the past 5 years",
+   "The deductible applicable to each and every claim"
   ],
   "a": 1,
   "e": "PML/EML drives retention and surplus treaty cessions; a loss exceeding the PML estimate is a 'PML error' or 'PML burst'.",
@@ -368,9 +368,9 @@
   "topic": "Add-on covers",
   "t": "Under the Leakage and Contamination cover, each claim is subject to an excess of",
   "o": [
-   "10% of the tank value",
-   "₹25,000 flat",
-   "5% of the claim with a minimum of ₹10,000",
+   "10% of the value of the affected tank",
+   "₹25,000 flat for each and every loss",
+   "5% of the claim with a minimum of ₹10,000 each loss",
    "1% on each tank with a minimum of ₹60,000 each loss"
   ],
   "a": 3,
@@ -382,10 +382,10 @@
   "topic": "Add-on covers",
   "t": "Under the add-on 'additional expenses of rent for alternative accommodation', the cover is available for:",
   "o": [
-   "Manufacturing premises only",
+   "Manufacturing premises only, for the period of reconstruction",
    "Non-manufacturing premises (offices, shops, dwellings)",
-   "Godowns only",
-   "Any premises with sprinklers"
+   "Godowns only, for the period of reconstruction",
+   "Any premises protected by sprinklers, for 12 months"
   ],
   "a": 1,
   "e": "Correct answer: Non-manufacturing premises (offices, shops, dwellings). Alternative accommodation rent is granted for non-manufacturing premises only.",
@@ -396,13 +396,13 @@
   "topic": "Policy period",
   "t": "An EAR policy's period of insurance commences from",
   "o": [
-   "The date of completion of civil works",
-   "The date of payment of premium",
-   "The date of shipment of the first consignment",
-   "The date of arrival of the first consignment at site or the start of any project-related work at site, whichever is earlier"
+   "The date of completion of the civil works at site",
+   "The date of payment of the premium by the principal",
+   "The date of shipment of the first consignment from the supplier",
+   "The date of arrival of the first consignment at site or the start of any project-related work at site"
   ],
   "a": 3,
-  "e": "Cover runs from arrival of the first consignment at site / start of project work and ends on the date of expiry or commercial production (EAR) or handing over to the principal (CAR).",
+  "e": "Cover runs from arrival of the first consignment at site / start of project work and ends on the date of expiry or commercial production (EAR) or handing over to the principal (CAR). Full answer: The date of arrival of the first consignment at site or the start of any project-related work at site, whichever is earlier.",
   "d": "e"
  },
  {
@@ -481,9 +481,9 @@
   "t": "The 'designation of property clause' means that:",
   "o": [
    "Property is classified according to the description in the insured's books of account",
-   "The insurer designates the location of property",
-   "Each item must carry an identification plate",
-   "Only designated employees can claim"
+   "The insurer designates the location at which the property is covered",
+   "Each item of property must carry an identification plate",
+   "Only employees designated by the insured can lodge a claim"
   ],
   "a": 0,
   "e": "For the purpose of determining under which item property is insured, the insurer agrees to accept the designation under which it appears in the insured's books.",
@@ -494,10 +494,10 @@
   "topic": "CPM",
   "t": "A contractor insures a Rs 2 crore excavator for its depreciated book value of Rs 80 lakh; a partial loss of Rs 20 lakh occurs when the replacement value new is Rs 2 crore. The claim is:",
   "o": [
-   "Rs 20 lakh",
+   "Rs 20 lakh, the full partial loss without average",
    "Rs 8 lakh (average 80/200) less excess",
-   "Rs 16 lakh",
-   "Nil"
+   "Rs 16 lakh, after deducting 20% depreciation",
+   "Nil, since the machine was under-insured by more than 50%"
   ],
   "a": 1,
   "e": "Correct answer: Rs 8 lakh (average 80/200) less excess. CPM SI must be the replacement value new; otherwise average applies: 20 × 80/200 = Rs 8 lakh less excess.",
@@ -508,13 +508,13 @@
   "topic": "Policy documents",
   "t": "A cover note in fire insurance is:",
   "o": [
-   "The final evidence of the contract",
-   "A temporary document issued pending the policy, valid for a limited period",
-   "A renewal receipt",
-   "An endorsement"
+   "The final evidence of the contract of insurance",
+   "A temporary document issued pending the policy",
+   "A receipt issued on renewal of the policy",
+   "An endorsement altering the terms of the policy"
   ],
   "a": 1,
-  "e": "Cover notes are temporary, issued by an authorised officer pending issue of the policy; the policy and endorsements together form the contract.",
+  "e": "Cover notes are temporary, issued by an authorised officer pending issue of the policy; the policy and endorsements together form the contract. Full answer: A temporary document issued pending the policy, valid for a limited period.",
   "d": "m"
  },
  {
@@ -564,10 +564,10 @@
   "topic": "Engineering claims",
   "t": "A turbo-alternator insured under MBD suffers rotor damage; repair cost Rs 3 crore, pre-accident value Rs 2.5 crore, salvage Rs 20 lakh, excess Rs 10 lakh. The claim is:",
   "o": [
-   "Rs 3 crore less excess",
+   "Rs 3 crore less excess, as the repair cost basis",
    "Rs 2.5 crore less salvage less excess = Rs 2.20 crore (total loss basis)",
-   "Rs 2.9 crore",
-   "Rs 2.5 crore"
+   "Rs 2.9 crore, being repair cost less salvage",
+   "Rs 2.5 crore, the full pre-accident value"
   ],
   "a": 1,
   "e": "Correct answer: Rs 2.5 crore less salvage less excess = Rs 2.20 crore (total loss basis). Repair cost exceeds pre-accident value → total loss: 2.50 − 0.20 − 0.10 = Rs 2.20 crore.",
@@ -581,10 +581,10 @@
    "Material damage ₹50,000; BI 14 days",
    "As per the SFSP sum insured bands",
    "Material damage 5% subject to a minimum of ₹10 lakh; BI 7 days",
-   "Material damage 5% of claim subject to a minimum of ₹5 lakh; business interruption 3 days of gross profit"
+   "Material damage 5% of claim"
   ],
   "a": 3,
-  "e": "The minimum deductibles circular lays down class-specific deductibles. For cellular network policies (towers and electronics spread over many sites, with frequent small losses) the material-damage deductible is 5% of the claim amount subject to a minimum of ₹5 lakh, and the business-interruption time excess is 3 days of gross profit. Deductibles keep attritional losses with the insured and reduce premium.",
+  "e": "The minimum deductibles circular lays down class-specific deductibles. For cellular network policies (towers and electronics spread over many sites, with frequent small losses) the material-damage deductible is 5% of the claim amount subject to a minimum of ₹5 lakh, and the business-interruption time excess is 3 days of gross profit. Deductibles keep attritional losses with the insured and reduce premium. Full answer: Material damage 5% of claim subject to a minimum of ₹5 lakh; business interruption 3 days of gross profit.",
   "d": "e"
  },
  {
@@ -632,15 +632,15 @@
  {
   "n": 46,
   "topic": "Conditions",
-  "t": "Assertion (A): A fire policy on a factory becomes voidable if the factory remains unoccupied for 45 days without the insurer's consent.\nReason (R): Unoccupancy beyond 30 days is a material alteration of risk under the policy conditions.",
+  "t": "Consider the following statements:\n(I) A fire policy on a factory becomes voidable if the factory remains unoccupied for 45 days without the insurer's consent.\n(II) Unoccupancy beyond 30 days is a material alteration of risk under the policy conditions.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"A fire policy on a factory becomes voidable if the factory remains unoccupied for 45 days without the insurer's consent.\" – true; \"Unoccupancy beyond 30 days is a material alteration of risk under the policy conditions.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"A fire policy on a factory becomes voidable if the factory remains unoccupied for 45 days without the insurer's consent.\" – true; \"Unoccupancy beyond 30 days is a material alteration of risk under the policy conditions.\" – true.",
   "d": "m"
  },
  {
@@ -648,10 +648,10 @@
   "topic": "EEI",
   "t": "Under EEI, Section 3 (increased cost of working) is rated on:",
   "o": [
-   "A flat 1%",
+   "A flat rate of 1% of the sum insured",
    "The time-exclusion period and indemnity period selected",
-   "The number of computers",
-   "The AMC value"
+   "The number of computers covered under Section 1",
+   "The value of the annual maintenance contract"
   ],
   "a": 1,
   "e": "Correct answer: The time-exclusion period and indemnity period selected. Sections 1 and 2 carry flat rates; Section 3 is linked to the time excess and indemnity period.",

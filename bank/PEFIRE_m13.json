@@ -7,10 +7,10 @@
    "₹1 crore at each location",
    "₹2 crore at a single location",
    "₹50 lakh in one or more locations",
-   "₹1 crore in one or more locations, with at least ₹25 lakh at one of the locations"
+   "₹1 crore in one or more locations"
   ],
   "a": 3,
-  "e": "AIFT Rule 14(a): minimum SI ₹1 crore in one or more locations, and the SI shall not be less than ₹25 lakh in at least one of these locations.",
+  "e": "AIFT Rule 14(a): minimum SI ₹1 crore in one or more locations, and the SI shall not be less than ₹25 lakh in at least one of these locations. Full answer: ₹1 crore in one or more locations, with at least ₹25 lakh at one of the locations.",
   "d": "e"
  },
  {
@@ -18,10 +18,10 @@
   "topic": "Floater policy",
   "t": "Which of the following is permissible under a Fire Floater policy?",
   "o": [
-   "Covering stocks at unspecified locations",
-   "Issuing it for building and machinery",
+   "Covering stocks at locations not specified in the policy",
+   "Issuing it for building and machinery at several locations",
    "Ignoring the presence of kutcha construction at one of the locations",
-   "Charging the lowest rate among locations"
+   "Charging the lowest rate among the locations covered"
   ],
   "a": 2,
   "e": "AIFT Rule 13: floater policies are for stocks at specified locations under one SI; unspecified locations are not allowed; kutcha construction may be ignored; rate is highest rate + 10%.",
@@ -33,9 +33,9 @@
   "t": "Property A: PML ₹10 crore on SI ₹100 crore; Property B: PML ₹15 crore on SI ₹50 crore. Which is the better risk?",
   "o": [
    "Property A, as its PML is lower both absolutely and as a proportion of SI",
-   "Both are equal",
-   "Property B, as its PML is higher",
-   "Property B, as its SI is lower"
+   "Both are equal, as PML is not relevant to retention",
+   "Property B, as its PML is higher in absolute terms",
+   "Property B, as its sum insured is lower than that of A"
   ],
   "a": 0,
   "e": "Probable Maximum Loss is the underwriter's estimate of the largest loss a single fire is likely to cause, given construction, separation and fire-fighting. Property A's PML is ₹10 crore on ₹100 crore (10%); Property B's is ₹15 crore on ₹50 crore (30%). A lower PML, absolutely and proportionately, means a better-protected risk – it earns a lower rate and lets the insurer retain more without facultative support.",
@@ -46,10 +46,10 @@
   "topic": "Claims",
   "t": "Salvage under engineering claims is best disposed of:",
   "o": [
-   "By the insured at any price",
+   "By the insured at any price he can obtain",
    "On an 'as is where is' basis at the best available price",
-   "By the surveyor personally",
-   "Never"
+   "By the surveyor personally through his own contacts",
+   "Never – salvage must always be retained by the insurer"
   ],
   "a": 1,
   "e": "Correct answer: On an 'as is where is' basis at the best available price. Minimises the net loss.",
@@ -102,10 +102,10 @@
   "topic": "Special clauses",
   "t": "The 'agreed bank clause' provides that:",
   "o": [
-   "The bank must pay the premium",
+   "The bank must pay the premium on behalf of the insured",
    "Claims are paid to the bank/financier whose interest is noted and the insurer's rights are not prejudiced by the insured's acts",
-   "The bank is a co-insured for all perils",
-   "The bank can cancel the policy"
+   "The bank is a co-insured for all the perils covered",
+   "The bank can cancel the policy without notice to the insured"
   ],
   "a": 1,
   "e": "Payment to the bank discharges the insurer; any act of the insured that would otherwise void the policy does not prejudice the bank's interest, provided the bank notifies increases in risk when known.",
@@ -116,13 +116,13 @@
   "topic": "Special clauses",
   "t": "The 'contract price insurance clause' applies to:",
   "o": [
-   "Goods sold but not delivered, for which the insured is responsible, valued at the contract price",
+   "Goods sold but not delivered",
    "Raw materials",
    "Buildings under construction",
    "Imported machinery"
   ],
   "a": 0,
-  "e": "Where goods are sold but not yet delivered and the sale contract is cancelled because of the damage, they are valued at the contract price.",
+  "e": "Where goods are sold but not yet delivered and the sale contract is cancelled because of the damage, they are valued at the contract price. Full answer: Goods sold but not delivered, for which the insured is responsible, valued at the contract price.",
   "d": "m"
  },
  {
@@ -158,10 +158,10 @@
   "topic": "Boiler",
   "t": "Boiler and pressure plant insurance covers:",
   "o": [
-   "Fire damage to the boiler",
+   "Fire damage to the boiler and its surroundings",
    "Explosion and collapse of boilers and pressure vessels from internal pressure",
-   "Loss of profits",
-   "Theft"
+   "Loss of profits following stoppage of the boiler",
+   "Theft of the boiler or its components"
   ],
   "a": 1,
   "e": "Explosion = sudden violent rending by internal pressure with ejection of contents; collapse = sudden dangerous distortion by bending or crushing, with or without rupture.",
@@ -228,8 +228,8 @@
   "topic": "Third party liability",
   "t": "A contractor whose project (sum insured ₹60 crore) is in its extended maintenance period asks for third party liability cover to be added. The underwriter should",
   "o": [
-   "Grant it on pro-rata premium",
-   "Grant it only on first-loss basis",
+   "Grant it on payment of pro-rata premium for the maintenance period",
+   "Grant it only on a first-loss basis for the maintenance period",
    "Decline, as TPL cannot be granted during extended maintenance for projects below ₹100 crore",
    "Grant it provided the limit does not exceed ₹1 crore"
   ],
@@ -243,8 +243,8 @@
   "t": "An air compressor forming part of a contractor's plant insured under CPM bursts because of excessive internal pressure, with no external cause. The loss is",
   "o": [
    "Excluded, as internal explosion and mechanical breakdown are excluded under CPM",
-   "Covered as an accidental external means",
-   "Covered subject to the boom section excess",
+   "Covered as damage by accidental external means",
+   "Covered subject to the boom section excess under CPM",
    "Covered under the fire and allied perils section of CPM"
   ],
   "a": 0,
@@ -256,10 +256,10 @@
   "topic": "Perils",
   "t": "Under the aircraft damage peril, which of these is NOT covered?",
   "o": [
-   "Damage by articles dropped from an aircraft",
+   "Damage by articles dropped from an aircraft in flight",
    "Damage from pressure waves caused by aircraft travelling at supersonic speed",
    "Damage by an aerial device crashing into the premises",
-   "Damage by debris of an aircraft"
+   "Damage by the debris of an aircraft that has crashed nearby"
   ],
   "a": 1,
   "e": "Correct answer: Damage from pressure waves caused by aircraft travelling at supersonic speed. Pressure waves (sonic boom) are excluded from the aircraft damage peril.",
@@ -286,7 +286,7 @@
   "o": [
    "The fire damage to the compressor room only; the spoiled fish is excluded as loss by change of temperature",
    "Nothing, as cold storages are not insurable under SFSP",
-   "The spoiled fish only up to 24 hours of stoppage",
+   "The spoiled fish only, up to 24 hours of stoppage of the plant",
    "Both the fire damage and the spoiled fish, as spoilage was proximately caused by fire"
   ],
   "a": 0,
@@ -340,9 +340,9 @@
   "topic": "Machinery breakdown",
   "t": "A pressure explosion of a boiler that is insured under a Machinery Breakdown policy is",
   "o": [
-   "Covered as an unforeseen sudden physical damage",
-   "Covered subject to 50% depreciation",
-   "Covered only if the boiler is annually inspected",
+   "Covered as an unforeseen and sudden physical damage",
+   "Covered subject to a deduction of 50% depreciation",
+   "Covered only if the boiler is inspected annually by the authorities",
    "Excluded, as all types of boiler explosion are excluded under MBD and belong under a BPP policy"
   ],
   "a": 3,
@@ -394,15 +394,15 @@
  {
   "n": 29,
   "topic": "EAR",
-  "t": "Assertion (A): Under EAR the principal's own existing plant adjacent to the erection site is automatically covered.\nReason (R): Owner's surrounding property is an add-on carried under the third-party section.",
+  "t": "Consider the following statements:\n(I) Under EAR the principal's own existing plant adjacent to the erection site is automatically covered.\n(II) Owner's surrounding property is an add-on carried under the third-party section.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"Under EAR the principal's own existing plant adjacent to the erection site is automatically covered.\" – false; \"Owner's surrounding property is an add-on carried under the third-party section.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"Under EAR the principal's own existing plant adjacent to the erection site is automatically covered.\" – false; \"Owner's surrounding property is an add-on carried under the third-party section.\" – true.",
   "d": "m"
  },
  {
@@ -424,10 +424,10 @@
   "topic": "Perils",
   "t": "Stocks in a godown are damaged when flood water enters after heavy monsoon rains. Under which SFSP peril is the loss covered?",
   "o": [
-   "Bursting or overflowing of water tanks",
-   "Storm, cyclone, typhoon, tempest, hurricane, tornado, flood and inundation (STFI)",
-   "Subsidence and landslide",
-   "Not covered – flood is an add-on"
+   "Bursting or overflowing of water tanks, apparatus and pipes",
+   "Storm, cyclone, typhoon, tempest, hurricane, tornado, flood and inundation",
+   "Subsidence and landslide including rockslide",
+   "Not covered – flood is an add-on cover under SFSP"
   ],
   "a": 1,
   "e": "Flood and inundation are part of the STFI peril in-built in SFSP; it can be deleted (except for the Bharat products) and a 15-day waiting period applies if added mid-term.",
@@ -438,27 +438,27 @@
   "topic": "Machinery breakdown",
   "t": "A newly installed compressor insured under MBD fails within its guarantee period due to a manufacturing defect for which the supplier is liable under the contract. The MBD claim is",
   "o": [
-   "Not payable, since loss for which the manufacturer or supplier is responsible is excluded",
+   "Not payable",
    "Payable after 50% deduction",
    "Payable only if the supplier refuses to repair",
    "Payable in full as design defects are covered"
   ],
   "a": 0,
-  "e": "MBD excludes loss or damage for which the manufacturer, supplier or repairer is responsible by law or contract; the insured must pursue the supplier.",
+  "e": "MBD excludes loss or damage for which the manufacturer, supplier or repairer is responsible by law or contract; the insured must pursue the supplier. Full answer: Not payable, since loss for which the manufacturer or supplier is responsible is excluded.",
   "d": "m"
  },
  {
   "n": 33,
   "topic": "Sum insured",
-  "t": "Assertion (A): Under the reinstatement value clause, settlement is on new replacement cost only if the property is actually reinstated.\nReason (R): Until reinstatement is carried out the insurer's liability is on market (indemnity) value basis.",
+  "t": "Consider the following statements:\n(I) Under the reinstatement value clause, settlement is on new replacement cost only if the property is actually reinstated.\n(II) Until reinstatement is carried out the insurer's liability is on market (indemnity) value basis.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Under the reinstatement value clause, settlement is on new replacement cost only if the property is actually reinstated.\" – true; \"Until reinstatement is carried out the insurer's liability is on market (indemnity) value basis.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Under the reinstatement value clause, settlement is on new replacement cost only if the property is actually reinstated.\" – true; \"Until reinstatement is carried out the insurer's liability is on market (indemnity) value basis.\" – true.",
   "d": "m"
  },
  {
@@ -466,10 +466,10 @@
   "topic": "Machinery breakdown",
   "t": "Under MBD, the insurer's liability for a damaged item ceases if",
   "o": [
-   "The item is repaired and put back in operation",
-   "The claim exceeds ₹1 lakh",
-   "The item is kept in operation without being repaired to the satisfaction of the insurer, or is abandoned",
-   "The item is more than 10 years old"
+   "The item is repaired and put back into operation",
+   "The claim under the policy exceeds ₹1 lakh",
+   "The item is kept in operation without being repaired to the satisfaction of the insurer",
+   "The item is more than 10 years old at the date of loss"
   ],
   "a": 2,
   "e": "Liability ceases where the damaged item is kept in operation without proper repair or is abandoned by the insured; a repaired item continues to be covered.",
@@ -494,10 +494,10 @@
   "topic": "Sum insured",
   "t": "Which of the following is NOT part of the 'cost of erection' component of EAR sum insured?",
   "o": [
-   "Supervision charges",
+   "Supervision charges of the erection engineers",
    "Pre-operative consultancy and licence fees",
-   "Cost of visits of specialists",
-   "Cost of excavation for foundations"
+   "Cost of visits of specialists from the manufacturer",
+   "Cost of excavation for the foundations of the plant"
   ],
   "a": 1,
   "e": "Cost of erection includes specialist visits, supervision and excavation; pre-operative expenses such as consultancy and licence fees are non-recurring and need not form part of EAR SI.",
@@ -509,9 +509,9 @@
   "t": "CPM insurance is best described as",
   "o": [
    "An all-risks policy with exclusion of electrical and mechanical breakdown",
-   "A motor policy for construction vehicles",
-   "A named-perils policy including breakdown",
-   "A long-term policy for mobile cranes"
+   "A motor policy for construction vehicles used on site",
+   "A named-perils policy that includes mechanical breakdown",
+   "A long-term policy for mobile cranes and excavators"
   ],
   "a": 0,
   "e": "CPM covers sudden unforeseen physical loss (fire, theft, RSMD, STFI, EQ, collision, accidental damage) but excludes breakdown, consumables, transit between locations, wear and tear and war.",
@@ -522,10 +522,10 @@
   "topic": "Claims",
   "t": "A ghee-boiling kettle explodes when its pressure-release mechanism fails, destroying the kettle and 2,000 kg of butter and breaking window glass and damaging a nearby mixer. Under SFSP the payable items are:",
   "o": [
-   "Kettle and butter only",
+   "Kettle and butter only, as the explosion originated there",
    "Window glass and the nearby mixer only – the kettle and its contents are excluded",
-   "Everything",
-   "Nothing – explosion is excluded"
+   "Everything, as explosion is a named peril under SFSP",
+   "Nothing – explosion of own boilers is excluded under SFSP"
   ],
   "a": 1,
   "e": "Explosion of the vessel itself (other than domestic boilers) and its contents is excluded; resultant damage to surrounding property is covered; the kettle is a machinery-breakdown claim.",
@@ -536,10 +536,10 @@
   "topic": "Perils",
   "t": "Which of the following is excluded from the STFI group of perils under SFSP?",
   "o": [
-   "Damage by a tempest",
-   "Damage by a tornado",
+   "Damage by a tempest to the insured building",
+   "Damage by a tornado to the insured stocks",
    "Flood resulting from earthquake or volcanic eruption",
-   "Inundation due to a cyclone"
+   "Inundation of the premises due to a cyclone"
   ],
   "a": 2,
   "e": "STFI covers storm, cyclone, typhoon, tempest, hurricane, tornado, flood and inundation, excluding those resulting from earthquake, volcanic eruption or other convulsions of nature (deleted when the EQ add-on is taken).",
@@ -565,9 +565,9 @@
   "t": "A policy is cancelled mid-term because the building insured was demolished by the insured. Refund of premium should be",
   "o": [
    "Allowed on pro-rata basis for the unexpired period",
-   "Refused entirely",
-   "Allowed at 50% of the unexpired premium",
-   "Allowed on short-period scale only"
+   "Refused entirely, as cancellation was not at the option of the insured",
+   "Allowed at 50% of the premium for the unexpired period",
+   "Allowed with premium retained on the short-period scale only"
   ],
   "a": 0,
   "e": "N.B. to AIFT Rule 10: where a policy is cancelled due to a Government order, completion of a building in course of construction or demolition of buildings, pro-rata refund may be allowed.",
@@ -579,12 +579,12 @@
   "t": "Lightning strikes outdoor transformer No. 1 of a factory insured under SFSP; it explodes and the fire damages transformer No. 2 and nearby property. The insurer is liable for",
   "o": [
    "Everything except transformer No. 1",
-   "The entire loss including transformer No. 1, since lightning is an insured peril",
+   "The entire loss including transformer No. 1",
    "Nothing, as electrical machinery is excluded",
    "Transformer No. 1 only"
   ],
   "a": 1,
-  "e": "The electrical exclusion applies to a machine damaged by its own short circuit, over-running etc.; direct damage by lightning is an insured peril, so transformer No. 1 and the ensuing fire damage are all payable.",
+  "e": "The electrical exclusion applies to a machine damaged by its own short circuit, over-running etc.; direct damage by lightning is an insured peril, so transformer No. 1 and the ensuing fire damage are all payable. Full answer: The entire loss including transformer No. 1, since lightning is an insured peril.",
   "d": "m"
  },
  {
@@ -592,8 +592,8 @@
   "topic": "Mid-term cover",
   "t": "An insured who deleted STFI at inception pays additional premium by cheque on 1 July for mid-term inclusion of STFI. Which statement is correct?",
   "o": [
-   "Cover commences on 1 July since premium is received",
-   "Cover commences on 1 July if the cheque is realised",
+   "Cover commences on 1 July, since the premium is received on that date",
+   "Cover commences on 1 July if the cheque is realised in due course",
    "Premium must be paid in cash or by draft and cover commences 15 days after receipt of premium",
    "Mid-term inclusion of STFI is not permitted under any circumstances"
   ],
@@ -607,9 +607,9 @@
   "t": "Bush fire peril under SFSP excludes:",
   "o": [
    "Fire from the burning of forest or jungle",
-   "Fire spreading from bushes",
-   "Fire in the insured's own garden",
-   "Burning of crops in the field"
+   "Fire spreading from bushes adjoining the premises",
+   "Fire in the insured's own garden spreading to the building",
+   "Burning of standing crops in the field adjoining the premises"
   ],
   "a": 0,
   "e": "Correct answer: Fire from the burning of forest or jungle. Bush fire excludes destruction by forest fire; forest fire is a separate add-on cover.",
@@ -622,11 +622,11 @@
   "o": [
    "Payable in full",
    "Payable under the CPM policy",
-   "Not payable, as cover applies only while shifting within the insured premises",
+   "Not payable",
    "Payable at 50%"
   ],
   "a": 2,
-  "e": "MBD covers machines at work or rest, during dismantling/cleaning/overhaul and re-erection, and while being shifted within the insured premises – not outside them.",
+  "e": "MBD covers machines at work or rest, during dismantling/cleaning/overhaul and re-erection, and while being shifted within the insured premises – not outside them. Full answer: Not payable, as cover applies only while shifting within the insured premises.",
   "d": "m"
  },
  {
@@ -649,9 +649,9 @@
   "t": "The EAR tariff rate depends on",
   "o": [
    "The type of plant/machinery erected and the erection and testing periods",
-   "The credit rating of the principal",
-   "The civil work value only",
-   "The number of contractors"
+   "The credit rating of the principal and the contractor",
+   "The civil work value only, excluding the plant",
+   "The number of contractors engaged on the project"
   ],
   "a": 0,
   "e": "EAR rates vary with type of plant (textile machinery, TG sets, compressors, paper mill) and with erection and testing period; CAR rates vary with type of civil work and project period.",
@@ -692,11 +692,11 @@
   "o": [
    "Is automatically covered with consequential loss",
    "Can never be covered",
-   "Can be covered by extension, but consequential damage arising therefrom is not covered",
+   "Can be covered by extension",
    "Is covered under the TPL extension including consequential loss"
   ],
   "a": 2,
-  "e": "The underground cables/pipes extension covers physical damage to existing services; consequential damage is excluded.",
+  "e": "The underground cables/pipes extension covers physical damage to existing services; consequential damage is excluded. Full answer: Can be covered by extension, but consequential damage arising therefrom is not covered.",
   "d": "e"
  }
 ]

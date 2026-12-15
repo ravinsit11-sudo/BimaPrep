@@ -5,12 +5,12 @@
   "t": "A Hull & Machinery policy is a 'valued' policy, which means",
   "o": [
    "The vessel is valued by a surveyor after each loss",
-   "The insured value agreed in the policy is conclusive between insurer and assured in the absence of fraud, and is paid in a total loss",
-   "The market value at the time of loss is paid",
-   "Depreciation is applied to the agreed value"
+   "The insured value agreed in the policy is conclusive between insurer and assured in the absence of fraud",
+   "The market value of the vessel at the time of loss is paid",
+   "Depreciation is applied to the agreed value at each claim"
   ],
   "a": 1,
-  "e": "Section 29 of the MIA 1963: the value fixed by a valued policy is conclusive of the insurable value whether the loss is total or partial, so a total loss is settled at the agreed value irrespective of market value.",
+  "e": "Section 29 of the MIA 1963: the value fixed by a valued policy is conclusive of the insurable value whether the loss is total or partial, so a total loss is settled at the agreed value irrespective of market value. Full answer: The insured value agreed in the policy is conclusive between insurer and assured in the absence of fraud, and is paid in a total loss.",
   "d": "e"
  },
  {
@@ -31,15 +31,15 @@
  {
   "n": 3,
   "topic": "STOP",
-  "t": "Assertion (A): A STOP always works out cheaper than an open policy.\nReason (R): Premium under STOP is derived from the actual pattern of movements and may yield a higher rate than an open policy.",
+  "t": "Consider the following statements:\n(I) A STOP always works out cheaper than an open policy.\n(II) Premium under STOP is derived from the actual pattern of movements and may yield a higher rate than an open policy.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false (a misconception); R is true. In short: \"A STOP always works out cheaper than an open policy.\" – false; \"Premium under STOP is derived from the actual pattern of movements and may yield a higher rate than an open policy.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false (a misconception); statement II is true. In short: \"A STOP always works out cheaper than an open policy.\" – false; \"Premium under STOP is derived from the actual pattern of movements and may yield a higher rate than an open policy.\" – true.",
   "d": "m"
  },
  {
@@ -50,10 +50,10 @@
    "Only between two ports in India",
    "From any port outside India to a port in India",
    "Only between two ports outside India",
-   "From any port in India to any other port, whether in or outside India"
+   "From any port in India to any other port"
   ],
   "a": 3,
-  "e": "COGSA 1925 (incorporating the Hague Rules, amended in 1993 to Hague-Visby limits) applies to outward carriage from Indian ports.",
+  "e": "COGSA 1925 (incorporating the Hague Rules, amended in 1993 to Hague-Visby limits) applies to outward carriage from Indian ports. Full answer: From any port in India to any other port, whether in or outside India.",
   "d": "e"
  },
  {
@@ -61,10 +61,10 @@
   "topic": "Duration – termination point case",
   "t": "An invoice named the place of delivery as \"Qingdao Port, China\". The certificate of insurance described the voyage \"Kolkata to Qingdao Port\" but added \"from shipper's warehouse to buyer's warehouse\". Wet damage was found at the buyer's warehouse. Cover terminated:",
   "o": [
-   "At Qingdao Port, as per the invoice",
+   "At Qingdao Port, as per the place of delivery in the invoice",
    "At the buyer's warehouse – the contract of insurance, not the commercial invoice, defines the destination, and the certificate expressly extended cover to the buyer's warehouse",
-   "On discharge from the vessel",
-   "60 days after loading"
+   "On discharge of the container from the vessel at Qingdao",
+   "60 days after loading of the container on the vessel"
   ],
   "a": 1,
   "e": "The transit clause terminates cover at \"the destination named in the contract of insurance\". The invoice is evidence of the sale terms (and of interest), but the policy or certificate governs the duration. By writing \"to buyer's warehouse\" the insurer extended the destination, and the loss discovered there is within the period – subject to proof that the damage occurred in transit.",
@@ -119,7 +119,7 @@
   "topic": "Shipping documents & carriers",
   "t": "Who is a Private Carrier?",
   "o": [
-   "A private carrier is a person who, in the course of business or occasionally , undertakes the carriage of passengers or of other people's goods , but who does not hold himself out as exercising the public employment of a common carrier.",
+   "A private carrier is a person who",
    "A person or company who undertakes to carry the cargo under a goods receipt document for an individual person/company for a period of time",
    "A person or company who undertakes to carry the cargo under a goods receipt document by a vehicle for an individual person/company for a specific period of transt only",
    "A person or company who undertakes to despatch the cargo of various nature without goods receipt document by a vehicle owned by the owner of the goods",
@@ -178,7 +178,7 @@
   "t": "Goods are detained at a foreign port by order of the government there and the importer suffers loss. Under ICC (A) the loss is",
   "o": [
    "Covered as an all risk",
-   "Excluded under the war exclusion (capture, seizure, arrest, restraint or detainment) and only partly insurable under the War Clauses",
+   "Excluded under the war exclusion",
    "Covered under the Strikes Clauses",
    "Covered after 60 days of detention"
   ],
@@ -207,9 +207,9 @@
   "t": "A 'specific' (voyage) policy in marine cargo insurance",
   "o": [
    "Covers a single identified consignment for one transit and expires on its completion",
-   "Covers all consignments of the insured for 12 months",
-   "Is issued only for inland transits",
-   "Is issued only to importers"
+   "Covers all the consignments of the insured for 12 months",
+   "Is issued only for inland transits within India",
+   "Is issued only to importers of goods"
   ],
   "a": 0,
   "e": "The specific policy is the basic contract for a single shipment; regular shippers use open covers/open policies to avoid issuing a policy for each sending.",
@@ -293,13 +293,13 @@
   "topic": "Aviation – IC-11: total loss only",
   "t": "\"Aviation hull total loss only\" cover is designed for:",
   "o": [
-   "Brand-new airliners",
-   "Old aircraft in poor condition insured for low values, where only a total loss is covered at a low premium because partial losses would be disproportionate",
-   "Helicopters only",
-   "Cargo aircraft only"
+   "Brand-new airliners of scheduled operators",
+   "Old aircraft in poor condition insured for low values",
+   "Helicopters only, used in offshore operations",
+   "Cargo aircraft only, used by freight operators"
   ],
   "a": 1,
-  "e": "For an aged aircraft of low value, partial repair claims would quickly exceed what the premium can bear, so insurers offer total-loss-only cover – the hull equivalent of a \"catastrophe only\" policy. It suits owners of old general-aviation aircraft and leasing companies with aircraft awaiting disposal.",
+  "e": "For an aged aircraft of low value, partial repair claims would quickly exceed what the premium can bear, so insurers offer total-loss-only cover – the hull equivalent of a \"catastrophe only\" policy. It suits owners of old general-aviation aircraft and leasing companies with aircraft awaiting disposal. Full answer: Old aircraft in poor condition insured for low values, where only a total loss is covered at a low premium because partial losses would be disproportionate.",
   "d": "e"
  },
  {
@@ -309,11 +309,11 @@
   "o": [
    "One-third is deducted for new material replacing old",
    "Depreciation is deducted according to the age of the vessel",
-   "No deduction for depreciation is made when old parts are replaced by new",
+   "No deduction for depreciation is made",
    "Only the scrap value of old parts is allowed"
   ],
   "a": 2,
-  "e": "Clause 14 states that claims are payable without deduction new for old, abolishing the traditional one-third deduction.",
+  "e": "Clause 14 states that claims are payable without deduction new for old, abolishing the traditional one-third deduction. Full answer: No deduction for depreciation is made when old parts are replaced by new.",
   "d": "e"
  },
  {
@@ -407,12 +407,12 @@
   "t": "Containers were pilfered before loading on the vessel, unknown to the CFR buyer, who discovered the theft at the destination warehouse. Under the buyer's ICC policy:",
   "o": [
    "The claim fails because the loss occurred before the voyage",
-   "The claim is recoverable under Clause 11.2 – loss occurring before the contract is concluded is covered unless the assured knew of it and the insurer did not – provided the buyer had an insurable interest at the time of loss under the sale terms",
+   "The claim is recoverable under Clause 11.2",
    "The claim is payable by the carrier only",
    "The claim is barred as the buyer was not the owner"
   ],
   "a": 1,
-  "e": "Two questions arise: did the buyer have interest when the theft happened, and does the policy respond to a pre-contract loss? Under CFR, risk passes to the buyer on loading; theft before loading is at the seller's risk, so the buyer's insurable interest is doubtful and the seller should claim. But where the buyer did bear risk (for example under FCA with delivery at the seller's premises), Clause 11.2 saves the claim because the buyer was unaware of the loss.",
+  "e": "Two questions arise: did the buyer have interest when the theft happened, and does the policy respond to a pre-contract loss? Under CFR, risk passes to the buyer on loading; theft before loading is at the seller's risk, so the buyer's insurable interest is doubtful and the seller should claim. But where the buyer did bear risk (for example under FCA with delivery at the seller's premises), Clause 11.2 saves the claim because the buyer was unaware of the loss. Full answer: The claim is recoverable under Clause 11.2 – loss occurring before the contract is concluded is covered unless the assured knew of it and the insurer did not – provided the buyer had an insurable interest at the time of loss under the sale terms.",
   "d": "m"
  },
  {
@@ -424,7 +424,7 @@
    "The Insured is not entitled to get refund of premium due to non-disclouser of the material fact",
    "The insured is not entitled to get the refund of premium due to illegality in contract",
    "The insured is not entitled to get the refund of premium after sailing of the vessel",
-   "The insured is entitled to get refund of premium since non-disclouser of material fact does not constitute fraud or illegality in contract."
+   "The insured is entitled to get refund of premium"
   ],
   "a": 4,
   "e": "Correct answer: The insured is entitled to get refund of premium since non-disclouser of material fact does not constitute fraud or illegality in contract..",
@@ -464,13 +464,13 @@
   "topic": "Institute clauses & trade clauses",
   "t": "Under the Institute Replacement Clause, when a part of an insured new machine is damaged, the insurer's liability is limited to",
   "o": [
-   "Cost of the part only",
+   "Cost of the part only, without any charges",
    "Cost of the part plus forwarding charges only",
    "The full insured value of the machine",
-   "Cost of replacing/repairing the part plus forwarding and refitting charges, plus duty if the sum insured includes duty"
+   "Cost of replacing/repairing the part plus forwarding and refitting charges"
   ],
   "a": 3,
-  "e": "The clause prevents a total loss claim for a damaged part: liability is the cost of the part, its forwarding and refitting charges and, where duty is included in the insured value, the duty on the part.",
+  "e": "The clause prevents a total loss claim for a damaged part: liability is the cost of the part, its forwarding and refitting charges and, where duty is included in the insured value, the duty on the part. Full answer: Cost of replacing/repairing the part plus forwarding and refitting charges, plus duty if the sum insured includes duty.",
   "d": "m"
  },
  {
@@ -683,15 +683,15 @@
  {
   "n": 48,
   "topic": "GA",
-  "t": "Assertion (A): A marine insurer is never liable for GA contributions.\nReason (R): Section 73 makes the insurer liable for the GA contribution, reduced where the subject matter is insured for less than its contributory value.",
+  "t": "Consider the following statements:\n(I) A marine insurer is never liable for GA contributions.\n(II) Section 73 makes the insurer liable for the GA contribution, reduced where the subject matter is insured for less than its contributory value.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"A marine insurer is never liable for GA contributions.\" – false; \"Section 73 makes the insurer liable for the GA contribution, reduced where the subject matter is insured for less than its contributory value.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"A marine insurer is never liable for GA contributions.\" – false; \"Section 73 makes the insurer liable for the GA contribution, reduced where the subject matter is insured for less than its contributory value.\" – true.",
   "d": "m"
  },
  {
@@ -700,7 +700,7 @@
   "t": "Under ITC-Hulls clause 4, the insurance terminates automatically on:",
   "o": [
    "A port call abroad",
-   "Change of classification society, class expiry, change of ownership, flag or management, bareboat charter or requisition – unless insurers agree in writing",
+   "Change of classification society",
    "A collision",
    "A claim exceeding 50% of the SI"
   ],
@@ -717,7 +717,7 @@
    "The country damage is a specific peril covered under the policy, which may arise from the country of manufacturing the goods",
    "The country damage is a special type of peril covered under the policy, which may arise from the countries of hotter region",
    "The country damage is a special type of peril covered under the policy, which may arise from tropical countries",
-   "The country damage to cargo is caused by mud, acids , grits excluding contamination at the port of loading prior to shipment and/or whilst awiting shipment"
+   "The country damage to cargo is caused by mud"
   ],
   "a": 4,
   "e": "Correct answer: The country damage to cargo is caused by mud, acids , grits excluding contamination at the port of loading prior to shipment and/or whilst awiting shipment.",

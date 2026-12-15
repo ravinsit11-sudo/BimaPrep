@@ -33,8 +33,8 @@
   "t": "Dividend collected by the bank on the firm's behalf but not entered in the cash book:",
   "o": [
    "Increases the pass book balance relative to the cash book",
-   "Is an error committed by the bank",
-   "Has no effect on reconciliation",
+   "Is an error committed by the bank in the pass book",
+   "Has no effect on the reconciliation of the two balances",
    "Decreases the pass book balance relative to the cash book"
   ],
   "a": 0,
@@ -88,10 +88,10 @@
   "topic": "Premium Recognition and UPR",
   "t": "A branch receives a cheque on 28 March for a policy commencing 5 April. The accountant credits it to premium income of the current year. This is:",
   "o": [
-   "Correct, as the proposal was accepted",
+   "Correct, as the proposal was accepted before the year end",
    "Incorrect; it should be treated as unearned premium reserve",
    "Incorrect; it is premium received in advance and a current liability",
-   "Correct, as cash has been received"
+   "Correct, as the cash has been received before the year end"
   ],
   "a": 2,
   "e": "Premium for risks incepting after the accounting period is premium received in advance, shown under current liabilities.",
@@ -116,10 +116,10 @@
   "topic": "Investment Valuation",
   "t": "Loans made by an insurer are measured at:",
   "o": [
-   "Fair value at balance sheet date",
+   "Fair value at the balance sheet date",
    "Historical cost subject to impairment provisions",
-   "Present value of future cash flows",
-   "Lower of cost and market value"
+   "Present value of the future cash flows",
+   "Lower of cost and market value at the year end"
   ],
   "a": 1,
   "e": "Loans are measured at historical cost subject to impairment provisions. Concept: IRDAI's valuation rules depend on the type of investment: listed and actively traded equity and derivatives are carried at fair value, with unrealised gains and losses parked in the Fair Value Change Account under equity (not in profit, so they cannot be distributed); debt securities including government securities are held to maturity at amortised historical cost; unlisted or thinly traded equity, derivatives and loans are at historical cost subject to impairment; and revaluation of real estate goes to the Revaluation Reserve. The aim is prudence – profits are recognised only when realised.",
@@ -130,13 +130,13 @@
   "topic": "Debt investee base",
   "t": "For debt exposure, the investee-company percentage is applied to:",
   "o": [
-   "Paid-up equity only",
-   "Paid-up share capital + free reserves (excluding revaluation reserve) + debentures/bonds including CPs",
-   "Total assets of the investee",
-   "Net worth"
+   "Paid-up equity share capital only",
+   "Paid-up share capital + free reserves",
+   "Total assets of the investee company",
+   "Net worth of the investee company"
   ],
   "a": 1,
-  "e": "Equity exposure uses paid-up equity; debt exposure uses capital + free reserves + debentures/bonds, each capped also at 10% of investment assets.",
+  "e": "Equity exposure uses paid-up equity; debt exposure uses capital + free reserves + debentures/bonds, each capped also at 10% of investment assets. Full answer: Paid-up share capital + free reserves (excluding revaluation reserve) + debentures/bonds including CPs.",
   "d": "t"
  },
  {
@@ -158,10 +158,10 @@
   "topic": "Insurance Act 1938 – key sections",
   "t": "Section 41 of the Insurance Act 1938 prohibits:",
   "o": [
-   "Assignment of a life policy",
+   "Assignment of a life policy without the consent of the insurer",
    "Payment of any rebate of premium or commission as an inducement to buy insurance",
-   "Nomination by a minor",
-   "Issue of a policy without a medical examination"
+   "Nomination by a minor in a motor or life policy",
+   "Issue of a policy without a prior medical examination of the proposer"
   ],
   "a": 1,
   "e": "★ Core fact (asked across III papers). Section 41 bars rebating; contravention attracts a penalty of up to ₹10 lakh.",
@@ -187,7 +187,7 @@
   "t": "Fixed deposits are approved investments only with banks included in:",
   "o": [
    "The First Schedule to the Banking Regulation Act",
-   "The Second Schedule to the RBI Act (scheduled banks)",
+   "The Second Schedule to the RBI Act",
    "The list of nationalised banks",
    "The Third Schedule to the Companies Act"
   ],
@@ -242,10 +242,10 @@
   "topic": "Section 27E",
   "t": "Section 27E of the Insurance Act prohibits an insurer from investing policyholders' funds:",
   "o": [
-   "In equity shares",
-   "In private companies",
+   "In equity shares of unlisted companies",
+   "In private companies and partnership firms",
    "Directly or indirectly outside India",
-   "In government securities"
+   "In government securities of the State Governments"
   ],
   "a": 2,
   "e": "Policyholders' money must stay within the Indian financial system, where the regulator can supervise it and where it is available to meet rupee claims. Shareholders' funds have some flexibility, but the policyholders' fund – the bulk of an insurer's assets – cannot be deployed abroad.",
@@ -256,13 +256,13 @@
   "topic": "ERP",
   "t": "An ERP (Enterprise Resource Planning) system is:",
   "o": [
-   "A single database",
-   "Integrated software that connects the functional systems of an organisation – finance, HR, procurement, operations – on a common database so that data flows across departments",
-   "An antivirus",
-   "A spreadsheet"
+   "A single database shared by all the departments",
+   "Integrated software that connects the functional systems of an organisation",
+   "An antivirus package for the whole organisation",
+   "A spreadsheet used for planning the resources"
   ],
   "a": 1,
-  "e": "ERP removes silos: a purchase order in procurement updates accounts and inventory automatically. Insurers typically run a core insurance system for business and an ERP for finance and HR, integrated through interfaces.",
+  "e": "ERP removes silos: a purchase order in procurement updates accounts and inventory automatically. Insurers typically run a core insurance system for business and an ERP for finance and HR, integrated through interfaces. Full answer: Integrated software that connects the functional systems of an organisation – finance, HR, procurement, operations – on a common database so that data flows across departments.",
   "d": "m"
  },
  {
@@ -284,10 +284,10 @@
   "topic": "Solvency Margin",
   "t": "'Solvency Ratio' is defined as the ratio of:",
   "o": [
-   "Net worth to net premium",
+   "Net worth to net premium written",
    "Available Solvency Margin to Required Solvency Margin",
-   "Assets to liabilities",
-   "RSM 1 to RSM 2"
+   "Total assets to total liabilities",
+   "RSM 1 to RSM 2 for each line of business"
   ],
   "a": 1,
   "e": "Solvency ratio = Total ASM / Total RSM. Concept: the solvency margin is the cushion of admissible assets over liabilities that protects policyholders if claims turn out worse than expected. Required Solvency Margin (RSM) is the higher of a premium-based figure (RSM 1, 20% of the higher of gross premium × Factor A and net premium) and a claims-based figure (RSM 2, 30% of the higher of gross incurred claims × Factor B and net incurred claims), computed line by line; Available Solvency Margin (ASM) is what the insurer actually has after excluding inadmissible assets; the ratio ASM/RSM must stay at or above the 150% control level or the insurer must file a financial plan with IRDAI.",
@@ -327,12 +327,12 @@
   "t": "\"Cloud computing\" means:",
   "o": [
    "Storing data in the sky",
-   "Using computing resources – servers, storage, software – delivered over the internet by a provider on a pay-per-use basis, instead of owning and running them in-house",
+   "Using computing resources",
    "Weather forecasting",
    "A type of virus"
   ],
   "a": 1,
-  "e": "Cloud services come as infrastructure (IaaS), platform (PaaS) or software (SaaS). Insurers use them for scalability and disaster recovery, subject to IRDAI's outsourcing and data-localisation requirements, which require policyholder data to be stored in India and the insurer to retain control and audit rights.",
+  "e": "Cloud services come as infrastructure (IaaS), platform (PaaS) or software (SaaS). Insurers use them for scalability and disaster recovery, subject to IRDAI's outsourcing and data-localisation requirements, which require policyholder data to be stored in India and the insurer to retain control and audit rights. Full answer: Using computing resources – servers, storage, software – delivered over the internet by a provider on a pay-per-use basis, instead of owning and running them in-house.",
   "d": "m"
  },
  {
@@ -382,10 +382,10 @@
   "topic": "Networking devices",
   "t": "A router is a device that:",
   "o": [
-   "Joins computers within one LAN only",
+   "Joins computers within one local area network only",
    "Forwards data packets between networks by reading address information and consulting a routing table",
-   "Prints documents over the network",
-   "Stores backups"
+   "Prints documents sent to it over the network",
+   "Stores backups of the data on the network"
   ],
   "a": 1,
   "e": "Routers direct traffic between networks and form the backbone of the internet; switches connect devices within a LAN; gateways connect networks using different protocols; hubs simply repeat signals. A home \"Wi-Fi router\" combines router, switch and wireless access point.",
@@ -410,13 +410,13 @@
   "topic": "Cyber security – encryption",
   "t": "Encryption protects data by:",
   "o": [
-   "Compressing it",
-   "Converting it into unreadable form using a key, so that only authorised holders of the key can read it – whether the data is stored or in transit",
-   "Deleting it",
-   "Printing it in code"
+   "Compressing it so that it cannot be opened",
+   "Converting it into unreadable form using a key",
+   "Deleting it after it has been read",
+   "Printing it in a secret code on paper"
   ],
   "a": 1,
-  "e": "Encryption serves confidentiality: HTTPS encrypts data in transit; disk and database encryption protect data at rest; digital signatures use encryption techniques for integrity and authentication. Loss of the key means loss of the data, so key management is critical.",
+  "e": "Encryption serves confidentiality: HTTPS encrypts data in transit; disk and database encryption protect data at rest; digital signatures use encryption techniques for integrity and authentication. Loss of the key means loss of the data, so key management is critical. Full answer: Converting it into unreadable form using a key, so that only authorised holders of the key can read it – whether the data is stored or in transit.",
   "d": "m"
  },
  {
@@ -522,10 +522,10 @@
   "topic": "Training",
   "t": "To use an application effectively a user should be trained on:",
   "o": [
-   "The programming language used",
-   "The hardware",
+   "The programming language in which it was written",
+   "The hardware on which the software runs",
    "The functional features of the software",
-   "Soft skills"
+   "Soft skills and communication skills"
   ],
   "a": 2,
   "e": "Correct answer: The functional features of the software. From the IT question bank.",
@@ -593,12 +593,12 @@
   "t": "Which statement about investment under the Insurance Laws (Amendment) Act 2025 is correct?",
   "o": [
    "Policyholders' funds may now be invested abroad",
-   "Insurers may now invest in eligible private limited companies, within the limits set by IRDAI regulations, while the bar on investing policyholders' funds outside India continues",
+   "Insurers may now invest in eligible private limited companies",
    "All investment limits were abolished",
    "Insurers must invest only in government securities"
   ],
   "a": 1,
-  "e": "The amendment widened the permissible asset classes but did not loosen the fundamental safeguards: section 27E still prohibits overseas investment of policyholders' funds, and the pattern and exposure norms continue under the 2024 Regulations as amended in 2026, including the 5% cap on private companies, AIFs and venture funds for general insurers.",
+  "e": "The amendment widened the permissible asset classes but did not loosen the fundamental safeguards: section 27E still prohibits overseas investment of policyholders' funds, and the pattern and exposure norms continue under the 2024 Regulations as amended in 2026, including the 5% cap on private companies, AIFs and venture funds for general insurers. Full answer: Insurers may now invest in eligible private limited companies, within the limits set by IRDAI regulations, while the bar on investing policyholders' funds outside India continues.",
   "d": "t"
  },
  {
@@ -620,10 +620,10 @@
   "topic": "Read-only document",
   "t": "To send a document to colleagues so that they cannot alter it in normal circumstances, you would:",
   "o": [
-   "Make it a read-only file",
-   "Convert it to PDF and send that",
+   "Make it a read-only file before sending it",
+   "Convert it to a PDF and send that instead",
    "Either of the above will serve the purpose",
-   "Neither will serve the purpose"
+   "Neither of the methods will serve the purpose"
   ],
   "a": 2,
   "e": "Marking a file read-only or distributing a PDF both discourage editing; a PDF is the stronger choice because it preserves formatting across devices and is not editable in ordinary viewers. For legal authentication, a digital signature is added.",
@@ -634,10 +634,10 @@
   "topic": "CIA triad",
   "t": "The CIA triad of information security stands for:",
   "o": [
-   "Control, Inspection, Audit",
+   "Control, Inspection and Audit of systems",
    "Confidentiality, Integrity, Availability",
-   "Compliance, Identity, Access",
-   "Cyber, Internet, Application"
+   "Compliance, Identity and Access management",
+   "Cyber, Internet and Application security"
   ],
   "a": 1,
   "e": "Correct answer: Confidentiality, Integrity, Availability. The objectives of every IT security policy.",
@@ -648,10 +648,10 @@
   "topic": "Investment – liquidity",
   "t": "Why do general insurers keep a part of their portfolio in liquid, short-term instruments?",
   "o": [
-   "To speculate",
+   "To speculate on the short-term movements in interest rates and earn trading profits",
    "To meet claims and expenses as they fall due without selling long-term investments at the wrong time",
-   "Because IRDAI bans long-term investment",
-   "To earn higher returns than equity"
+   "Because IRDAI bans long-term investments by general insurers beyond a prescribed limit",
+   "To earn higher returns than equity shares over the long term with lower risk"
   ],
   "a": 1,
   "e": "Liquidity is the first requirement of an insurer's portfolio: claims are unpredictable in timing and a catastrophe can demand large sums quickly. Treasury bills, liquid mutual funds and short deposits provide this cushion, at the cost of lower yield than longer-dated bonds or equity.",
@@ -688,15 +688,15 @@
  {
   "n": 50,
   "topic": "Switch layer",
-  "t": "Assertion (A): A switch cannot route packets between two different networks.\nReason (R): Switches work at the data-link layer using MAC addresses, whereas routing needs layer-3 logical addressing.",
+  "t": "Consider the following statements:\n(I) A switch cannot route packets between two different networks.\n(II) Switches work at the data-link layer using MAC addresses, whereas routing needs layer-3 logical addressing.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains A. In short: \"A switch cannot route packets between two different networks.\" – true; \"Switches work at the data-link layer using MAC addresses, whereas routing needs layer-3 logical addressing.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; statement II explains statement I. In short: \"A switch cannot route packets between two different networks.\" – true; \"Switches work at the data-link layer using MAC addresses, whereas routing needs layer-3 logical addressing.\" – true.",
   "d": "m"
  }
 ]

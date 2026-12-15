@@ -2,15 +2,15 @@
  {
   "n": 1,
   "topic": "ITC clauses",
-  "t": "Assertion (A): Hull cover terminates automatically on bareboat charter of the vessel.\nReason (R): Clause 4 treats transfer of management or bareboat charter as a change in the risk requiring insurers' written agreement.",
+  "t": "Consider the following statements:\n(I) Hull cover terminates automatically on bareboat charter of the vessel.\n(II) Clause 4 treats transfer of management or bareboat charter as a change in the risk requiring insurers' written agreement.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Hull cover terminates automatically on bareboat charter of the vessel.\" – true; \"Clause 4 treats transfer of management or bareboat charter as a change in the risk requiring insurers' written agreement.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Hull cover terminates automatically on bareboat charter of the vessel.\" – true; \"Clause 4 treats transfer of management or bareboat charter as a change in the risk requiring insurers' written agreement.\" – true.",
   "d": "m"
  },
  {
@@ -62,10 +62,10 @@
   "topic": "Proximate cause",
   "t": "Cold-rolled coils insured ICC (A) 'excluding RODC' (rust, oxidation, discolouration, corrosion) are a total loss by rusting after sea water entered the holds in a cyclone. The claim is:",
   "o": [
-   "Rejected – RODC is excluded",
-   "Payable – the proximate cause is the fortuitous entry of sea water in a cyclone, not ordinary rusting",
-   "Payable at 50%",
-   "Payable only under ICC (B)"
+   "Rejected – RODC is excluded whatever the cause of the rusting",
+   "Payable – the proximate cause is the fortuitous entry of sea water in a cyclone",
+   "Payable at 50% as the rusting was partly ordinary",
+   "Payable only under ICC (B) as entry of sea water"
   ],
   "a": 1,
   "e": "Correct answer: Payable – the proximate cause is the fortuitous entry of sea water in a cyclone, not ordinary rusting. The RODC exclusion targets ordinary atmospheric rusting; damage by an insured fortuity remains covered.",
@@ -91,9 +91,9 @@
   "topic": "Total loss & abandonment",
   "t": "Where the assured elects to claim a constructive total loss, he must",
   "o": [
-   "Wait until the vessel is actually lost",
-   "Obtain the carrier's consent to abandon",
-   "Sell the damaged property first",
+   "Wait until the vessel or cargo is actually lost",
+   "Obtain the carrier's consent to abandon the cargo",
+   "Sell the damaged property first and then claim",
    "Give notice of abandonment to the insurer with reasonable diligence after receiving reliable information of the loss"
   ],
   "a": 3,
@@ -105,10 +105,10 @@
   "topic": "Aviation – IC-11: IUAI",
   "t": "The International Union of Aviation Insurers (IUAI) was established in:",
   "o": [
-   "1911 by Lloyd's",
+   "1911, by Lloyd's underwriters after the first airmail flight",
    "1934, after an aviation committee was formed by the International Union of Marine Insurance in 1933, with eight European aviation insurance organisations",
-   "1965 with the first satellite policy",
-   "1999 with the Montreal Convention"
+   "1965, with the issue of the first satellite policy",
+   "1999, with the adoption of the Montreal Convention"
   ],
   "a": 1,
   "e": "Aviation grew out of marine insurance; marine underwriters set up an aviation committee under IUMI in 1933 and the specialist IUAI followed in 1934. Today London is the largest aviation market, with the United States – home to most of the world's general-aviation fleet – the other established centre.",
@@ -176,13 +176,13 @@
   "topic": "Duration – heavy-lift case",
   "t": "A 350-ton diesel engine insured under ITC (B) with loading/unloading and supervision conditions was moved 3–5 km from the port to a college. The trailer sank the road, waited seven days, then overturned on soft ground near the installation bed. The surveyor recommended settlement. The key issues an adjuster must examine are:",
   "o": [
-   "Only whether the premium was paid",
-   "Whether the loss occurred within the duration of transit (the halts were forced and incidental, not storage by election), whether the overturning is a peril covered under ITC (B), and whether the supervision warranty and route-survey conditions were complied with",
-   "Whether the college had a fire policy",
-   "Whether the engine was new"
+   "Only whether the premium was paid before the transit began",
+   "Whether the loss occurred within the duration of transit",
+   "Whether the college had a fire policy on the building",
+   "Whether the engine was new or second-hand"
   ],
   "a": 1,
-  "e": "The case gathers the principles: duration (forced detention on the route does not end transit), coverage (overturning of the land conveyage is a named peril under ITC (B)), and warranties (supervision during loading and unloading, which were complied with). Where all three are satisfied the claim is payable even though the loss occurred almost at the destination.",
+  "e": "The case gathers the principles: duration (forced detention on the route does not end transit), coverage (overturning of the land conveyage is a named peril under ITC (B)), and warranties (supervision during loading and unloading, which were complied with). Where all three are satisfied the claim is payable even though the loss occurred almost at the destination. Full answer: Whether the loss occurred within the duration of transit (the halts were forced and incidental, not storage by election), whether the overturning is a peril covered under ITC (B), and whether the supervision warranty and route-survey conditions were complied with.",
   "d": "m"
  },
  {
@@ -247,10 +247,10 @@
   "topic": "ICC exclusions",
   "t": "Under ICC 2009, loss caused by unfitness of a container or conveyance for the safe carriage of the goods is excluded only where",
   "o": [
-   "The container belongs to the shipping line",
+   "The container belongs to the shipping line and not to the assured",
    "Loading into it was carried out before attachment of the insurance or by the assured or their employees who were privy to the unfitness",
-   "The container was more than 10 years old",
-   "The goods were not insured under ICC (A)"
+   "The container was more than 10 years old at the time of loading",
+   "The goods were not insured under ICC (A) terms"
   ],
   "a": 1,
   "e": "Clause 5.1.2 narrows the exclusion to cases where the assured or their employees are privy to the unfitness at the time of loading or where loading took place before the insurance attached.",
@@ -265,7 +265,7 @@
    "Containation, spoilage, deterioration, Spoilage",
    "Fire, non delivery, shortage, Theft",
    "Sinking of barges, Collision, Stranding, Non delivery",
-   "Wet damage, Blowing off the material, Collision, Sinking of barge"
+   "Wet damage"
   ],
   "a": 4,
   "e": "Correct answer: Wet damage, Blowing off the material, Collision, Sinking of barge. Correct answer: Wet damage, Blowing off the material, Collision, Sinking of barge.",
@@ -305,27 +305,27 @@
   "topic": "Aviation – IC-11: hull war exclusions",
   "t": "The aviation hull war risks policy itself excludes:",
   "o": [
-   "Hijacking",
-   "Detonation of a nuclear weapon and war between the \"Great Powers\" (USA, Russian Federation, China, France and the UK), with optional exclusions for confiscation by the state of registration, debt or financial causes, repossession, and delay or loss of use",
-   "Riots and strikes",
-   "Confiscation by any foreign government"
+   "Hijacking and unlawful seizure of the aircraft",
+   "Detonation of a nuclear weapon and war between the \"Great Powers\"",
+   "Riots, strikes and civil commotions at the airport",
+   "Confiscation of the aircraft by any foreign government"
   ],
   "a": 1,
-  "e": "War cover is wide – war, civil war, strikes, riots, hijacking, confiscation, political or terrorist acts – but even the war market will not insure a nuclear detonation or a war among the five great powers, because the loss would be uninsurable in scale. Confiscation by the aircraft's own state of registration can be bought back at extra cost. War losses are on agreed value and deductibles normally do not apply to them.",
+  "e": "War cover is wide – war, civil war, strikes, riots, hijacking, confiscation, political or terrorist acts – but even the war market will not insure a nuclear detonation or a war among the five great powers, because the loss would be uninsurable in scale. Confiscation by the aircraft's own state of registration can be bought back at extra cost. War losses are on agreed value and deductibles normally do not apply to them. Full answer: Detonation of a nuclear weapon and war between the \"Great Powers\" (USA, Russian Federation, China, France and the UK), with optional exclusions for confiscation by the state of registration, debt or financial causes, repossession, and delay or loss of use.",
   "d": "m"
  },
  {
   "n": 23,
   "topic": "Duration",
-  "t": "Assertion (A): Goods stored in a container at the consignee's yard for three months after arrival remain covered under ICC.\nReason (R): Cover terminates when the assured elects to use a container for storage other than in the ordinary course of transit.",
+  "t": "Consider the following statements:\n(I) Goods stored in a container at the consignee's yard for three months after arrival remain covered under ICC.\n(II) Cover terminates when the assured elects to use a container for storage other than in the ordinary course of transit.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true (clause 8.1.3). In short: \"Goods stored in a container at the consignee's yard for three months after arrival remain covered under ICC.\" – false; \"Cover terminates when the assured elects to use a container for storage other than in the ordinary course of transit.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true (clause 8.1.3). In short: \"Goods stored in a container at the consignee's yard for three months after arrival remain covered under ICC.\" – false; \"Cover terminates when the assured elects to use a container for storage other than in the ordinary course of transit.\" – true.",
   "d": "m"
  },
  {
@@ -480,13 +480,13 @@
   "topic": "Aviation – IC-11: deductibles by aircraft",
   "t": "Hull deductibles vary with the size and type of aircraft – for example, in the III study text, from around USD 50,000 for a small aircraft such as a Twin Otter to about:",
   "o": [
-   "USD 100,000 for a Boeing 747",
-   "USD 1 million for a civil airliner such as a Boeing 747",
-   "USD 10 million for any jet",
-   "Nil for airliners"
+   "USD 100,000 for a wide-bodied airliner such as a Boeing 747",
+   "USD 1 million for a civil airliner such",
+   "USD 10 million for any jet aircraft irrespective of size",
+   "Nil for airliners, deductibles applying only to general aviation"
   ],
   "a": 1,
-  "e": "The deductible keeps attritional partial losses with the operator and rises with the value and complexity of the aircraft. It applies only to partial losses; a total loss is paid at the agreed value in full, and – as the text stresses – there is no option of replacement under the agreed-value basis.",
+  "e": "The deductible keeps attritional partial losses with the operator and rises with the value and complexity of the aircraft. It applies only to partial losses; a total loss is paid at the agreed value in full, and – as the text stresses – there is no option of replacement under the agreed-value basis. Full answer: USD 1 million for a civil airliner such as a Boeing 747.",
   "d": "m"
  },
  {
@@ -552,10 +552,10 @@
   "topic": "Aerospace",
   "t": "A bird strike is defined as:",
   "o": [
-   "Any bird on the runway",
+   "Any bird found on the runway during operations",
    "A collision between a bird and an aircraft in flight or on a take-off or landing roll",
-   "Damage by bird droppings",
-   "A bird entering the terminal"
+   "Damage to the aircraft caused by bird droppings",
+   "A bird entering the terminal building of the airport"
   ],
   "a": 1,
   "e": "Correct answer: A collision between a bird and an aircraft in flight or on a take-off or landing roll. Costs include downtime, damage, rescheduling, alternative transport and overnight accommodation.",
@@ -596,10 +596,10 @@
   "topic": "STOP",
   "t": "For the first STOP issued to a client, raw materials and unsold finished stock held at the end of the previous year are:",
   "o": [
-   "Excluded",
+   "Excluded, since only sales during the year are covered",
    "Added to the projected turnover and premium paid on them",
-   "Covered free",
-   "Covered under the fire policy only"
+   "Covered free, as part of the sales turnover of the year",
+   "Covered under the fire policy only and not under STOP"
   ],
   "a": 1,
   "e": "Correct answer: Added to the projected turnover and premium paid on them. Opening stock is otherwise outside the sales figure.",
@@ -653,13 +653,13 @@
   "topic": "Increased Value policy",
   "t": "An importer whose goods are expected to command a much higher price in India than the CIF value wishes to protect the anticipated market value. The appropriate cover is",
   "o": [
-   "An Increased Value policy for the expected increase, paying 75% of the actual increase or 75% of its sum insured, whichever is less",
-   "A duty policy",
-   "A seller's contingency policy",
-   "An open cover for the extra value"
+   "An Increased Value policy for the expected increase",
+   "A duty policy on the customs duty payable on the goods",
+   "A seller's contingency policy on the overseas seller's interest",
+   "An open cover for the extra value expected at destination"
   ],
   "a": 0,
-  "e": "IV insurance covers the difference between the market value at destination and the basic insured value; the 75% limit keeps the insured interested in the safe arrival of the goods.",
+  "e": "IV insurance covers the difference between the market value at destination and the basic insured value; the 75% limit keeps the insured interested in the safe arrival of the goods. Full answer: An Increased Value policy for the expected increase, paying 75% of the actual increase or 75% of its sum insured, whichever is less.",
   "d": "m"
  },
  {
@@ -667,10 +667,10 @@
   "topic": "Duty & IV",
   "t": "Where admissible, a claim for refund of customs duty must be lodged with the customs authorities within:",
   "o": [
-   "30 days",
-   "3 months",
-   "6 months from the date of payment of duty (per IC-67; one year under s.27 today)",
-   "2 years"
+   "30 days from the date of payment of duty",
+   "3 months from the date of payment of duty",
+   "6 months from the date of payment of duty",
+   "2 years from the date of payment of duty"
   ],
   "a": 2,
   "e": "Correct answer: 6 months from the date of payment of duty (per IC-67; one year under s.27 today). Any refund obtained reduces the claim under the duty policy.",

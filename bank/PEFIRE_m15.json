@@ -18,13 +18,13 @@
   "topic": "Floater policy",
   "t": "A floater policy covers stocks in several godowns and a process block in the same compound; the process block rate (2.50‰) is higher than the storage rate (1.50‰). The rate chargeable is",
   "o": [
-   "2.50‰ without floater extra, since all stocks are within the same compound",
+   "2.50‰ without floater extra",
    "2.00‰",
    "2.75‰",
    "1.65‰"
   ],
   "a": 0,
-  "e": "N.B.1 and N.B.3 to AIFT Rule 13: where process rate exceeds storage rate, the process rate applies; but no floater extra is chargeable when stocks in godowns/process blocks within the same compound are covered.",
+  "e": "N.B.1 and N.B.3 to AIFT Rule 13: where process rate exceeds storage rate, the process rate applies; but no floater extra is chargeable when stocks in godowns/process blocks within the same compound are covered. Full answer: 2.50‰ without floater extra, since all stocks are within the same compound.",
   "d": "t"
  },
  {
@@ -46,10 +46,10 @@
   "topic": "MLOP",
   "t": "Under MLOP, premium is:",
   "o": [
-   "Paid monthly",
-   "Full annual premium on the declared SI at inception, adjusted at expiry",
-   "Paid only after a claim",
-   "Waived for the first year"
+   "Paid monthly on the basis of the actual gross profit",
+   "Full annual premium on the declared SI at inception",
+   "Paid only after a claim is admitted under the MBD policy",
+   "Waived for the first year of the policy"
   ],
   "a": 1,
   "e": "Correct answer: Full annual premium on the declared SI at inception, adjusted at expiry. Indian practice as per IC-77.",
@@ -60,9 +60,9 @@
   "topic": "Policy period",
   "t": "An EAR proposal is received on 15 May, but the first consignment reached site on 1 May. The premium rate is charged",
   "o": [
-   "From the date of beginning of erection",
-   "From the date of payment of premium",
-   "From the date the proposal was received",
+   "From the date of beginning of erection work at the project site",
+   "From the date of payment of the premium by the principal",
+   "From the date the proposal was received by the insurer",
    "For the total project period commencing from the date of arrival of the first consignment"
   ],
   "a": 3,
@@ -116,10 +116,10 @@
   "topic": "Machinery breakdown",
   "t": "Under MBD, foundations of machinery are",
   "o": [
-   "Covered only under the CAR policy",
+   "Covered only under the CAR policy during construction",
    "Covered if their value is declared separately in the sum insured",
-   "Always excluded",
-   "Automatically covered at no extra premium"
+   "Always excluded from the scope of the MBD policy",
+   "Automatically covered without any extra premium"
   ],
   "a": 1,
   "e": "Machinery Breakdown covers the machine; the foundation is normally a civil structure outside the cover. But a heavy machine's foundation can be damaged by a breakdown (a turbine rotor failure), so the policy allows foundations to be covered if their value is separately declared and included in the sum insured. Undeclared foundations are not paid for.",
@@ -158,10 +158,10 @@
   "topic": "Claims",
   "t": "When several persons are named as insured (e.g. owner and bank), the discharge voucher:",
   "o": [
-   "Can be signed by any one",
+   "Can be signed by any one of the persons named as insured",
    "Must be signed by all persons named as insured and the cheque issued accordingly",
-   "Is signed by the surveyor",
-   "Is not required"
+   "Is signed by the surveyor on behalf of all the insured",
+   "Is not required when the claim is paid to the bank"
   ],
   "a": 1,
   "e": "Correct answer: Must be signed by all persons named as insured and the cheque issued accordingly. Discharge must come from all insured parties; under the agreed bank clause payment goes to the bank.",
@@ -173,7 +173,7 @@
   "t": "A CAR policy issued for a road project has expired before completion. Extension of the period is",
   "o": [
    "Possible for the remaining value plus 50% of the completed portion",
-   "Not possible under any circumstances",
+   "Not possible under any circumstances after expiry",
    "Possible only for the full original sum insured",
    "Possible for the balance sum insured excluding the completed portion not yet put into service"
   ],
@@ -202,11 +202,11 @@
   "o": [
    "Payable under the business interruption section only",
    "Payable, since all risks are covered unless specifically excluded",
-   "Not payable, as interruption of electricity supply to the premises is an excluded cause",
+   "Not payable",
    "Payable under the MBD section of the policy"
   ],
   "a": 2,
-  "e": "IAR exclusion 1(a)(ii): interruption of water, gas, electricity or fuel supply to the premises. Had the stoppage followed damage to the insured's own substation, the ensuing spoilage would be payable.",
+  "e": "IAR exclusion 1(a)(ii): interruption of water, gas, electricity or fuel supply to the premises. Had the stoppage followed damage to the insured's own substation, the ensuing spoilage would be payable. Full answer: Not payable, as interruption of electricity supply to the premises is an excluded cause.",
   "d": "m"
  },
  {
@@ -217,10 +217,10 @@
    "Only if the loss exceeds the sum insured",
    "Only where a third party admits liability",
    "Only after full payment of the claim",
-   "Even before the insurer has indemnified the insured, in respect of acts required to enforce rights"
+   "Even before the insurer has indemnified the insured"
   ],
   "a": 3,
-  "e": "Condition 12 requires the insured, at the insurer's expense, to do all acts necessary to enforce rights against third parties, whether before or after indemnification.",
+  "e": "Condition 12 requires the insured, at the insurer's expense, to do all acts necessary to enforce rights against third parties, whether before or after indemnification. Full answer: Even before the insurer has indemnified the insured, in respect of acts required to enforce rights.",
   "d": "m"
  },
  {
@@ -228,10 +228,10 @@
   "topic": "Business interruption",
   "t": "A business has departments A, B and C with turnovers 100, 100 and 50 before loss. After a fire in A, turnovers are 50, 125 and 75 (total unchanged). With the Departmental Clause, the loss of turnover for the claim is",
   "o": [
-   "Nil, since total turnover is unchanged",
-   "100, the full turnover of department A",
+   "Nil, since the total turnover of the business is unchanged after the loss",
+   "100, the full turnover of department A for the period",
    "50, since the results of each department affected are considered separately",
-   "25, the net of increases and decreases"
+   "25, the net of the increases and decreases across all departments"
   ],
   "a": 2,
   "e": "Departmental clause: the reduction in turnover and ICW provisions apply separately to each affected department; without the clause the claim would be nil as total turnover was maintained.",
@@ -244,11 +244,11 @@
   "o": [
    "Transformers",
    "Electric motors",
-   "Pumps with glass, graphite or rubber impellers",
+   "Pumps with glass",
    "Centrifugal pumps with steel impellers"
   ],
   "a": 2,
-  "e": "Declined list: stone crushers, rolling mill stands, lined vessels, radios/TVs, non-repairable imported machinery, cupolas, pumps with glass/graphite/rubber impellers, pipelines, computers, portable equipment and certain fertiliser scrubbers.",
+  "e": "Declined list: stone crushers, rolling mill stands, lined vessels, radios/TVs, non-repairable imported machinery, cupolas, pumps with glass/graphite/rubber impellers, pipelines, computers, portable equipment and certain fertiliser scrubbers. Full answer: Pumps with glass, graphite or rubber impellers.",
   "d": "m"
  },
  {
@@ -285,9 +285,9 @@
   "t": "Leakage from automatic sprinkler installations excludes:",
   "o": [
    "Repairs or alterations to the building or premises",
-   "Accidental leakage during normal operation",
-   "Leakage from the sprinkler heads",
-   "Water damage to stocks"
+   "Accidental leakage during the normal operation of the system",
+   "Leakage from the sprinkler heads due to corrosion",
+   "Water damage to stocks stored below the sprinkler heads"
   ],
   "a": 0,
   "e": "Damage from repairs/alterations to the building, repairs/removal/extension of the sprinkler installation and defects in construction known to the insured are excluded.",
@@ -313,12 +313,12 @@
   "t": "A project's contract value is Rs 500 crore; the principal supplies cement and steel worth Rs 60 crore free of cost to the contractor. The EAR/CAR sum insured should be:",
   "o": [
    "Rs 500 crore",
-   "Rs 560 crore – free-supply items must be included",
+   "Rs 560 crore",
    "Rs 440 crore",
    "Rs 500 crore plus 10%"
   ],
   "a": 1,
-  "e": "Sum insured = completely erected value including free-supply items of the principal; otherwise under-insurance.",
+  "e": "Sum insured = completely erected value including free-supply items of the principal; otherwise under-insurance. Full answer: Rs 560 crore – free-supply items must be included.",
   "d": "m"
  },
  {
@@ -354,13 +354,13 @@
   "topic": "EEI",
   "t": "Electronic equipment for EEI purposes is characterised by:",
   "o": [
-   "High voltage operation above 440 V",
-   "Microprocessor-based equipment working on low-voltage circuits (about ±5 V to ±12 V)",
-   "Equipment weighing over 1 tonne",
-   "Only computers"
+   "High voltage operation above 440 volts",
+   "Microprocessor-based equipment working on low-voltage circuits",
+   "Equipment weighing more than one tonne",
+   "Computers and servers only, excluding medical equipment"
   ],
   "a": 1,
-  "e": "Mains power is converted by the power-supply unit; computers, medical, audio-visual and telecom equipment qualify, including system software (application software excluded).",
+  "e": "Mains power is converted by the power-supply unit; computers, medical, audio-visual and telecom equipment qualify, including system software (application software excluded). Full answer: Microprocessor-based equipment working on low-voltage circuits (about ±5 V to ±12 V).",
   "d": "e"
  },
  {
@@ -368,10 +368,10 @@
   "topic": "FLOP",
   "t": "Under IIB's methodology, the FLOP rate is:",
   "o": [
-   "50% of the fire rate",
+   "50% of the fire rate for a 12-month indemnity period",
    "100% of the fire + NatCat rate irrespective of the indemnity period",
-   "Fixed at 1.00‰",
-   "Equal to the EQ rate"
+   "Fixed at 1.00‰ irrespective of the fire rate",
+   "Equal to the EQ rate applicable to the risk"
   ],
   "a": 1,
   "e": "Correct answer: 100% of the fire + NatCat rate irrespective of the indemnity period. FLOP at 100% of the fire and NatCat rate regardless of indemnity period; MLOP at 1.00‰.",
@@ -396,10 +396,10 @@
   "topic": "Extensions",
   "t": "Third-party liability cover under EAR/CAR",
   "o": [
-   "Covers accidents caused by road-licensed vehicles",
-   "Is automatically reinstated after each claim",
+   "Covers accidents caused by road-licensed vehicles at the site",
+   "Is automatically reinstated after each claim without premium",
    "Cannot be reinstated after a claim and cannot be granted during extended maintenance for projects below ₹100 crore",
-   "Covers injury to the contractor's own workmen"
+   "Covers injury to the contractor's own workmen at the site"
   ],
   "a": 2,
   "e": "TPL cannot be reinstated; it is not granted during extended maintenance (project SI below ₹100 crore); it excludes injury to employees of principal/contractor and accidents by road vehicles, vessels or aircraft.",
@@ -439,26 +439,26 @@
   "t": "The condition of average (Condition 10) applies",
   "o": [
    "To the total sum insured as a whole",
-   "Separately to each item of the policy where there are several items",
+   "Separately to each item of the policy",
    "Only to stocks",
    "Only where under-insurance exceeds 15%"
   ],
   "a": 1,
-  "e": "Condition 10: if property is of greater value than the SI the insured bears a rateable proportion; every item, if more than one, is separately subject to the condition.",
+  "e": "Condition 10: if property is of greater value than the SI the insured bears a rateable proportion; every item, if more than one, is separately subject to the condition. Full answer: Separately to each item of the policy where there are several items.",
   "d": "e"
  },
  {
   "n": 33,
   "topic": "IAR",
-  "t": "Assertion (A): An IAR policy cannot be issued for a petrochemical plant.\nReason (R): Risks rateable under the petrochemical tariff are outside the scope of IAR.",
+  "t": "Consider the following statements:\n(I) An IAR policy cannot be issued for a petrochemical plant.\n(II) Risks rateable under the petrochemical tariff are outside the scope of IAR.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"An IAR policy cannot be issued for a petrochemical plant.\" – true; \"Risks rateable under the petrochemical tariff are outside the scope of IAR.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"An IAR policy cannot be issued for a petrochemical plant.\" – true; \"Risks rateable under the petrochemical tariff are outside the scope of IAR.\" – true.",
   "d": "m"
  },
  {
@@ -522,13 +522,13 @@
   "topic": "Mid-term revision",
   "t": "Regarding mid-term revision of sum insured under a fire policy, which statement is correct?",
   "o": [
-   "Increase is charged on pro-rata basis; decrease is refunded on short-period scale",
+   "Increase is charged on pro-rata basis",
    "Increase is charged on short-period scale; decrease is refunded pro-rata",
    "Both increase and decrease are dealt with on short-period scale",
    "Both increase and decrease are dealt with on pro-rata basis"
   ],
   "a": 0,
-  "e": "AIFT GR 11 treats the two directions differently: an increase in sum insured mid-term is charged pro rata for the balance period (the insurer simply carries more risk), while a decrease is refunded on the short-period scale (the insurer has already carried the higher risk, and refund at full pro rata would let insureds cut cover after the risky season). The asymmetry protects against selection.",
+  "e": "AIFT GR 11 treats the two directions differently: an increase in sum insured mid-term is charged pro rata for the balance period (the insurer simply carries more risk), while a decrease is refunded on the short-period scale (the insurer has already carried the higher risk, and refund at full pro rata would let insureds cut cover after the risky season). The asymmetry protects against selection. Full answer: Increase is charged on pro-rata basis; decrease is refunded on short-period scale.",
   "d": "m"
  },
  {
@@ -536,9 +536,9 @@
   "topic": "Machinery loss of profit",
   "t": "Unlike a Fire LOP policy, an MLOP policy permits",
   "o": [
-   "Payment without any time excess",
+   "Payment of the claim without any time excess",
    "Cover without any underlying material damage policy",
-   "Indemnity for loss of market and goodwill",
+   "Indemnity for loss of market and goodwill after the breakdown",
    "Selection of key items of plant and machinery for material damage plus loss of profit cover"
   ],
   "a": 3,
@@ -551,7 +551,7 @@
   "t": "Which of the following is NOT an exclusion under Section I of an Electronic Equipment Insurance policy?",
   "o": [
    "Pre-loaded licensed system software forming part of the computer system",
-   "Aesthetic defects such as scratches on painted surfaces",
+   "Aesthetic defects such as scratches on painted or polished surfaces",
    "Operating media such as lubricating oil and chemicals",
    "Objects made of glass and ceramic sieves"
   ],
@@ -564,10 +564,10 @@
   "topic": "Machinery breakdown",
   "t": "In an MBD partial loss claim, depreciation is deducted",
   "o": [
-   "On the entire machine according to its age",
+   "On the entire machine according to its age at the date of loss",
    "Only on parts with limited life specified by the manufacturer or subject to wear and tear",
-   "On all replaced parts at 10% per year",
-   "Never, under any circumstances"
+   "On all replaced parts at 10% per year of age",
+   "Never, under any circumstances in an MBD claim"
   ],
   "a": 1,
   "e": "Partial loss: cost of restoring the machine to its former state with no depreciation, except for limited-life/wear-and-tear parts; total loss: actual value immediately before the loss.",
@@ -578,10 +578,10 @@
   "topic": "Add-on covers",
   "t": "The Insurance of Additional Expenses of Rent for Alternative Accommodation can be granted to",
   "o": [
-   "Godowns for the period of reconstruction",
-   "Dwellings only for 6 months",
+   "Godowns for the full period of reconstruction",
+   "Dwellings only for a maximum period of 6 months",
    "Non-manufacturing premises only, for a maximum indemnity period of 3 years",
-   "Any industrial risk for up to 12 months"
+   "Any industrial risk for a maximum of 12 months"
   ],
   "a": 2,
   "e": "Conditions: non-manufacturing risks; under the fire policy not CL policy; max indemnity 3 years; non-kutcha buildings; same city; tenant or owner-occupant; owner-occupant must insure building and contents.",
@@ -618,15 +618,15 @@
  {
   "n": 45,
   "topic": "CPM",
-  "t": "Assertion (A): A CPM policy on a tower crane requires the sum insured to be its depreciated value.\nReason (R): Under CPM the sum insured must be the present-day replacement value including freight, duty and erection, otherwise average applies.",
+  "t": "Consider the following statements:\n(I) A CPM policy on a tower crane requires the sum insured to be its depreciated value.\n(II) Under CPM the sum insured must be the present-day replacement value including freight, duty and erection, otherwise average applies.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"A CPM policy on a tower crane requires the sum insured to be its depreciated value.\" – false; \"Under CPM the sum insured must be the present-day replacement value including freight, duty and erection, otherwise average applies.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"A CPM policy on a tower crane requires the sum insured to be its depreciated value.\" – false; \"Under CPM the sum insured must be the present-day replacement value including freight, duty and erection, otherwise average applies.\" – true.",
   "d": "m"
  },
  {
@@ -663,9 +663,9 @@
   "t": "The minimum policy period for an Erection All Risks policy is",
   "o": [
    "1 month erection plus 1 month testing",
-   "3 months",
-   "6 months",
-   "12 months"
+   "3 months including the testing period",
+   "6 months of erection plus 1 month of testing",
+   "12 months of erection plus 3 months of testing"
   ],
   "a": 0,
   "e": "EAR policies are written for the erection period plus a testing and commissioning period, with a minimum of one month erection plus one month testing (\"1E + 1T\"); testing is the riskiest phase, when machinery is first run under load. A CAR policy (civil works, no testing) has a minimum period of three months. Premiums are for the whole project period, not annual.",

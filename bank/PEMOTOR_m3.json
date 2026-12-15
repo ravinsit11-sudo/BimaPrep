@@ -5,8 +5,8 @@
   "t": "When a total loss claim is to be finalised on 'net of salvage' basis, the office should",
   "o": [
    "Obtain a second opinion on salvage value from another independent surveyor",
-   "Dispose of the salvage through the dealer",
-   "Refund the balance premium to the insured",
+   "Dispose of the salvage through the authorised dealer",
+   "Refund the balance premium to the insured on cancellation",
    "Pay the full IDV and take possession of the wreck"
   ],
   "a": 0,
@@ -142,15 +142,15 @@
  {
   "n": 11,
   "topic": "Section 147 goods owner",
-  "t": "Assertion (A): The owner of goods travelling in a truck with his goods is covered under the compulsory TP policy.\nReason (R): Section 147(1) requires the policy to cover death or bodily injury to the owner of the goods or his authorised representative carried in the vehicle.",
+  "t": "Consider the following statements:\n(I) The owner of goods travelling in a truck with his goods is covered under the compulsory TP policy.\n(II) Section 147(1) requires the policy to cover death or bodily injury to the owner of the goods or his authorised representative carried in the vehicle.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true, R explains A; only gratuitous passengers of a goods vehicle are excluded. In short: \"The owner of goods travelling in a truck with his goods is covered under the compulsory TP policy.\" – true; \"Section 147(1) requires the policy to cover death or bodily injury to the owner of the goods or his authorised representative carried in the vehicle.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true, statement II explains statement I; only gratuitous passengers of a goods vehicle are excluded. In short: \"The owner of goods travelling in a truck with his goods is covered under the compulsory TP policy.\" – true; \"Section 147(1) requires the policy to cover death or bodily injury to the owner of the goods or his authorised representative carried in the vehicle.\" – true.",
   "d": "m"
  },
  {
@@ -172,13 +172,13 @@
   "topic": "Lok Adalat",
   "t": "An insurer prefers to settle a weak-defence death claim at a Lok Adalat rather than contest it. The maximum amount the insurer should agree to is:",
   "o": [
-   "Any amount demanded by the claimant, since the award is unappealable",
-   "The compensation computed under Sarla Verma/Pranay Sethi without interest, as a Lok Adalat compromise is a full and final consent settlement",
-   "The hit-and-run amount of ₹2 lakh",
+   "Any amount demanded by the claimant, since the award cannot be appealed",
+   "The compensation computed under Sarla Verma/Pranay Sethi without interest",
+   "The hit-and-run amount of ₹2 lakh fixed under the scheme",
    "The Section 164 fixed amount of ₹5 lakh only"
   ],
   "a": 1,
-  "e": "The trainers' worked example treats the total computed under the judgements (e.g. ₹21,18,000) as the maximum allowable in a Lok Adalat compromise; interest and costs arise only on a contested award.",
+  "e": "The trainers' worked example treats the total computed under the judgements (e.g. ₹21,18,000) as the maximum allowable in a Lok Adalat compromise; interest and costs arise only on a contested award. Full answer: The compensation computed under Sarla Verma/Pranay Sethi without interest, as a Lok Adalat compromise is a full and final consent settlement.",
   "d": "t"
  },
  {
@@ -200,8 +200,8 @@
   "topic": "Motor trade policies",
   "t": "Under IMT 64, an open-air car park adjoining but outside the motor trader's premises can be covered under a Class G policy by",
   "o": [
-   "Charging a flat Rs 150 per car park",
-   "Charging 0.065% on wages",
+   "Charging a flat premium of Rs 150 per car park",
+   "Charging 0.065% on the wages of the employees working there",
    "Charging premium on the full superficial area of the car park",
    "Taking only 50% of the superficial area of the car park for premium calculation"
   ],
@@ -299,9 +299,9 @@
   "t": "A CNG kit worth Rs 60,000 is fitted to a car under a package policy. Extra premium:",
   "o": [
    "Rs 2,400 on OD plus Rs 60 on liability",
-   "Rs 3,000",
-   "Rs 60 only",
-   "5% of OD premium"
+   "Rs 3,000 on OD with no change in the liability premium",
+   "Rs 60 on liability only, the OD premium being unaffected",
+   "5% of the OD premium as an accessories loading"
   ],
   "a": 0,
   "e": "Correct answer: Rs 2,400 on OD plus Rs 60 on liability. 4% of kit value = 2,400 on the OD section and Rs 60 on the Liability Only cover (GR 42).",
@@ -354,7 +354,7 @@
   "topic": "IMT endorsements",
   "t": "A two wheeler package policy is extended under IMT 31 for a rally. During the rally the deductible under Section I is",
   "o": [
-   "Rs 2,500 or the IMT 22 deductible, whichever is higher",
+   "Rs 2,500 or the IMT 22 deductible",
    "nil, as the rally premium replaces the deductible",
    "Rs 100 as per IMT 22",
    "Rs 5,000"
@@ -385,23 +385,23 @@
    "Only occupants of other vehicles",
    "The insured owner",
    "Only pedestrians",
-   "The Government, and the driver and other employees of a transport vehicle"
+   "The Government"
   ],
   "a": 3,
-  "e": "The amended definition of 'third party' in Section 145 includes the Government, the driver and other employees of a transport vehicle, widening the class of persons protected.",
+  "e": "The amended definition of 'third party' in Section 145 includes the Government, the driver and other employees of a transport vehicle, widening the class of persons protected. Full answer: The Government, and the driver and other employees of a transport vehicle.",
   "d": "e"
  },
  {
   "n": 29,
   "topic": "s.149 settlement",
-  "t": "Assertion (A): Where the claimant accepts the insurer's offer under section 149, the Tribunal records the settlement and the insurer pays within 30 days.\nReason (R): Section 149 is the new pre-adjudication settlement procedure introduced in 2019 with the designated officer making an offer within 30 days.",
+  "t": "Consider the following statements:\n(I) Where the claimant accepts the insurer's offer under section 149, the Tribunal records the settlement and the insurer pays within 30 days.\n(II) Section 149 is the new pre-adjudication settlement procedure introduced in 2019 with the designated officer making an offer within 30 days.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains the procedure that leads to the 30-day payment. In short: \"Where the claimant accepts the insurer's offer under section 149, the Tribunal records the settlement and the insurer pays within 30 days.\" – true; \"Section 149 is the new pre-adjudication settlement procedure introduced in 2019 with the designated officer making an offer within 30 days.\" – true.",
   "d": "m"
  },
@@ -411,9 +411,9 @@
   "t": "Under GR-18, a vehicle insured under a policy may be substituted by another vehicle",
   "o": [
    "Of the same class for the balance period with pro-rata premium adjustment",
-   "Of any class on payment of ₹50",
-   "Only at renewal",
-   "Only if the IDV is identical"
+   "Of any class on payment of a flat fee of ₹50",
+   "Only at renewal and not during the policy currency",
+   "Only if the IDV of both vehicles is identical"
   ],
   "a": 0,
   "e": "Substitution is allowed for a vehicle of the same class for the balance period, subject to pro-rata premium adjustment from the date of substitution (IMT-4).",
@@ -439,9 +439,9 @@
   "t": "'Community service' as inserted by Section 2(4A) of the amended Act means:",
   "o": [
    "Unpaid work which a person is required to perform as punishment for an offence under the Act",
-   "Voluntary service by Good Samaritans at accident sites",
-   "Paid work by convicts in road construction",
-   "Service by insurers in settling claims at Lok Adalats"
+   "Voluntary service rendered by Good Samaritans at accident sites",
+   "Paid work by convicts in road construction projects",
+   "Service rendered by insurers in settling claims at Lok Adalats"
   ],
   "a": 0,
   "e": "Section 2(4A) defines community service as unpaid work ordered as punishment for an offence under the MV Act, introduced as an alternative penalty.",
@@ -480,10 +480,10 @@
   "topic": "Limitations case",
   "t": "A private car is used to deliver a shopkeeper's stock to customers for a fee. In an accident the OD claim is:",
   "o": [
-   "Payable – business use is permitted",
-   "Not payable – carriage of goods in connection with trade (other than samples) and use for hire or reward breach the limitations as to use",
-   "Payable on payment of extra premium after the loss",
-   "Payable only for TP"
+   "Payable – use for the business of the insured is permitted",
+   "Not payable – carriage of goods in connection with trade",
+   "Payable on payment of the extra premium after the loss",
+   "Payable only for third party liability and not own damage"
   ],
   "a": 1,
   "e": "Correct answer: Not payable – carriage of goods in connection with trade (other than samples) and use for hire or reward breach the limitations as to use. Both limitations are breached; samples and personal luggage alone are permitted.",
@@ -509,12 +509,12 @@
   "t": "A construction company wants to insure its fork-lift trucks used only inside its plant against damage. It may:",
   "o": [
    "Insure only under a motor package policy",
-   "Take a non-motor (e.g. contractors' plant) policy for damage, though road liability can only be insured under a motor policy",
+   "Take a non-motor",
    "Insure under a fire policy only",
    "Not insure them at all"
   ],
   "a": 1,
-  "e": "Fork-lift trucks are on the list of Class D vehicles for which non-motor cover is permissible for risks other than road liability.",
+  "e": "Fork-lift trucks are on the list of Class D vehicles for which non-motor cover is permissible for risks other than road liability. Full answer: Take a non-motor (e.g. contractors' plant) policy for damage, though road liability can only be insured under a motor policy.",
   "d": "t"
  },
  {
@@ -537,12 +537,12 @@
   "t": "On the death of the holder of a goods carriage permit, the person succeeding to possession of the vehicle may use the permit",
   "o": [
    "only after fresh permit is granted",
-   "for 3 months, provided the RTO is informed within 30 days of the death",
+   "for 3 months",
    "for 30 days only",
    "for 12 months without any intimation"
   ],
   "a": 1,
-  "e": "The MV Act provisions summarised in the study notes allow the successor to use the permit for three months provided the transport authority is informed within 30 days of the permit holder's death.",
+  "e": "The MV Act provisions summarised in the study notes allow the successor to use the permit for three months provided the transport authority is informed within 30 days of the permit holder's death. Full answer: for 3 months, provided the RTO is informed within 30 days of the death.",
   "d": "m"
  },
  {
@@ -649,12 +649,12 @@
   "t": "The Hit and Run Compensation Fund within the Motor Vehicle Accident Fund is sourced from:",
   "o": [
    "The IRDAI's regulatory fund",
-   "The balance under the Solatium Scheme, 1989 and a notified percentage of total third party premium collected by general insurers",
+   "The balance under the Solatium Scheme",
    "Fines collected under Section 185",
    "Contributions of State Governments only"
   ],
   "a": 1,
-  "e": "The Hit and Run Compensation Fund takes the Solatium Scheme balance and a Central Government-notified percentage of TP premium; it is administered by GIC under the supervision of MoRTH.",
+  "e": "The Hit and Run Compensation Fund takes the Solatium Scheme balance and a Central Government-notified percentage of TP premium; it is administered by GIC under the supervision of MoRTH. Full answer: The balance under the Solatium Scheme, 1989 and a notified percentage of total third party premium collected by general insurers.",
   "d": "m"
  },
  {
@@ -665,7 +665,7 @@
    "₹6,000",
    "₹50,000",
    "₹5 lakh",
-   "The amount of liability incurred (unlimited)"
+   "The amount of liability incurred"
   ],
   "a": 3,
   "e": "★ Key fact (repeated across the mocks of this paper). Section 147(2)(a) required cover for 'the amount of liability incurred', i.e. unlimited, whereas clause (b) fixed ₹6,000 for third-party property damage.",
@@ -690,10 +690,10 @@
   "topic": "Defences – s.150(2)",
   "t": "An insured private car is used by its owner in an organised car rally involving speed testing on public roads and crashes into a shop. Under Section 150(2) the insurer:",
   "o": [
-   "Can defend only if the owner had no licence",
+   "Can defend only if the owner did not hold a valid licence",
    "Must pay without any defence as third party property is involved",
    "Can defend on the ground of breach of the condition excluding organised racing and speed testing",
-   "Has no defence, since the owner himself was driving"
+   "Has no defence, since the owner himself was driving the car"
   ],
   "a": 2,
   "e": "Use for organised racing and speed testing is one of the specified use-related breaches that the insurer may plead under s.150(2)(a)(i).",

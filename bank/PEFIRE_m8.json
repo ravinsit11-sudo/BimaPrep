@@ -18,10 +18,10 @@
   "topic": "Contractor's plant & machinery",
   "t": "Which add-on cover is available under a CPM policy?",
   "o": [
-   "Immersion in tidal waters",
-   "Electrical and mechanical breakdown",
+   "Immersion of equipment in tidal waters",
+   "Electrical and mechanical breakdown of equipment",
    "Dismantling of CPM equipment and shifting to a new location",
-   "Loss during ocean transit"
+   "Loss of equipment during ocean transit"
   ],
   "a": 2,
   "e": "CPM add-ons: TPL, surrounding property, debris removal, express/air freight, additional customs duty, underground machines (exclusion K) and dismantling/shifting to a new location.",
@@ -32,13 +32,13 @@
   "topic": "Rating",
   "t": "Risks in a multiple occupancy industrial estate are rated",
   "o": [
-   "Per se, with a rate of ₹1.80‰ on the building if the entire building is insured under one sum insured",
+   "Per se",
    "At the highest rate of all occupancies",
    "At the rate of the majority occupancy",
    "At a flat ₹2.50‰"
   ],
   "a": 0,
-  "e": "AIFT Rule 18: multiple occupancy industrial estates are rated per se; ₹1.80‰ applies to the building when insured as a whole under one SI.",
+  "e": "AIFT Rule 18: multiple occupancy industrial estates are rated per se; ₹1.80‰ applies to the building when insured as a whole under one SI. Full answer: Per se, with a rate of ₹1.80‰ on the building if the entire building is insured under one sum insured.",
   "d": "e"
  },
  {
@@ -61,12 +61,12 @@
   "t": "The Molten Material Spillage extension covers physical damage to insured property caused by spillage of glowing molten material",
   "o": [
    "Including damage to the containers from inside",
-   "Arising without the occurrence of fire, excluding the cost of the molten material itself",
+   "Arising without the occurrence of fire",
    "Only where a fire ensues",
    "Including the value of the molten metal lost"
   ],
   "a": 1,
-  "e": "The extension (the 15th add-on in the notes) covers damage from leakage/spillage of glowing molten material without fire, excluding the molten material and damage to containers unless caused from outside.",
+  "e": "The extension (the 15th add-on in the notes) covers damage from leakage/spillage of glowing molten material without fire, excluding the molten material and damage to containers unless caused from outside. Full answer: Arising without the occurrence of fire, excluding the cost of the molten material itself.",
   "d": "m"
  },
  {
@@ -102,10 +102,10 @@
   "topic": "Claims",
   "t": "Stock worth Rs 40 lakh at a godown is destroyed by fire. The policy schedule mentions only the insured's shop at a different address. The claim is:",
   "o": [
-   "Payable in full",
+   "Payable in full, since the stock belongs to the insured",
    "Not payable – the godown is not a specified location",
-   "Payable at 50%",
-   "Payable if the godown is within 1 km"
+   "Payable at 50% on a non-standard basis",
+   "Payable if the godown is within 1 km of the shop"
   ],
   "a": 1,
   "e": "Fire cover is location-specific; property at an unspecified location is not covered (floater cover would be needed).",
@@ -130,13 +130,13 @@
   "topic": "Machinery breakdown",
   "t": "In a total loss claim under MBD, the amount payable is",
   "o": [
-   "Current new replacement value",
-   "Actual value of the item immediately before the loss, including freight, erection and customs duty if included in the SI, less salvage",
+   "Current new replacement value of the item",
+   "Actual value of the item immediately before the loss",
    "Repair cost of an equivalent machine",
-   "Sum insured of the item"
+   "Sum insured of the item as per the schedule"
   ],
   "a": 1,
-  "e": "Total loss: actual (depreciated) value immediately before the loss plus normal dismantling charges; extra charges for overtime, holidays and express freight are payable only if specifically covered.",
+  "e": "Total loss: actual (depreciated) value immediately before the loss plus normal dismantling charges; extra charges for overtime, holidays and express freight are payable only if specifically covered. Full answer: Actual value of the item immediately before the loss, including freight, erection and customs duty if included in the SI, less salvage.",
   "d": "e"
  },
  {
@@ -144,9 +144,9 @@
   "topic": "Design defect",
   "t": "A reinforcing steel rod (defective part) fails, bringing down the floor, roof and supporting column of a building under CAR. Under DE3 cover,",
   "o": [
-   "Only the floor is payable",
-   "Floor, roof and column are payable",
-   "Nothing is payable",
+   "Only the floor is payable, as it was directly supported",
+   "Floor, roof and column are payable, but not the rod",
+   "Nothing is payable, as all the damage flows from the defect",
    "The floor and roof are payable but not the column or the rod"
   ],
   "a": 3,
@@ -172,10 +172,10 @@
   "topic": "EAR",
   "t": "Erection All Risks insurance is suited to:",
   "o": [
-   "Road construction",
+   "Construction of roads, bridges and dams",
    "Erection and testing of plant and machinery such as power plants and process plants",
-   "Office buildings",
-   "Completed dams"
+   "Construction of office buildings and housing",
+   "Completed dams and other civil structures"
   ],
   "a": 1,
   "e": "Correct answer: Erection and testing of plant and machinery such as power plants and process plants. EAR (also called SCE – storage-cum-erection) covers storage, erection, testing and commissioning of plant.",
@@ -212,15 +212,15 @@
  {
   "n": 16,
   "topic": "FLOP",
-  "t": "Assertion (A): Standing charges such as rent and salaries continue during interruption and are insurable under FLOP.\nReason (R): Standing charges do not reduce in proportion to the reduction in turnover.",
+  "t": "Consider the following statements:\n(I) Standing charges such as rent and salaries continue during interruption and are insurable under FLOP.\n(II) Standing charges do not reduce in proportion to the reduction in turnover.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both true and R explains A; variable charges (raw material, power for production) reduce with output and are excluded from GP.",
+  "a": 2,
+  "e": "variable charges (raw material, power for production) reduce with output and are excluded from GP.",
   "d": "m"
  },
  {
@@ -354,10 +354,10 @@
   "topic": "EEI",
   "t": "Under EEI, cover applies to an item:",
   "o": [
-   "From the date of purchase",
-   "Only after successful completion of its performance/acceptance test, whether at work, at rest or being moved within the premises",
-   "Only while in operation",
-   "Only during AMC visits"
+   "From the date of purchase of the equipment",
+   "Only after successful completion of its performance/acceptance test",
+   "Only while the equipment is in operation",
+   "Only during the annual maintenance visits"
   ],
   "a": 1,
   "e": "Correct answer: Only after successful completion of its performance/acceptance test, whether at work, at rest or being moved within the premises. IC-77 definition of attachment of cover.",
@@ -368,9 +368,9 @@
   "topic": "Terrorism",
   "t": "Terrorism cover under the fire policy in India is:",
   "o": [
-   "Always included free",
-   "An add-on at rates set by the Indian Market Terrorism Risk Insurance Pool (in-built under the Bharat Laghu/Sookshma and Griha products)",
-   "Not available",
+   "Always included free of premium in the fire policy",
+   "An add-on at rates set by the Indian Market Terrorism Risk Insurance Pool",
+   "Not available under the fire policy in India",
    "Available only through GIC Re directly"
   ],
   "a": 1,
@@ -453,12 +453,12 @@
   "t": "A property under construction becomes a fire risk:",
   "o": [
    "From the start of construction",
-   "On completion and handing over, when the engineering (CAR/EAR) cover ends",
+   "On completion and handing over",
    "After the first renewal",
    "Never"
   ],
   "a": 1,
-  "e": "Engineering project policies cover the construction/erection period; the completed asset moves to fire and annual engineering covers.",
+  "e": "Engineering project policies cover the construction/erection period; the completed asset moves to fire and annual engineering covers. Full answer: On completion and handing over, when the engineering (CAR/EAR) cover ends.",
   "d": "m"
  },
  {
@@ -480,10 +480,10 @@
   "topic": "Conditions",
   "t": "Condition 1 of the SFSP policy makes the policy voidable in the event of",
   "o": [
-   "Non-payment of reinstatement premium",
+   "Non-payment of the reinstatement premium after a claim",
    "Misrepresentation, mis-description or non-disclosure of any material particular",
-   "Alteration of trade",
-   "Delay in reporting a claim"
+   "Alteration of the trade carried on at the premises",
+   "Delay in reporting a claim to the insurer"
   ],
   "a": 1,
   "e": "Condition 1: voidable for misrepresentation, mis-description or non-disclosure; Condition 3 deals with alteration of risk.",
@@ -564,13 +564,13 @@
   "topic": "Exclusions",
   "t": "Loss to electrical machines or apparatus arising from over-running, excessive pressure, short circuit or leakage of electricity 'from whatever cause (lightning included)' is excluded under SFSP, but:",
   "o": [
-   "Fire resulting therefrom is also excluded",
-   "The exclusion applies only to the particular machine so affected – resultant fire damage to other property is covered",
-   "Only lightning damage is covered",
-   "The whole plant is excluded"
+   "Fire resulting from the electrical fault is also excluded",
+   "The exclusion applies only to the particular machine so affected",
+   "Only damage by lightning to the machine is covered",
+   "The whole electrical plant is excluded from cover"
   ],
   "a": 1,
-  "e": "The electrical exclusion applies only to the particular machine in which the breakdown occurs; consequential fire damage to other property is covered.",
+  "e": "The electrical exclusion applies only to the particular machine in which the breakdown occurs; consequential fire damage to other property is covered. Full answer: The exclusion applies only to the particular machine so affected – resultant fire damage to other property is covered.",
   "d": "m"
  },
  {
@@ -579,9 +579,9 @@
   "t": "Damage caused to insured property by the pressure waves of an aircraft travelling at supersonic speed is",
   "o": [
    "Excluded under the Aircraft Damage peril",
-   "Covered under Explosion",
-   "Covered under Impact Damage",
-   "Covered under Aircraft Damage"
+   "Covered under the Explosion peril of the policy",
+   "Covered under the Impact Damage peril of the policy",
+   "Covered under the Aircraft Damage peril of the policy"
   ],
   "a": 0,
   "e": "Aircraft Damage covers loss caused by aircraft, other aerial or space devices and articles dropped therefrom, excluding damage caused by pressure waves.",
@@ -592,10 +592,10 @@
   "topic": "CAR",
   "t": "A Contractor's All Risks policy is appropriate when:",
   "o": [
-   "Plant erection exceeds 50% of the contract value",
+   "Plant erection exceeds 50% of the total contract value",
    "Civil engineering work exceeds 50% of the total contract value",
-   "The project is below Rs 1 crore",
-   "The project is overseas"
+   "The total project value is below Rs 1 crore",
+   "The project is executed outside India"
   ],
   "a": 1,
   "e": "CAR for civil-dominant projects (roads, dams, bridges, buildings); EAR/MCE for plant erection; CW combines both.",
@@ -606,10 +606,10 @@
   "topic": "Tariff rules",
   "t": "Under the fire policy, cover for stocks temporarily removed to another premises for a trade purpose is available under SFSP by:",
   "o": [
-   "In-built cover up to 10% of SI",
+   "In-built cover up to 10% of the sum insured on stock",
    "Add-on temporary removal of stocks cover",
-   "The floater clause only",
-   "Not available at all"
+   "The floater clause attached to the policy",
+   "Not available under any form of fire policy"
   ],
   "a": 1,
   "e": "Correct answer: Add-on temporary removal of stocks cover. Temporary removal of stocks is an add-on under SFSP; it is in-built (up to 10%) under Bharat Laghu/Sookshma.",
@@ -676,10 +676,10 @@
   "topic": "Claims",
   "t": "For a repairable loss under a CAR policy, the insurer's liability is:",
   "o": [
-   "The sum insured of the item",
-   "Cost of repairs to restore the property to its pre-loss condition less salvage, subject to the excess",
-   "Replacement value new",
-   "Market value"
+   "The sum insured of the item as per the schedule",
+   "Cost of repairs to restore the property to its pre-loss condition less salvage",
+   "The replacement value of the item as new",
+   "The market value of the item at the date of loss"
   ],
   "a": 1,
   "e": "Correct answer: Cost of repairs to restore the property to its pre-loss condition less salvage, subject to the excess. Immediate notification of all incidents is essential for claims control.",

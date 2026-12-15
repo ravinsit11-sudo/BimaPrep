@@ -18,13 +18,13 @@
   "topic": "Death of insured",
   "t": "The insured died on 5 January. His car met with an accident on 20 February while being driven by his son with a valid licence, before the policy was transferred. The OD claim should be",
   "o": [
-   "Paid only after the policy expires",
-   "Paid on non-standard basis at 75%",
+   "Paid only after the policy expires and the estate is settled",
+   "Paid on a non-standard basis at 75% of the assessed loss",
    "Rejected, as the insured was dead on the date of loss",
-   "Paid to the legal heir on production of the required papers, the loss being within three months of death"
+   "Paid to the legal heir on production of the required papers"
   ],
   "a": 3,
-  "e": "The policy continues for the legal heirs for three months after death; claims in that period are payable to the legal heir on production of papers (death certificate, succession proof, transfer application).",
+  "e": "The policy continues for the legal heirs for three months after death; claims in that period are payable to the legal heir on production of papers (death certificate, succession proof, transfer application). Full answer: Paid to the legal heir on production of the required papers, the loss being within three months of death.",
   "d": "m"
  },
  {
@@ -62,11 +62,11 @@
   "o": [
    "Everything as per Sarla Verma, which supersedes Pranay Sethi",
    "Whichever judgement yields the higher compensation",
-   "Multiplier as per Sarla Verma (Column 4 table); personal expenses, future prospects and conventional heads as standardised in Pranay Sethi",
+   "Multiplier as per Sarla Verma",
    "Multiplier as per Pranay Sethi; deductions as per Second Schedule"
   ],
   "a": 2,
-  "e": "Pranay Sethi retained the Sarla Verma multiplier table (Column 4) and standardised future prospects (extending them to self-employed), personal-expense deductions and conventional heads.",
+  "e": "Pranay Sethi retained the Sarla Verma multiplier table (Column 4) and standardised future prospects (extending them to self-employed), personal-expense deductions and conventional heads. Full answer: Multiplier as per Sarla Verma (Column 4 table); personal expenses, future prospects and conventional heads as standardised in Pranay Sethi.",
   "d": "t"
  },
  {
@@ -102,10 +102,10 @@
   "topic": "Discounts",
   "t": "If Automobile Association membership is cancelled during the policy currency, the insurer should",
   "o": [
-   "Ignore it till renewal",
+   "Ignore it till the next renewal of the policy",
    "Recover the discount on a pro-rata basis",
-   "Cancel the policy",
-   "Recover the full discount"
+   "Cancel the policy and issue a fresh one without the discount",
+   "Recover the full discount allowed for the whole year"
   ],
   "a": 1,
   "e": "GR-28: discount is allowed pro-rata for mid-term membership and recovered pro-rata if membership is cancelled mid-term.",
@@ -131,12 +131,12 @@
   "t": "Under section 166, an application for compensation before the Claims Tribunal may be made by:",
   "o": [
    "Only the police",
-   "The injured person, the owner of damaged property, the legal representatives of a deceased victim, or an agent duly authorised by any of them",
+   "The injured person",
    "Only the insurer",
    "Only the vehicle owner"
   ],
   "a": 1,
-  "e": "The Tribunal is a victim's forum, so standing is wide. The 2019 amendment also allowed the police report under section 159 to be treated as an application, so that a claim can be initiated without the victim filing one. Applications must now be made within six months of the accident, a limitation restored by the amendment.",
+  "e": "The Tribunal is a victim's forum, so standing is wide. The 2019 amendment also allowed the police report under section 159 to be treated as an application, so that a claim can be initiated without the victim filing one. Applications must now be made within six months of the accident, a limitation restored by the amendment. Full answer: The injured person, the owner of damaged property, the legal representatives of a deceased victim, or an agent duly authorised by any of them.",
   "d": "e"
  },
  {
@@ -170,14 +170,14 @@
  {
   "n": 13,
   "topic": "Gratuitous passenger",
-  "t": "Assertion (A): A friend given a free lift in a goods truck is covered under the truck's Act-only policy.\nReason (R): Section 147 excludes gratuitous passengers of a goods-carrying vehicle from the compulsory cover.",
+  "t": "Consider the following statements:\n(I) A friend given a free lift in a goods truck is covered under the truck's Act-only policy.\n(II) Section 147 excludes gratuitous passengers of a goods-carrying vehicle from the compulsory cover.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. A false, R true (wider cover needs IMT 37/37A). In short: \"A friend given a free lift in a goods truck is covered under the truck's Act-only policy.\" – false; \"Section 147 excludes gratuitous passengers of a goods-carrying vehicle from the compulsory cover.\" – true.",
   "d": "m"
  },
@@ -228,10 +228,10 @@
   "topic": "Golden hour scheme – amount",
   "t": "Under the Cashless Treatment of Road Accident Victims Scheme 2025 notified under section 162, a road accident victim is entitled to cashless treatment at designated hospitals up to:",
   "o": [
-   "₹50,000 for 3 days",
+   "₹50,000 per victim for a maximum of 3 days",
    "₹1.5 lakh per victim for a maximum of 7 days from the date of the accident",
-   "₹5 lakh for 30 days",
-   "Unlimited"
+   "₹5 lakh per victim for a maximum of 30 days",
+   "Unlimited amount for the whole period of treatment"
   ],
   "a": 1,
   "e": "The scheme, framed after the Supreme Court's direction in S. Rajaseekaran v Union of India (January 2025), gives every road accident victim – whatever the vehicle or road – cashless treatment up to ₹1.5 lakh for up to 7 days. Amounts paid are later adjusted against the MACT award (insured vehicle) or the hit-and-run compensation (unknown vehicle). It is funded through the Motor Vehicle Accident Fund.",
@@ -256,13 +256,13 @@
   "topic": "Commercial vehicles",
   "t": "A stage carriage bus has had seats removed to create goods space, reducing its licensed seating capacity by 30%. For rating, the case",
   "o": [
-   "must be referred to the TAC for special rating as the 20% limit is exceeded",
+   "must be referred to the TAC for special rating",
    "is rated as a goods carrying vehicle under Class A",
    "is rated under Class D",
    "is rated as a normal bus of similar size under Class C"
   ],
   "a": 0,
-  "e": "Public passenger vehicles with goods space are rated as a normal bus of similar size under Class C provided the seating capacity is not reduced by more than 20%; beyond that the case is referred to the TAC for special rating.",
+  "e": "Public passenger vehicles with goods space are rated as a normal bus of similar size under Class C provided the seating capacity is not reduced by more than 20%; beyond that the case is referred to the TAC for special rating. Full answer: must be referred to the TAC for special rating as the 20% limit is exceeded.",
   "d": "m"
  },
  {
@@ -286,11 +286,11 @@
   "o": [
    "Abolished the pay-and-recover principle",
    "Fixed the multiplier table for injury cases",
-   "Reaffirmed Mukund Dewangan – an LMV licence suffices for transport vehicles of GVW up to 7,500 kg without separate endorsement",
+   "Reaffirmed Mukund Dewangan",
    "Overruled Mukund Dewangan and mandated a transport endorsement for all commercial vehicles"
   ],
   "a": 2,
-  "e": "Rambha Devi upheld Mukund Dewangan, confirming that no separate transport endorsement is needed for LMV-class transport vehicles.",
+  "e": "Rambha Devi upheld Mukund Dewangan, confirming that no separate transport endorsement is needed for LMV-class transport vehicles. Full answer: Reaffirmed Mukund Dewangan – an LMV licence suffices for transport vehicles of GVW up to 7,500 kg without separate endorsement.",
   "d": "e"
  },
  {
@@ -298,10 +298,10 @@
   "topic": "Class G negative",
   "t": "Which is NOT a feature of a Motor Trade Internal Risks (Class G) policy?",
   "o": [
-   "OD limit Rs 50,000 any one accident",
-   "No depreciation on replaced parts",
+   "Own damage limit of Rs 50,000 any one accident",
+   "No depreciation on replaced parts of new vehicles",
    "Premium based on number of trade certificates",
-   "Excess as per GR 40"
+   "Compulsory excess as per GR 40"
   ],
   "a": 2,
   "e": "Class G premium is based on area occupied and a percentage of wages; trade certificates/drivers are the Class F basis.",
@@ -313,9 +313,9 @@
   "t": "A learner's licence for a transport vehicle can be issued only if the applicant",
   "o": [
    "Has held an LMV licence for at least one year",
-   "Is above 25 years of age",
-   "Has passed a medical test alone",
-   "Holds a conductor's licence"
+   "Is above 25 years of age and medically fit",
+   "Has passed a medical test alone, without any licence",
+   "Holds a conductor's licence for a stage carriage"
   ],
   "a": 0,
   "e": "Section 7 bars a transport vehicle learner's licence unless the applicant has held an LMV driving licence for at least one year.",
@@ -366,14 +366,14 @@
  {
   "n": 27,
   "topic": "Interest",
-  "t": "Assertion (A): Interest on an MACT award runs from the date of the accident.\nReason (R): Section 171 allows simple interest from a date not earlier than the date of making the claim.",
+  "t": "Consider the following statements:\n(I) Interest on an MACT award runs from the date of the accident.\n(II) Section 171 allows simple interest from a date not earlier than the date of making the claim.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. A false, R true. In short: \"Interest on an MACT award runs from the date of the accident.\" – false; \"Section 171 allows simple interest from a date not earlier than the date of making the claim.\" – true.",
   "d": "m"
  },
@@ -384,11 +384,11 @@
   "o": [
    "The amended version dispenses with the certificate of insurance",
    "Only the un-amended version requires an authorised insurer",
-   "Both the old and the amended sub-section (1)(a) require issue by an authorised insurer",
+   "Both the old and the amended sub-section",
    "The amended version requires issue by a public-sector insurer"
   ],
   "a": 2,
-  "e": "Both versions retain clause (1)(a) requiring an authorised insurer and sub-section (3) requiring a certificate of insurance.",
+  "e": "Both versions retain clause (1)(a) requiring an authorised insurer and sub-section (3) requiring a certificate of insurance. Full answer: Both the old and the amended sub-section (1)(a) require issue by an authorised insurer.",
   "d": "e"
  },
  {
@@ -410,9 +410,9 @@
   "topic": "IMT endorsements",
   "t": "IMT 14 (use of vehicle confined to sites) is applicable to",
   "o": [
-   "passenger vehicles operating inside airports",
+   "passenger vehicles operating inside airports and ports",
    "private cars used inside gated residential colonies",
-   "all classes of vehicles including two wheelers",
+   "all classes of vehicles including two wheelers used on any site",
    "goods carrying vehicles used on sites to which the public have no general right of access and which are not required to be registered under the MV Act"
   ],
   "a": 3,
@@ -424,13 +424,13 @@
   "topic": "IMT endorsements",
   "t": "What is the difference between IMT 36 and IMT 44 (indemnity to hirer under a package policy)?",
   "o": [
-   "IMT 36 is free while IMT 44 costs 1.5% of IDV",
-   "IMT 36 covers OD only and IMT 44 covers TP only",
-   "IMT 36 indemnifies the hirer only for loss arising from negligence of the insured or his employees, while IMT 44 extends to negligence of the owner or the hirer",
-   "IMT 36 applies to two wheelers and IMT 44 to cars"
+   "IMT 36 is granted free while IMT 44 costs 1.5% of the IDV",
+   "IMT 36 covers own damage only and IMT 44 covers third party liability only",
+   "IMT 36 indemnifies the hirer only for loss arising from negligence of the insured or his employees",
+   "IMT 36 applies to two wheelers and IMT 44 to private cars"
   ],
   "a": 2,
-  "e": "IMT 36 indemnifies the hirer against loss, damage and liability arising by reason of the negligence of the insured or his employees; IMT 44 (package) and IMT 45 (liability only) indemnify the hirer for liability arising while let on hire including the hirer's own negligence, on additional premium.",
+  "e": "IMT 36 indemnifies the hirer against loss, damage and liability arising by reason of the negligence of the insured or his employees; IMT 44 (package) and IMT 45 (liability only) indemnify the hirer for liability arising while let on hire including the hirer's own negligence, on additional premium. Full answer: IMT 36 indemnifies the hirer only for loss arising from negligence of the insured or his employees, while IMT 44 extends to negligence of the owner or the hirer.",
   "d": "m"
  },
  {
@@ -480,9 +480,9 @@
   "topic": "MV Act definitions",
   "t": "'Aggregator' under Section 2(1A) of the amended MV Act means",
   "o": [
-   "A transport company owning more than 50 vehicles",
-   "A State Transport Undertaking",
-   "A fleet insurance broker",
+   "A transport company owning and operating more than 50 vehicles",
+   "A State Transport Undertaking operating stage carriages",
+   "A fleet insurance broker arranging cover for taxi operators",
    "A digital intermediary connecting passengers with drivers"
   ],
   "a": 3,
@@ -494,13 +494,13 @@
   "topic": "MV Act s.147 – Cover note",
   "t": "A cover note expired on 15 September without a policy being issued. The branch informs the RTO on 25 September. Has Section 147 been complied with?",
   "o": [
-   "Yes, as no time limit is prescribed",
-   "No, as intimation should have gone to IRDAI",
-   "Yes, since intimation was within 30 days",
-   "No, as the intimation had to be made within 7 days of expiry, i.e. by 22 September"
+   "Yes, as no time limit is prescribed for the intimation",
+   "No, as the intimation should have been sent to IRDAI",
+   "Yes, since the intimation was made within 30 days",
+   "No, as the intimation had to be made within 7 days of expiry"
   ],
   "a": 3,
-  "e": "The insurer must notify the registering authority within seven days of expiry of the cover note's validity; 25 September is beyond the 22 September deadline.",
+  "e": "The insurer must notify the registering authority within seven days of expiry of the cover note's validity; 25 September is beyond the 22 September deadline. Full answer: No, as the intimation had to be made within 7 days of expiry, i.e. by 22 September.",
   "d": "m"
  },
  {
@@ -522,9 +522,9 @@
   "topic": "General Regulations",
   "t": "Under GR-26, when a certificate of insurance is lost, the fresh certificate issued is to be",
   "o": [
-   "Issued without any declaration",
-   "Issued only through the RTO",
-   "Valid for 60 days only",
+   "Issued without any declaration from the insured",
+   "Issued only through the registering authority",
+   "Valid for 60 days only from the date of issue",
    "Marked 'duplicate' after obtaining a declaration on circumstances of loss"
   ],
   "a": 3,
@@ -608,7 +608,7 @@
   "o": [
    "the policy period is extended for the lay-up period against payment of the proportionate premium for fire and/or theft cover",
    "a cash refund of the lay-up premium is paid to the insured",
-   "the policy is cancelled and re-issued after the lay-up",
+   "the policy is cancelled and re-issued after the lay-up period",
    "the lay-up premium is deducted from the next renewal premium"
   ],
   "a": 0,
@@ -649,7 +649,7 @@
   "t": "On the death of an individual insured, the motor policy remains valid in favour of the legal heirs for",
   "o": [
    "30 days or expiry, whichever is earlier",
-   "3 months or expiry, whichever is earlier",
+   "3 months or expiry",
    "6 months irrespective of expiry",
    "Till expiry of the policy"
   ],
@@ -676,10 +676,10 @@
   "topic": "CCPA negative",
   "t": "Which power does the CCPA NOT have?",
   "o": [
-   "Order recall of goods",
-   "Impose penalty for misleading advertisements",
+   "Order the recall of goods that are dangerous or unsafe",
+   "Impose penalty on manufacturers for misleading advertisements",
    "Decide individual consumer complaints on merits",
-   "File class-action complaints"
+   "File class-action complaints on behalf of consumers"
   ],
   "a": 2,
   "e": "Adjudication of complaints is for the Commissions; CCPA is the regulator with investigation, recall, refund, licence and penalty powers.",

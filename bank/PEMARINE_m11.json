@@ -5,12 +5,12 @@
   "t": "AVN 48B is:",
   "o": [
    "A hull policy form",
-   "The standard war, hijacking and other perils exclusion clause attached to aviation policies, whose excluded perils are then reinstated by separate war covers (hull war policy and AVN 52 for liability)",
+   "The standard war",
    "A passenger ticket",
    "A reinsurance treaty"
   ],
   "a": 1,
-  "e": "Reading the clause numbers in sequence helps: AVN 1C is the policy form, AVN 48B excludes war and allied perils, AVN 52 (in its E/F/G variants) writes back liability for those perils up to a sub-limit, and AVN 38B is the nuclear exclusion. Examiners ask the function of each clause, not its text.",
+  "e": "Reading the clause numbers in sequence helps: AVN 1C is the policy form, AVN 48B excludes war and allied perils, AVN 52 (in its E/F/G variants) writes back liability for those perils up to a sub-limit, and AVN 38B is the nuclear exclusion. Examiners ask the function of each clause, not its text. Full answer: The standard war, hijacking and other perils exclusion clause attached to aviation policies, whose excluded perils are then reinstated by separate war covers (hull war policy and AVN 52 for liability).",
   "d": "t"
  },
  {
@@ -35,11 +35,11 @@
   "o": [
    "₹2.2 lakh",
    "₹1.5 lakh",
-   "₹2 lakh, the full contribution",
+   "₹2 lakh",
    "₹1.82 lakh"
   ],
   "a": 2,
-  "e": "Contribution = 4% of ₹50 lakh = ₹2 lakh; the insured value exceeds the contributory value, so the insurer pays the contribution in full (not more).",
+  "e": "Contribution = 4% of ₹50 lakh = ₹2 lakh; the insured value exceeds the contributory value, so the insurer pays the contribution in full (not more). Full answer: ₹2 lakh, the full contribution.",
   "d": "t"
  },
  {
@@ -191,15 +191,15 @@
  {
   "n": 14,
   "topic": "Aviation basics",
-  "t": "Assertion (A): Airline risks are placed with many insurers on a subscription basis.\nReason (R): A single airline catastrophe can exceed the capacity of one insurer and the law of large numbers does not operate well for airlines.",
+  "t": "Consider the following statements:\n(I) Airline risks are placed with many insurers on a subscription basis.\n(II) A single airline catastrophe can exceed the capacity of one insurer and the law of large numbers does not operate well for airlines.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Airline risks are placed with many insurers on a subscription basis.\" – true; \"A single airline catastrophe can exceed the capacity of one insurer and the law of large numbers does not operate well for airlines.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Airline risks are placed with many insurers on a subscription basis.\" – true; \"A single airline catastrophe can exceed the capacity of one insurer and the law of large numbers does not operate well for airlines.\" – true.",
   "d": "m"
  },
  {
@@ -237,12 +237,12 @@
   "t": "The Carriage by Air Act 1972 applies the Montreal Convention rules to domestic carriage within India:",
   "o": [
    "Never",
-   "By Central Government notification, with modifications and limits specified in the notification, so that domestic passengers get comparable protection",
+   "By Central Government notification",
    "Only for international passengers",
    "Only for cargo"
   ],
   "a": 1,
-  "e": "Section 8 of the Act allows the Government to extend the Convention regime to domestic carriage; a 2014 notification applied the Montreal rules to domestic flights with the same two-tier liability. Thus airline liability insurance in India responds on similar principles for domestic and international sectors.",
+  "e": "Section 8 of the Act allows the Government to extend the Convention regime to domestic carriage; a 2014 notification applied the Montreal rules to domestic flights with the same two-tier liability. Thus airline liability insurance in India responds on similar principles for domestic and international sectors. Full answer: By Central Government notification, with modifications and limits specified in the notification, so that domestic passengers get comparable protection.",
   "d": "m"
  },
  {
@@ -294,13 +294,13 @@
   "topic": "Marine hull",
   "t": "A fishing trawler insured under the Institute Fishing Vessel Clauses collides with another trawler and is held fully liable for damage of ₹8 lakh. The hull policy pays",
   "o": [
-   "₹8 lakh, as the clauses give 4/4ths collision liability",
+   "₹8 lakh",
    "₹6 lakh, as collision liability is 3/4ths",
    "₹4 lakh",
    "Nothing, collision liability being a P&I risk"
   ],
   "a": 0,
-  "e": "The Fishing Vessel Clauses provide full (4/4ths) collision liability, unlike the 3/4ths under ITC Hulls, since fishing vessel owners generally have no P&I cover.",
+  "e": "The Fishing Vessel Clauses provide full (4/4ths) collision liability, unlike the 3/4ths under ITC Hulls, since fishing vessel owners generally have no P&I cover. Full answer: ₹8 lakh, as the clauses give 4/4ths collision liability.",
   "d": "m"
  },
  {
@@ -367,13 +367,13 @@
   "topic": "Marine hull",
   "t": "A fishing vessel insured under a hull policy loses its nets and fishing gear at sea during fishing operations. The claim is",
   "o": [
-   "Generally not payable, as loss of nets and gear while in use at sea is excluded under fishing vessel clauses",
+   "Generally not payable",
    "Payable under the 4/4ths collision clause",
    "Payable as general average",
    "Payable as sue and labour"
   ],
   "a": 0,
-  "e": "Fishing vessel clauses cover nets and gear only in limited circumstances (e.g. on board when the vessel is lost); loss of gear during fishing operations is a trade risk and is excluded.",
+  "e": "Fishing vessel clauses cover nets and gear only in limited circumstances (e.g. on board when the vessel is lost); loss of gear during fishing operations is a trade risk and is excluded. Full answer: Generally not payable, as loss of nets and gear while in use at sea is excluded under fishing vessel clauses.",
   "d": "m"
  },
  {
@@ -440,10 +440,10 @@
   "topic": "Reinsurance & fraud",
   "t": "Under a marine open cover for reinsurance, the underwriter:",
   "o": [
-   "Examines each shipment",
+   "Examines each shipment before accepting it",
    "Automatically accepts all shipments within scope up to an agreed amount per vessel/conveyance",
-   "Accepts only hull risks",
-   "Accepts only total-loss risks"
+   "Accepts only hull risks of the ceding company",
+   "Accepts only total-loss risks on cargo"
   ],
   "a": 1,
   "e": "Correct answer: Automatically accepts all shipments within scope up to an agreed amount per vessel/conveyance. Hull reinsurance is placed per vessel/fleet, mainly facultative on TLO terms.",
@@ -483,13 +483,13 @@
   "topic": "Sue and labour",
   "t": "The \"sue and labour\" (duty of assured / minimising losses) clause requires the assured to:",
   "o": [
-   "Sue the carrier before claiming",
-   "Take reasonable measures to avert or minimise a loss covered by the insurance, and the insurer reimburses the reasonable expenses so incurred in addition to the claim",
-   "Pay all legal costs",
-   "Abandon the cargo"
+   "Sue the carrier before lodging a claim on the insurer",
+   "Take reasonable measures to avert or minimise a loss covered by the insurance",
+   "Pay all the legal costs of recovery from third parties",
+   "Abandon the cargo to the insurer without delay"
   ],
   "a": 1,
-  "e": "Reconditioning wet cargo, re-bagging spilled goods or forwarding goods from an intermediate port after the carrier abandons the voyage are sue-and-labour expenses, recoverable even if they push the total above the sum insured. The clause (ICC Clause 16) also obliges the assured to preserve rights against carriers and bailees.",
+  "e": "Reconditioning wet cargo, re-bagging spilled goods or forwarding goods from an intermediate port after the carrier abandons the voyage are sue-and-labour expenses, recoverable even if they push the total above the sum insured. The clause (ICC Clause 16) also obliges the assured to preserve rights against carriers and bailees. Full answer: Take reasonable measures to avert or minimise a loss covered by the insurance, and the insurer reimburses the reasonable expenses so incurred in addition to the claim.",
   "d": "e"
  },
  {
@@ -499,11 +499,11 @@
   "o": [
    "General Average clause",
    "Both to Blame Collision clause",
-   "Duty of Assured (minimising losses) clause",
+   "Duty of Assured",
    "Transhipment by sea craft clause"
   ],
   "a": 2,
-  "e": "ICC (Air) follow ICC (A) but omit the General Average and Both to Blame Collision clauses as these are sea concepts; the duty of assured, not-to-inure, waiver and other clauses remain.",
+  "e": "ICC (Air) follow ICC (A) but omit the General Average and Both to Blame Collision clauses as these are sea concepts; the duty of assured, not-to-inure, waiver and other clauses remain. Full answer: Duty of Assured (minimising losses) clause.",
   "d": "e"
  },
  {
@@ -511,10 +511,10 @@
   "topic": "Subsidiary interests",
   "t": "War and strikes risks on Indian-flag vessels are insured under:",
   "o": [
-   "ITC-Hulls",
+   "ITC-Hulls 1.10.83 attached to the hull policy",
    "The Government War Risks Insurance Scheme administered by GIC",
-   "P&I Clubs",
-   "Lloyd's only"
+   "P&I Clubs of which the owners are members",
+   "Lloyd's of London only"
   ],
   "a": 1,
   "e": "Correct answer: The Government War Risks Insurance Scheme administered by GIC. Policies can be issued by public and private insurers under the scheme.",
@@ -540,10 +540,10 @@
   "topic": "Assignment of policies",
   "t": "Which marine policies are made non-assignable by an express condition printed in the policy?",
   "o": [
-   "Only the Increased Value policy",
+   "Only the Increased Value policy and not the Duty policy",
    "Both the Increased Value policy and the Duty policy",
-   "Only the Duty policy",
-   "Specific voyage policy and open policy certificate"
+   "Only the Duty policy and not the Increased Value policy",
+   "Specific voyage policies and open policy certificates"
   ],
   "a": 1,
   "e": "Marine policies are freely assignable under the MIA, but Duty and Increased Value policies carry an express condition that they are not assignable because they are issued only to the importer who actually pays duty / suffers the increased value loss.",
@@ -554,8 +554,8 @@
   "topic": "Types of cargo policies",
   "t": "An Indian importer buys on CIF terms; the overseas seller's policy is on ICC (C) only. The importer wants protection against rain-water damage and TPND without duplicating the seller's cover. The appropriate cover is",
   "o": [
-   "A second CIF policy on ICC (A) in India",
-   "A duty insurance policy",
+   "A second CIF policy on ICC (A) terms taken in India",
+   "A duty insurance policy on the imported goods",
    "Buyer's contingency (difference in conditions) insurance",
    "Seller's interest contingency insurance"
   ],
@@ -641,13 +641,13 @@
   "topic": "Marine – maritime fraud",
   "t": "A common form of maritime fraud involving documents is:",
   "o": [
-   "General average",
-   "Presenting forged or back-dated bills of lading for goods never shipped, to obtain payment under a letter of credit or to claim on cargo insurance",
-   "Jettison",
-   "Salvage award"
+   "Declaring a general average when no sacrifice was made",
+   "Presenting forged or back-dated bills of lading for goods never shipped",
+   "Jettisoning cargo to lighten the vessel in heavy weather",
+   "Claiming a salvage award for services actually rendered"
   ],
   "a": 1,
-  "e": "Documentary fraud exploits the fact that banks deal in documents, not goods. Other frauds include scuttling over-insured vessels, phantom ships, cargo substitution and deviation to sell cargo. Underwriters guard against them through due diligence on assureds, vessels (age, class, flag) and the plausibility of voyage and value.",
+  "e": "Documentary fraud exploits the fact that banks deal in documents, not goods. Other frauds include scuttling over-insured vessels, phantom ships, cargo substitution and deviation to sell cargo. Underwriters guard against them through due diligence on assureds, vessels (age, class, flag) and the plausibility of voyage and value. Full answer: Presenting forged or back-dated bills of lading for goods never shipped, to obtain payment under a letter of credit or to claim on cargo insurance.",
   "d": "m"
  },
  {
@@ -655,13 +655,13 @@
   "topic": "Open policy",
   "t": "The 'basis of valuation' clause in an open policy normally fixes the insured value of each declaration as",
   "o": [
-   "Invoice value only",
-   "Market value at destination",
-   "FOB value plus freight",
-   "Invoice (CIF) value plus an agreed percentage, usually 10%, for profit and incidentals"
+   "Invoice value only without any addition",
+   "Market value of the goods at destination",
+   "FOB value plus the freight actually paid",
+   "Invoice (CIF) value plus an agreed percentage"
   ],
   "a": 3,
-  "e": "Declarations are valued at CIF + 10% (or another agreed percentage); this avoids arguments on valuation and reflects the agreed-value nature of marine cargo policies.",
+  "e": "Declarations are valued at CIF + 10% (or another agreed percentage); this avoids arguments on valuation and reflects the agreed-value nature of marine cargo policies. Full answer: Invoice (CIF) value plus an agreed percentage, usually 10%, for profit and incidentals.",
   "d": "m"
  },
  {
@@ -681,15 +681,15 @@
  {
   "n": 48,
   "topic": "ICC exclusions",
-  "t": "Assertion (A): Damage due to insufficient packing done by the assured before the insurance attaches is excluded.\nReason (R): Clause 4.3 treats packing done by the assured or their employees before attachment as within the exclusion.",
+  "t": "Consider the following statements:\n(I) Damage due to insufficient packing done by the assured before the insurance attaches is excluded.\n(II) Clause 4.3 treats packing done by the assured or their employees before attachment as within the exclusion.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Damage due to insufficient packing done by the assured before the insurance attaches is excluded.\" – true; \"Clause 4.3 treats packing done by the assured or their employees before attachment as within the exclusion.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Damage due to insufficient packing done by the assured before the insurance attaches is excluded.\" – true; \"Clause 4.3 treats packing done by the assured or their employees before attachment as within the exclusion.\" – true.",
   "d": "m"
  },
  {
@@ -716,7 +716,7 @@
    "The claim for damage to the consignment due to unseaworthiness of the vessel is not admissible under the policy",
    "The claim for damage to the consignment due to unseawortiness of the vessel is not admitted if the Insured was privy to such unseaworthiness at the time the cargo was loaded",
    "The claim for damage to the consignment due to unseaworthines of the vessel is admitted if unseaworthiness is detected after sailing of the vessel",
-   "The claim for damage to consignment due to unseaworthiness of the vessel is admitted where the contract of insurance has been assigned to the party claiming who has bought the goods in good faith under a binding contract"
+   "The claim for damage to consignment due to unseaworthiness of the vessel is admitted"
   ],
   "a": 4,
   "e": "Correct answer: The claim for damage to consignment due to unseaworthiness of the vessel is admitted where the contract of insurance has been assigned to the party claiming who has bought the goods in good faith under a binding contract.",

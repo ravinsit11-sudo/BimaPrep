@@ -33,12 +33,12 @@
   "t": "Defective workmanship at the manufacturer's premises versus at site is treated under EAR/CAR as follows:",
   "o": [
    "Only workmanship at the manufacturer's premises is covered",
-   "Both are excluded",
-   "Both are covered",
-   "Defective workmanship at site is always covered; defective workmanship at the manufacturer's premises falls under the design defect exclusion"
+   "Both are excluded under the basic policy wording",
+   "Both are covered without any additional premium",
+   "Defective workmanship at site is always covered"
   ],
   "a": 3,
-  "e": "Faults in erection (workmanship at site) are covered; defective material, casting or workmanship at the manufacturer's premises are excluded subject to the DE wording chosen.",
+  "e": "Faults in erection (workmanship at site) are covered; defective material, casting or workmanship at the manufacturer's premises are excluded subject to the DE wording chosen. Full answer: Defective workmanship at site is always covered; defective workmanship at the manufacturer's premises falls under the design defect exclusion.",
   "d": "m"
  },
  {
@@ -60,10 +60,10 @@
   "topic": "Rating",
   "t": "Since 1 January 2020, the minimum rates for fire/IAR risks in India are published by:",
   "o": [
-   "Tariff Advisory Committee",
-   "Insurance Information Bureau of India (IIB)",
-   "GIC Re",
-   "IRDAI directly"
+   "Tariff Advisory Committee under the Insurance Act",
+   "Insurance Information Bureau of India",
+   "GIC Re as the national reinsurer",
+   "IRDAI directly through its circulars"
   ],
   "a": 1,
   "e": "IIB publishes the risk-occupancy-wise minimum rates (FLEXA, STFI, EQ) based on burning-cost data; the fire tariff was withdrawn with detariffing in 2007.",
@@ -74,10 +74,10 @@
   "topic": "Conditions",
   "t": "Property insured under both a marine policy and a fire policy is damaged by fire in a warehouse. Under Condition 4 of the SFSP policy, the fire insurer pays",
   "o": [
-   "Nothing under any circumstances",
-   "Half the loss",
+   "Nothing under any circumstances, as the marine policy is primary",
+   "Half the loss, the other half being borne by the marine insurer",
    "Only the excess beyond what would be payable under the marine policy",
-   "The full loss, with recovery from the marine insurer"
+   "The full loss, with recovery from the marine insurer by contribution"
   ],
   "a": 2,
   "e": "Condition 4: the fire policy does not cover property insured by a marine policy except for any excess beyond the amount payable under the marine policy.",
@@ -89,9 +89,9 @@
   "t": "The 'maintenance visits' cover under an EAR/CAR policy covers loss or damage to the contract works",
   "o": [
    "Caused by the insured contractor while carrying out operations to comply with the maintenance obligations of the contract",
-   "Occurring during the maintenance period from any cause",
+   "Occurring during the maintenance period from any cause whatsoever",
    "Occurring during the maintenance period provided it was caused on site during the erection period",
-   "Caused by the principal's own staff after handing over"
+   "Caused by the principal's own staff after handing over of the works"
   ],
   "a": 0,
   "e": "Maintenance visits cover = damage caused by the contractor during maintenance operations; extended maintenance cover additionally covers damage manifesting in the maintenance period whose cause arose during erection.",
@@ -116,13 +116,13 @@
   "topic": "Deductibles",
   "t": "The minimum deductible for an MBD policy per the circular is",
   "o": [
-   "1% of the sum insured of each machine subject to a minimum of ₹2,500",
+   "1% of the sum insured of each machine",
    "5% of the claim subject to a minimum of ₹10,000",
    "2% of the sum insured subject to a minimum of ₹1,500",
    "₹5,000 flat per claim"
   ],
   "a": 0,
-  "e": "MBD: 1% of SI of each machine, minimum ₹2,500; the SI must be declared for the machine as a whole and not apportioned to parts.",
+  "e": "MBD: 1% of SI of each machine, minimum ₹2,500; the SI must be declared for the machine as a whole and not apportioned to parts. Full answer: 1% of the sum insured of each machine subject to a minimum of ₹2,500.",
   "d": "e"
  },
  {
@@ -160,11 +160,11 @@
   "o": [
    "The IRDAI ombudsman",
    "A court-appointed receiver",
-   "A panel of three arbitrators, one appointed by each party and the third by the two arbitrators",
+   "A panel of three arbitrators",
    "The surveyor as sole arbitrator"
   ],
   "a": 2,
-  "e": "Arbitration under the Arbitration and Conciliation Act 1996: sole arbitrator by agreement, failing which within 30 days a panel of three; obtaining the award is a condition precedent to any suit.",
+  "e": "Arbitration under the Arbitration and Conciliation Act 1996: sole arbitrator by agreement, failing which within 30 days a panel of three; obtaining the award is a condition precedent to any suit. Full answer: A panel of three arbitrators, one appointed by each party and the third by the two arbitrators.",
   "d": "m"
  },
  {
@@ -214,13 +214,13 @@
   "topic": "RIV vs MV",
   "t": "Under an RIV policy, until the insured has actually incurred expenditure on reinstatement, the insurer is liable",
   "o": [
-   "For 50% of the reinstatement cost as advance",
-   "For the full reinstatement value",
-   "Only up to the amount that would have been payable without the reinstatement memorandum (market value)",
-   "For nothing"
+   "For 50% of the reinstatement cost as an advance against the claim",
+   "For the full reinstatement value on the basis of the estimate",
+   "Only up to the amount that would have been payable without the reinstatement memorandum",
+   "For nothing until the reinstatement is completed"
   ],
   "a": 2,
-  "e": "RIV special provision: no payment in excess of the amount payable without the memorandum until expenditure has been incurred by the insured on replacement or reinstatement.",
+  "e": "RIV special provision: no payment in excess of the amount payable without the memorandum until expenditure has been incurred by the insured on replacement or reinstatement. Full answer: Only up to the amount that would have been payable without the reinstatement memorandum (market value).",
   "d": "t"
  },
  {
@@ -273,10 +273,10 @@
    "5 times the minimum amount",
    "No increase",
    "10 times the minimum amount",
-   "15 times the minimum amount, as it is a specialised risk"
+   "15 times the minimum amount"
   ],
   "a": 3,
-  "e": "Specialised risks – all works in water, dams, canals, hydro projects, tunnels, irrigation systems and caverns – carry 15 times the TAC minimum deductibles irrespective of SI, with ALOP time excess 45 days (max 75).",
+  "e": "Specialised risks – all works in water, dams, canals, hydro projects, tunnels, irrigation systems and caverns – carry 15 times the TAC minimum deductibles irrespective of SI, with ALOP time excess 45 days (max 75). Full answer: 15 times the minimum amount, as it is a specialised risk.",
   "d": "t"
  },
  {
@@ -298,10 +298,10 @@
   "topic": "EEI",
   "t": "Third-party liability under EEI can be granted up to:",
   "o": [
-   "5% of SI",
+   "5% of SI subject to a maximum of Rs 5 crore per location",
    "10% of SI subject to a maximum of Rs 10 crore per location",
-   "25% of SI",
-   "Unlimited"
+   "25% of SI subject to a maximum of Rs 25 crore per location",
+   "Unlimited, as the liability is governed by law"
   ],
   "a": 1,
   "e": "Correct answer: 10% of SI subject to a maximum of Rs 10 crore per location. Same structure as CAR/EAR TPL extension.",
@@ -424,13 +424,13 @@
   "topic": "Project insurance",
   "t": "At final adjustment of an EAR policy with escalation, additional premium becomes chargeable. The correct treatment is",
   "o": [
-   "Charge the additional premium along with additional escalation premium; no refund of escalation premium is ever allowed",
+   "Charge the additional premium along with additional escalation premium",
    "Charge the additional premium only; escalation premium is never adjusted",
    "Waive the additional premium if the escalation limit was not used",
    "Refund the escalation premium proportionately"
   ],
   "a": 0,
-  "e": "Where additional premium is chargeable at final adjustment, additional escalation premium is also charged; where premium is refundable, no refund is given against escalation premium.",
+  "e": "Where additional premium is chargeable at final adjustment, additional escalation premium is also charged; where premium is refundable, no refund is given against escalation premium. Full answer: Charge the additional premium along with additional escalation premium; no refund of escalation premium is ever allowed.",
   "d": "m"
  },
  {
@@ -452,10 +452,10 @@
   "topic": "Sum insured",
   "t": "A mid-term increase in the sum insured under a CAR/EAR policy is charged:",
   "o": [
-   "Pro-rata for the unexpired period",
+   "Pro-rata for the unexpired period of the policy",
    "At the full rate for the full project period",
-   "On short-period scale",
-   "Free up to 10%"
+   "On the short-period scale for the unexpired period",
+   "Free of premium up to 10% of the sum insured"
   ],
   "a": 1,
   "e": "Correct answer: At the full rate for the full project period. Unlike fire, project policies charge the full project-period rate on any mid-term increase.",
@@ -464,15 +464,15 @@
  {
   "n": 34,
   "topic": "Exclusions",
-  "t": "Assertion (A): A transformer that catches fire after an internal short circuit is payable under the SFSP policy.\nReason (R): The electrical exclusion applies only to the machine in which the electrical fault occurs.",
+  "t": "Consider the following statements:\n(I) A transformer that catches fire after an internal short circuit is payable under the SFSP policy.\n(II) The electrical exclusion applies only to the machine in which the electrical fault occurs.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "A is false: the transformer itself is excluded (the fault arose from short circuit within it – an MBD claim); R is a true statement of the exclusion – resultant fire damage to other property is payable.",
+  "a": 1,
+  "e": "statement I is false: the transformer itself is excluded (the fault arose from short circuit within it – an MBD claim); R is a true statement of the exclusion – resultant fire damage to other property is payable.",
   "d": "m"
  },
  {
@@ -480,10 +480,10 @@
   "topic": "Add-ons",
   "t": "Third-party liability under CAR/EAR is normally offered with an any-one-accident limit up to:",
   "o": [
-   "5% of SI",
+   "5% of SI subject to a maximum of Rs 5 crore at 0.025‰",
    "10% of SI subject to a maximum of Rs 10 crore at 0.05‰",
-   "25% of SI",
-   "Unlimited"
+   "25% of SI subject to a maximum of Rs 25 crore at 0.10‰",
+   "Unlimited, at a rate to be agreed with the reinsurers"
   ],
   "a": 1,
   "e": "Higher limits attract higher rates; 50/50 clause, 72-hours clause and loss-minimisation expenses carry nil rate.",
@@ -592,10 +592,10 @@
   "topic": "Electronic equipment",
   "t": "Under an EEI policy, which of the following is NOT excluded?",
   "o": [
-   "Lubricating oil, fuel and chemicals",
-   "Aesthetic defects such as scratches",
+   "Lubricating oil, fuel and chemicals used in the equipment",
+   "Aesthetic defects such as scratches on painted surfaces",
    "Damage to the keyboard of a computer by an insured peril",
-   "Bulbs, valves and fuses"
+   "Bulbs, valves, fuses and other consumable parts"
   ],
   "a": 2,
   "e": "EEI excludes operating media (oil, fuel, chemicals), bulbs/valves/fuses/belts, aesthetic defects and consequential loss; the keyboard is part of the computer system and is covered.",
@@ -604,15 +604,15 @@
  {
   "n": 44,
   "topic": "MBD",
-  "t": "Assertion (A): An MBD policy can be issued on first-loss basis for a large plant.\nReason (R): First-loss and agreed-value bases are not permitted under MBD; SI must be the current replacement value.",
+  "t": "Consider the following statements:\n(I) An MBD policy can be issued on first-loss basis for a large plant.\n(II) First-loss and agreed-value bases are not permitted under MBD; SI must be the current replacement value.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"An MBD policy can be issued on first-loss basis for a large plant.\" – false; \"First-loss and agreed-value bases are not permitted under MBD; SI must be the current replacement value.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"An MBD policy can be issued on first-loss basis for a large plant.\" – false; \"First-loss and agreed-value bases are not permitted under MBD; SI must be the current replacement value.\" – true.",
   "d": "m"
  },
  {
@@ -649,7 +649,7 @@
   "t": "'Ex-gratia' payment in fire claims means:",
   "o": [
    "Payment under the policy terms",
-   "A payment made as a matter of grace where the policy does not strictly cover the loss or liability is doubtful",
+   "A payment made",
    "Payment by the reinsurer",
    "Interest on delayed claims"
   ],
@@ -677,12 +677,12 @@
   "t": "Proximate cause is:",
   "o": [
    "The last event before the loss",
-   "The active, efficient cause that sets in motion a train of events bringing about the result without intervention of a new independent source",
+   "The active",
    "The nearest in time",
    "The most expensive cause"
   ],
   "a": 1,
-  "e": "The classic Pawsey v Scottish Union definition; fire claims are decided on the proximate cause, not the remote or the nearest in time.",
+  "e": "The classic Pawsey v Scottish Union definition; fire claims are decided on the proximate cause, not the remote or the nearest in time. Full answer: The active, efficient cause that sets in motion a train of events bringing about the result without intervention of a new independent source.",
   "d": "e"
  },
  {

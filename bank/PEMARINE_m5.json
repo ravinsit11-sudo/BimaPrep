@@ -32,13 +32,13 @@
   "topic": "Aviation – liability for cargo and mail",
   "t": "An airline's liability for cargo and mail carried is:",
   "o": [
-   "Unlimited in all cases",
-   "Limited per kilogram under the Montreal Convention (about 22 SDR per kg) unless a higher value is declared and paid for, and insured under the cargo/mail liability section of the liability policy",
-   "Nil",
+   "Unlimited in all cases under the conventions",
+   "Limited per kilogram under the Montreal Convention",
+   "Nil, since cargo is insured by the shipper",
    "Covered by the shipper's marine policy only"
   ],
   "a": 1,
-  "e": "The shipper's own cargo policy (ICC (Air)) pays the shipper, and the cargo insurer then recovers from the airline up to its Convention limit – which is why cargo owners insure rather than rely on the carrier. Mail liability to postal administrations is similarly limited under the Universal Postal Union rules.",
+  "e": "The shipper's own cargo policy (ICC (Air)) pays the shipper, and the cargo insurer then recovers from the airline up to its Convention limit – which is why cargo owners insure rather than rely on the carrier. Mail liability to postal administrations is similarly limited under the Universal Postal Union rules. Full answer: Limited per kilogram under the Montreal Convention (about 22 SDR per kg) unless a higher value is declared and paid for, and insured under the cargo/mail liability section of the liability policy.",
   "d": "m"
  },
  {
@@ -61,10 +61,10 @@
   "topic": "AVN 1C",
   "t": "The Ariel Airport Owners' and Operators' Liability policy covers:",
   "o": [
-   "Aircraft hull",
+   "Aircraft hull of aircraft using the airport",
    "Legal liability of the airport for bodily injury or property damage caused by accident",
-   "Passenger baggage only",
-   "Loss of licence"
+   "Passenger baggage only while in the terminal",
+   "Loss of licence of the air traffic controllers"
   ],
   "a": 1,
   "e": "Correct answer: Legal liability of the airport for bodily injury or property damage caused by accident. Aerospace covers also include refuellers, ATC and MRO liability.",
@@ -131,15 +131,15 @@
  {
   "n": 10,
   "topic": "Proximate cause",
-  "t": "Assertion (A): An insurer is liable for a loss by fire even though the fire resulted from the negligence of the crew.\nReason (R): Section 55(2)(a) makes the insurer liable for a loss proximately caused by an insured peril even though it would not have happened but for the negligence of master or crew.",
+  "t": "Consider the following statements:\n(I) An insurer is liable for a loss by fire even though the fire resulted from the negligence of the crew.\n(II) Section 55(2)(a) makes the insurer liable for a loss proximately caused by an insured peril even though it would not have happened but for the negligence of master or crew.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"An insurer is liable for a loss by fire even though the fire resulted from the negligence of the crew.\" – true; \"Section 55(2)(a) makes the insurer liable for a loss proximately caused by an insured peril even though it would not have happened but for the negligence of master or crew.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"An insurer is liable for a loss by fire even though the fire resulted from the negligence of the crew.\" – true; \"Section 55(2)(a) makes the insurer liable for a loss proximately caused by an insured peril even though it would not have happened but for the negligence of master or crew.\" – true.",
   "d": "m"
  },
  {
@@ -147,10 +147,10 @@
   "topic": "ITC clauses",
   "t": "Which liability is NOT excluded under the ITC-Hulls collision clause?",
   "o": [
-   "Removal of wrecks",
+   "Removal of the wreck of the other vessel",
    "Damage to the other vessel and her cargo",
-   "Loss of life or personal injury",
-   "Pollution of real property"
+   "Loss of life or personal injury on the other vessel",
+   "Pollution of real property by oil from the other vessel"
   ],
   "a": 1,
   "e": "Correct answer: Damage to the other vessel and her cargo. Damage to the other vessel and property on it is the very subject of the clause.",
@@ -205,10 +205,10 @@
   "topic": "Good faith",
   "t": "A machine is insured FOB Kobe–India; premium paid on 10 August; the vessel had sailed on 5 August, which the insured did not disclose. The machine is damaged on arrival when the trailer overturns. The insurer:",
   "o": [
-   "Must pay – the loss occurred in India",
+   "Must pay – the loss occurred in India after arrival of the vessel",
    "May repudiate for non-disclosure of the commencement of risk before the contract",
-   "Must pay under clause 11.2 'lost or not lost'",
-   "Must pay because the vessel arrived safely"
+   "Must pay under clause 11.2 'lost or not lost' of the ICC",
+   "Must pay because the vessel arrived safely at the Indian port"
   ],
   "a": 1,
   "e": "Commencement of transit before the contract is a material fact; clause 11.2 does not help because the assured knew the vessel had sailed.",
@@ -262,10 +262,10 @@
   "topic": "Why cargo insurance",
   "t": "Why does a cargo owner need transit insurance when the carrier is responsible for the goods?",
   "o": [
-   "Carriers are never liable",
+   "Carriers are never liable for the goods in their custody",
    "International conventions (Hague-Visby, Warsaw/Montreal, CMR) let carriers limit their liability to amounts far below the cargo value, or escape it entirely for causes beyond their control",
-   "Insurance is compulsory by law",
-   "Carriers refuse to carry uninsured goods"
+   "Transit insurance is compulsory by law for all shipments",
+   "Carriers refuse to carry goods that are not insured"
   ],
   "a": 1,
   "e": "A shipping line's liability per package under the Hague-Visby Rules is a small fixed sum; air carriers are limited per kilogram; and perils like storm or fire may free the carrier altogether. The owner's only sure protection is a cargo policy, under which the insurer pays and then pursues the carrier by subrogation.",
@@ -307,7 +307,7 @@
   "t": "Out of 1000 bags, 500 bags have loaded on the vessel but the balance 500 bags have destroyed due to storm prior to loading on the vessel. The policy has issued under Inland Transit (Rail or Road) Clause A (All Risk) 2010 terms with FOB extension. Who is entitled to get the claim on 500 bags?",
   "o": [
    "The seller is not entitled to get the claim on 500 bags for keeping the cargo in open during loading",
-   "The seller is entitled to get the claim on 500 bags, since the risk of all 1000 bags has not been transferred to buyer",
+   "The seller is entitled to get the claim on 500 bags",
    "The buyer is entitled to get the claim on 500 bags due to transfer of risk from the seller",
    "Neither the Buyer Nor the Seller is entitled to get the claim",
    "The seller is not entitled to get the claim on 500 bags due to transfer of risk to buyer"
@@ -339,7 +339,7 @@
    "100% of the actual increase in market value",
    "75% of the actual loss in all cases",
    "100% of the IV sum insured in a total loss",
-   "75% of the actual loss or 75% of the IV sum insured, whichever is less"
+   "75% of the actual loss or 75% of the IV sum insured"
   ],
   "a": 3,
   "e": "Actual loss = market value on arrival minus the basic policy sum insured. The IV policy pays 75% of this or 75% of its own sum insured, whichever is less, so that the insured always retains a share.",
@@ -380,13 +380,13 @@
   "topic": "Aviation – loss of licence",
   "t": "\"Loss of licence\" insurance for pilots pays:",
   "o": [
-   "A fine for licence violations",
-   "A benefit (lump sum or instalments) if the pilot's licence is permanently withdrawn on medical grounds, compensating for the loss of career",
-   "The cost of training",
-   "The hull value"
+   "A fine for violations of licence conditions",
+   "A benefit (lump sum or instalments)",
+   "The cost of training for a fresh licence",
+   "The hull value of the aircraft flown by the pilot"
   ],
   "a": 1,
-  "e": "A pilot's livelihood depends on meeting strict medical standards; losing the licence through illness or injury ends the career. Airlines and pilots' associations buy group loss-of-licence cover, a benefit policy with waiting periods and age limits, often alongside crew personal accident cover.",
+  "e": "A pilot's livelihood depends on meeting strict medical standards; losing the licence through illness or injury ends the career. Airlines and pilots' associations buy group loss-of-licence cover, a benefit policy with waiting periods and age limits, often alongside crew personal accident cover. Full answer: A benefit (lump sum or instalments) if the pilot's licence is permanently withdrawn on medical grounds, compensating for the loss of career.",
   "d": "e"
  },
  {
@@ -406,15 +406,15 @@
  {
   "n": 29,
   "topic": "Claims",
-  "t": "Assertion (A): Insurers always accept a notice of abandonment immediately.\nReason (R): Acceptance of abandonment admits liability and takes over whatever remains, including liabilities.",
+  "t": "Consider the following statements:\n(I) Insurers always accept a notice of abandonment immediately.\n(II) Acceptance of abandonment admits liability and takes over whatever remains, including liabilities.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false – insurers reject at first to reserve their position; R is true. In short: \"Insurers always accept a notice of abandonment immediately.\" – false; \"Acceptance of abandonment admits liability and takes over whatever remains, including liabilities.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false – insurers reject at first to reserve their position; statement II is true. In short: \"Insurers always accept a notice of abandonment immediately.\" – false; \"Acceptance of abandonment admits liability and takes over whatever remains, including liabilities.\" – true.",
   "d": "m"
  },
  {
@@ -516,7 +516,7 @@
    "Institute Cargo Clauses (B) and Institute Strike Clauses ( Cargo)",
    "Institute Cargo Clause(B) and Institute War Clauses (Cargo)",
    "Institute Cargo Clauses (C) and Institute War Clauses ( Cargo)",
-   "Institute Cargo Clauses-A and War Clauses restricted to Derilict mines Torpedoes, bombs"
+   "Institute Cargo Clauses-A and War Clauses restricted to Derilict mines Torpedoes"
   ],
   "a": 4,
   "e": "Correct answer: Institute Cargo Clauses-A and War Clauses restricted to Derilict mines Torpedoes, bombs. Correct answer: Institute Cargo Clauses-A and War Clauses restricted to Derilict mines Torpedoes, bombs.",
@@ -543,8 +543,8 @@
   "t": "A warranty in marine insurance (e.g. a trading or lay-up warranty) must be",
   "o": [
    "Exactly complied with whether material to the risk or not; breach discharges the insurer from the date of breach",
-   "Substantially complied with",
-   "Complied with only if it increases the risk",
+   "Substantially complied with, having regard to the circumstances",
+   "Complied with only if the breach increases the risk",
    "Complied with only when the vessel is at sea"
   ],
   "a": 0,
@@ -556,9 +556,9 @@
   "topic": "Bill of lading & carriers' liability",
   "t": "Under the Carriage by Road Act, 2007, notice of loss or damage must be given to the common carrier within",
   "o": [
-   "30 days from the date of delivery",
-   "6 months from the date of delivery",
-   "3 days from the date of delivery",
+   "30 days from the date of delivery of the consignment",
+   "6 months from the date of delivery of the consignment",
+   "3 days from the date of delivery of the consignment",
    "180 days from the date of booking of the consignment"
   ],
   "a": 3,
@@ -628,13 +628,13 @@
   "topic": "Constructive total loss",
   "t": "Cargo is a constructive total loss when:",
   "o": [
-   "It is slightly damaged",
-   "An actual total loss appears unavoidable, or the cost of recovering, reconditioning and forwarding it to destination would exceed its value on arrival, so the assured abandons it to the insurer and claims a total loss",
-   "The vessel is delayed",
-   "The buyer refuses delivery"
+   "It is slightly damaged during the voyage",
+   "An actual total loss appears unavoidable",
+   "The carrying vessel is delayed at an intermediate port",
+   "The buyer refuses to take delivery of the goods"
   ],
   "a": 1,
-  "e": "CTL lets the assured stop throwing good money after bad. A notice of abandonment must be given to the insurer (section 62) promptly; if accepted, the insurer takes the goods and pays the insured value. Actual total loss needs no notice – the goods are destroyed or irretrievably lost.",
+  "e": "CTL lets the assured stop throwing good money after bad. A notice of abandonment must be given to the insurer (section 62) promptly; if accepted, the insurer takes the goods and pays the insured value. Actual total loss needs no notice – the goods are destroyed or irretrievably lost. Full answer: An actual total loss appears unavoidable, or the cost of recovering, reconditioning and forwarding it to destination would exceed its value on arrival, so the assured abandons it to the insurer and claims a total loss.",
   "d": "e"
  },
  {
@@ -642,13 +642,13 @@
   "topic": "General average",
   "t": "General average is:",
   "o": [
-   "The average of all claims in a year",
-   "A loss caused by an intentional and reasonable sacrifice or expenditure made for the common safety of ship and cargo in a peril, which all interests saved share proportionately",
-   "Damage to one consignment only",
-   "A deduction for under-insurance"
+   "The average of all claims paid by the insurer in a year",
+   "A loss caused by an intentional and reasonable sacrifice or expenditure made for the common safety of ship and cargo in a peril",
+   "Damage to one consignment only on board the vessel",
+   "A deduction made from the claim for under-insurance"
   ],
   "a": 1,
-  "e": "If cargo is jettisoned to refloat a stranded ship, the owner of the jettisoned cargo is compensated by contributions from the ship, the freight and all other cargo saved. The York-Antwerp Rules govern adjustment; cargo policies pay the assured's general average contribution (ICC Clause 2), and average bonds and guarantees are needed to release cargo.",
+  "e": "If cargo is jettisoned to refloat a stranded ship, the owner of the jettisoned cargo is compensated by contributions from the ship, the freight and all other cargo saved. The York-Antwerp Rules govern adjustment; cargo policies pay the assured's general average contribution (ICC Clause 2), and average bonds and guarantees are needed to release cargo. Full answer: A loss caused by an intentional and reasonable sacrifice or expenditure made for the common safety of ship and cargo in a peril, which all interests saved share proportionately.",
   "d": "e"
  },
  {
@@ -718,11 +718,11 @@
   "o": [
    "Fire or explosion",
    "Jettison",
-   "Entry of sea, lake or river water into the vessel, craft, container or place of storage",
+   "Entry of sea",
    "Discharge of cargo at a port of distress"
   ],
   "a": 2,
-  "e": "ICC (B) adds earthquake/volcano/lightning, washing overboard, water entry and package lost overboard/dropped in loading.",
+  "e": "ICC (B) adds earthquake/volcano/lightning, washing overboard, water entry and package lost overboard/dropped in loading. Full answer: Entry of sea, lake or river water into the vessel, craft, container or place of storage.",
   "d": "m"
  }
 ]

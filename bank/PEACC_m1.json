@@ -5,12 +5,12 @@
   "t": "the IBNR reserve includes provision for:",
   "o": [
    "Only claims that have not been reported at all",
-   "Claims in transit, ALAE and an estimate for reopened claims",
+   "Claims in transit",
    "Premium deficiency on unexpired policies",
    "Reported claims awaiting payment"
   ],
   "a": 1,
-  "e": "IBNR covers incurred but not reported claims, claims in transit as on the valuation date, ALAE and reopened claims.",
+  "e": "IBNR covers incurred but not reported claims, claims in transit as on the valuation date, ALAE and reopened claims. Full answer: Claims in transit, ALAE and an estimate for reopened claims.",
   "d": "e"
  },
  {
@@ -48,7 +48,7 @@
   "o": [
    "Assets + Liabilities = Equity",
    "Assets − Receivables = Equity",
-   "Assets − Liabilities = Equity (Capital)",
+   "Assets − Liabilities = Equity",
    "Assets + Receivables = Equity"
   ],
   "a": 2,
@@ -75,12 +75,12 @@
   "t": "Accounting Standards notified under the Companies Act, 2013 apply to general insurers:",
   "o": [
    "In full without any modification",
-   "To the extent applicable, with specific modifications to AS 3, AS 13 and AS 17",
+   "To the extent applicable",
    "Only if the insurer is listed",
    "Only to the shareholders' account"
   ],
   "a": 1,
-  "e": "AS apply to insurers to the extent applicable, except that AS 3 is direct-method only, AS 13 does not apply and AS 17 applies to all.",
+  "e": "AS apply to insurers to the extent applicable, except that AS 3 is direct-method only, AS 13 does not apply and AS 17 applies to all. Full answer: To the extent applicable, with specific modifications to AS 3, AS 13 and AS 17.",
   "d": "e"
  },
  {
@@ -130,13 +130,13 @@
   "topic": "MS Word – soft break",
   "t": "Pressing Shift+Enter in MS Word creates:",
   "o": [
-   "A new paragraph",
-   "A line break within the same paragraph (soft break), keeping paragraph formatting",
-   "A page break",
-   "A section break"
+   "A new paragraph with the same formatting",
+   "A line break within the same paragraph",
+   "A page break at the cursor position",
+   "A section break in the document"
   ],
   "a": 1,
-  "e": "Enter starts a new paragraph with its own formatting; Shift+Enter moves to a new line inside the same paragraph – useful in addresses and headings. Ctrl+Enter inserts a page break. Knowing the difference keeps bullet lists and spacing tidy.",
+  "e": "Enter starts a new paragraph with its own formatting; Shift+Enter moves to a new line inside the same paragraph – useful in addresses and headings. Ctrl+Enter inserts a page break. Knowing the difference keeps bullet lists and spacing tidy. Full answer: A line break within the same paragraph (soft break), keeping paragraph formatting.",
   "d": "t"
  },
  {
@@ -200,13 +200,13 @@
   "topic": "Approved debentures",
   "t": "Debentures qualify as approved investments when they are:",
   "o": [
-   "Unsecured and unrated",
-   "Secured by a first charge on immovable property, plant or equipment of a company that has paid interest in full without default",
-   "Issued by a partnership firm",
-   "Convertible into gold"
+   "Unsecured and unrated by any agency",
+   "Secured by a first charge on immovable property",
+   "Issued by a partnership firm or LLP",
+   "Convertible into equity at the option of the holder"
   ],
   "a": 1,
-  "e": "Security and a clean interest record are the tests, alongside the minimum credit rating prescribed for debt instruments (generally AA or higher for approved status). The objective throughout is capital preservation – the insurer's first duty is to be able to pay claims.",
+  "e": "Security and a clean interest record are the tests, alongside the minimum credit rating prescribed for debt instruments (generally AA or higher for approved status). The objective throughout is capital preservation – the insurer's first duty is to be able to pay claims. Full answer: Secured by a first charge on immovable property, plant or equipment of a company that has paid interest in full without default.",
   "d": "m"
  },
  {
@@ -284,13 +284,13 @@
   "topic": "IRDAI cyber security",
   "t": "IRDAI's Information and Cyber Security Guidelines require every insurer to:",
   "o": [
-   "Have no IT policy",
-   "Have a board-approved information and cyber security policy, a Chief Information Security Officer, periodic risk assessment and audits, incident reporting to IRDAI and CERT-In, and employee awareness",
-   "Outsource all security to agents",
-   "Keep passwords in a register"
+   "Have no separate IT policy for the organisation",
+   "Have a board-approved information and cyber security policy",
+   "Outsource all security functions to its agents",
+   "Keep all passwords in a register with the IT head"
   ],
   "a": 1,
-  "e": "The guidelines (revised in 2023) set a governance framework – board oversight, CISO, risk assessment, vulnerability testing, vendor risk, business continuity and incident response – with reporting of cyber incidents to IRDAI and CERT-In within prescribed timelines. Compliance is audited annually.",
+  "e": "The guidelines (revised in 2023) set a governance framework – board oversight, CISO, risk assessment, vulnerability testing, vendor risk, business continuity and incident response – with reporting of cyber incidents to IRDAI and CERT-In within prescribed timelines. Compliance is audited annually. Full answer: Have a board-approved information and cyber security policy, a Chief Information Security Officer, periodic risk assessment and audits, incident reporting to IRDAI and CERT-In, and employee awareness.",
   "d": "m"
  },
  {
@@ -310,14 +310,14 @@
  {
   "n": 23,
   "topic": "Detariff vs investment",
-  "t": "Assertion (A): Returns on investments contribute significantly to a general insurer's profitability.\nReason (R): Premiums are collected in advance and deployed in financial instruments until claims fall due.",
+  "t": "Consider the following statements:\n(I) Returns on investments contribute significantly to a general insurer's profitability.\n(II) Premiums are collected in advance and deployed in financial instruments until claims fall due.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; the time gap between premium receipt and claim payment is precisely why investment income matters. In short: \"Returns on investments contribute significantly to a general insurer's profitability.\" – true; \"Premiums are collected in advance and deployed in financial instruments until claims fall due.\" – true.",
   "d": "m"
  },
@@ -326,10 +326,10 @@
   "topic": "Accounting Standards",
   "t": "AS 29 deals with which subject?",
   "o": [
-   "Leases",
-   "Intangible assets",
+   "Leases and lease accounting of assets",
+   "Intangible assets and their amortisation",
    "Provisions, contingent liabilities and contingent assets",
-   "Impairment of assets"
+   "Impairment of assets and recognition of losses"
   ],
   "a": 2,
   "e": "AS 29 covers provisions, contingent liabilities and contingent assets; AS 28 is impairment, AS 26 intangibles and AS 19 leases.",
@@ -466,10 +466,10 @@
   "topic": "Schedule IIA",
   "t": "The AFIFI (Amendment) Regulations 2026 inserted into the 2024 Regulations:",
   "o": [
-   "Schedule VI – Reinsurance",
+   "Schedule VI – Reinsurance accounting",
    "Schedule IIA – Ind AS Finance Functions",
-   "Schedule IIIA – Investments",
-   "Chapter IV – Penalties"
+   "Schedule IIIA – Investment valuation",
+   "Chapter IV – Penalties and enforcement"
   ],
   "a": 1,
   "e": "Schedule IIA sets the Ind AS finance functions alongside Schedule II (finance functions), effective 1 April 2026 for all insurers.",
@@ -480,10 +480,10 @@
   "topic": "Other forms of capital",
   "t": "In the seniority of claims on an insurer, subordinated debt holders rank:",
   "o": [
-   "Before creditors",
+   "Before all the creditors of the insurer",
    "After creditors but before preference shareholders",
-   "After preference shareholders",
-   "Equal with equity"
+   "After the preference shareholders of the insurer",
+   "Equal with the equity shareholders of the insurer"
   ],
   "a": 1,
   "e": "Correct answer: After creditors but before preference shareholders. Policyholders → creditors → subordinated debt → preference shareholders → equity shareholders.",
@@ -508,10 +508,10 @@
   "topic": "Bank Reconciliation Statement",
   "t": "Which of the following is an error committed by the bank?",
   "o": [
-   "Omission of a cheque from the cash book",
+   "Omission of a cheque deposited from the cash book",
    "Error in totalling the bank column of the pass book",
-   "Cheque issued but not presented",
-   "Wrong amount entered in the cash book"
+   "Cheque issued but not yet presented for payment",
+   "Wrong amount entered in the cash book by the firm"
   ],
   "a": 1,
   "e": "Errors by the bank include wrong amounts, omissions and totalling errors in the pass book. Concept: a bank reconciliation explains the difference between the cash book (the firm's record) and the pass book (the bank's record). Starting from the cash book balance: add cheques issued but not yet presented (the bank has not reduced the balance yet) and amounts the bank has credited that the firm has not recorded (interest, dividends, direct deposits); subtract cheques deposited but not yet collected and amounts the bank has debited that the firm has not recorded (bank charges, dishonoured cheques). For an overdraft the signs reverse. Reconciliation is a control against errors and fraud and is mandatory at every office.",
@@ -564,10 +564,10 @@
   "topic": "Compressing attachments",
   "t": "Large files are compressed before attaching to e-mail because:",
   "o": [
-   "Compression removes viruses",
+   "Compression removes viruses hidden in the attachment",
    "It reduces size and therefore the load on the communication infrastructure and mailbox limits",
-   "The file deletes itself later",
-   "Compression encrypts the file"
+   "The compressed file deletes itself after it is opened",
+   "Compression encrypts the file against unauthorised reading"
   ],
   "a": 1,
   "e": "Compression (zip) shrinks files by encoding repeated data, so they travel faster and fit within attachment limits. It neither secures nor cleans the file – encryption and antivirus scanning are separate steps.",
@@ -635,9 +635,9 @@
   "t": "Balances with foreign reinsurers denominated in US dollars are translated under:",
   "o": [
    "AS 11 – The Effects of Changes in Foreign Exchange Rates",
-   "AS 13 – Accounting for Investments",
-   "AS 16 – Borrowing Costs",
-   "AS 27 – Interests in Joint Ventures"
+   "AS 13 – Accounting for Investments in securities",
+   "AS 16 – Borrowing Costs on foreign loans",
+   "AS 27 – Interests in Joint Ventures abroad"
   ],
   "a": 0,
   "e": "AS 11 governs translation of foreign currency transactions and balances. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
@@ -648,13 +648,13 @@
   "topic": "Section 28 – returns",
   "t": "Section 28 of the Insurance Act requires every insurer to:",
   "o": [
-   "Pay dividends",
-   "Submit returns giving details of its investments in the prescribed form, time and manner",
-   "Appoint a foreign custodian",
-   "Invest only in bank deposits"
+   "Pay dividends only out of investment income",
+   "Submit returns giving details of its investments in the prescribed form",
+   "Appoint a foreign custodian for its securities",
+   "Invest only in bank deposits and government securities"
   ],
   "a": 1,
-  "e": "Transparency is the regulator's main tool. Quarterly investment returns (Forms 1 to 7 of the regulations) show the portfolio, downgraded securities, exposure-norm compliance, reconciliation, NPAs and a certificate of compliance. The CEO is the principal officer responsible for filing them.",
+  "e": "Transparency is the regulator's main tool. Quarterly investment returns (Forms 1 to 7 of the regulations) show the portfolio, downgraded securities, exposure-norm compliance, reconciliation, NPAs and a certificate of compliance. The CEO is the principal officer responsible for filing them. Full answer: Submit returns giving details of its investments in the prescribed form, time and manner.",
   "d": "e"
  },
  {
@@ -662,10 +662,10 @@
   "topic": "Information systems – MIS",
   "t": "A management information system (MIS) provides:",
   "o": [
-   "Only transaction processing",
+   "Only transaction processing of day-to-day business without any reports",
    "Regular, structured reports and summaries from operational data to help middle management monitor performance and take decisions",
-   "Entertainment",
-   "Programming tools"
+   "Entertainment and communication facilities for the staff of the organisation",
+   "Programming tools and compilers for the IT department of the organisation"
   ],
   "a": 1,
   "e": "Transaction processing systems capture data; MIS summarises it (premium by branch, claims ratio by product); decision support systems and BI allow ad hoc analysis and modelling; executive information systems present dashboards for top management. The hierarchy mirrors the organisation.",
@@ -690,13 +690,13 @@
   "topic": "Internet – URL",
   "t": "In the address https://www.example.com/claims, \"https\" indicates:",
   "o": [
-   "The page is in Hindi",
-   "The connection uses the secure version of the web protocol, encrypting data between browser and server",
-   "The site is hosted in India",
-   "The page is a spreadsheet"
+   "The page is in Hindi and other Indian languages",
+   "The connection uses the secure version of the web protocol",
+   "The site is hosted on a server located in India",
+   "The page is a spreadsheet rather than a document"
   ],
   "a": 1,
-  "e": "HTTPS adds TLS encryption to HTTP so that data in transit – passwords, premium payments – cannot be read or altered. Payment gateways and customer portals must use it. \"www.example.com\" is the domain name and \"/claims\" the path to the page.",
+  "e": "HTTPS adds TLS encryption to HTTP so that data in transit – passwords, premium payments – cannot be read or altered. Payment gateways and customer portals must use it. \"www.example.com\" is the domain name and \"/claims\" the path to the page. Full answer: The connection uses the secure version of the web protocol, encrypting data between browser and server.",
   "d": "m"
  }
 ]

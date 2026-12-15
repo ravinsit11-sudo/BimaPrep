@@ -4,7 +4,7 @@
   "topic": "Incoterms & terms of sale",
   "t": "Is it mandetory for the Seller or buyer to follow Incoterms to specify their rights and obligation ?",
   "o": [
-   "It is not mandetory to follow Incoterms Rules to examine rights and obligations of both the seller and the buyer if the same is specified in the sale and/or purchase contract of the seller or buyer specifying from which point the insurance would be required vis-à-vis insurable interest.",
+   "It is not mandetory to follow Incoterms Rules to examine rights and obligations of both the seller and the buyer",
    "It is mandetory to follow Incoterms Rule to specify the rights and obligation of both the Seller and the buyer for transfering the risk",
    "It is mandetory to follow Incoterms Rule to specify the rights and obligations of seller only",
    "It is mandetory to follow Incoterms Rule to specify rights and obligations of buyer only",
@@ -22,7 +22,7 @@
    "The claim is admissible under ITC(B) due to derailment of land conveyance",
    "The claim for damage to cargo is admissible under ITC(B) due to accident to the carrying vehicle",
    "The claim for damage to cargo is not admissible under ITC(B) due to negligence of the driver of the vehicle",
-   "The claim for damage to cargo due to derailment of land conveyance is not admissible since the driver is able to place the vehicle back to its original position on its own power",
+   "The claim for damage to cargo due to derailment of land conveyance is not admissible",
    "The claim for damage to cargo is admissible due to physical damage to the consignment arising out of derailment of the land conveyance"
   ],
   "a": 3,
@@ -78,10 +78,10 @@
   "topic": "Claims",
   "t": "Claims under a marine cargo policy arising and payable outside India are settled by:",
   "o": [
-   "The Indian embassy",
+   "The Indian embassy in the country where the loss occurs",
    "The claims settling agent named in the policy/certificate",
-   "Lloyd's of London",
-   "The carrier"
+   "Lloyd's of London through its agents",
+   "The carrier who delivered the goods"
   ],
   "a": 1,
   "e": "Correct answer: The claims settling agent named in the policy/certificate. Lloyd's agents often act as survey and settling agents abroad.",
@@ -108,7 +108,7 @@
   "t": "Which of the following is NOT a requirement for an act to qualify as a general average act?",
   "o": [
    "The sacrifice or expenditure must be made to save only the property insured by the company",
-   "The sacrifice or expenditure must be extraordinary",
+   "The sacrifice or expenditure must be extraordinary in nature",
    "The whole adventure (ship, cargo and freight) must be in peril",
    "The act must be voluntary and reasonably made for the common safety"
   ],
@@ -154,24 +154,24 @@
    "Pays, since collision is an insured peril",
    "Pays 75% of the loss",
    "Pays only if the fruit was refrigerated",
-   "Declines the claim, since loss by delay is excluded even though the delay was caused by an insured peril"
+   "Declines the claim"
   ],
   "a": 3,
-  "e": "Clause 4.5 excludes loss proximately caused by delay even when the delay results from an insured peril; only expenses recoverable under the GA clause are excepted.",
+  "e": "Clause 4.5 excludes loss proximately caused by delay even when the delay results from an insured peril; only expenses recoverable under the GA clause are excepted. Full answer: Declines the claim, since loss by delay is excluded even though the delay was caused by an insured peril.",
   "d": "m"
  },
  {
   "n": 12,
   "topic": "Good faith",
-  "t": "Assertion (A): A hull policy obtained for a year on a 40-year-old bulk carrier intended only for a scrap voyage can be avoided by the insurer.\nReason (R): The intended funeral voyage and two years of non-operation are material circumstances that must be disclosed.",
+  "t": "Consider the following statements:\n(I) A hull policy obtained for a year on a 40-year-old bulk carrier intended only for a scrap voyage can be avoided by the insurer.\n(II) The intended funeral voyage and two years of non-operation are material circumstances that must be disclosed.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A; the owner also sold the vessel without informing insurers and sought a refund. In short: \"A hull policy obtained for a year on a 40-year-old bulk carrier intended only for a scrap voyage can be avoided by the insurer.\" – true; \"The intended funeral voyage and two years of non-operation are material circumstances that must be disclosed.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I; the owner also sold the vessel without informing insurers and sought a refund. In short: \"A hull policy obtained for a year on a 40-year-old bulk carrier intended only for a scrap voyage can be avoided by the insurer.\" – true; \"The intended funeral voyage and two years of non-operation are material circumstances that must be disclosed.\" – true.",
   "d": "m"
  },
  {
@@ -179,10 +179,10 @@
   "topic": "Duration – attachment (ICC 2009)",
   "t": "Under Clause 8 of the Institute Cargo Clauses 2009, the risk attaches from the time the goods are:",
   "o": [
-   "Loaded on the vessel",
+   "Loaded on board the overseas vessel at the port of shipment",
    "First moved in the warehouse or place of storage at the named place for the purpose of immediate loading into or onto the carrying vehicle for the commencement of transit",
-   "Handed to the customs",
-   "Paid for"
+   "Handed over to the customs authorities for export clearance",
+   "Paid for by the buyer under the contract of sale"
   ],
   "a": 1,
   "e": "The 2009 clauses moved attachment earlier than the 1982 \"leaves the warehouse\" wording: cover now starts with the first movement for loading, so a fall during loading inside the warehouse is covered. Cover continues during the ordinary course of transit, including delay beyond the assured's control, deviation, forced discharge, reshipment and transhipment.",
@@ -193,10 +193,10 @@
   "topic": "Sales turnover policy",
   "t": "A marine sales-turnover policy differs from an open policy in that:",
   "o": [
-   "Premium is charged on each declaration",
+   "Premium is charged on each declaration made by the insured",
    "Premium is charged on the insured's annual sales turnover (and purchases, as agreed), covering all transits incidental to the business without shipment-wise declarations",
-   "It covers only exports",
-   "It has no deductible"
+   "It covers only export shipments of the insured",
+   "It carries no deductible on any claim"
   ],
   "a": 1,
   "e": "Turnover policies suit manufacturers with thousands of small despatches. The rate is applied to projected turnover, adjusted at year end; all incidental transits – raw materials in, finished goods out, inter-factory moves – are automatically covered within per-sending limits. It is simpler to administer but needs accurate turnover and a clear description of covered transits.",
@@ -224,11 +224,11 @@
   "o": [
    "The volume of all enclosed spaces",
    "The weight of the empty ship",
-   "The weight of cargo, fuel, stores, water and crew the vessel can carry when loaded to her marks",
+   "The weight of cargo",
    "The volume of cargo spaces only"
   ],
   "a": 2,
-  "e": "DWT = loaded displacement minus light displacement; gross tonnage measures total enclosed volume and net tonnage the earning (cargo) spaces.",
+  "e": "DWT = loaded displacement minus light displacement; gross tonnage measures total enclosed volume and net tonnage the earning (cargo) spaces. Full answer: The weight of cargo, fuel, stores, water and crew the vessel can carry when loaded to her marks.",
   "d": "e"
  },
  {
@@ -263,15 +263,15 @@
  {
   "n": 19,
   "topic": "Warranty",
-  "t": "Assertion (A): Breach of an express warranty can be excused if it is not material to the loss.\nReason (R): Section 33 requires exact compliance whether or not the warranty is material to the risk.",
+  "t": "Consider the following statements:\n(I) Breach of an express warranty can be excused if it is not material to the loss.\n(II) Section 33 requires exact compliance whether or not the warranty is material to the risk.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"Breach of an express warranty can be excused if it is not material to the loss.\" – false; \"Section 33 requires exact compliance whether or not the warranty is material to the risk.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"Breach of an express warranty can be excused if it is not material to the loss.\" – false; \"Section 33 requires exact compliance whether or not the warranty is material to the risk.\" – true.",
   "d": "m"
  },
  {
@@ -312,7 +312,7 @@
    "The damage to consignment due to jerks and Jolts is not an insured peril",
    "The damage to consignment due to jerks and jolts arises due to insufficiency of packing , hence not covered.",
    "The damage to consignment due to jerks and jolts is not a fortuity",
-   "The damage to the consignment due to jerks and jolts is covered under an all risk policy, unless specifically excluded",
+   "The damage to the consignment due to jerks and jolts is covered under an all risk policy",
    "The damage to consignment due to jerks and jolts is an inevitable loss and not covered under the policy"
   ],
   "a": 3,
@@ -324,13 +324,13 @@
   "topic": "Aviation – passenger liability",
   "t": "Passenger legal liability covers the operator's liability for:",
   "o": [
-   "Delay of flights only",
-   "Death or bodily injury to passengers and loss of or damage to their baggage, as governed by the Carriage by Air Act and the Montreal Convention for international and notified domestic carriage",
-   "Loss of the hull",
-   "Airport charges"
+   "Delay of flights and cancellation only",
+   "Death or bodily injury to passengers and loss of or damage to their baggage",
+   "Loss of the hull of the aircraft",
+   "Airport charges and landing fees"
   ],
   "a": 1,
-  "e": "Liability is largely strict and the limits are high, so passenger liability is the dominant element of an airline's liability premium, rated per passenger seat and revenue passenger-kilometres. Combined single limit (CSL) policies merge third-party and passenger liability under one limit per occurrence.",
+  "e": "Liability is largely strict and the limits are high, so passenger liability is the dominant element of an airline's liability premium, rated per passenger seat and revenue passenger-kilometres. Combined single limit (CSL) policies merge third-party and passenger liability under one limit per occurrence. Full answer: Death or bodily injury to passengers and loss of or damage to their baggage, as governed by the Carriage by Air Act and the Montreal Convention for international and notified domestic carriage.",
   "d": "e"
  },
  {
@@ -356,7 +356,7 @@
    "The invoice is a document evidencing purchase or sale contract between the seller and the buyer",
    "The invoice is a document providing description of the goods",
    "The invoice is a document specifying the value of the goods",
-   "The invoice is a commercial document indicates description of goods , unit and total value of the goods and terms of sale"
+   "The invoice is a commercial document indicates description of goods"
   ],
   "a": 4,
   "e": "Correct answer: The invoice is a commercial document indicates description of goods , unit and total value of the goods and terms of sale.",
@@ -398,12 +398,12 @@
   "t": "Under a marine open policy with \"intermediate storage\" cover, the storage leg is typically limited to:",
   "o": [
    "Unlimited duration on all-risks terms",
-   "A stated number of days (for example 56) and often restricted perils (fire and allied perils), with a location limit per storage point",
+   "A stated number of days",
    "Storage at sea only",
    "No storage is ever covered"
   ],
   "a": 1,
-  "e": "Storage is not a transit risk, so marine underwriters admit it only within defined limits – a maximum period, a maximum value at any one location and a narrower peril set – and often with reinsurance treaty constraints. Exceeding the period or limit leaves the goods uninsured, which is why distribution businesses prefer stock-throughput policies.",
+  "e": "Storage is not a transit risk, so marine underwriters admit it only within defined limits – a maximum period, a maximum value at any one location and a narrower peril set – and often with reinsurance treaty constraints. Exceeding the period or limit leaves the goods uninsured, which is why distribution businesses prefer stock-throughput policies. Full answer: A stated number of days (for example 56) and often restricted perils (fire and allied perils), with a location limit per storage point.",
   "d": "m"
  },
  {
@@ -412,12 +412,12 @@
   "t": "Which of the following is excluded under an aviation hull \"all risks\" policy?",
   "o": [
    "Accidental damage on landing",
-   "Consequential loss and loss of use, wear and tear, ingestion damage by stones, grit, dust, sand or ice, and war and allied perils",
+   "Consequential loss and loss of use",
    "Damage from a collision on the taxiway",
    "Fire in the hangar"
   ],
   "a": 1,
-  "e": "\"All risks\" is a misnomer because the policy carries exclusions: consequential loss and delay, wear and tear, ingestion damage from stones, grit, dust, sand and ice (as the III study text puts it – though bird strike and foreign-object damage are often written back on specific terms), and war, strikes, riots, hijacking and confiscation, which go to the hull war policy. A deductible scaled to the aircraft type applies to partial losses.",
+  "e": "\"All risks\" is a misnomer because the policy carries exclusions: consequential loss and delay, wear and tear, ingestion damage from stones, grit, dust, sand and ice (as the III study text puts it – though bird strike and foreign-object damage are often written back on specific terms), and war, strikes, riots, hijacking and confiscation, which go to the hull war policy. A deductible scaled to the aircraft type applies to partial losses. Full answer: Consequential loss and loss of use, wear and tear, ingestion damage by stones, grit, dust, sand or ice, and war and allied perils.",
   "d": "m"
  },
  {
@@ -541,10 +541,10 @@
   "topic": "Types of cargo policies",
   "t": "A package policy under the Duty Exemption (advance licence) Scheme is issued to",
   "o": [
-   "Importers of consumer goods only",
-   "Domestic traders",
+   "Importers of consumer goods only for sale in India",
+   "Domestic traders dealing in imported goods",
    "Exporters who import duty-free inputs for manufacture of goods to be exported",
-   "Customs house agents"
+   "Customs house agents clearing the goods"
   ],
   "a": 2,
   "e": "The package policy covers the import transit of duty-free raw material, storage and processing, and the export transit of finished goods for exporters operating under the Duty Exemption Scheme.",
@@ -570,10 +570,10 @@
   "topic": "ITC clauses",
   "t": "When insurers take tenders for repairs, the assured is allowed for the time lost:",
   "o": [
-   "15% per annum on insured value",
+   "15% per annum on the insured value for the period of delay",
    "30% per annum on the insured value between despatch of tender invitations and acceptance",
-   "10% of the claim",
-   "Nothing"
+   "10% of the claim amount for the time lost",
+   "Nothing, as the delay is in the interest of the assured"
   ],
   "a": 1,
   "e": "Correct answer: 30% per annum on the insured value between despatch of tender invitations and acceptance. Failure to comply with the notice/tender clause attracts a 15% deduction from the claim.",
@@ -615,7 +615,7 @@
   "t": "If after a GA sacrifice the ship and the remaining cargo are subsequently lost before reaching destination:",
   "o": [
    "GA is adjusted on the shipped values",
-   "There is no general average because there are no arrived values",
+   "There is no general average",
    "The sacrificed cargo gets full GA",
    "GA is adjusted on the insured values"
   ],
@@ -673,7 +673,7 @@
   "t": "Which statement about terms of sale and insurance is NOT correct?",
   "o": [
    "The underwriter should examine the sale contract before issuing cover",
-   "Issuing a warehouse-to-warehouse policy creates insurable interest even where the insured's interest has ceased",
+   "Issuing a warehouse-to-warehouse policy creates insurable interest even",
    "FOB and CFR sellers may take seller's-interest contingency insurance",
    "Under CIF the seller arranges the insurance"
   ],

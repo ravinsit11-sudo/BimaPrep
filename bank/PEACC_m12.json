@@ -4,10 +4,10 @@
   "topic": "IFRS and Ind AS",
   "t": "The Ministry of Corporate Affairs implemented Ind AS:",
   "o": [
-   "For all companies in a single year",
+   "For all companies in a single year of adoption",
    "In a phased manner starting with listed companies",
-   "Only for banks and insurers",
-   "Only for foreign subsidiaries"
+   "Only for banks and insurance companies",
+   "Only for the foreign subsidiaries of Indian companies"
   ],
   "a": 1,
   "e": "MCA implemented Ind AS in phases: listed companies from FY 2016-17, then wider coverage from 2018. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts.",
@@ -32,10 +32,10 @@
   "topic": "Firewall",
   "t": "A firewall's primary objective is to:",
   "o": [
-   "Encrypt files",
+   "Encrypt the files stored on the server",
    "Control incoming and outgoing network traffic by analysing packets against a rule set",
-   "Remove viruses",
-   "Back up data"
+   "Remove viruses from the files received by e-mail",
+   "Back up the data on the network at fixed intervals"
   ],
   "a": 1,
   "e": "Correct answer: Control incoming and outgoing network traffic by analysing packets against a rule set. It bridges the trusted internal network and the untrusted external network (Internet).",
@@ -158,26 +158,26 @@
   "topic": "Artificial intelligence in insurance",
   "t": "Which of the following is an application of artificial intelligence and analytics in insurance?",
   "o": [
-   "Manual filing of proposals",
-   "Fraud detection through pattern analysis, chatbots for customer service, image-based motor damage assessment, and predictive underwriting",
-   "Typing policy schedules",
-   "Counting cash"
+   "Manual filing of proposal forms at the branch",
+   "Fraud detection through pattern analysis",
+   "Typing of policy schedules by the operator",
+   "Counting of cash received at the counter"
   ],
   "a": 1,
-  "e": "AI models learn patterns from large data sets – flagging claims that resemble past frauds, estimating repair costs from photographs, answering routine queries round the clock. Regulators require that such models be fair, explainable and used with human oversight, especially in claim decisions.",
+  "e": "AI models learn patterns from large data sets – flagging claims that resemble past frauds, estimating repair costs from photographs, answering routine queries round the clock. Regulators require that such models be fair, explainable and used with human oversight, especially in claim decisions. Full answer: Fraud detection through pattern analysis, chatbots for customer service, image-based motor damage assessment, and predictive underwriting.",
   "d": "m"
  },
  {
   "n": 13,
   "topic": "Returns deadline",
-  "t": "Assertion (A): Form 7 on non-performing assets is filed quarterly within 45 days.\nReason (R): All forms in Annexure INV-III follow the same quarterly, 45-day cycle.",
+  "t": "Consider the following statements:\n(I) Form 7 on non-performing assets is filed quarterly within 45 days.\n(II) All forms in Annexure INV-III follow the same quarterly, 45-day cycle.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"Form 7 on non-performing assets is filed quarterly within 45 days.\" – true; \"All forms in Annexure INV-III follow the same quarterly, 45-day cycle.\" – true.",
   "d": "m"
  },
@@ -228,10 +228,10 @@
   "topic": "Accounting Standards",
   "t": "A large fire claim occurs on 10 April, after the balance sheet date but before the accounts are approved. Which standard governs its treatment?",
   "o": [
-   "AS 24 – Discontinued operations",
-   "AS 29 – Provisions",
+   "AS 24 – Discontinued operations of the insurer",
+   "AS 29 – Provisions and contingent liabilities",
    "AS 4 – Events occurring after the balance sheet date",
-   "AS 5 – Prior period items"
+   "AS 5 – Prior period items and changes in policies"
   ],
   "a": 2,
   "e": "AS 4 deals with events occurring after the balance sheet date and whether they require adjustment or disclosure.",
@@ -242,13 +242,13 @@
   "topic": "Investment – solvency link",
   "t": "Investment losses affect an insurer's solvency because:",
   "o": [
-   "They do not affect solvency",
-   "Available solvency margin is the excess of admissible assets over liabilities; a fall in investment values reduces admissible assets and hence the solvency ratio, which must stay above the 150% control level",
-   "Solvency depends only on premium",
-   "IRDAI guarantees investment values"
+   "They do not affect solvency, which depends on capital only",
+   "Available solvency margin is the excess of admissible assets over liabilities",
+   "Solvency depends only on the premium written by the insurer",
+   "IRDAI guarantees the value of the investments of insurers"
   ],
   "a": 1,
-  "e": "Investments are the bulk of an insurer's assets, so their valuation drives the solvency ratio. The regulations prescribe valuation (amortised cost for debt held to maturity, fair value for equity with a fair value change account) and treat certain assets as inadmissible, so that solvency is measured prudently.",
+  "e": "Investments are the bulk of an insurer's assets, so their valuation drives the solvency ratio. The regulations prescribe valuation (amortised cost for debt held to maturity, fair value for equity with a fair value change account) and treat certain assets as inadmissible, so that solvency is measured prudently. Full answer: Available solvency margin is the excess of admissible assets over liabilities; a fall in investment values reduces admissible assets and hence the solvency ratio, which must stay above the 150% control level.",
   "d": "m"
  },
  {
@@ -284,9 +284,9 @@
   "topic": "Premium Recognition and UPR",
   "t": "The CFO wishes to switch from the 50% method to the 1/365 (unexpired period) method of providing UPR. What is required?",
   "o": [
-   "No approval, as both methods are permitted",
-   "A Board resolution alone",
-   "Consent of the statutory auditors",
+   "No approval is needed, as both methods are permitted",
+   "A resolution of the Board of Directors alone",
+   "The consent of the statutory auditors of the company",
    "Prior written approval of the Competent Authority"
   ],
   "a": 3,
@@ -340,9 +340,9 @@
   "topic": "Insider trading",
   "t": "Every insurer must have a model code of conduct to prevent insider/personal trading by investment staff in compliance with:",
   "o": [
-   "Companies Act s.195",
+   "Section 195 of the Companies Act 2013",
    "SEBI (Prohibition of Insider Trading) Regulations",
-   "RBI directions",
+   "Directions issued by the Reserve Bank of India",
    "IRDAI Corporate Governance Regulations only"
   ],
   "a": 1,
@@ -383,12 +383,12 @@
   "t": "The investment regulations require the front office, mid office and back office to report respectively to:",
   "o": [
    "The CEO, the CFO and the CRO",
-   "The Chief Investment Officer, the Chief Risk Officer and the Chief Financial Officer",
+   "The Chief Investment Officer",
    "The Appointed Actuary, the CIO and the auditor",
    "The same officer"
   ],
   "a": 1,
-  "e": "Dealing (front office), risk measurement and compliance (mid office) and settlement and accounting (back office) are separated so that no single person controls a transaction end to end. Outsourcing of these functions is not permitted, and the segregation is checked in the quarterly returns.",
+  "e": "Dealing (front office), risk measurement and compliance (mid office) and settlement and accounting (back office) are separated so that no single person controls a transaction end to end. Outsourcing of these functions is not permitted, and the segregation is checked in the quarterly returns. Full answer: The Chief Investment Officer, the Chief Risk Officer and the Chief Financial Officer.",
   "d": "m"
  },
  {
@@ -397,9 +397,9 @@
   "t": "Under Ind AS 117, if a group of contracts is expected to be loss-making at inception (onerous), the insurer must:",
   "o": [
    "Recognise the loss immediately in profit or loss",
-   "Defer the loss over the coverage period",
-   "Ignore it until claims are reported",
-   "Create a catastrophe reserve"
+   "Defer the loss over the coverage period of the contracts",
+   "Ignore the loss until the claims are actually reported",
+   "Create a catastrophe reserve for the expected loss"
   ],
   "a": 0,
   "e": "Losses on onerous contracts are recognised immediately, similar in spirit to the Premium Deficiency Reserve. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
@@ -411,12 +411,12 @@
   "t": "Under the Information Technology Act 2000, a network service provider (intermediary) is:",
   "o": [
    "Fully liable for all data made available through its service",
-   "Not liable for third-party information if it exercises due diligence and had no knowledge of the offence (safe-harbour under section 79)",
+   "Not liable for third-party information",
    "Not mentioned in the Act",
    "Liable only to the Government"
   ],
   "a": 1,
-  "e": "Section 79 shields intermediaries that merely transmit or host third-party content, provided they follow due-diligence rules and act on takedown notices. The statement that they are \"fully liable\" is wrong. The Act also defines cyber offences (hacking, identity theft, phishing) and gives legal status to electronic records.",
+  "e": "Section 79 shields intermediaries that merely transmit or host third-party content, provided they follow due-diligence rules and act on takedown notices. The statement that they are \"fully liable\" is wrong. The Act also defines cyber offences (hacking, identity theft, phishing) and gives legal status to electronic records. Full answer: Not liable for third-party information if it exercises due diligence and had no knowledge of the offence (safe-harbour under section 79).",
   "d": "t"
  },
  {
@@ -452,10 +452,10 @@
   "topic": "Profit commission",
   "t": "Profit commission under a reinsurance treaty is:",
   "o": [
-   "Paid by the cedant to the reinsurer",
+   "A commission paid by the ceding insurer to the reinsurer",
    "An additional commission payable to the ceding insurer on profitable treaties by an agreed formula",
-   "A brokerage",
-   "A fixed-scale commission"
+   "A brokerage payable to the intermediary who placed the treaty",
+   "A fixed-scale commission irrespective of the results of the treaty"
   ],
   "a": 1,
   "e": "Reinsurance commission may be fixed or sliding-scale; profit commission is additional and depends on treaty results.",
@@ -522,13 +522,13 @@
   "topic": "OLAP",
   "t": "The most significant advantage of implementing OLAP (online analytical processing) is that:",
   "o": [
-   "The IT department prints standard reports faster",
-   "Business users can analyse data online themselves – slicing and dicing across dimensions such as region, product and period – without waiting for programmers",
-   "Transactions become faster",
-   "Backups are not needed"
+   "The IT department can print the standard reports faster",
+   "Business users can analyse data online themselves",
+   "Transactions are processed faster on the system",
+   "Backups of the data are no longer needed"
   ],
   "a": 1,
-  "e": "OLAP tools let a manager drill from company to region to branch, compare quarters, and pivot by product in seconds. It shifts analysis from IT to the business, which is the point of business intelligence. Transaction speed and backup are unrelated.",
+  "e": "OLAP tools let a manager drill from company to region to branch, compare quarters, and pivot by product in seconds. It shifts analysis from IT to the business, which is the point of business intelligence. Transaction speed and backup are unrelated. Full answer: Business users can analyse data online themselves – slicing and dicing across dimensions such as region, product and period – without waiting for programmers.",
   "d": "m"
  },
  {
@@ -665,10 +665,10 @@
    "A contingent liability",
    "A deferred expense",
    "A fictitious asset",
-   "A reserve, being retained for a known liability"
+   "A reserve"
   ],
   "a": 3,
-  "e": "The study notes states that 'reserve' includes any amount written off or retained for any known liability, like depreciation.",
+  "e": "The study notes states that 'reserve' includes any amount written off or retained for any known liability, like depreciation. Full answer: A reserve, being retained for a known liability.",
   "d": "e"
  },
  {
@@ -690,13 +690,13 @@
   "topic": "Cyber security – incident",
   "t": "If an employee notices that their system is behaving abnormally after opening an attachment, the correct first step is to:",
   "o": [
-   "Ignore it",
-   "Disconnect the system from the network and report immediately to the IT security team, without attempting to fix it alone",
-   "Forward the attachment to colleagues for help",
-   "Switch off the antivirus"
+   "Ignore it, as the antivirus will take care of it",
+   "Disconnect the system from the network and report immediately to the IT security team",
+   "Forward the attachment to colleagues for their help",
+   "Switch off the antivirus so that the system runs faster"
   ],
   "a": 1,
-  "e": "Isolation stops malware spreading across the LAN; prompt reporting lets the security team contain and investigate. Forwarding the attachment spreads the infection. Security policies require reporting of incidents and suspected phishing within a defined time.",
+  "e": "Isolation stops malware spreading across the LAN; prompt reporting lets the security team contain and investigate. Forwarding the attachment spreads the infection. Security policies require reporting of incidents and suspected phishing within a defined time. Full answer: Disconnect the system from the network and report immediately to the IT security team, without attempting to fix it alone.",
   "d": "m"
  }
 ]

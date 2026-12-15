@@ -51,10 +51,10 @@
    "Pay the claim in full as the policy is annual",
    "Pay 75% of the claim as a goodwill gesture",
    "Pay after charging double premium for the undeclared transit",
-   "Decline the claim, since the declaration clause binds the insured to declare every consignment falling within the policy"
+   "Decline the claim"
   ],
   "a": 3,
-  "e": "The open policy is based on utmost good faith: the insured must declare all consignments coming within its scope. Selective or omitted declarations are a breach entitling the insurer to repudiate.",
+  "e": "The open policy is based on utmost good faith: the insured must declare all consignments coming within its scope. Selective or omitted declarations are a breach entitling the insurer to repudiate. Full answer: Decline the claim, since the declaration clause binds the insured to declare every consignment falling within the policy.",
   "d": "m"
  },
  {
@@ -78,12 +78,12 @@
   "t": "A trailer arrived at a depot after closing hours and parked outside the gate overnight, where a battery fire destroyed the container. Was the detention \"in the ordinary course of transit\"?",
   "o": [
    "No – any stoppage ends cover",
-   "Yes – a short, unavoidable halt incidental to the journey (waiting for the depot to open) is within the ordinary course of transit, so the fire is covered; it is the assured's election to store that ends cover, not the carrier's operational delay",
+   "Yes – a short",
    "Only if the depot was insured",
    "No, because the fire started in the vehicle"
   ],
   "a": 1,
-  "e": "The ordinary course of transit includes customary and unavoidable halts – overnight stops, awaiting customs, waiting for the consignee to open. What ends cover is the assured choosing to use a vehicle or container for storage, or diverting the goods from the journey. A fire from the truck's own battery is an accidental external cause under all-risks terms.",
+  "e": "The ordinary course of transit includes customary and unavoidable halts – overnight stops, awaiting customs, waiting for the consignee to open. What ends cover is the assured choosing to use a vehicle or container for storage, or diverting the goods from the journey. A fire from the truck's own battery is an accidental external cause under all-risks terms. Full answer: Yes – a short, unavoidable halt incidental to the journey (waiting for the depot to open) is within the ordinary course of transit, so the fire is covered; it is the assured's election to store that ends cover, not the carrier's operational delay.",
   "d": "t"
  },
  {
@@ -91,10 +91,10 @@
   "topic": "Aviation – airport operators",
   "t": "An airport operator's liability policy (ARIEL form) covers:",
   "o": [
-   "Loss of runway revenue",
+   "Loss of runway revenue during closure of the airport",
    "The operator's legal liability for bodily injury and property damage arising from the airport premises and operations, including damage to aircraft in its care, custody or control (hangar-keepers' liability) and products liability for fuel and services",
-   "Aircraft hulls of all airlines",
-   "Passenger tickets"
+   "Aircraft hulls of all airlines using the airport",
+   "Passenger tickets and refunds for cancelled flights"
   ],
   "a": 1,
   "e": "Airports face liabilities from ground accidents, bird strikes caused by poor management, fuel contamination and damage to aircraft while being handled. Hangar-keepers' liability is the aviation equivalent of a bailee's cover. Air traffic control and ground handling agents have similar liability policies.",
@@ -121,12 +121,12 @@
   "t": "Aviation hull war risks cover insures the aircraft against:",
   "o": [
    "Wear and tear",
-   "Loss or damage from war, invasion, hostilities, civil war, rebellion, strikes, riots, malicious acts, sabotage, hijacking and confiscation, which are excluded from the hull all-risks policy by the war exclusion clause (AVN 48B)",
+   "Loss or damage from war",
    "Weather only",
    "Mechanical failure"
   ],
   "a": 1,
-  "e": "After the 1960s hijackings and the 2001 attacks the market split war and allied perils from ordinary hull risks. Hull war policies (LSW 555 form) carry an aggregate limit and can be cancelled on short notice if conditions change; liability for war-related third-party losses is written back by AVN 52 at a premium per passenger.",
+  "e": "After the 1960s hijackings and the 2001 attacks the market split war and allied perils from ordinary hull risks. Hull war policies (LSW 555 form) carry an aggregate limit and can be cancelled on short notice if conditions change; liability for war-related third-party losses is written back by AVN 52 at a premium per passenger. Full answer: Loss or damage from war, invasion, hostilities, civil war, rebellion, strikes, riots, malicious acts, sabotage, hijacking and confiscation, which are excluded from the hull all-risks policy by the war exclusion clause (AVN 48B).",
   "d": "e"
  },
  {
@@ -135,7 +135,7 @@
   "t": "Under the Carriers Act 1865 the burden of proving negligence of a road carrier:",
   "o": [
    "Lies on the consignor",
-   "Lies on the carrier, who must prove he was not negligent",
+   "Lies on the carrier",
    "Lies on the insurer",
    "Is irrelevant"
   ],
@@ -163,10 +163,10 @@
   "topic": "Trade clauses",
   "t": "ICC (Air) differs from ICC (A) in that it omits:",
   "o": [
-   "The transit clause",
+   "The transit clause and the duration of cover",
    "General average and salvage charges and the both-to-blame collision clause",
-   "All exclusions",
-   "The insurable interest clause"
+   "All the exclusions under clauses 4 to 7",
+   "The insurable interest clause and the benefit of insurance clause"
   ],
   "a": 1,
   "e": "Correct answer: General average and salvage charges and the both-to-blame collision clause. These do not apply to air transit; cover ends 30 days after unloading.",
@@ -178,7 +178,7 @@
   "t": "A badly damaged tanker leaking oil is deliberately set on fire by the Government to prevent pollution. Under ITC-Hulls the hull loss is:",
   "o": [
    "Excluded – deliberate destruction",
-   "Covered under clause 7 (pollution hazard) if the Government act flows from an insured casualty and the assured used best endeavours",
+   "Covered under clause 7",
    "Covered only by P&I",
    "Covered under war clauses"
   ],
@@ -221,12 +221,12 @@
   "t": "50,000 bags of rice are sold CFR to a buyer in Bangladesh; after 40,000 bags are loaded the vessel capsizes. Who recovers for the 40,000 bags?",
   "o": [
    "The seller – he arranged the shipment",
-   "The buyer – risk had passed on loading; the 40,000 bags were on board",
+   "The buyer – risk had passed on loading",
    "Neither – the voyage had not commenced",
    "Both share equally"
   ],
   "a": 1,
-  "e": "Under CFR risk passes on board; the buyer with insurable interest and his own policy claims; the 10,000 bags not loaded remain at the seller's risk.",
+  "e": "Under CFR risk passes on board; the buyer with insurable interest and his own policy claims; the 10,000 bags not loaded remain at the seller's risk. Full answer: The buyer – risk had passed on loading; the 40,000 bags were on board.",
   "d": "m"
  },
  {
@@ -322,13 +322,13 @@
   "topic": "Marine hull",
   "t": "Under the Unrepaired Damage clause of ITC Hulls, the measure of indemnity is",
   "o": [
-   "The full estimated cost of repairs",
-   "The insured value less scrap value",
-   "The reasonable depreciation in market value at expiry, not exceeding the reasonable cost of repairs",
-   "Nil until repairs are actually carried out"
+   "The full estimated cost of repairs at the date of expiry",
+   "The insured value of the vessel less its scrap value",
+   "The reasonable depreciation in market value at expiry",
+   "Nil until the repairs are actually carried out"
   ],
   "a": 2,
-  "e": "Clause 18 pays the reasonable depreciation in the vessel's market value arising from unrepaired damage, capped at the reasonable cost of repairs, and nothing if the vessel becomes a total loss during the policy period.",
+  "e": "Clause 18 pays the reasonable depreciation in the vessel's market value arising from unrepaired damage, capped at the reasonable cost of repairs, and nothing if the vessel becomes a total loss during the policy period. Full answer: The reasonable depreciation in market value at expiry, not exceeding the reasonable cost of repairs.",
   "d": "m"
  },
  {
@@ -352,9 +352,9 @@
   "t": "A buyer finds that the seller's marine policy excludes certain risks he wishes covered. The cover that fills this gap is",
   "o": [
    "Buyer's contingency insurance (difference in conditions)",
-   "Seller's interest contingency insurance",
-   "Duty insurance",
-   "Increased value insurance"
+   "Seller's interest contingency insurance taken by the exporter",
+   "Duty insurance on the customs duty payable",
+   "Increased value insurance for the market value at destination"
   ],
   "a": 0,
   "e": "Buyer's contingency insurance provides difference-in-conditions cover, paying only what is not recoverable under the seller's narrower policy.",
@@ -380,10 +380,10 @@
   "topic": "Marine hull – numerical",
   "t": "Vessels A and B collide, each 50% to blame. A suffers damage of ₹20 lakh and B ₹40 lakh. Under the cross-liabilities principle, A's Hull & Machinery insurer pays as collision liability",
   "o": [
-   "₹20 lakh",
+   "₹20 lakh, the full damage to A's own vessel",
    "₹15 lakh (3/4ths of A's 50% liability for B's damage of ₹40 lakh)",
-   "₹10 lakh",
-   "₹7.5 lakh"
+   "₹10 lakh, half of A's own damage",
+   "₹7.5 lakh, 3/4ths of A's own damage"
   ],
   "a": 1,
   "e": "A is liable for 50% of B's damage = ₹20 lakh; the RDC pays 3/4ths = ₹15 lakh. A's own damage (₹20 lakh) is a particular average claim under its hull cover, with recovery of 50% from B.",
@@ -408,13 +408,13 @@
   "topic": "Incoterms & sale contracts",
   "t": "Incoterms 2020 made which change relevant to cargo insurance?",
   "o": [
-   "CIP now requires ICC (A) level cover while CIF retains ICC (C) minimum, and DAT was replaced by DPU",
+   "CIP now requires ICC",
    "CIF now requires ICC (A) cover",
    "All terms now require the seller to insure",
    "FOB was deleted"
   ],
   "a": 0,
-  "e": "Incoterms 2020 differentiated insurance levels: CIP (containerised/multimodal) needs all-risks cover, CIF stays at minimum cover; Delivered at Terminal became Delivered at Place Unloaded.",
+  "e": "Incoterms 2020 differentiated insurance levels: CIP (containerised/multimodal) needs all-risks cover, CIF stays at minimum cover; Delivered at Terminal became Delivered at Place Unloaded. Full answer: CIP now requires ICC (A) level cover while CIF retains ICC (C) minimum, and DAT was replaced by DPU.",
   "d": "e"
  },
  {
@@ -451,10 +451,10 @@
   "topic": "ICC – change of voyage",
   "t": "After attachment of the insurance, the insured changes the destination of the goods. Under the Change of Voyage clause the cover",
   "o": [
-   "Ceases automatically on the change",
+   "Ceases automatically on the change of destination",
    "Continues only if prompt notice is given to the insurer and the revised premium and terms are agreed",
-   "Continues on the original terms without any notice",
-   "Continues if notice is given, with no change in premium"
+   "Continues on the original terms without any notice to the insurer",
+   "Continues if notice is given, with no change in premium or terms"
   ],
   "a": 1,
   "e": "Clause 10 of the ICC treats a change of voyage as 'held covered' at a premium and on conditions to be agreed, provided prompt notice is given to insurers.",
@@ -465,10 +465,10 @@
   "topic": "Principles",
   "t": "Non-disclosure of a material fact by the proposer makes the contract:",
   "o": [
-   "Void ab initio",
+   "Void ab initio without any option to the insurer",
    "Voidable at the option of the insurer",
-   "Illegal",
-   "Automatically continued on revised terms"
+   "Illegal and unenforceable by either party",
+   "Automatically continued on revised terms with loading"
   ],
   "a": 1,
   "e": "★ Core fact (asked across III papers). Breach of utmost good faith renders the contract voidable, not void; the insurer may elect to avoid it (subject to Section 45 for life).",
@@ -477,15 +477,15 @@
  {
   "n": 34,
   "topic": "ICC exclusions",
-  "t": "Assertion (A): Loss caused by delay is excluded under ICC even when the delay results from an insured peril.\nReason (R): Clause 4.5 excludes loss proximately caused by delay, except expenses payable under the GA clause.",
+  "t": "Consider the following statements:\n(I) Loss caused by delay is excluded under ICC even when the delay results from an insured peril.\n(II) Clause 4.5 excludes loss proximately caused by delay, except expenses payable under the GA clause.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Loss caused by delay is excluded under ICC even when the delay results from an insured peril.\" – true; \"Clause 4.5 excludes loss proximately caused by delay, except expenses payable under the GA clause.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Loss caused by delay is excluded under ICC even when the delay results from an insured peril.\" – true; \"Clause 4.5 excludes loss proximately caused by delay, except expenses payable under the GA clause.\" – true.",
   "d": "m"
  },
  {
@@ -524,12 +524,12 @@
   "t": "DI pipes insured at CIF + 10% were destroyed when the truck overturned on the way to the port of loading. Surveyors allowed cost and insurance but disallowed ocean freight and the 10% mark-up because the goods never left India. The shipper's entitlement is:",
   "o": [
    "Cost only",
-   "The full agreed value – a valued policy pays the agreed sum on total loss regardless of whether freight or profit was actually earned or incurred",
+   "The full agreed value",
    "Cost plus freight only",
    "Nothing, as the loss was on land"
   ],
   "a": 1,
-  "e": "The transit had commenced under the warehouse-to-warehouse clause, so the loss falls within the policy, and the valued-policy rule applies from the moment the risk attaches. Whether the goods reached the ship does not change the agreed value. Surveyors sometimes assess \"actual loss\"; adjusters must apply section 27.",
+  "e": "The transit had commenced under the warehouse-to-warehouse clause, so the loss falls within the policy, and the valued-policy rule applies from the moment the risk attaches. Whether the goods reached the ship does not change the agreed value. Surveyors sometimes assess \"actual loss\"; adjusters must apply section 27. Full answer: The full agreed value – a valued policy pays the agreed sum on total loss regardless of whether freight or profit was actually earned or incurred.",
   "d": "t"
  },
  {
@@ -567,13 +567,13 @@
   "topic": "Aviation – contract parties endorsement",
   "t": "AVN 67B is:",
   "o": [
-   "The war exclusion clause",
-   "The airline finance/lease contract endorsement that names lessors, financiers and their assignees as additional insureds, waives subrogation against them, provides notice of cancellation and protects their interest in hull proceeds",
-   "The nuclear exclusion",
-   "The passenger liability limit"
+   "The war exclusion clause attached to hull policies",
+   "The airline finance/lease contract endorsement that names lessors",
+   "The nuclear risks exclusion clause",
+   "The passenger liability limit per seat"
   ],
   "a": 1,
-  "e": "Nearly every leased airliner carries AVN 67B. It is a package of financier protections: additional insured status for liability, loss payee for hull, breach of warranty protection, 30 days' notice of cancellation (7 days for war), and no set-off of unpaid premium against claims. Knowing which clause does what is a frequent examination question.",
+  "e": "Nearly every leased airliner carries AVN 67B. It is a package of financier protections: additional insured status for liability, loss payee for hull, breach of warranty protection, 30 days' notice of cancellation (7 days for war), and no set-off of unpaid premium against claims. Knowing which clause does what is a frequent examination question. Full answer: The airline finance/lease contract endorsement that names lessors, financiers and their assignees as additional insureds, waives subrogation against them, provides notice of cancellation and protects their interest in hull proceeds.",
   "d": "t"
  },
  {
@@ -653,13 +653,13 @@
   "topic": "Marine Insurance Act & principles",
   "t": "Where the same subject-matter is insured with two or more insurers for a sum exceeding its value (double insurance), the assured",
   "o": [
-   "Recovers in full from each insurer",
-   "Recovers only from the first policy in time",
-   "Forfeits all policies",
-   "May claim from the insurers in any order but cannot recover more than the indemnity, each insurer being liable to contribute rateably"
+   "Recovers the full loss from each of the insurers",
+   "Recovers only from the policy first in point of time",
+   "Forfeits all the policies for double insurance",
+   "May claim from the insurers in any order but cannot recover more than the indemnity"
   ],
   "a": 3,
-  "e": "MIA 1963: in double insurance each insurer is bound, as between himself and the others, to contribute rateably to the loss in proportion to the amount for which he is liable.",
+  "e": "MIA 1963: in double insurance each insurer is bound, as between himself and the others, to contribute rateably to the loss in proportion to the amount for which he is liable. Full answer: May claim from the insurers in any order but cannot recover more than the indemnity, each insurer being liable to contribute rateably.",
   "d": "m"
  },
  {
@@ -681,27 +681,27 @@
   "topic": "Particular average",
   "t": "\"Particular average\" in marine insurance means:",
   "o": [
-   "A loss shared by all interests",
-   "A partial loss of the subject matter caused by an insured peril that falls on the owner of that property alone – for example sea-water damage to one consignment",
-   "A total loss",
-   "A deductible"
+   "A loss shared by all the interests in the adventure",
+   "A partial loss of the subject matter caused by an insured peril that falls on the owner of that property alone",
+   "A total loss of the whole subject-matter insured",
+   "A deductible applied to every partial loss claim"
   ],
   "a": 1,
-  "e": "Particular average is simply partial loss; it is contrasted with general average (shared) and with total loss. Under a valued cargo policy, particular average is paid in the proportion that the depreciation bears to the sound value, applied to the insured value. Particular charges (survey fees, reconditioning) are separate from average.",
+  "e": "Particular average is simply partial loss; it is contrasted with general average (shared) and with total loss. Under a valued cargo policy, particular average is paid in the proportion that the depreciation bears to the sound value, applied to the insured value. Particular charges (survey fees, reconditioning) are separate from average. Full answer: A partial loss of the subject matter caused by an insured peril that falls on the owner of that property alone – for example sea-water damage to one consignment.",
   "d": "e"
  },
  {
   "n": 49,
   "topic": "Aviation basics",
-  "t": "Assertion (A): Aviation hull policies are on agreed value basis.\nReason (R): The second-hand aircraft market is not liquid and agreed value avoids disputes on total loss.",
+  "t": "Consider the following statements:\n(I) Aviation hull policies are on agreed value basis.\n(II) The second-hand aircraft market is not liquid and agreed value avoids disputes on total loss.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Aviation hull policies are on agreed value basis.\" – true; \"The second-hand aircraft market is not liquid and agreed value avoids disputes on total loss.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Aviation hull policies are on agreed value basis.\" – true; \"The second-hand aircraft market is not liquid and agreed value avoids disputes on total loss.\" – true.",
   "d": "m"
  },
  {

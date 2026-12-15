@@ -6,8 +6,8 @@
   "o": [
    "Soliciting motor insurance from persons who did not buy their vehicle from it",
    "Renewing the policy of a customer who approaches it after shifting from another city",
-   "Displaying its own logo on the motor policy",
-   "Interfering in the appointment of surveyors"
+   "Displaying its own logo on the motor policy issued by the insurer",
+   "Interfering in the appointment of surveyors for claims"
   ],
   "a": 1,
   "e": "An MISP must not canvass customers who did not buy the vehicle from it, but may serve a customer who comes to it for renewal because of transfer, sale of the vehicle or closure of the earlier dealership. Only the insurer's name/logo may appear on the policy (a broker's name may appear); influencing premium, product design, surveyors or claims is prohibited.",
@@ -90,7 +90,7 @@
   "o": [
    "The driver is identified but absconds after the accident",
    "The vehicle is identified but the owner disputes negligence",
-   "The vehicle is identified but was uninsured",
+   "The vehicle is identified but was uninsured on the date of accident",
    "A vehicle hits a pedestrian and the vehicle's identity cannot be ascertained despite reasonable efforts"
   ],
   "a": 3,
@@ -116,10 +116,10 @@
   "topic": "Four-layer policy – origin",
   "t": "The four-layer motor insurance policy structure for private cars and two-wheelers, effective 15.12.2026, was introduced by IRDAI pursuant to:",
   "o": [
-   "The MV (Amendment) Act 2019",
+   "The Motor Vehicles (Amendment) Act 2019 and the rules thereunder",
    "A direction of the Supreme Court in a civil appeal of 2025 requiring insurers to offer a layered choice of covers",
-   "A GIC Re circular",
-   "The Consumer Protection Act 2019"
+   "A circular of GIC Re on motor reinsurance treaties",
+   "The Consumer Protection Act 2019 and the rules of 2020"
   ],
   "a": 1,
   "e": "The Supreme Court (CA 14369/2025) directed a four-layer structure – third-party liability, legal liability to occupants, personal accident and own damage – so that private-vehicle owners can make an informed choice. IRDAI issued uniform wordings, a mandatory customer option form and a customer information sheet; all policies issued from 15.12.2026 must conform.",
@@ -144,10 +144,10 @@
   "topic": "IMT 34",
   "t": "A pick-up van registered as a goods carrier is also used by the owner for his family's private purposes. The policy should be issued",
   "o": [
-   "On the motor trade form",
-   "On the private car form with IMT 34",
+   "On the motor trade policy form with IMT 34",
+   "On the private car form with IMT 34 attached",
    "On the commercial vehicle form with IMT 34 and a 25% loading",
-   "On the commercial vehicle form without any change"
+   "On the commercial vehicle form without any change or loading"
   ],
   "a": 2,
   "e": "Vehicles designed as commercial vehicles and used for commercial and private purposes (not for hire) are charged the CVT rate with 25% loading using IMT 34.",
@@ -187,9 +187,9 @@
   "t": "Under the amended Section 194, overloading a goods vehicle attracts a minimum fine of:",
   "o": [
    "₹20,000 plus ₹2,000 per tonne of excess load",
-   "₹10,000 flat",
-   "₹2,000 plus ₹1,000 per tonne",
-   "₹5,000 flat"
+   "₹10,000 flat irrespective of the excess load",
+   "₹2,000 plus ₹1,000 per tonne of excess load",
+   "₹5,000 flat irrespective of the excess load"
   ],
   "a": 0,
   "e": "Section 194(1): ₹20,000 plus ₹2,000 per excess tonne and the load must be off-loaded; s.194A imposes ₹200 per excess passenger.",
@@ -231,10 +231,10 @@
    "No change in premium",
    "A 33 1/3% discount on total premium",
    "A 25% loading on OD premium",
-   "A 50% discount on OD premium, but not less than the two wheeler premium for the same cc"
+   "A 50% discount on OD premium"
   ],
   "a": 3,
-  "e": "Private three wheelers below 750 cc get 50% discount on OD premium, subject to the premium not being less than that of a two wheeler of the same cubic capacity.",
+  "e": "Private three wheelers below 750 cc get 50% discount on OD premium, subject to the premium not being less than that of a two wheeler of the same cubic capacity. Full answer: A 50% discount on OD premium, but not less than the two wheeler premium for the same cc.",
   "d": "m"
  },
  {
@@ -245,10 +245,10 @@
    "Theft of accessories by the hirer is covered",
    "The premium is Rs 100 flat per vehicle",
    "NCB applies to the additional premium as it is part of OD",
-   "The additional premium of 1.5% of IDV is not eligible for NCB, and indemnity applies only to theft/conversion of the entire vehicle"
+   "The additional premium of 1.5% of IDV is not eligible for NCB"
   ],
   "a": 3,
-  "e": "IMT 43 deletes the theft/conversion exclusion in IMT 35 at 1.5% of IDV; indemnity is limited to theft or conversion of the entire vehicle and NCB is not applicable to this additional premium.",
+  "e": "IMT 43 deletes the theft/conversion exclusion in IMT 35 at 1.5% of IDV; indemnity is limited to theft or conversion of the entire vehicle and NCB is not applicable to this additional premium. Full answer: The additional premium of 1.5% of IDV is not eligible for NCB, and indemnity applies only to theft/conversion of the entire vehicle.",
   "d": "m"
  },
  {
@@ -256,10 +256,10 @@
   "topic": "General Regulations",
   "t": "A car is covered by two package policies from different insurers for exactly the same period. Under GR 24 (double insurance)",
   "o": [
-   "both policies continue and share claims",
+   "both policies continue and the claims are shared rateably",
    "either policy may be cancelled as per the insured's choice, with pro-rata refund of the policy cancelled",
    "the policy of the insurer with the higher premium is cancelled",
-   "the later-issued policy must be cancelled"
+   "the later-issued policy must be cancelled with a full refund"
   ],
   "a": 1,
   "e": "Where one policy commences later, the later one is cancelled with pro-rata refund; if both have identical periods, either one is cancelled as per the insured's choice.",
@@ -296,14 +296,14 @@
  {
   "n": 22,
   "topic": "Future prospects",
-  "t": "Assertion (A): Future prospects are added only for deceased persons in permanent employment.\nReason (R): Pranay Sethi extended future prospects to the self-employed and those on fixed salary at 40%, 25% and 10%.",
+  "t": "Consider the following statements:\n(I) Future prospects are added only for deceased persons in permanent employment.\n(II) Pranay Sethi extended future prospects to the self-employed and those on fixed salary at 40%, 25% and 10%.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. A false, R true. In short: \"Future prospects are added only for deceased persons in permanent employment.\" – false; \"Pranay Sethi extended future prospects to the self-employed and those on fixed salary at 40%, 25% and 10%.\" – true.",
   "d": "m"
  },
@@ -326,10 +326,10 @@
   "topic": "Rule 150A – award timeline",
   "t": "Where the insurer has not disputed liability but the claimant rejects its settlement offer, Rule 150A(29) requires the Claims Tribunal to pass the award within:",
   "o": [
-   "3 months from the offer",
-   "6 months from filing",
+   "3 months from the date of the offer of settlement",
+   "6 months from the date of filing the application",
    "9 months from the date of the accident",
-   "12 months from the application"
+   "12 months from the date of the application"
   ],
   "a": 2,
   "e": "Nine months from the accident. Section 168 separately asks Tribunals to endeavour to dispose of applications within 12 months of receipt, recording reasons if not.",
@@ -396,13 +396,13 @@
   "topic": "Driving licence",
   "t": "A licence endorsement to drive a vehicle carrying hazardous goods is valid for",
   "o": [
-   "One year, with a one-day refresher course before renewal",
+   "One year",
    "Three years",
    "Five years",
    "Twenty years or till age 50"
   ],
   "a": 0,
-  "e": "The hazardous goods licence is valid for one year and the driver must undergo a one-day refresher course before renewal.",
+  "e": "The hazardous goods licence is valid for one year and the driver must undergo a one-day refresher course before renewal. Full answer: One year, with a one-day refresher course before renewal.",
   "d": "m"
  },
  {
@@ -412,11 +412,11 @@
   "o": [
    "IDV of all vehicles held in stock",
    "number of trade certificates held",
-   "superficial area of the premises, wages of employees and 50% of open parking area",
+   "superficial area of the premises",
    "distance travelled by vehicles in a year"
   ],
   "a": 2,
-  "e": "Class G rating depends on the superficial area occupied (rates for up to 2000 sq m), wages of employees (0.28%) and open parking area, of which 50% is reckoned as superficial area.",
+  "e": "Class G rating depends on the superficial area occupied (rates for up to 2000 sq m), wages of employees (0.28%) and open parking area, of which 50% is reckoned as superficial area. Full answer: superficial area of the premises, wages of employees and 50% of open parking area.",
   "d": "e"
  },
  {
@@ -438,10 +438,10 @@
   "topic": "Principles",
   "t": "Non-disclosure of a material fact by the proposer makes the contract:",
   "o": [
-   "Void ab initio",
+   "Void ab initio without any option to the insurer",
    "Voidable at the option of the insurer",
-   "Illegal",
-   "Automatically continued on revised terms"
+   "Illegal and unenforceable by either party",
+   "Automatically continued on revised terms with loading"
   ],
   "a": 1,
   "e": "★ Core fact (asked across III papers). Breach of utmost good faith renders the contract voidable, not void; the insurer may elect to avoid it (subject to Section 45 for life).",
@@ -494,10 +494,10 @@
   "topic": "Claims Tribunal – constitution",
   "t": "Motor Accident Claims Tribunals under Section 165 are constituted by:",
   "o": [
-   "The High Court of the State",
+   "The High Court of the State by notification",
    "The State Government by notification",
-   "IRDAI",
-   "The Central Government"
+   "IRDAI in consultation with the State Government",
+   "The Central Government by notification"
   ],
   "a": 1,
   "e": "Section 165 empowers a State Government to constitute one or more Claims Tribunals for specified areas to adjudicate claims arising out of motor accidents.",
@@ -590,14 +590,14 @@
  {
   "n": 43,
   "topic": "Good Samaritan",
-  "t": "Assertion (A): A passer-by who takes an accident victim to hospital cannot be sued if the victim dies on the way.\nReason (R): Section 134A protects a Good Samaritan acting in good faith without expectation of reward from civil and criminal liability.",
+  "t": "Consider the following statements:\n(I) A passer-by who takes an accident victim to hospital cannot be sued if the victim dies on the way.\n(II) Section 134A protects a Good Samaritan acting in good faith without expectation of reward from civil and criminal liability.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"A passer-by who takes an accident victim to hospital cannot be sued if the victim dies on the way.\" – true; \"Section 134A protects a Good Samaritan acting in good faith without expectation of reward from civil and criminal liability.\" – true.",
   "d": "e"
  },
@@ -606,13 +606,13 @@
   "topic": "Section 150 – new defences",
   "t": "A third-party claim arises from an accident in which the insured's driver was proved to be driving under the influence of alcohol, as defined in section 185. Under the amended Act the insurer:",
   "o": [
-   "Has no defence at all",
-   "May take drunken driving under section 185 as a statutory defence under section 150(2), in addition to the traditional defences, subject to proving the breach of the policy condition",
-   "Must pay and cannot recover",
-   "Must cancel the policy retrospectively"
+   "Has no defence at all and must pay the award",
+   "May take drunken driving under section 185",
+   "Must pay the award and cannot recover from the insured",
+   "Must cancel the policy retrospectively from the date of accident"
   ],
   "a": 1,
-  "e": "The 2019 amendment added two defences to section 150 (the successor of section 149): driving under the influence of alcohol or drugs as laid down in section 185, and non-receipt of premium as required by section 64VB of the Insurance Act. The older defences – no valid licence, use outside permit, breach of limitations as to use, policy obtained by misrepresentation – continue. Even where a defence succeeds, courts often apply \"pay and recover\" to protect the victim.",
+  "e": "The 2019 amendment added two defences to section 150 (the successor of section 149): driving under the influence of alcohol or drugs as laid down in section 185, and non-receipt of premium as required by section 64VB of the Insurance Act. The older defences – no valid licence, use outside permit, breach of limitations as to use, policy obtained by misrepresentation – continue. Even where a defence succeeds, courts often apply \"pay and recover\" to protect the victim. Full answer: May take drunken driving under section 185 as a statutory defence under section 150(2), in addition to the traditional defences, subject to proving the breach of the policy condition.",
   "d": "m"
  },
  {
@@ -620,10 +620,10 @@
   "topic": "No Claim Bonus",
   "t": "An insured sells his car and does not replace it immediately. His NCB certificate remains valid for",
   "o": [
-   "90 days from expiry",
-   "1 year from expiry",
+   "90 days from the expiry of the previous insurance",
+   "1 year from the expiry of the previous insurance",
    "3 years from the expiry date of the previous insurance",
-   "Indefinitely"
+   "Indefinitely, with no time limit for using it"
   ],
   "a": 2,
   "e": "GR-27: on sale without immediate replacement, NCB certificate is valid for 3 years from expiry of the previous insurance.",
@@ -676,10 +676,10 @@
   "topic": "Numerical - NCB",
   "t": "A car policy with OD premium Rs 10,000 carried 35% NCB (Rs 3,500). Four months into the policy the car is sold to a buyer with no NCB entitlement and the policy is transferred. The NCB to be recovered is",
   "o": [
-   "Rs 1,167 (pro-rata for 4 months)",
+   "Rs 1,167 (pro-rata for the expired 4 months)",
    "Rs 2,333 (pro-rata for the remaining 8 months)",
    "Rs 2,917 (pro-rata for 10 months)",
-   "Rs 3,500 (full NCB)"
+   "Rs 3,500 (the full NCB allowed for the year)"
   ],
   "a": 1,
   "e": "GR 17: where the transferee is not entitled to the NCB shown, it is recovered on pro-rata basis for the unexpired period: Rs 3,500 x 8/12 = Rs 2,333.",
@@ -690,13 +690,13 @@
   "topic": "OD claims procedure",
   "t": "A surveyor appointed on an OD claim is expected to submit his report within",
   "o": [
-   "7 days from the date of appointment, failing which a status report with reasons for delay",
-   "72 hours from appointment",
-   "30 days from the accident",
-   "15 days from appointment"
+   "7 days from the date of appointment",
+   "72 hours from the date of appointment",
+   "30 days from the date of the accident",
+   "15 days from the date of appointment"
   ],
   "a": 0,
-  "e": "The surveyor must submit the report within 7 days of appointment; in case of delay a status report with valid reasons is required, and repeated delay by a surveyor is reported to the Regional Office.",
+  "e": "The surveyor must submit the report within 7 days of appointment; in case of delay a status report with valid reasons is required, and repeated delay by a surveyor is reported to the Regional Office. Full answer: 7 days from the date of appointment, failing which a status report with reasons for delay.",
   "d": "e"
  }
 ]

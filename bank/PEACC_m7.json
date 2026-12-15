@@ -18,10 +18,10 @@
   "topic": "Data warehouse",
   "t": "A data warehouse in an insurance company should NOT be used for:",
   "o": [
-   "Data analysis",
+   "Analysis of data across the business",
    "Day-to-day policy administration and transaction processing",
-   "Data mining",
-   "Management reporting"
+   "Mining of data for patterns and trends",
+   "Reporting to the management on performance"
   ],
   "a": 1,
   "e": "A warehouse is a copy of historical transaction data, organised for analysis and reporting, refreshed periodically. Running live operations on it would corrupt the analytical copy and slow both. Transaction processing belongs to the operational (OLTP) system; analysis belongs to the warehouse (OLAP).",
@@ -61,8 +61,8 @@
   "t": "RSM 2 is determined as:",
   "o": [
    "30% of the higher of Gross Incurred Claims × Factor B and Net Incurred Claims",
-   "20% of Gross Incurred Claims only",
-   "30% of Net Incurred Claims only",
+   "20% of Gross Incurred Claims only, without any factor",
+   "30% of Net Incurred Claims only, without any factor",
    "20% of the higher of Gross Incurred Claims × Factor B and Net Incurred Claims"
   ],
   "a": 0,
@@ -72,14 +72,14 @@
  {
   "n": 6,
   "topic": "GST ITC",
-  "t": "Assertion (A): GST removes the cascading effect of taxes.\nReason (R): Credit of GST paid on inputs is available to the assessee.",
+  "t": "Consider the following statements:\n(I) GST removes the cascading effect of taxes.\n(II) Credit of GST paid on inputs is available to the assessee.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; input tax credit is the mechanism that removes cascading. In short: \"GST removes the cascading effect of taxes.\" – true; \"Credit of GST paid on inputs is available to the assessee.\" – true.",
   "d": "m"
  },
@@ -159,9 +159,9 @@
   "t": "Real estate carried at ₹100 crore is revalued downward to ₹90 crore. The ₹10 crore reduction is:",
   "o": [
    "Debited to the Revaluation Reserve under equity",
-   "Debited to the Fair Value Change Account",
-   "Ignored until sale",
-   "Charged to the Profit and Loss Account"
+   "Debited to the Fair Value Change Account under equity",
+   "Ignored until the property is actually sold",
+   "Charged to the Profit and Loss Account as a loss"
   ],
   "a": 0,
   "e": "Gains and losses from changes in the carrying amount of real estate are taken to equity under the Revaluation Reserve.",
@@ -242,13 +242,13 @@
   "topic": "Housing sector company",
   "t": "A \"housing sector company\" for the purpose of the investment pattern is a company engaged in:",
   "o": [
-   "Hotel business",
-   "Housing finance or housing-related activities (such as HUDCO, NHB and housing finance companies)",
-   "Information technology",
-   "Mining"
+   "Hotel business and hospitality services",
+   "Housing finance or housing-related activities",
+   "Information technology and software services",
+   "Mining and extraction of minerals"
   ],
   "a": 1,
-  "e": "Housing finance is a long-duration asset class that matches insurers' long-term liabilities and serves a social purpose, which is why it is bracketed with infrastructure for the minimum-investment requirement.",
+  "e": "Housing finance is a long-duration asset class that matches insurers' long-term liabilities and serves a social purpose, which is why it is bracketed with infrastructure for the minimum-investment requirement. Full answer: Housing finance or housing-related activities (such as HUDCO, NHB and housing finance companies).",
   "d": "e"
  },
  {
@@ -284,10 +284,10 @@
   "topic": "Principles",
   "t": "Non-disclosure of a material fact by the proposer makes the contract:",
   "o": [
-   "Void ab initio",
+   "Void ab initio without any option to the insurer",
    "Voidable at the option of the insurer",
-   "Illegal",
-   "Automatically continued on revised terms"
+   "Illegal and unenforceable by either party",
+   "Automatically continued on revised terms with loading"
   ],
   "a": 1,
   "e": "★ Core fact (asked across III papers). Breach of utmost good faith renders the contract voidable, not void; the insurer may elect to avoid it (subject to Section 45 for life).",
@@ -313,12 +313,12 @@
   "t": "Under the IRDAI investment regulations, an insurer's investments are classified as:",
   "o": [
    "Short-term and long-term",
-   "Approved investments, deemed approved investments (meeting specified conditions) and other investments",
+   "Approved investments",
    "Domestic and foreign",
    "Safe and risky"
   ],
   "a": 1,
-  "e": "\"Approved\" investments are those specifically recognised (government securities, qualifying equity and debt); \"deemed approved\" are instruments treated as approved when they satisfy prescribed rating and other conditions; \"other investments\" are everything else permitted within limits. The classification drives the pattern-of-investment percentages.",
+  "e": "\"Approved\" investments are those specifically recognised (government securities, qualifying equity and debt); \"deemed approved\" are instruments treated as approved when they satisfy prescribed rating and other conditions; \"other investments\" are everything else permitted within limits. The classification drives the pattern-of-investment percentages. Full answer: Approved investments, deemed approved investments (meeting specified conditions) and other investments.",
   "d": "m"
  },
  {
@@ -328,8 +328,8 @@
   "o": [
    "Budgeted amounts for the next financial year",
    "Corresponding amounts for the immediately preceding financial year",
-   "Only current year figures",
-   "Five-year averages"
+   "Only the current year figures without comparison",
+   "Five-year averages of the amounts"
   ],
   "a": 1,
   "e": "The general instructions require comparative figures for the immediately preceding financial year. Concept: IRDAI prescribes the format of a general insurer's accounts: Form B-RA (Revenue Account, one for each of fire, marine and miscellaneous, showing policyholders' results), Form B-PL (Profit and Loss Account, the shareholders' account) and Form B-BS (Balance Sheet), with schedules for premium, claims, commission, expenses and investments, and segment-wise reporting (motor OD and TP, health, PA and travel, crop, workmen's compensation and so on). Comparative figures for the previous year and rounding to the nearest lakh are required by the general instructions.",
@@ -394,14 +394,14 @@
  {
   "n": 29,
   "topic": "FD cap",
-  "t": "Assertion (A): An insurer may keep 25% of its investment assets in bank fixed deposits.\nReason (R): Fixed and certificate deposits of scheduled banks are capped at 15% of investment assets.",
+  "t": "Consider the following statements:\n(I) An insurer may keep 25% of its investment assets in bank fixed deposits.\n(II) Fixed and certificate deposits of scheduled banks are capped at 15% of investment assets.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. A false, R true. In short: \"An insurer may keep 25% of its investment assets in bank fixed deposits.\" – false; \"Fixed and certificate deposits of scheduled banks are capped at 15% of investment assets.\" – true.",
   "d": "m"
  },
@@ -439,12 +439,12 @@
   "t": "Which sections of the Insurance Act were omitted by the Insurance Laws (Amendment) Act 2025?",
   "o": [
    "Sections 27 and 27E",
-   "Sections 27A, 27B, 27C and 27D",
+   "Sections 27A",
    "Sections 28 and 29",
    "Sections 30 and 31"
   ],
   "a": 1,
-  "e": "The detailed investment prescriptions in sections 27A–27D were removed so that the pattern of investment is now entirely set by IRDAI regulations under a simplified section 27, which also expressly permits investment in eligible private limited companies. Section 27E – the ban on investing policyholders' funds outside India – and section 28 (returns) were retained.",
+  "e": "The detailed investment prescriptions in sections 27A–27D were removed so that the pattern of investment is now entirely set by IRDAI regulations under a simplified section 27, which also expressly permits investment in eligible private limited companies. Section 27E – the ban on investing policyholders' funds outside India – and section 28 (returns) were retained. Full answer: Sections 27A, 27B, 27C and 27D.",
   "d": "m"
  },
  {
@@ -466,7 +466,7 @@
   "topic": "E-mail – Bcc",
   "t": "If you put a person's address in the Bcc field of an e-mail:",
   "o": [
-   "The person will not receive the mail",
+   "The person will not receive the mail at all",
    "The person will receive the mail but not the attachment",
    "The person will not know about the other recipients",
    "The other recipients will not know that this person received the mail"
@@ -564,13 +564,13 @@
   "topic": "Business continuity",
   "t": "A business continuity plan (BCP) differs from a disaster recovery plan in that:",
   "o": [
-   "They are the same",
-   "BCP covers how the whole business continues to operate during a disruption (people, premises, processes, communication), while DR specifically restores IT systems and data",
-   "DR covers people",
-   "BCP is only for IT"
+   "They are the same plan under two different names",
+   "BCP covers how the whole business continues to operate during a disruption",
+   "DR covers the people while BCP covers the IT systems",
+   "BCP is only for the IT systems of the organisation"
   ],
   "a": 1,
-  "e": "DR is a component of BCP. A fire at the head office needs an alternate work site, staff communication and manual processes (BCP) as well as restored systems from the DR site (DR). Both are tested through drills and reviewed after incidents.",
+  "e": "DR is a component of BCP. A fire at the head office needs an alternate work site, staff communication and manual processes (BCP) as well as restored systems from the DR site (DR). Both are tested through drills and reviewed after incidents. Full answer: BCP covers how the whole business continues to operate during a disruption (people, premises, processes, communication), while DR specifically restores IT systems and data.",
   "d": "m"
  },
  {
@@ -578,13 +578,13 @@
   "topic": "Credit rating agencies",
   "t": "Which of the following is a SEBI-registered credit rating agency in India?",
   "o": [
-   "CRISIL Ratings, ICRA, CARE Ratings, India Ratings, Brickwork, Acuite and Infomerics",
+   "CRISIL Ratings",
    "The Reserve Bank of India",
    "The Life Insurance Corporation",
    "The Bombay Stock Exchange"
   ],
   "a": 0,
-  "e": "Seven agencies are registered with SEBI. Their ratings determine whether a debt instrument qualifies as approved (typically AA and above), deemed approved or other investment, and a downgrade must be reported in Form 2. Insurers must not rely on ratings alone but conduct their own credit assessment.",
+  "e": "Seven agencies are registered with SEBI. Their ratings determine whether a debt instrument qualifies as approved (typically AA and above), deemed approved or other investment, and a downgrade must be reported in Form 2. Insurers must not rely on ratings alone but conduct their own credit assessment. Full answer: CRISIL Ratings, ICRA, CARE Ratings, India Ratings, Brickwork, Acuite and Infomerics.",
   "d": "e"
  },
  {
@@ -607,7 +607,7 @@
   "t": "A supply to a unit in a Special Economic Zone is treated as:",
   "o": [
    "Intra-State – CGST + SGST",
-   "Inter-State – IGST (zero-rated)",
+   "Inter-State – IGST",
    "Exempt",
    "Non-taxable"
   ],
@@ -620,10 +620,10 @@
   "topic": "Internet – browser",
   "t": "Software used to view web pages on the internet is called a:",
   "o": [
-   "Compiler",
+   "Compiler (such as GCC or Java compiler)",
    "Browser (such as Chrome, Edge or Firefox)",
-   "Spreadsheet",
-   "Router"
+   "Spreadsheet (such as Excel or Calc)",
+   "Router (such as Cisco or Netgear)"
   ],
   "a": 1,
   "e": "A browser requests pages from web servers using HTTP/HTTPS and renders them. The padlock and \"https\" indicate an encrypted connection – customers should look for it before entering card or policy details on an insurer's portal.",
@@ -648,13 +648,13 @@
   "topic": "DBMS advantage",
   "t": "An advantage of using a database management system over separate files is:",
   "o": [
-   "Data isolation",
-   "Controlling redundancy – the same data is not stored in many places, reducing inconsistency",
-   "Data loss",
-   "Slower retrieval"
+   "Data isolation – each department keeps its own data",
+   "Controlling redundancy – the same data is not stored in many places",
+   "Data loss – the data is deleted after processing",
+   "Slower retrieval – the data takes longer to access"
   ],
   "a": 1,
-  "e": "When each department keeps its own customer file, addresses diverge and reports disagree. A DBMS centralises data, enforces integrity rules, controls access by user rights, supports backup and recovery, and allows ad hoc queries – the foundation of a single customer view.",
+  "e": "When each department keeps its own customer file, addresses diverge and reports disagree. A DBMS centralises data, enforces integrity rules, controls access by user rights, supports backup and recovery, and allows ad hoc queries – the foundation of a single customer view. Full answer: Controlling redundancy – the same data is not stored in many places, reducing inconsistency.",
   "d": "m"
  },
  {

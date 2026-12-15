@@ -7,10 +7,10 @@
    "May contest only on quantum",
    "Cannot contest at all once impleaded",
    "May contest only on the statutory defences under Section 150(2)",
-   "May contest on all grounds available to the owner, including negligence and quantum"
+   "May contest on all grounds available to the owner"
   ],
   "a": 3,
-  "e": "Once impleaded under s.170 (collusion or failure of the owner to contest), the insurer has the right to contest on all or any grounds available to the person against whom the claim is made.",
+  "e": "Once impleaded under s.170 (collusion or failure of the owner to contest), the insurer has the right to contest on all or any grounds available to the person against whom the claim is made. Full answer: May contest on all grounds available to the owner, including negligence and quantum.",
   "d": "t"
  },
  {
@@ -35,10 +35,10 @@
    "Neither claim is payable as the policy was not transferred",
    "The OD claim is payable to the seller",
    "Both OD and TP claims are payable to the buyer",
-   "The TP liability is covered as the liability section stands transferred; the OD claim is not payable to the buyer"
+   "The TP liability is covered"
   ],
   "a": 3,
-  "e": "Section 157 deems the liability cover transferred from the date of sale; the OD section passes only on the transferee's application with transferor's consent and fresh proposal, which was not done. The seller has no insurable interest after sale.",
+  "e": "Section 157 deems the liability cover transferred from the date of sale; the OD section passes only on the transferee's application with transferor's consent and fresh proposal, which was not done. The seller has no insurable interest after sale. Full answer: The TP liability is covered as the liability section stands transferred; the OD claim is not payable to the buyer.",
   "d": "t"
  },
  {
@@ -63,10 +63,10 @@
    "Without a fitness certificate",
    "Without a trade certificate in Form 17",
    "Without insurance for the purchaser",
-   "Without registration, whether temporary or permanent"
+   "Without registration"
   ],
   "a": 3,
-  "e": "Rule 42 of the CMVR forbids a dealer from delivering a vehicle to a purchaser without registration – temporary or permanent – so that no unregistered vehicle reaches the road. Temporary registration (valid one month) lets the buyer use the vehicle while permanent registration is processed; dealers now register vehicles online before delivery.",
+  "e": "Rule 42 of the CMVR forbids a dealer from delivering a vehicle to a purchaser without registration – temporary or permanent – so that no unregistered vehicle reaches the road. Temporary registration (valid one month) lets the buyer use the vehicle while permanent registration is processed; dealers now register vehicles online before delivery. Full answer: Without registration, whether temporary or permanent.",
   "d": "e"
  },
  {
@@ -146,11 +146,11 @@
   "o": [
    "members of the driver's family",
    "fare paying passengers up to the licensed capacity",
-   "not employees of the insured, being the charterer or representative of the charterer, or persons directly connected with the journey",
+   "not employees of the insured",
    "employees of the insured not covered under the WC Act"
   ],
   "a": 2,
-  "e": "IMT 37 covers employees who are not workmen under the WC Act plus charterers; IMT 37A covers only persons who are not employees - the charterer or his representative or any person directly connected with the journey - not carried for hire or reward.",
+  "e": "IMT 37 covers employees who are not workmen under the WC Act plus charterers; IMT 37A covers only persons who are not employees - the charterer or his representative or any person directly connected with the journey - not carried for hire or reward. Full answer: not employees of the insured, being the charterer or representative of the charterer, or persons directly connected with the journey.",
   "d": "m"
  },
  {
@@ -172,9 +172,9 @@
   "topic": "Settlement basis",
   "t": "Constructive total loss mode is generally adopted when",
   "o": [
-   "IDV is higher than market value",
-   "The vehicle is less than one year old",
-   "The insured refuses repairs",
+   "IDV is higher than the current market value of the vehicle",
+   "The vehicle is less than one year old at the date of loss",
+   "The insured refuses to get the vehicle repaired at the approved garage",
    "IDV less salvage is lower than the repair liability"
   ],
   "a": 3,
@@ -189,10 +189,10 @@
    "State Governments to pay all medical bills of victims",
    "Vehicle owners to deposit ₹1.5 lakh with the hospital",
    "Hospitals to treat all accident victims free of cost permanently",
-   "General insurers in India to provide for treatment of road accident victims, including during the golden hour, under schemes made under the Act"
+   "General insurers in India to provide for treatment of road accident victims"
   ],
   "a": 3,
-  "e": "Section 162(1) requires insurers carrying on general insurance business to provide for treatment of road accident victims including during the golden hour, and s.162(2) requires the Central Government to make a cashless treatment scheme.",
+  "e": "Section 162(1) requires insurers carrying on general insurance business to provide for treatment of road accident victims including during the golden hour, and s.162(2) requires the Central Government to make a cashless treatment scheme. Full answer: General insurers in India to provide for treatment of road accident victims, including during the golden hour, under schemes made under the Act.",
   "d": "m"
  },
  {
@@ -242,10 +242,10 @@
   "topic": "Claims documents case",
   "t": "For a truck's accident claim the branch asks for the fitness certificate, permit, taxation book, load challan and spot survey report in addition to the standard documents. This is:",
   "o": [
-   "Excessive and against the Master Circular",
+   "Excessive and against the IRDAI Master Circular on claims documentation",
    "Correct – these are the additional documents prescribed for commercial vehicles",
-   "Required only for theft claims",
-   "Required only for total loss"
+   "Required only for theft claims and not for accident claims",
+   "Required only when the claim is settled on total loss basis"
   ],
   "a": 1,
   "e": "The write-up lists these five additional documents for commercial vehicles; they are directly related to the claim.",
@@ -268,14 +268,14 @@
  {
   "n": 20,
   "topic": "CTL",
-  "t": "Assertion (A): A vehicle whose repair cost is 60% of IDV is a constructive total loss.\nReason (R): CTL is declared where the aggregate cost of retrieval and repair exceeds 75% of IDV.",
+  "t": "Consider the following statements:\n(I) A vehicle whose repair cost is 60% of IDV is a constructive total loss.\n(II) CTL is declared where the aggregate cost of retrieval and repair exceeds 75% of IDV.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. The assertion is wrong – 60% is below the threshold; the reason correctly states the 75% test of GR 8. In short: \"A vehicle whose repair cost is 60% of IDV is a constructive total loss.\" – false; \"CTL is declared where the aggregate cost of retrieval and repair exceeds 75% of IDV.\" – true.",
   "d": "m"
  },
@@ -368,10 +368,10 @@
   "topic": "Compulsory deductibles",
   "t": "Under the compulsory deductible table, vehicles rated under Class E, F and G of the CVT carry a deductible of",
   "o": [
-   "₹50 for two wheelers and ₹250 for others",
+   "₹50 for two wheelers and ₹250 for other vehicles",
    "₹100 for two wheelers and ₹500 for others",
-   "₹500 for all vehicles",
-   "0.5% of IDV"
+   "₹500 for all vehicles irrespective of class",
+   "0.5% of IDV for all vehicles under these classes"
   ],
   "a": 1,
   "e": "The GR-40 table shows ₹100 for two wheelers and ₹500 for other vehicles under motor trade classes (the overview slide quotes ₹50/₹500 for Class G).",
@@ -384,25 +384,25 @@
   "o": [
    "It covers theft of tyres and lamps",
    "It removes both the special exclusions and the compulsory deductible of IMT 21",
-   "It removes only the special exclusions under IMT 21(a); the compulsory deductible continues",
+   "It removes only the special exclusions under IMT 21(a)",
    "It applies to private cars only"
   ],
   "a": 2,
-  "e": "IMT 23 reinstates the items excluded by IMT 21(a) at 15% of gross OD premium, subject to depreciation and 50% borne by the insured; the compulsory deductible cannot be removed and theft is excluded.",
+  "e": "IMT 23 reinstates the items excluded by IMT 21(a) at 15% of gross OD premium, subject to depreciation and 50% borne by the insured; the compulsory deductible cannot be removed and theft is excluded. Full answer: It removes only the special exclusions under IMT 21(a); the compulsory deductible continues.",
   "d": "m"
  },
  {
   "n": 29,
   "topic": "Four layer",
-  "t": "Assertion (A): From 15.12.2026 legal liability to occupants of a private car is an optional cover.\nReason (R): The Supreme Court directed a four-layer structure in which only Section I (TP liability) is mandatory.",
+  "t": "Consider the following statements:\n(I) From 15.12.2026 legal liability to occupants of a private car is an optional cover.\n(II) The Supreme Court directed a four-layer structure in which only Section I (TP liability) is mandatory.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Section II (occupants' legal liability) and Section IV (OD) are optional under the structure directed in CA 14369/2025; R explains A.",
+  "a": 2,
+  "e": "Section II (occupants' legal liability) and Section IV (OD) are optional under the structure directed in CA 14369/2025; statement II explains statement I.",
   "d": "t"
  },
  {
@@ -440,11 +440,11 @@
   "o": [
    "the repairer's workshop manager",
    "the branch manager by telephone",
-   "the surveyor, after verifying the vehicle records",
+   "the surveyor",
    "the insured's agent"
   ],
   "a": 2,
-  "e": "Tie-up claim flow: dealer intimates and prepares the estimate, survey is appointed online, the surveyor verifies vehicle records and confirms liability to the dealer, after which bills/satisfaction note lead to approval and NEFT payment to the dealer.",
+  "e": "Tie-up claim flow: dealer intimates and prepares the estimate, survey is appointed online, the surveyor verifies vehicle records and confirms liability to the dealer, after which bills/satisfaction note lead to approval and NEFT payment to the dealer. Full answer: the surveyor, after verifying the vehicle records.",
   "d": "m"
  },
  {
@@ -480,10 +480,10 @@
   "topic": "Compulsory deductibles",
   "t": "The compulsory deductible for vehicles rated under Class D of the Commercial Vehicles Tariff is",
   "o": [
-   "₹1,500 flat",
+   "₹1,500 flat for every vehicle under Class D",
    "0.5% of IDV subject to a minimum of ₹2,000",
-   "1% of IDV",
-   "₹500 for every claim"
+   "1% of IDV subject to a maximum of ₹5,000",
+   "₹500 for every claim irrespective of IDV"
   ],
   "a": 1,
   "e": "Class D (miscellaneous and special type) vehicles carry 0.5% of IDV subject to a minimum of ₹2,000; Class E, F and G carry ₹100/₹500.",
@@ -524,11 +524,11 @@
   "o": [
    "Only accidents on highways are covered",
    "Property damage is limited to ₹6,000",
-   "The victim need not be in a public place if the act or omission leading to the accident occurred in a public place",
+   "The victim need not be in a public place",
    "Passengers of goods vehicles are excluded"
   ],
   "a": 2,
-  "e": "The Explanation deems death, injury or property damage to arise out of use in a public place even if the victim or property was not in a public place, provided the causative act occurred in a public place.",
+  "e": "The Explanation deems death, injury or property damage to arise out of use in a public place even if the victim or property was not in a public place, provided the causative act occurred in a public place. Full answer: The victim need not be in a public place if the act or omission leading to the accident occurred in a public place.",
   "d": "e"
  },
  {
@@ -538,11 +538,11 @@
   "o": [
    "Pay both amounts, as they are independent statutory rights",
    "Section 164 applies only to hit-and-run cases",
-   "The claimant must elect; s.164 is a fixed final payment and any amount paid under it is adjusted against a s.166 award for the same accident – both cannot be received cumulatively",
+   "The claimant must elect",
    "Section 166 is barred once a s.164 claim is made"
   ],
   "a": 2,
-  "e": "Section 164 compensation is full and final; compensation under any other law for the same accident is deducted. The claimant cannot aggregate both.",
+  "e": "Section 164 compensation is full and final; compensation under any other law for the same accident is deducted. The claimant cannot aggregate both. Full answer: The claimant must elect; s.164 is a fixed final payment and any amount paid under it is adjusted against a s.166 award for the same accident – both cannot be received cumulatively.",
   "d": "t"
  },
  {
@@ -564,9 +564,9 @@
   "topic": "Third party liability",
   "t": "Commercial vehicle 'A' insured under a package policy is towing disabled vehicle 'B'. The towed vehicle hits a pedestrian. The liability is met by",
   "o": [
-   "Both policies equally",
-   "Neither policy",
-   "The policy of vehicle B",
+   "Both policies equally, as both vehicles were in motion",
+   "Neither policy, since towing is excluded under the limitations as to use",
+   "The policy of vehicle B, since the damage was caused by the towed vehicle",
    "The liability section of vehicle A's policy, extended to the towed vehicle"
   ],
   "a": 3,
@@ -592,10 +592,10 @@
   "topic": "Class F case",
   "t": "A dealer's salesman takes a customer for a demonstration drive 100 km from the showroom under a Class F policy without any extension. Damage to the car is:",
   "o": [
-   "Covered up to Rs 25,000",
-   "Not covered – demonstration is covered only within 80 km (extendable to 120 km on extra premium)",
-   "Covered under Class E",
-   "Covered at 50%"
+   "Covered up to Rs 25,000 as a demonstration risk",
+   "Not covered – demonstration is covered only within 80 km",
+   "Covered under the Class E road transit policy of the dealer",
+   "Covered at 50% because the distance limit was exceeded"
   ],
   "a": 1,
   "e": "Correct answer: Not covered – demonstration is covered only within 80 km (extendable to 120 km on extra premium). Demonstration/tuition extension is limited to 80 km of the insured's address, extendable to 120 km.",
@@ -662,13 +662,13 @@
   "topic": "Theft claims",
   "t": "A claim for theft of parts and accessories from a car (vehicle not stolen) may be settled",
   "o": [
-   "only if the vehicle is also stolen",
-   "without any FIR for amounts below Rs 25,000",
-   "on production of bills/cash memos without waiting for the final police report, subject to FIR or case diary and a letter of indemnity and subrogation",
-   "only after the final police investigation report"
+   "only if the vehicle itself is also stolen along with the parts",
+   "without any FIR where the claim amount is below Rs 25,000",
+   "on production of bills/cash memos without waiting for the final police report",
+   "only after the final investigation report of the police is received"
   ],
   "a": 2,
-  "e": "Theft of accessories and parts may be settled on bills without waiting for the final police report, subject to FIR/case diary; for claims above Rs 5,000 a surveyor may be appointed and a letter of indemnity and subrogation is obtained before settlement.",
+  "e": "Theft of accessories and parts may be settled on bills without waiting for the final police report, subject to FIR/case diary; for claims above Rs 5,000 a surveyor may be appointed and a letter of indemnity and subrogation is obtained before settlement. Full answer: on production of bills/cash memos without waiting for the final police report, subject to FIR or case diary and a letter of indemnity and subrogation.",
   "d": "t"
  },
  {
@@ -676,10 +676,10 @@
   "topic": "Book – certificate vs policy",
   "t": "Under section 156 the certificate of insurance is deemed to be:",
   "o": [
-   "A cover note",
+   "A cover note pending issue of the policy",
    "The full policy for the purposes of Chapter XI",
-   "A receipt for premium",
-   "Evidence of ownership"
+   "A receipt for the premium paid by the insured",
+   "Evidence of ownership of the vehicle"
   ],
   "a": 1,
   "e": "The certificate (Form 51) is the statutory document; the policy's terms bind the insurer as if contained in the certificate.",

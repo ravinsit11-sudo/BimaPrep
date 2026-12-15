@@ -4,10 +4,10 @@
   "topic": "Aviation – IC-11: liability exclusions",
   "t": "Which of the following is an exclusion under aviation liability insurance?",
   "o": [
-   "Injury to a passenger on board",
+   "Injury to a passenger on board the aircraft",
    "Damage to the insured's own property, war and allied risks (unless written back), radioactive contamination, and noise and pollution unless caused by a crash, fire, explosion or in-flight emergency",
-   "Damage to a house struck by the aircraft",
-   "Injury to a person on the runway"
+   "Damage to a house struck by the aircraft on crashing",
+   "Injury to a person standing on the runway"
   ],
   "a": 1,
   "e": "Liability policies respond to third-party harm; the insured's own property is a first-party matter. War is excluded and written back by endorsement (AVN 52). Noise and pollution are excluded because they are gradual or routine – they come back into cover only when they result from an accident, fire, explosion or in-flight emergency.",
@@ -92,8 +92,8 @@
   "o": [
    "Delivery to the consignee's warehouse at the destination named in the policy, or on expiry of 7 days after arrival of the conveyance at the destination town, whichever is earlier",
    "Arrival of the conveyance at the destination town",
-   "Delivery to the consignee in all cases, however late",
-   "Expiry of 60 days after arrival at the destination town"
+   "Delivery to the consignee in all cases, however late it may be",
+   "Expiry of 60 days after arrival of the conveyance at the destination town"
   ],
   "a": 0,
   "e": "ITC duration is warehouse to warehouse with a 7-day limit after arrival at the destination town; extensions can be obtained by prior notice and additional premium.",
@@ -119,8 +119,8 @@
   "topic": "ICC exclusions",
   "t": "Cargo is damaged because the carrying vessel was unseaworthy at the time of loading. The assured was not aware of the unseaworthiness. Under ICC 2009 the claim is",
   "o": [
-   "Not payable in any case",
-   "Payable only with a higher excess",
+   "Not payable in any case of unseaworthiness of the vessel",
+   "Payable only subject to a higher excess for unseaworthiness",
    "Payable only if the shipowner is declared insolvent",
    "Payable, because the exclusion applies only where the assured are privy to the unseaworthiness"
   ],
@@ -177,13 +177,13 @@
   "topic": "Aviation – personal accident",
   "t": "Flight coupon (air travel) personal accident insurance for passengers covers:",
   "o": [
-   "Loss of baggage",
-   "Death or permanent total disablement of the passenger caused by an accident while boarding, travelling in or alighting from the aircraft, for a fixed sum insured",
-   "Delay compensation",
-   "Medical expenses on the ground"
+   "Loss of the checked-in baggage of the passenger",
+   "Death or permanent total disablement of the passenger caused by an accident while boarding",
+   "Compensation for delay of the flight",
+   "Medical expenses incurred on the ground after landing"
   ],
   "a": 1,
-  "e": "It is a short-duration benefit cover bought with the ticket or included in travel insurance, separate from the carrier's legal liability under the Montreal Convention. Both can be claimed – the PA benefit is not reduced by the carrier's compensation, since PA is not an indemnity.",
+  "e": "It is a short-duration benefit cover bought with the ticket or included in travel insurance, separate from the carrier's legal liability under the Montreal Convention. Both can be claimed – the PA benefit is not reduced by the carrier's compensation, since PA is not an indemnity. Full answer: Death or permanent total disablement of the passenger caused by an accident while boarding, travelling in or alighting from the aircraft, for a fixed sum insured.",
   "d": "e"
  },
  {
@@ -191,13 +191,13 @@
   "topic": "Proximate cause – section 55",
   "t": "Section 55 of the Marine Insurance Act makes the insurer liable for:",
   "o": [
-   "Any loss remotely connected with a peril",
-   "Loss proximately caused by a peril insured against, but not for wilful misconduct of the assured, delay, ordinary wear and tear, ordinary leakage and breakage, inherent vice, rats or vermin, or injury to machinery not proximately caused by maritime perils",
-   "Loss caused by delay",
-   "Any loss during the voyage"
+   "Any loss remotely connected with a peril insured against",
+   "Loss proximately caused by a peril insured against",
+   "Loss proximately caused by delay during the voyage",
+   "Any loss occurring during the insured voyage"
   ],
   "a": 1,
-  "e": "Proximate cause means the dominant, effective cause, not the last in time. The section also preserves cover where the loss was proximately caused by an insured peril even though the master's or crew's negligence contributed – negligence of the carrier's servants is a risk the assured cannot control.",
+  "e": "Proximate cause means the dominant, effective cause, not the last in time. The section also preserves cover where the loss was proximately caused by an insured peril even though the master's or crew's negligence contributed – negligence of the carrier's servants is a risk the assured cannot control. Full answer: Loss proximately caused by a peril insured against, but not for wilful misconduct of the assured, delay, ordinary wear and tear, ordinary leakage and breakage, inherent vice, rats or vermin, or injury to machinery not proximately caused by maritime perils.",
   "d": "e"
  },
  {
@@ -205,10 +205,10 @@
   "topic": "Trade clauses",
   "t": "Institute Commodity Trades Clauses (A), (B) and (C) are agreed with:",
   "o": [
-   "IATA",
+   "The International Air Transport Association",
    "The Federation of Commodity Associations",
    "The International Maritime Organisation",
-   "Lloyd's Register"
+   "Lloyd's Register of Shipping"
   ],
   "a": 1,
   "e": "Correct answer: The Federation of Commodity Associations. For cocoa, coffee, cotton, fats and oils not in bulk, hides/skins/leather, metals, oil seeds, sugar and tea.",
@@ -217,15 +217,15 @@
  {
   "n": 16,
   "topic": "Aviation law",
-  "t": "Assertion (A): Under the Montreal Convention the carrier's liability for passenger death is unlimited.\nReason (R): Above the first tier the carrier is liable without limit unless it proves it was not negligent or the damage was solely due to a third party.",
+  "t": "Consider the following statements:\n(I) Under the Montreal Convention the carrier's liability for passenger death is unlimited.\n(II) Above the first tier the carrier is liable without limit unless it proves it was not negligent or the damage was solely due to a third party.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Under the Montreal Convention the carrier's liability for passenger death is unlimited.\" – true; \"Above the first tier the carrier is liable without limit unless it proves it was not negligent or the damage was solely due to a third party.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Under the Montreal Convention the carrier's liability for passenger death is unlimited.\" – true; \"Above the first tier the carrier is liable without limit unless it proves it was not negligent or the damage was solely due to a third party.\" – true.",
   "d": "m"
  },
  {
@@ -262,13 +262,13 @@
   "topic": "Aviation – reinsurance",
   "t": "Aviation risks in India are reinsured mainly through:",
   "o": [
-   "Retention by each company only",
-   "Facultative placements and market pools, with obligatory cession to the national reinsurer and the balance placed with international aviation reinsurers, often on a co-insurance basis among Indian insurers",
-   "Crop insurance treaties",
-   "Motor treaties"
+   "Retention of the whole risk by each company",
+   "Facultative placements and market pools",
+   "Crop insurance treaties of the Indian market",
+   "Motor reinsurance treaties of the Indian market"
   ],
   "a": 1,
-  "e": "Treaty capacity for aviation is limited because of accumulation risk, so most large hulls are placed facultatively. The obligatory cession rules under the IRDAI reinsurance regulations apply, and the order of preference for cross-border reinsurers must be followed. Co-insurance spreads the retained share across the domestic market.",
+  "e": "Treaty capacity for aviation is limited because of accumulation risk, so most large hulls are placed facultatively. The obligatory cession rules under the IRDAI reinsurance regulations apply, and the order of preference for cross-border reinsurers must be followed. Co-insurance spreads the retained share across the domestic market. Full answer: Facultative placements and market pools, with obligatory cession to the national reinsurer and the balance placed with international aviation reinsurers, often on a co-insurance basis among Indian insurers.",
   "d": "m"
  },
  {
@@ -334,13 +334,13 @@
   "topic": "Aerospace",
   "t": "A NOTAM is:",
   "o": [
-   "A navigation tax",
-   "A notice to airmen about aeronautical facilities, procedures or hazards essential to flight operations",
-   "A type of aircraft",
-   "An insurance clause"
+   "A navigation tax levied on aircraft operators",
+   "A notice to airmen about aeronautical facilities",
+   "A type of light aircraft used for training",
+   "An insurance clause in the aviation hull policy"
   ],
   "a": 1,
-  "e": "Airport underwriting also looks at bird-strike control, refuelling, outsourcing and construction near operations.",
+  "e": "Airport underwriting also looks at bird-strike control, refuelling, outsourcing and construction near operations. Full answer: A notice to airmen about aeronautical facilities, procedures or hazards essential to flight operations.",
   "d": "e"
  },
  {
@@ -566,13 +566,13 @@
   "topic": "Bill of lading & carriers' liability",
   "t": "The Hague-Visby limits of a sea carrier's liability (adopted in India by the 1993 amendment to COGSA 1925) are",
   "o": [
-   "666.67 SDR per package or 2 SDR per kg of gross weight, whichever is higher",
-   "835 SDR per package or 2.5 SDR per kg",
-   "875 SDR per package or 3 SDR per kg",
-   "17 SDR per kg"
+   "666.67 SDR per package or 2 SDR per kg of gross weight",
+   "835 SDR per package or 2.5 SDR per kg of gross weight",
+   "875 SDR per package or 3 SDR per kg of gross weight",
+   "17 SDR per kg of gross weight of the goods"
   ],
   "a": 0,
-  "e": "Hague-Visby: 666.67 SDR/package or 2 SDR/kg; Hamburg Rules: 835 SDR or 2.5 SDR/kg; Rotterdam Rules: 875 SDR or 3 SDR/kg; Montreal (air) 17 SDR/kg originally.",
+  "e": "Hague-Visby: 666.67 SDR/package or 2 SDR/kg; Hamburg Rules: 835 SDR or 2.5 SDR/kg; Rotterdam Rules: 875 SDR or 3 SDR/kg; Montreal (air) 17 SDR/kg originally. Full answer: 666.67 SDR per package or 2 SDR per kg of gross weight, whichever is higher.",
   "d": "m"
  },
  {
@@ -611,11 +611,11 @@
   "o": [
    "Not recoverable, as salvage is a shipowner's expense",
    "Recoverable only under a GA guarantee",
-   "Recoverable from his cargo insurer as salvage charges, in proportion to insured value against contributory value",
+   "Recoverable from his cargo insurer as salvage charges",
    "Recoverable from the carrier"
   ],
   "a": 2,
-  "e": "Salvage charges incurred to prevent loss by insured perils are recoverable under the policy (and the ICC GA/salvage clause), subject to the under-insurance proportion if the insured value is less than the contributory value.",
+  "e": "Salvage charges incurred to prevent loss by insured perils are recoverable under the policy (and the ICC GA/salvage clause), subject to the under-insurance proportion if the insured value is less than the contributory value. Full answer: Recoverable from his cargo insurer as salvage charges, in proportion to insured value against contributory value.",
   "d": "m"
  },
  {
@@ -636,15 +636,15 @@
  {
   "n": 45,
   "topic": "Claims",
-  "t": "Assertion (A): Sue and labour charges are recoverable in addition to a total loss.\nReason (R): The assured has a duty to minimise loss and the insurer reimburses expenses properly incurred for that purpose.",
+  "t": "Consider the following statements:\n(I) Sue and labour charges are recoverable in addition to a total loss.\n(II) The assured has a duty to minimise loss and the insurer reimburses expenses properly incurred for that purpose.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Sue and labour charges are recoverable in addition to a total loss.\" – true; \"The assured has a duty to minimise loss and the insurer reimburses expenses properly incurred for that purpose.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Sue and labour charges are recoverable in addition to a total loss.\" – true; \"The assured has a duty to minimise loss and the insurer reimburses expenses properly incurred for that purpose.\" – true.",
   "d": "m"
  },
  {

@@ -2,14 +2,14 @@
  {
   "n": 1,
   "topic": "Fitness",
-  "t": "Assertion (A): A truck whose fitness certificate has expired is treated as unregistered on the date of loss.\nReason (R): Section 56 provides that a transport vehicle without a valid fitness certificate is not deemed validly registered.",
+  "t": "Consider the following statements:\n(I) A truck whose fitness certificate has expired is treated as unregistered on the date of loss.\n(II) Section 56 provides that a transport vehicle without a valid fitness certificate is not deemed validly registered.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"A truck whose fitness certificate has expired is treated as unregistered on the date of loss.\" – true; \"Section 56 provides that a transport vehicle without a valid fitness certificate is not deemed validly registered.\" – true.",
   "d": "m"
  },
@@ -19,9 +19,9 @@
   "t": "When IMT 26 (fire and/or theft risks only) is attached to a package policy,",
   "o": [
    "Section II is deemed cancelled and Section I covers only fire/theft and allied perils while the vehicle is laid up in garage and not in use",
-   "both sections continue with a 50% premium reduction",
-   "Section I is deemed cancelled and only Section II remains",
-   "the policy converts to a Liability Only policy"
+   "both sections continue in force with a 50% reduction in premium",
+   "Section I is deemed cancelled and only Section II (liability) remains",
+   "the policy converts automatically to a Liability Only policy"
   ],
   "a": 0,
   "e": "IMT 26 (GR 45A) cancels Section II (liability) and restricts Section I to fire, explosion, self-ignition, lightning, burglary, housebreaking, theft, riot, strike, malicious damage, terrorism, storm, flood and earthquake perils whilst laid up and not in use.",
@@ -60,10 +60,10 @@
   "topic": "IMT 26/27",
   "t": "A car owner going abroad for a year keeps his car in a locked garage and wants only fire and theft cover without any liability cover. The appropriate endorsement/policy is:",
   "o": [
-   "IMT 27 – liability and fire and/or theft",
+   "IMT 27 – liability and fire and/or theft risks at 0.75% of IDV",
    "IMT 26 – fire and/or theft risks only, at 0.50% of IDV for either peril or 0.75% for both",
-   "IMT 11A – laid up",
-   "IMT 63 – liability only"
+   "IMT 11A – laid-up vehicle with a pro-rata refund of OD premium",
+   "IMT 63 – liability only with a 50% refund of the OD premium"
   ],
   "a": 1,
   "e": "IMT 26 is the restricted cover of GR 45A for vehicles not on the road; IMT 27 (GR 45B) adds liability to fire/theft at Liability Only premium plus 25/30/50% of OD. Both restricted covers are not available to Class D vehicles.",
@@ -131,12 +131,12 @@
   "t": "A 'motor car' under Section 2 of the MV Act is:",
   "o": [
    "Any mechanically propelled vehicle including a trailer",
-   "A motor vehicle other than a transport vehicle, omnibus, road-roller, tractor, motorcycle or invalid carriage – a private passenger vehicle of up to 6+1 seats",
+   "A motor vehicle other than a transport vehicle",
    "Any four-wheeled vehicle used for hire or reward",
    "A vehicle with seating capacity above 6+1"
   ],
   "a": 1,
-  "e": "Motor car means a private-use passenger vehicle (seating up to 6+1) not used for hire or reward; a similar vehicle for hire is a motor cab.",
+  "e": "Motor car means a private-use passenger vehicle (seating up to 6+1) not used for hire or reward; a similar vehicle for hire is a motor cab. Full answer: A motor vehicle other than a transport vehicle, omnibus, road-roller, tractor, motorcycle or invalid carriage – a private passenger vehicle of up to 6+1 seats.",
   "d": "e"
  },
  {
@@ -200,10 +200,10 @@
   "topic": "Aggregator",
   "t": "An 'aggregator' as defined in section 2(1A) of the MV Act is:",
   "o": [
-   "A fleet owner",
+   "A fleet owner operating more than fifty transport vehicles",
    "A digital intermediary or marketplace enabling a passenger to connect with a driver for transportation",
-   "A transport union",
-   "A vehicle dealer"
+   "A transport union representing drivers of contract carriages",
+   "A vehicle dealer selling vehicles through an online platform"
   ],
   "a": 1,
   "e": "The definition legitimises app-based cab services; 'community service' (s.2(4A)) is unpaid work as punishment, 'golden hour' (s.2(12A)) the first hour after traumatic injury, 'testing agency' (s.2(42A)) an entity designated under s.110B.",
@@ -285,9 +285,9 @@
   "t": "Under Section 166, an application for compensation may be made by:",
   "o": [
    "The injured person, the owner of damaged property, the legal representatives of the deceased, or a duly authorised agent",
-   "The injured person only",
+   "The injured person only, and not the legal representatives of the deceased",
    "The investigating police officer on behalf of the victim",
-   "The insurer of the offending vehicle"
+   "The insurer of the offending vehicle on behalf of the victim"
   ],
   "a": 0,
   "e": "Section 166(1) lists the injured person, the owner of the property, all or any legal representatives where death has resulted, and any agent duly authorised by them.",
@@ -298,13 +298,13 @@
   "topic": "Interest – s.171",
   "t": "A Tribunal awards 7.5% simple interest from the date of the accident, which is eight months before the petition was filed. The insurer appeals on the interest start date. Under Section 171:",
   "o": [
-   "Interest must run from the date of deposit",
+   "Interest must run from the date of deposit of the award amount",
    "Interest must run only from the date of the award",
-   "Interest cannot run from a date earlier than the date of making the claim, so the award is incorrect on this point",
-   "Interest from the accident date is mandatory"
+   "Interest cannot run from a date earlier than the date of making the claim",
+   "Interest from the date of the accident is mandatory under Section 171"
   ],
   "a": 2,
-  "e": "Section 171 permits simple interest from such date 'not earlier than the date of making the claim' as the Tribunal specifies.",
+  "e": "Section 171 permits simple interest from such date 'not earlier than the date of making the claim' as the Tribunal specifies. Full answer: Interest cannot run from a date earlier than the date of making the claim, so the award is incorrect on this point.",
   "d": "t"
  },
  {
@@ -313,12 +313,12 @@
   "t": "A music system insured under IMT 24 stops working due to an internal electrical fault with no accident. The claim is",
   "o": [
    "payable after 50% depreciation",
-   "not payable, as loss caused by mechanical or electrical breakdown of the fitting is excluded",
+   "not payable",
    "payable up to the IDV of the item",
    "payable under the liability section"
   ],
   "a": 1,
-  "e": "IMT 24 indemnifies loss or damage to declared electrical/electronic fittings by Section I perils but excludes mechanical or electrical breakdown; liability is limited to the IDV of the item.",
+  "e": "IMT 24 indemnifies loss or damage to declared electrical/electronic fittings by Section I perils but excludes mechanical or electrical breakdown; liability is limited to the IDV of the item. Full answer: not payable, as loss caused by mechanical or electrical breakdown of the fitting is excluded.",
   "d": "m"
  },
  {
@@ -326,10 +326,10 @@
   "topic": "NCB protection add-on",
   "t": "Under the NCB Protection add-on:",
   "o": [
-   "NCB is increased by 10% on renewal",
+   "NCB is increased by an additional 10% on every renewal",
    "The accrued NCB percentage is maintained at renewal despite one or more small OD claims in the policy year",
-   "NCB can be transferred to any other vehicle",
-   "NCB is paid in cash"
+   "NCB can be transferred to any other vehicle owned by the insured",
+   "NCB is paid in cash to the insured at the end of the policy year"
   ],
   "a": 1,
   "e": "Ordinarily any OD claim resets NCB to nil at renewal (GR 27); the add-on protects the earned percentage. Other add-ons: nil depreciation, key cover, consumables, roadside assistance, return to invoice, engine protect, battery protect.",
@@ -354,10 +354,10 @@
   "topic": "General Regulations",
   "t": "An insured wants the earthquake peril deleted from his private car package policy and asks for a premium reduction. Under GR 3 the correct position is",
   "o": [
-   "restriction of Section I cover is not permitted at all",
+   "restriction of Section I cover is not permitted at all under the tariff",
    "restriction of cover under Section I is allowed but without any reduction in premium",
-   "the peril may be deleted with a 5% reduction in OD premium",
-   "deletion is allowed with a pro-rata refund"
+   "the peril may be deleted with a 5% reduction in the OD premium",
+   "deletion is allowed with a pro-rata refund of the OD premium"
   ],
   "a": 1,
   "e": "GR 3 lists the two policy forms (Liability Only and Package) and permits restriction of cover under Section I of the package policy, but without any reduction in premium.",
@@ -396,13 +396,13 @@
   "topic": "MV Act s.147 – 2019 amendment",
   "t": "Compare the old and amended clause (1)(b)(ii) of Section 147. The amendment:",
   "o": [
-   "Widened cover from passengers of a public service vehicle to passengers of any transport vehicle, excluding gratuitous passengers of a goods vehicle",
-   "Removed passenger cover altogether",
-   "Limited passenger cover to ₹5 lakh",
-   "Narrowed cover to stage carriages"
+   "Widened cover from passengers of a public service vehicle to passengers of any transport vehicle",
+   "Removed passenger cover altogether from the compulsory policy",
+   "Limited passenger cover to ₹5 lakh per passenger",
+   "Narrowed cover to passengers of stage carriages only"
   ],
   "a": 0,
-  "e": "The amended clause extends compulsory passenger cover to all transport vehicles (including goods carriages carrying fare-paying/entitled passengers) but excludes gratuitous passengers of goods vehicles.",
+  "e": "The amended clause extends compulsory passenger cover to all transport vehicles (including goods carriages carrying fare-paying/entitled passengers) but excludes gratuitous passengers of goods vehicles. Full answer: Widened cover from passengers of a public service vehicle to passengers of any transport vehicle, excluding gratuitous passengers of a goods vehicle.",
   "d": "e"
  },
  {
@@ -410,10 +410,10 @@
   "topic": "Third party liability",
   "t": "The owner of goods travelling along with his goods in a goods carrying vehicle is treated, for claim purposes, as",
   "o": [
-   "An employee of the insured",
-   "A gratuitous passenger not covered",
+   "An employee of the insured whose claim lies under the EC Act only",
+   "A gratuitous passenger of a goods carriage who is not covered at all",
    "A third party whose death or injury is covered under Section 147",
-   "The insured"
+   "The insured himself, since the goods belong to him"
   ],
   "a": 2,
   "e": "Section 147 specifically includes the owner of goods or his authorised representative carried in the vehicle within the compulsory liability cover.",
@@ -424,13 +424,13 @@
   "topic": "MV Act s.147 – Requirements of policy",
   "t": "Which of the following persons' liability is insured under a Section 147 policy?",
   "o": [
-   "The person or classes of persons specified in the policy, to the extent specified in sub-section (2)",
-   "Any driver in India",
-   "The registering authority",
-   "Only the registered owner"
+   "The person or classes of persons specified in the policy",
+   "Any person driving the vehicle anywhere in India",
+   "The registering authority that issued the certificate",
+   "Only the registered owner of the vehicle and no one else"
   ],
   "a": 0,
-  "e": "Section 147(1)(b) requires the policy to insure the person or classes of persons specified in the policy (e.g. owner and any person driving with permission) to the extent in sub-section (2).",
+  "e": "Section 147(1)(b) requires the policy to insure the person or classes of persons specified in the policy (e.g. owner and any person driving with permission) to the extent in sub-section (2). Full answer: The person or classes of persons specified in the policy, to the extent specified in sub-section (2).",
   "d": "m"
  },
  {
@@ -478,14 +478,14 @@
  {
   "n": 35,
   "topic": "Multiplier",
-  "t": "Assertion (A): The multiplier for a 23-year-old bachelor is taken on the age of his dependent mother.\nReason (R): Under Sarla Verma the multiplier follows the age of the deceased.",
+  "t": "Consider the following statements:\n(I) The multiplier for a 23-year-old bachelor is taken on the age of his dependent mother.\n(II) Under Sarla Verma the multiplier follows the age of the deceased.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. A false, R true. In short: \"The multiplier for a 23-year-old bachelor is taken on the age of his dependent mother.\" – false; \"Under Sarla Verma the multiplier follows the age of the deceased.\" – true.",
   "d": "m"
  },
@@ -553,10 +553,10 @@
    "payable after 50% depreciation",
    "payable in full under Section I",
    "payable under Section II",
-   "not payable, as breakage of agricultural implements caused by ground obstruction is excluded"
+   "not payable"
   ],
   "a": 3,
-  "e": "IMT 48 extends cover to trailers and agricultural implements (ploughs, harrows etc.) on additional premium but excludes breakage of any part of the agricultural trailer or implements caused by ground obstructions.",
+  "e": "IMT 48 extends cover to trailers and agricultural implements (ploughs, harrows etc.) on additional premium but excludes breakage of any part of the agricultural trailer or implements caused by ground obstructions. Full answer: not payable, as breakage of agricultural implements caused by ground obstruction is excluded.",
   "d": "m"
  },
  {
@@ -578,10 +578,10 @@
   "topic": "Spot repair case",
   "t": "A scooter's broken mirror and indicator cost Rs 140 to repair after a fall. The insured repairs it without informing the surveyor. The claim is:",
   "o": [
-   "Not payable – prior survey is compulsory",
+   "Not payable – a prior survey is compulsory for every claim",
    "Payable – spot repairs up to Rs 150 for motor cycles may be carried out by the insured",
-   "Payable only at 50%",
-   "Payable only if above Rs 500"
+   "Payable only at 50% as a non-standard settlement",
+   "Payable only if the repair cost exceeds Rs 500"
   ],
   "a": 1,
   "e": "Spot repair limit Rs 500 (Rs 150 for motor cycles). GR/policy provision on spot repairs lets small losses be repaired immediately, with the bills submitted later; above the limit a survey is required before repairs.",
@@ -606,9 +606,9 @@
   "topic": "Driving licence",
   "t": "A driver whose licence has been revoked under Section 19 gets it back at the end of the disqualification period only if he",
   "o": [
-   "Pays the prescribed fine",
-   "Obtains a fresh medical certificate",
-   "Re-registers the vehicle",
+   "Pays the prescribed fine to the licensing authority",
+   "Obtains a fresh medical certificate of fitness",
+   "Re-registers the vehicle with the registering authority",
    "Successfully completes the driver refresher training course"
   ],
   "a": 3,
@@ -635,7 +635,7 @@
   "t": "After paying a theft claim the insurer obtains a letter of subrogation and the RC transferred to its name. If the vehicle is later recovered, it belongs to:",
   "o": [
    "The insured",
-   "The insurer, which may sell it as salvage",
+   "The insurer",
    "The police",
    "The finance company"
   ],
@@ -649,12 +649,12 @@
   "t": "Before the IRDAI circular making IMT-29 automatic in private car policies, an employee travelling as an occupant in the employer's car insured under a package policy with IMT-28 (legal liability to paid driver) only:",
   "o": [
    "Could claim as a third party",
-   "Was not covered for wider legal liability unless IMT-29 (employees' legal liability in a private vehicle) was taken; the paid driver was covered under IMT-28",
+   "Was not covered for wider legal liability",
    "Was covered under the compulsory PA",
    "Could claim under the EC Act only"
   ],
   "a": 1,
-  "e": "IMT-28 covers legal liability to paid driver/cleaner/co-workers; IMT-29 covers employees of the insured travelling as occupants. The 2023 IRDAI circular made IMT-29 an inbuilt cover in private car policies, so such employees are now protected.",
+  "e": "IMT-28 covers legal liability to paid driver/cleaner/co-workers; IMT-29 covers employees of the insured travelling as occupants. The 2023 IRDAI circular made IMT-29 an inbuilt cover in private car policies, so such employees are now protected. Full answer: Was not covered for wider legal liability unless IMT-29 (employees' legal liability in a private vehicle) was taken; the paid driver was covered under IMT-28.",
   "d": "t"
  },
  {

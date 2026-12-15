@@ -30,15 +30,15 @@
  {
   "n": 3,
   "topic": "Stewardship Board",
-  "t": "Assertion (A): The Investment Committee approves the Stewardship Policy.\nReason (R): Stewardship responsibilities are defined by the insurer itself.",
+  "t": "Consider the following statements:\n(I) The Investment Committee approves the Stewardship Policy.\n(II) Stewardship responsibilities are defined by the insurer itself.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. The Board approves the Stewardship Policy; R is true but A is false. In short: \"The Investment Committee approves the Stewardship Policy.\" – false; \"Stewardship responsibilities are defined by the insurer itself.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. The Board approves the Stewardship Policy; statement II is true but statement I is false. In short: \"The Investment Committee approves the Stewardship Policy.\" – false; \"Stewardship responsibilities are defined by the insurer itself.\" – true.",
   "d": "m"
  },
  {
@@ -144,13 +144,13 @@
   "topic": "Sources of funds",
   "t": "The sources from which an insurer's investible funds arise include:",
   "o": [
-   "Policyholder premiums, share capital and reserves, investment income, reinsurance receipts and other receipts",
+   "Policyholder premiums",
    "Only share capital",
    "Only bank loans",
    "Only government grants"
   ],
   "a": 0,
-  "e": "The largest source is premium received in advance (held as unearned premium and outstanding-claims reserves until needed). Shareholders' capital and retained profits, income from earlier investments, and recoveries from reinsurers add to the pool. Insurers do not normally borrow to invest.",
+  "e": "The largest source is premium received in advance (held as unearned premium and outstanding-claims reserves until needed). Shareholders' capital and retained profits, income from earlier investments, and recoveries from reinsurers add to the pool. Insurers do not normally borrow to invest. Full answer: Policyholder premiums, share capital and reserves, investment income, reinsurance receipts and other receipts.",
   "d": "e"
  },
  {
@@ -158,10 +158,10 @@
   "topic": "Accounting standards – benefits",
   "t": "Which is NOT a benefit of accounting standards listed in the presentation?",
   "o": [
-   "Uniformity in accounting",
-   "Reliability of financial statements",
+   "Uniformity in accounting across companies",
+   "Reliability of the financial statements",
    "Elimination of all management judgement",
-   "Assistance to auditors"
+   "Assistance to the auditors in their work"
   ],
   "a": 2,
   "e": "Standards bring uniformity, reliability, comparability, help auditors and allow measurement of management performance; they do not remove judgement in applying policies.",
@@ -187,7 +187,7 @@
   "t": "An insurer with investment assets of Rs 1,00,000 crore may hold equity of an investee company up to:",
   "o": [
    "10% of its paid-up equity or 10% of investment assets, whichever lower",
-   "12% of its paid-up equity or 10% of investment assets, whichever lower",
+   "12% of its paid-up equity or 10% of investment assets",
    "15% of its paid-up equity",
    "15% of investment assets"
   ],
@@ -298,13 +298,13 @@
   "topic": "VPN",
   "t": "A Virtual Private Network (VPN) is used to:",
   "o": [
-   "Speed up the internet",
-   "Create an encrypted tunnel over the public internet so that remote users or branches can securely access the organisation's internal network",
-   "Block all websites",
-   "Replace the firewall"
+   "Speed up the internet connection of the office",
+   "Create an encrypted tunnel over the public internet",
+   "Block all websites other than the office portal",
+   "Replace the firewall of the organisation"
   ],
   "a": 1,
-  "e": "VPNs extend the private network securely across public links – essential for work-from-home and for connecting branches to the data centre without leased lines. Access through VPN is normally combined with multi-factor authentication.",
+  "e": "VPNs extend the private network securely across public links – essential for work-from-home and for connecting branches to the data centre without leased lines. Access through VPN is normally combined with multi-factor authentication. Full answer: Create an encrypted tunnel over the public internet so that remote users or branches can securely access the organisation's internal network.",
   "d": "m"
  },
  {
@@ -313,12 +313,12 @@
   "t": "Money-market instruments, by definition, have a maturity of:",
   "o": [
    "More than 5 years",
-   "Not more than one year – treasury bills, commercial paper, certificates of deposit, call/notice/term money and TREPS",
+   "Not more than one year",
    "Exactly 10 years",
    "Perpetual"
   ],
   "a": 1,
-  "e": "The money market provides liquidity for short-term needs – paying claims and matching short-tail liabilities. Treasury bills are sovereign, commercial paper is issued by companies, certificates of deposit by banks, and TREPS (tri-party repo) is the collateralised overnight market.",
+  "e": "The money market provides liquidity for short-term needs – paying claims and matching short-tail liabilities. Treasury bills are sovereign, commercial paper is issued by companies, certificates of deposit by banks, and TREPS (tri-party repo) is the collateralised overnight market. Full answer: Not more than one year – treasury bills, commercial paper, certificates of deposit, call/notice/term money and TREPS.",
   "d": "e"
  },
  {
@@ -326,9 +326,9 @@
   "topic": "Solvency Margin",
   "t": "Which of the following assets is placed at zero value for solvency computation regardless of age?",
   "o": [
-   "Government securities",
-   "Cash and bank balances",
-   "Listed equity shares",
+   "Government securities held to maturity",
+   "Cash and bank balances with scheduled banks",
+   "Listed equity shares at market value",
    "Furniture, fixtures, dead stock and stationery"
   ],
   "a": 3,
@@ -397,12 +397,12 @@
   "t": "Malware is:",
   "o": [
    "Software used by stock exchanges",
-   "Software created to harm, disrupt or gain unauthorised access to computers or networks – including viruses, worms, Trojans, ransomware and spyware",
+   "Software created to harm",
    "Software used by forensic experts",
    "A type of hardware"
   ],
   "a": 1,
-  "e": "\"Malicious software\" is the umbrella term. A virus attaches to files and replicates; a worm spreads by itself across networks; a Trojan hides inside apparently useful software; ransomware encrypts data for ransom; spyware steals information. Antivirus, firewalls and user awareness defend against them.",
+  "e": "\"Malicious software\" is the umbrella term. A virus attaches to files and replicates; a worm spreads by itself across networks; a Trojan hides inside apparently useful software; ransomware encrypts data for ransom; spyware steals information. Antivirus, firewalls and user awareness defend against them. Full answer: Software created to harm, disrupt or gain unauthorised access to computers or networks – including viruses, worms, Trojans, ransomware and spyware.",
   "d": "e"
  },
  {
@@ -413,10 +413,10 @@
    "Highest activity time",
    "Lowest activity time",
    "Highest delay allowed",
-   "Lowest float (slack) – delaying it would delay the whole project"
+   "Lowest float (slack)"
   ],
   "a": 3,
-  "e": "Float is the time an activity can slip without delaying the project. Critical-path activities have zero float; starving them of resources extends the project. Activities with large float can wait. This is the practical use of CPM in IT rollouts.",
+  "e": "Float is the time an activity can slip without delaying the project. Critical-path activities have zero float; starving them of resources extends the project. Activities with large float can wait. This is the practical use of CPM in IT rollouts. Full answer: Lowest float (slack) – delaying it would delay the whole project.",
   "d": "t"
  },
  {
@@ -452,7 +452,7 @@
   "topic": "Expense disclosure",
   "t": "Per IC-46, an expense item is shown separately in the Revenue Account if it exceeds:",
   "o": [
-   "1% of premium or Rs 5 lakh, whichever is higher",
+   "1% of premium or Rs 5 lakh",
    "5% of premium",
    "Rs 10 lakh",
    "1% of net worth"
@@ -467,12 +467,12 @@
   "t": "Investments of Indian insurers are governed primarily by:",
   "o": [
    "The Companies Act alone",
-   "The Insurance Act 1938 (as amended), the IRDAI (Actuarial, Finance and Investment Functions of Insurers) Regulations 2024 as amended, and the board-approved investment policy, with RBI and SEBI rules applying to the instruments",
+   "The Insurance Act 1938",
    "The Banking Regulation Act",
    "The Income-tax Act"
   ],
   "a": 1,
-  "e": "The Act sets the statutory frame (section 27 and following); the 2024 Regulations – which consolidated the earlier Investment Regulations – prescribe the pattern of investment, exposure norms and governance; and each insurer's board policy operates within them. Market regulators govern the securities themselves.",
+  "e": "The Act sets the statutory frame (section 27 and following); the 2024 Regulations – which consolidated the earlier Investment Regulations – prescribe the pattern of investment, exposure norms and governance; and each insurer's board policy operates within them. Market regulators govern the securities themselves. Full answer: The Insurance Act 1938 (as amended), the IRDAI (Actuarial, Finance and Investment Functions of Insurers) Regulations 2024 as amended, and the board-approved investment policy, with RBI and SEBI rules applying to the instruments.",
   "d": "m"
  },
  {
@@ -494,10 +494,10 @@
   "topic": "Capital of Insurers",
   "t": "On winding up, claims of subordinated debt holders rank:",
   "o": [
-   "Before policyholders",
-   "Equal with preference shareholders",
+   "Before the policyholders of the insurer",
+   "Equal with the preference shareholders",
    "After creditors but before preference shareholders",
-   "After equity shareholders"
+   "After the equity shareholders of the insurer"
   ],
   "a": 2,
   "e": "The order is policyholders, creditors, subordinated debt, preference shareholders, equity shareholders. Concept: capital rules under the Insurance Act and the 2024 registration regulations: minimum paid-up equity of ₹100 crore for life, general and standalone health insurers and ₹200 crore for reinsurers; additional capital may be raised as preference shares and subordinated debt (within limits, and only with IRDAI approval) which count towards solvency but rank, on winding up, after policyholders and creditors and before equity. Policyholders always rank first.",
@@ -522,10 +522,10 @@
   "topic": "Government company audit",
   "t": "The statutory auditors of a PSU general insurer are appointed by:",
   "o": [
-   "The shareholders at the AGM",
+   "The shareholders at the annual general meeting",
    "The Comptroller and Auditor General of India under s.139(7)",
-   "IRDAI",
-   "The Audit Committee"
+   "IRDAI under the Insurance Act 1938",
+   "The Audit Committee of the Board"
   ],
   "a": 1,
   "e": "For companies owned or controlled by the Central/State Government the CAG appoints the auditor; the CAG may also conduct a supplementary audit under s.143(5).",
@@ -537,9 +537,9 @@
   "t": "Gross Direct Premium excludes:",
   "o": [
    "Reinsurance accepted and GST and premium received in advance",
-   "Only GST",
-   "Only reinsurance ceded",
-   "Nothing – it is total premium"
+   "Only the GST element of the premium",
+   "Only the reinsurance premium ceded",
+   "Nothing – it is the total premium received"
   ],
   "a": 0,
   "e": "GDP is premium booked directly from policyholders for the year, excluding GST and advance premium; adding inward reinsurance gives Gross Written Premium.",
@@ -578,13 +578,13 @@
   "topic": "Cyber security – two-factor",
   "t": "Two-factor (or multi-factor) authentication means:",
   "o": [
-   "Using two passwords",
-   "Verifying identity with two different kinds of evidence – something you know (password), something you have (OTP on phone or token), or something you are (fingerprint)",
-   "Logging in twice",
-   "Having two user-IDs"
+   "Using two different passwords for the same account",
+   "Verifying identity with two different kinds of evidence",
+   "Logging in twice on two different devices",
+   "Having two user-IDs for the same application"
   ],
   "a": 1,
-  "e": "A stolen password alone is useless if a second factor is required. OTP on a registered mobile for premium payment or portal login is the common Indian example; biometric login on apps is another. Policies increasingly mandate MFA for all privileged and remote access.",
+  "e": "A stolen password alone is useless if a second factor is required. OTP on a registered mobile for premium payment or portal login is the common Indian example; biometric login on apps is another. Policies increasingly mandate MFA for all privileged and remote access. Full answer: Verifying identity with two different kinds of evidence – something you know (password), something you have (OTP on phone or token), or something you are (fingerprint).",
   "d": "m"
  },
  {
@@ -620,13 +620,13 @@
   "topic": "Exposure – property",
   "t": "Investment in property (immovable property held for rental income) is capped at:",
   "o": [
-   "5% of investment assets at the time of investment, and it cannot be for the insurer's own (captive) use",
-   "15%",
-   "25%",
-   "50%"
+   "5% of investment assets at the time of investment",
+   "15% of investment assets at the time of investment",
+   "25% of investment assets at the time of investment",
+   "50% of investment assets at the time of investment"
   ],
   "a": 0,
-  "e": "Property is illiquid and hard to value, so the cap is low and the asset must be an income-earning investment, not the insurer's own offices (which are fixed assets, not investments). The property must be in India and free of encumbrances.",
+  "e": "Property is illiquid and hard to value, so the cap is low and the asset must be an income-earning investment, not the insurer's own offices (which are fixed assets, not investments). The property must be in India and free of encumbrances. Full answer: 5% of investment assets at the time of investment, and it cannot be for the insurer's own (captive) use.",
   "d": "m"
  },
  {

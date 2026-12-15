@@ -7,10 +7,10 @@
    "Bears the loss himself as it was deliberate",
    "Recovers only from the shipowner",
    "Recovers only if insured under ICC (A)",
-   "Recovers his loss as general average sacrifice, with contributions from ship, other cargo and freight"
+   "Recovers his loss as general average sacrifice"
   ],
   "a": 3,
-  "e": "Jettison for the common safety is the classic GA sacrifice; the sacrificed interest is made good by contributions from all interests saved. Jettison and GA sacrifice are covered even under ICC (C).",
+  "e": "Jettison for the common safety is the classic GA sacrifice; the sacrificed interest is made good by contributions from all interests saved. Jettison and GA sacrifice are covered even under ICC (C). Full answer: Recovers his loss as general average sacrifice, with contributions from ship, other cargo and freight.",
   "d": "m"
  },
  {
@@ -33,10 +33,10 @@
   "topic": "GA",
   "t": "Lloyd's Open Form (LOF) is:",
   "o": [
-   "A policy form",
+   "A standard policy form used at Lloyd's for hull insurance",
    "The Lloyd's Standard Form of Salvage Agreement – 'no cure, no pay'",
-   "A GA bond",
-   "A bill of lading"
+   "A general average bond signed by cargo owners",
+   "A bill of lading form used by Lloyd's brokers"
   ],
   "a": 1,
   "e": "Correct answer: The Lloyd's Standard Form of Salvage Agreement – 'no cure, no pay'. In India salvage awards are governed by the Merchant Shipping Act through ordinary courts.",
@@ -47,10 +47,10 @@
   "topic": "Aviation – IC-11: satellite – four risks",
   "t": "Satellite insurance covers four principal risks. Which option lists them correctly?",
   "o": [
-   "Hull, cargo, freight and liability",
+   "Hull, cargo, freight and third-party liability",
    "Pre-launch (from leaving the manufacturer's premises until ignition), launch (from ignition until separation from the launcher or completion of in-orbit testing), in-orbit (loss, damage or failure in orbit), and third-party liability (a statutory requirement of the launching state, usually running up to 90 days after launch)",
-   "Fire, theft, war and strikes",
-   "Design, manufacture, transport and storage"
+   "Fire, theft, war and strikes during launch",
+   "Design, manufacture, transport and storage of the satellite"
   ],
   "a": 1,
   "e": "The first satellite policy was placed at Lloyd's in 1965 for Intelsat I (\"Early Bird\"). Launch is the riskiest phase – roughly 7% of satellites have failed on launch – and launch cover typically runs twelve months but is limited to 45–60 days for in-orbit testing. Because a satellite cannot be repaired in orbit, in-orbit cover works like a product guarantee. Loss-of-revenue cover exists but is rarely bought.",
@@ -75,10 +75,10 @@
   "topic": "Insurable interest",
   "t": "A consignment is despatched from Kolkata to Haldia for shipment to the UK under FOB terms. The buyer's all-risks policy is in force. The cargo is severely damaged by torrential rain before loading on the vessel. The buyer's claim is:",
   "o": [
-   "Payable – all risks covers rain damage",
+   "Payable – all risks cover includes damage by rain before loading",
    "Not payable – under FOB the buyer's insurable interest attaches only on loading on board; at the time of loss the risk was with the seller",
-   "Payable at 50%",
-   "Payable if the seller endorses the claim"
+   "Payable at 50% as the loss occurred before loading",
+   "Payable if the seller endorses the claim in favour of the buyer"
   ],
   "a": 1,
   "e": "ICC clause 11.1 requires insurable interest at the time of loss; under FOB risk passes when the goods are placed on board.",
@@ -119,10 +119,10 @@
   "topic": "Duration",
   "t": "A trailer arrives at the consignee's depot after closing time and is parked outside the gate; it is gutted by a battery fire during the night. The transit claim is:",
   "o": [
-   "Not payable – the vehicle was not moving",
+   "Not payable – the vehicle was stationary and not in transit",
    "Payable – waiting for the depot to open is a delay beyond the assured's control within the ordinary course of transit",
-   "Payable at 50%",
-   "Payable only under a fire policy"
+   "Payable at 50% as the delay was partly avoidable",
+   "Payable only under a fire policy on the vehicle"
   ],
   "a": 1,
   "e": "Correct answer: Payable – waiting for the depot to open is a delay beyond the assured's control within the ordinary course of transit. The transit clause keeps cover in force during delay beyond the control of the assured.",
@@ -177,13 +177,13 @@
   "topic": "Duty policy",
   "t": "An importer's consignment is damaged by inherent vice. The basic ICC (A) claim is repudiated. The duty policy on the same consignment",
   "o": [
-   "Pays nothing, since a duty policy claim is admissible only if the claim under the basic policy is admissible",
+   "Pays nothing",
    "Pays the duty attributable to the damaged goods",
    "Pays 75% of the duty attributable",
    "Pays the full duty sum insured"
   ],
   "a": 0,
-  "e": "The duty policy follows the basic policy: it responds only when the loss is admissible under the basic marine policy; the quantum of the basic settlement is not relevant but admissibility is.",
+  "e": "The duty policy follows the basic policy: it responds only when the loss is admissible under the basic marine policy; the quantum of the basic settlement is not relevant but admissibility is. Full answer: Pays nothing, since a duty policy claim is admissible only if the claim under the basic policy is admissible.",
   "d": "m"
  },
  {
@@ -191,9 +191,9 @@
   "topic": "Marine hull",
   "t": "Which of the following is a peril insured under clause 6.1 of ITC Hulls without the due diligence proviso?",
   "o": [
-   "Negligence of repairers",
-   "Latent defect in the machinery",
-   "Barratry of master and crew",
+   "Negligence of repairers who are not the assured",
+   "Latent defect in the machinery or hull of the vessel",
+   "Barratry of the master, officers and crew",
    "Violent theft by persons from outside the vessel"
   ],
   "a": 3,
@@ -206,12 +206,12 @@
   "t": "The liability of an air carrier to passengers for death or injury in international carriage is governed in India by:",
   "o": [
    "The Motor Vehicles Act",
-   "The Carriage by Air Act 1972, which gives effect to the Warsaw Convention (1929), the Hague Protocol (1955) and the Montreal Convention (1999)",
+   "The Carriage by Air Act 1972",
    "The Marine Insurance Act",
    "The Indian Contract Act only"
   ],
   "a": 1,
-  "e": "The Montreal Convention, to which India acceded in 2009, imposes strict liability on the carrier up to a limit expressed in Special Drawing Rights per passenger (periodically revised – 128,821 SDR from 2019) and unlimited liability above it unless the carrier proves it was not negligent. The Carriage by Air Act also applies the rules to domestic carriage by notification.",
+  "e": "The Montreal Convention, to which India acceded in 2009, imposes strict liability on the carrier up to a limit expressed in Special Drawing Rights per passenger (periodically revised – 128,821 SDR from 2019) and unlimited liability above it unless the carrier proves it was not negligent. The Carriage by Air Act also applies the rules to domestic carriage by notification. Full answer: The Carriage by Air Act 1972, which gives effect to the Warsaw Convention (1929), the Hague Protocol (1955) and the Montreal Convention (1999).",
   "d": "m"
  },
  {
@@ -261,15 +261,15 @@
  {
   "n": 19,
   "topic": "Proximate cause",
-  "t": "Assertion (A): A ship intentionally scuttled by its master is lost by a peril of the seas.\nReason (R): Perils of the seas mean fortuitous accidents of the sea, not the ordinary action of wind and waves or deliberate acts.",
+  "t": "Consider the following statements:\n(I) A ship intentionally scuttled by its master is lost by a peril of the seas.\n(II) Perils of the seas mean fortuitous accidents of the sea, not the ordinary action of wind and waves or deliberate acts.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false (Samuel v Dumas); R is true. In short: \"A ship intentionally scuttled by its master is lost by a peril of the seas.\" – false; \"Perils of the seas mean fortuitous accidents of the sea, not the ordinary action of wind and waves or deliberate acts.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false (Samuel v Dumas); statement II is true. In short: \"A ship intentionally scuttled by its master is lost by a peril of the seas.\" – false; \"Perils of the seas mean fortuitous accidents of the sea, not the ordinary action of wind and waves or deliberate acts.\" – true.",
   "d": "m"
  },
  {
@@ -307,10 +307,10 @@
   "topic": "Documents",
   "t": "As per Indian practice the marine premium must be paid:",
   "o": [
-   "Within 30 days of transit",
-   "In advance before the commencement of transit (s.64VB)",
-   "After arrival",
-   "At the end of the year"
+   "Within 30 days of the commencement of transit",
+   "In advance before the commencement of transit",
+   "After arrival of the goods at destination",
+   "At the end of the year along with the declarations"
   ],
   "a": 1,
   "e": "Correct answer: In advance before the commencement of transit (s.64VB). Cash, cheque, bank guarantee, cash deposit or card; no risk is assumed before receipt of premium.",
@@ -354,7 +354,7 @@
    "A place where a vessel is decomissioned",
    "A place where a vessel takes bunker",
    "A place where a vessel takes ballast water",
-   "A place where a vessel is moored or secured, placed alongside a que and where a ship loads or discharges the cargo"
+   "A place where a vessel is moored or secured"
   ],
   "a": 4,
   "e": "Correct answer: A place where a vessel is moored or secured, placed alongside a que and where a ship loads or discharges the cargo.",
@@ -366,7 +366,7 @@
   "t": "Out of 100 declarations, the Insured has failed to submit one declaration within 7 days of the despatch of the consignment as stipulated in the policy by mistake for covering the particuler voyage under an open policy. A claim has occurred under the subject declaration. The sufficient premium balance for the subject declaration was available to cover the subject consignment. Can the underwriters waive late submission of declation as bonafide error for settlement of the claim ?",
   "o": [
    "The Insurers may not waive late submission of declaration after the occurrence of loss",
-   "The Insurers may rectify an omission or erroneous declaration even after the occurrence of loss , provided the omission or declaration is made in good faith",
+   "The Insurers may rectify an omission or erroneous declaration even after the occurrence of loss",
    "The Insurers may not waive late submission of the declaration by the Insured after the occurrence of loss, unless prior intimation is given to the Insurers",
    "The Insurers may not waive late submission of the declaration after the occurrence of loss due to failure of adjustment of premium on the material date",
    "The Insurers may not waive late submission of declaration due to breach of policy condition by the insured"
@@ -382,11 +382,11 @@
   "o": [
    "Remotely connected with an insured peril",
    "Caused by delay arising from an insured peril",
-   "Proximately caused by a peril insured against, but not for any loss not proximately so caused",
+   "Proximately caused by a peril insured against",
    "Caused by wilful misconduct of the assured"
   ],
   "a": 2,
-  "e": "Section 57 codifies the doctrine of proximate cause: the dominant, effective cause determines liability; losses from delay, wear and tear and wilful misconduct are excluded unless the policy provides otherwise.",
+  "e": "Section 57 codifies the doctrine of proximate cause: the dominant, effective cause determines liability; losses from delay, wear and tear and wilful misconduct are excluded unless the policy provides otherwise. Full answer: Proximately caused by a peril insured against, but not for any loss not proximately so caused.",
   "d": "m"
  },
  {
@@ -394,10 +394,10 @@
   "topic": "Hull underwriting",
   "t": "P&I Clubs are:",
   "o": [
-   "Commercial insurers of hulls",
-   "Mutual non-profit associations of shipowners covering liabilities ancillary to the hull policy (1/4th collision, cargo, crew, wreck removal, pollution)",
-   "Government bodies",
-   "Classification societies"
+   "Commercial insurers of hulls of ocean-going vessels",
+   "Mutual non-profit associations of shipowners covering liabilities ancillary to the hull policy",
+   "Government bodies regulating shipowners",
+   "Classification societies for ships"
   ],
   "a": 1,
   "e": "Correct answer: Mutual non-profit associations of shipowners covering liabilities ancillary to the hull policy (1/4th collision, cargo, crew, wreck removal, pollution). Almost all owners of ocean-going ships join a club.",
@@ -423,12 +423,12 @@
   "t": "Under the Marine Insurance Act, a cargo policy is a \"valued policy\", which means:",
   "o": [
    "The claim is always the market value at the time of loss",
-   "The value fixed by the policy is conclusive between insurer and assured as the insurable value, whether the loss is total or partial, in the absence of fraud",
-   "The value may be reopened after any loss",
+   "The value fixed by the policy is conclusive between insurer and assured",
+   "The value may be reopened by the insurer after any loss",
    "Only total losses are paid at the agreed value"
   ],
   "a": 1,
-  "e": "Cargo is usually insured for CIF plus 10% (or more by agreement) to cover the buyer's anticipated profit and expenses. Once agreed, the value cannot be reopened merely because actual cost was lower, unless gross over-valuation with fraudulent intent is proved. Partial losses are paid in the same proportion that the damage bears to the agreed value.",
+  "e": "Cargo is usually insured for CIF plus 10% (or more by agreement) to cover the buyer's anticipated profit and expenses. Once agreed, the value cannot be reopened merely because actual cost was lower, unless gross over-valuation with fraudulent intent is proved. Partial losses are paid in the same proportion that the damage bears to the agreed value. Full answer: The value fixed by the policy is conclusive between insurer and assured as the insurable value, whether the loss is total or partial, in the absence of fraud.",
   "d": "e"
  },
  {
@@ -583,10 +583,10 @@
   "topic": "Aviation law",
   "t": "Under the Montreal Convention 1999 as originally adopted, the carrier cannot contest passenger claims up to:",
   "o": [
-   "SDR 50,000",
+   "SDR 50,000 per passenger for death or injury",
    "SDR 100,000 (revised to 128,821 SDR in 2019)",
-   "SDR 250,000",
-   "US$ 75,000"
+   "SDR 250,000 per passenger for death or injury",
+   "US$ 75,000 per passenger for death or injury"
   ],
   "a": 1,
   "e": "Correct answer: SDR 100,000 (revised to 128,821 SDR in 2019). Above that tier liability is unlimited unless the carrier proves it was not negligent.",
@@ -697,15 +697,15 @@
  {
   "n": 49,
   "topic": "Hull underwriting",
-  "t": "Assertion (A): Fish catch on board a fishing vessel is covered under the hull policy for fishing vessels.\nReason (R): The Marine Hull Manual scheme covers vessels valued up to Rs 100 lakh plying up to 100 NM.",
+  "t": "Consider the following statements:\n(I) Fish catch on board a fishing vessel is covered under the hull policy for fishing vessels.\n(II) The Marine Hull Manual scheme covers vessels valued up to Rs 100 lakh plying up to 100 NM.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"Fish catch on board a fishing vessel is covered under the hull policy for fishing vessels.\" – false; \"The Marine Hull Manual scheme covers vessels valued up to Rs 100 lakh plying up to 100 NM.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"Fish catch on board a fishing vessel is covered under the hull policy for fishing vessels.\" – false; \"The Marine Hull Manual scheme covers vessels valued up to Rs 100 lakh plying up to 100 NM.\" – true.",
   "d": "m"
  },
  {
@@ -713,10 +713,10 @@
   "topic": "Types of cargo policies",
   "t": "An exporter selling on FOB terms is concerned that if the goods are damaged in transit the overseas buyer may refuse the shipping documents and not pay. The appropriate cover is",
   "o": [
-   "A CIF policy in the buyer's name",
-   "Buyer's contingency insurance",
+   "A CIF policy taken out in the buyer's name",
+   "Buyer's contingency insurance taken by the exporter",
    "Seller's interest contingency insurance, kept confidential from the buyer",
-   "Export incentives insurance"
+   "Export incentives insurance from ECGC"
   ],
   "a": 2,
   "e": "Seller's contingency protects the unpaid seller when the buyer rejects goods lost or damaged by insured perils; the buyer must not be told of its existence and the policy is non-assignable.",

@@ -5,7 +5,7 @@
   "t": "Form B-PL is the:",
   "o": [
    "Balance Sheet",
-   "Profit and Loss Account (Shareholders' Account)",
+   "Profit and Loss Account",
    "Revenue Account (Policyholders' Account)",
    "Receipts and Payments Account"
   ],
@@ -46,10 +46,10 @@
   "topic": "Capital of Insurers",
   "t": "'Other forms of capital' that an insurer may issue under the 2024 Registration and Capital Structure regulations are:",
   "o": [
-   "Bonus shares and rights shares",
-   "Equity shares and debentures",
+   "Bonus shares and rights shares issued to members",
+   "Equity shares and convertible debentures",
    "Preference share capital and subordinated debt",
-   "Commercial paper and fixed deposits"
+   "Commercial paper and fixed deposits with banks"
   ],
   "a": 2,
   "e": "Insurers may raise funds through preference share capital and subordinated debt. Concept: analytical ratios summarise an insurer's health. The combined ratio = incurred claims ratio (net incurred claims ÷ net earned premium) + expense ratio (expenses of management including net commission ÷ net written premium); above 100% means an underwriting loss that must be covered by investment income. Other ratios include net retention, net earnings (PAT ÷ net premium), technical reserves to net premium, return on net worth and debt-equity. IRDAI requires these to be disclosed in the annual accounts.",
@@ -74,10 +74,10 @@
   "topic": "Rating",
   "t": "Per IC-46, corporate bonds qualify as approved investments with a rating of not less than:",
   "o": [
-   "A",
+   "A or equivalent (P2 for short-term)",
    "AA or equivalent (P1 for short-term)",
-   "AAA only",
-   "BBB"
+   "AAA only, with no short-term equivalent",
+   "BBB or equivalent (P3 for short-term)"
   ],
   "a": 1,
   "e": "AA (long term) and P1 (short-term CP, CD, bonds) by a SEBI-registered agency; instruments capable of being rated but unrated are not permitted.",
@@ -86,14 +86,14 @@
  {
   "n": 7,
   "topic": "27E",
-  "t": "Assertion (A): An insurer may invest shareholders' funds in a foreign bond.\nReason (R): Section 27E prohibits investment outside India only of policyholders' funds.",
+  "t": "Consider the following statements:\n(I) An insurer may invest shareholders' funds in a foreign bond.\n(II) Section 27E prohibits investment outside India only of policyholders' funds.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 1,
+  "a": 2,
   "e": "Both statements are literally true but the presentation's framework (and IRDAI rules) still require prior permission for any overseas deployment; R does not by itself explain A. Treat A as true only to the extent IRDAI permits.",
   "d": "m"
  },
@@ -130,10 +130,10 @@
   "topic": "Data protection – DPDP Act",
   "t": "The Digital Personal Data Protection Act 2023 requires a \"data fiduciary\" such as an insurer to:",
   "o": [
-   "Sell customer data freely",
+   "Sell customer data freely to third parties provided the customer is informed and the data is anonymised before sale",
    "Process personal data only for a lawful purpose with the individual's consent (or other permitted grounds), give notice, keep data secure, report breaches and erase data when the purpose is served",
-   "Store data outside India only",
-   "Share data with all agents"
+   "Store all personal data only on servers located outside India and share it with the regulator on demand",
+   "Share personal data with all its agents and intermediaries for marketing provided a privacy notice is published"
   ],
   "a": 1,
   "e": "The DPDP Act gives individuals rights of access, correction, erasure and grievance, and imposes obligations and penalties on organisations that process personal data. For insurers, who hold health, financial and identity data, consent management, purpose limitation and breach reporting to the Data Protection Board are now statutory duties alongside IRDAI's cyber security guidelines.",
@@ -186,10 +186,10 @@
   "topic": "Investment Valuation",
   "t": "Listed equity shares costing ₹120 crore have a fair value of ₹150 crore on the balance sheet date. The ₹30 crore difference is:",
   "o": [
-   "Credited to the Revenue Account",
+   "Credited to the Revenue Account as investment income",
    "Credited to the Fair Value Change Account under equity",
-   "Credited to the Profit and Loss Account",
-   "Credited to the Revaluation Reserve"
+   "Credited to the Profit and Loss Account as a gain",
+   "Credited to the Revaluation Reserve under equity"
   ],
   "a": 1,
   "e": "Unrealised gains or losses on actively traded equity are taken to the Fair Value Change Account, not to profit.",
@@ -203,10 +203,10 @@
    "The IBNER reserve",
    "The Premium Deficiency Reserve",
    "The Catastrophe Reserve",
-   "The IBNR reserve, as a claim in transit"
+   "The IBNR reserve"
   ],
   "a": 3,
-  "e": "IBNR includes provision for claims in transit as on the valuation date. Concept: IBNR (incurred but not reported) provides for accidents that have happened but have not yet been intimated – including claims in transit between branch and system – while IBNER (incurred but not enough reported) provides for expected development in the estimates of claims already on the books. Both are estimated statistically by the Appointed Actuary from past reporting and settlement patterns, and are part of outstanding claims for every incurred-claims and solvency computation.",
+  "e": "IBNR includes provision for claims in transit as on the valuation date. Concept: IBNR (incurred but not reported) provides for accidents that have happened but have not yet been intimated – including claims in transit between branch and system – while IBNER (incurred but not enough reported) provides for expected development in the estimates of claims already on the books. Both are estimated statistically by the Appointed Actuary from past reporting and settlement patterns, and are part of outstanding claims for every incurred-claims and solvency computation. Full answer: The IBNR reserve, as a claim in transit.",
   "d": "m"
  },
  {
@@ -243,12 +243,12 @@
   "t": "To send a personalised renewal-notice letter to 500 policyholders from a list, the appropriate MS Word feature is:",
   "o": [
    "Track Changes",
-   "Mail Merge, which combines a letter template with a data source (Excel list) to produce individual letters, envelopes or e-mails",
+   "Mail Merge",
    "Table of Contents",
    "Footnotes"
   ],
   "a": 1,
-  "e": "Mail merge inserts fields (name, policy number, expiry date) from a data source into a template, generating one document per record. It is the standard way to produce bulk personalised correspondence without retyping.",
+  "e": "Mail merge inserts fields (name, policy number, expiry date) from a data source into a template, generating one document per record. It is the standard way to produce bulk personalised correspondence without retyping. Full answer: Mail Merge, which combines a letter template with a data source (Excel list) to produce individual letters, envelopes or e-mails.",
   "d": "e"
  },
  {
@@ -382,13 +382,13 @@
   "topic": "Trojan",
   "t": "A Trojan horse differs from a virus in that it:",
   "o": [
-   "Replicates itself",
-   "Appears to perform a useful function while secretly enabling unauthorised access or harm, and does not replicate by injecting itself into other files",
-   "Is always harmless",
-   "Only affects printers"
+   "Replicates itself and spreads automatically to other systems",
+   "Appears to perform a useful function while secretly enabling unauthorised access or harm",
+   "Is always harmless and only displays messages on the screen",
+   "Only affects printers and other peripheral devices"
   ],
   "a": 1,
-  "e": "The name comes from the Greek legend – the danger is hidden inside something welcomed. A free \"PDF converter\" that installs a key-logger is a Trojan. Because it does not self-replicate, it depends on users installing it, which is why downloads from untrusted sources are prohibited by security policy.",
+  "e": "The name comes from the Greek legend – the danger is hidden inside something welcomed. A free \"PDF converter\" that installs a key-logger is a Trojan. Because it does not self-replicate, it depends on users installing it, which is why downloads from untrusted sources are prohibited by security policy. Full answer: Appears to perform a useful function while secretly enabling unauthorised access or harm, and does not replicate by injecting itself into other files.",
   "d": "m"
  },
  {
@@ -396,13 +396,13 @@
   "topic": "Alternative Investment Fund",
   "t": "An Alternative Investment Fund (AIF) is:",
   "o": [
-   "A bank deposit",
-   "A privately pooled investment vehicle regulated by SEBI that collects funds from sophisticated investors to invest in non-traditional assets such as private equity, venture capital, real estate and infrastructure",
-   "A government security",
-   "A savings scheme of the post office"
+   "A bank deposit scheme regulated by RBI that collects funds from retail investors for lending to priority sectors",
+   "A privately pooled investment vehicle regulated by SEBI that collects funds from sophisticated investors to invest in non-traditional assets such as private equity",
+   "A government security issued by RBI on behalf of the Central Government to raise funds from institutional investors",
+   "A savings scheme of the post office regulated by the Ministry of Finance for small investors with guaranteed returns"
   ],
   "a": 1,
-  "e": "AIFs are classified by SEBI into Category I (venture, social, infrastructure), II (private equity, debt) and III (hedge-type). Insurers may invest within the 5% cap, generally in Categories I and II, because of the illiquidity and the limited disclosure compared with listed securities.",
+  "e": "AIFs are classified by SEBI into Category I (venture, social, infrastructure), II (private equity, debt) and III (hedge-type). Insurers may invest within the 5% cap, generally in Categories I and II, because of the illiquidity and the limited disclosure compared with listed securities. Full answer: A privately pooled investment vehicle regulated by SEBI that collects funds from sophisticated investors to invest in non-traditional assets such as private equity, venture capital, real estate and infrastructure.",
   "d": "m"
  },
  {
@@ -424,10 +424,10 @@
   "topic": "ASM definition",
   "t": "Available Solvency Margin is:",
   "o": [
-   "Share capital plus reserves",
+   "Share capital plus free reserves less accumulated losses of the shareholders",
    "Excess of admissible assets in policyholders' and shareholders' funds over technical and other liabilities of both funds",
-   "Net premium less claims",
-   "Investment assets"
+   "Net premium earned less claims incurred and expenses of management",
+   "Investment assets at market value less the technical reserves of the insurer"
   ],
   "a": 1,
   "e": "ASM is the excess of value of admissible assets over liabilities; it is compared with RSM to give the solvency ratio.",
@@ -492,14 +492,14 @@
  {
   "n": 36,
   "topic": "CAG audit",
-  "t": "Assertion (A): The CAG conducts a supplementary audit of a PSU insurer's accounts.\nReason (R): Section 143(5) of the Companies Act empowers the CAG to supplement the statutory audit of Government companies.",
+  "t": "Consider the following statements:\n(I) The CAG conducts a supplementary audit of a PSU insurer's accounts.\n(II) Section 143(5) of the Companies Act empowers the CAG to supplement the statutory audit of Government companies.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"The CAG conducts a supplementary audit of a PSU insurer's accounts.\" – true; \"Section 143(5) of the Companies Act empowers the CAG to supplement the statutory audit of Government companies.\" – true.",
   "d": "m"
  },
@@ -509,12 +509,12 @@
   "t": "A spreadsheet such as MS Excel is normally used for:",
   "o": [
    "Editing photographs",
-   "Data analysis, calculations and charts",
+   "Data analysis",
    "Sending e-mail",
    "Preparing presentations"
   ],
   "a": 1,
-  "e": "Spreadsheets hold data in cells of rows and columns, apply formulas and functions, sort and filter, and produce charts and pivot tables. In an insurance office they serve for premium computations, claim registers, reconciliation and MIS. Word processors handle documents and presentation software handles slides.",
+  "e": "Spreadsheets hold data in cells of rows and columns, apply formulas and functions, sort and filter, and produce charts and pivot tables. In an insurance office they serve for premium computations, claim registers, reconciliation and MIS. Word processors handle documents and presentation software handles slides. Full answer: Data analysis, calculations and charts.",
   "d": "e"
  },
  {
@@ -523,12 +523,12 @@
   "t": "Investment in mutual fund schemes is limited to:",
   "o": [
    "5% of investment assets",
-   "10% of investment assets, with sub-limits per asset management company",
+   "10% of investment assets",
    "25%",
    "Unlimited"
   ],
   "a": 1,
-  "e": "Mutual funds give diversification and liquidity but add a layer of cost and manager risk. The overall cap is 10% of investment assets, with AMC-wise limits so that the insurer is not over-dependent on one fund house. Fixed and certificate deposits with scheduled banks have a separate 15% ceiling.",
+  "e": "Mutual funds give diversification and liquidity but add a layer of cost and manager risk. The overall cap is 10% of investment assets, with AMC-wise limits so that the insurer is not over-dependent on one fund house. Fixed and certificate deposits with scheduled banks have a separate 15% ceiling. Full answer: 10% of investment assets, with sub-limits per asset management company.",
   "d": "m"
  },
  {
@@ -550,10 +550,10 @@
   "topic": "Caps case",
   "t": "Investment assets Rs 50,000 crore; FDs Rs 6,000 crore; CDs Rs 2,000 crore. The insurer wants another Rs 500 crore in CDs. This is:",
   "o": [
-   "Permitted",
-   "Not permitted – FD + CD would exceed 15% (Rs 7,500 crore)",
-   "Permitted up to Rs 1,000 crore",
-   "Permitted with Board approval"
+   "Permitted, as each instrument is within its own limit",
+   "Not permitted – FD + CD would exceed 15%",
+   "Permitted up to Rs 1,000 crore of additional CDs",
+   "Permitted with the approval of the Board and the Investment Committee"
   ],
   "a": 1,
   "e": "Correct answer: Not permitted – FD + CD would exceed 15% (Rs 7,500 crore). Combined limit 15% of 50,000 = 7,500 crore; already 8,000 crore – over the limit even before the addition.",
@@ -620,13 +620,13 @@
   "topic": "Prohibited investments",
   "t": "Unless specifically permitted, an insurer may NOT invest in:",
   "o": [
-   "Listed companies",
-   "Entities not formed under Indian company law, and companies registered under section 8 of the Companies Act 2013 (non-profit companies)",
-   "Government securities",
-   "Scheduled bank deposits"
+   "Listed companies on a recognised stock exchange",
+   "Entities not formed under Indian company law",
+   "Government securities of the State Governments",
+   "Scheduled bank deposits of more than one year"
   ],
   "a": 1,
-  "e": "Section 8 companies cannot distribute profits, so an investment in them cannot earn a return for policyholders; non-corporate entities lack the disclosure and governance of companies. Both are therefore outside the permitted universe unless the Authority allows a specific case.",
+  "e": "Section 8 companies cannot distribute profits, so an investment in them cannot earn a return for policyholders; non-corporate entities lack the disclosure and governance of companies. Both are therefore outside the permitted universe unless the Authority allows a specific case. Full answer: Entities not formed under Indian company law, and companies registered under section 8 of the Companies Act 2013 (non-profit companies).",
   "d": "m"
  },
  {
@@ -648,13 +648,13 @@
   "topic": "REITs and InvITs",
   "t": "REITs and InvITs differ in that:",
   "o": [
-   "REITs invest in commercial real estate while InvITs invest in infrastructure assets such as roads, power transmission and telecom towers",
-   "REITs are unregulated",
-   "InvITs are issued by banks",
-   "There is no difference"
+   "REITs invest in commercial real estate while InvITs invest in infrastructure assets such as roads",
+   "REITs are unregulated while InvITs are regulated by SEBI",
+   "InvITs are issued by banks while REITs are issued by builders",
+   "There is no difference between the two instruments"
   ],
   "a": 0,
-  "e": "Both are listed trusts that pool investor money into income-generating assets and distribute most of the cash flow, giving investors access to large assets in small units. For insurers they offer yield and inflation protection, within the 3% cap and subject to listing and rating conditions.",
+  "e": "Both are listed trusts that pool investor money into income-generating assets and distribute most of the cash flow, giving investors access to large assets in small units. For insurers they offer yield and inflation protection, within the 3% cap and subject to listing and rating conditions. Full answer: REITs invest in commercial real estate while InvITs invest in infrastructure assets such as roads, power transmission and telecom towers.",
   "d": "m"
  },
  {
@@ -662,10 +662,10 @@
   "topic": "Valuation – debt",
   "t": "Government securities and redeemable preference shares held by an insurer are measured at:",
   "o": [
-   "Fair value",
-   "Historical cost as held-to-maturity, with amortisation through Revenue/P&L",
-   "Lower of cost and market",
-   "Market value with changes in equity"
+   "Fair value at the balance sheet date",
+   "Historical cost as held-to-maturity",
+   "Lower of cost and market value",
+   "Market value with changes taken to equity"
   ],
   "a": 1,
   "e": "Correct answer: Historical cost as held-to-maturity, with amortisation through Revenue/P&L. Debt securities are HTM at historical cost; premium/discount is amortised to the Revenue/P&L account.",
@@ -676,10 +676,10 @@
   "topic": "Disaster recovery site",
   "t": "The disaster recovery site for an information system should be located:",
   "o": [
-   "In the same premises to minimise recovery time",
-   "In a nearby building",
+   "In the same premises to minimise the recovery time",
+   "In a nearby building connected by a dedicated line",
    "At a geographically distant location that would not be affected by the same disaster",
-   "In the DR manager's house"
+   "In the residence of the DR manager for quick access"
   ],
   "a": 2,
   "e": "A DR site exists to keep operations going when the primary data centre is lost – to fire, flood, earthquake or power failure. If it shares the same risk zone it will be lost too. Hence DR sites are placed in different seismic and flood zones, with data replicated across them and periodic DR drills.",

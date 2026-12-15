@@ -47,13 +47,13 @@
   "topic": "ICC duration",
   "t": "Imported goods insured under ICC (A) were discharged at the Indian port but, owing to the importer's delay in clearance, lay in the port warehouse for 75 days before being destroyed by fire. The claim is",
   "o": [
-   "Not payable, since cover terminated on expiry of 60 days after completion of discharge",
+   "Not payable",
    "Payable, since the goods had not yet reached the final warehouse",
    "Payable, since fire is a named peril",
    "Payable subject to an additional premium for the delay"
   ],
   "a": 0,
-  "e": "Under the Duration clause (clause 8) the insurance ends on delivery to the final warehouse, on use for storage other than in the ordinary course of transit, or on expiry of 60 days after completion of discharge at the final port, whichever first occurs.",
+  "e": "Under the Duration clause (clause 8) the insurance ends on delivery to the final warehouse, on use for storage other than in the ordinary course of transit, or on expiry of 60 days after completion of discharge at the final port, whichever first occurs. Full answer: Not payable, since cover terminated on expiry of 60 days after completion of discharge.",
   "d": "m"
  },
  {
@@ -61,7 +61,7 @@
   "topic": "Cargo practice (III question bank)",
   "t": "The Insurers want the list of critical items to write a DSU Policy? What is the definition of the Critical items?",
   "o": [
-   "The items which are sometimes customised, oversized, high valued and difficult for early replacement for the project",
+   "The items which are sometimes customised",
    "The items which are precision in nature and difficult for early replacement for project",
    "The items which are fragile in nature and difficult for early replacement for project",
    "The project machineries which are prone to damage during its installation and difficult for early replacement",
@@ -163,10 +163,10 @@
   "topic": "Recoveries – carriers' time limits",
   "t": "Under the Carriage by Road Act 2007, a notice of loss or damage must be given to the common carrier within:",
   "o": [
-   "3 days",
+   "3 days of the date of receipt of the goods",
    "30 days of the date of receipt of goods",
-   "180 days",
-   "2 years"
+   "180 days of the date of receipt of the goods",
+   "2 years of the date of receipt of the goods"
   ],
   "a": 1,
   "e": "The Carriage by Road Act (which replaced the Carriers Act 1865) requires notice within 30 days and the suit to be filed within the Limitation Act period. For sea carriage under Hague-Visby, suit must be brought within one year of delivery; for air under the Montreal Convention within two years, with written complaint within 7 days (damage) or 21 days (delay). Insurers' recovery departments track these dates.",
@@ -177,13 +177,13 @@
   "topic": "Marine Insurance Act & principles",
   "t": "Where a vessel insured under a voyage policy deviates from the agreed course without lawful excuse, the insurer",
   "o": [
-   "Remains liable if the vessel regains her route",
-   "Is discharged from liability from the time of deviation, even if the vessel has regained her route before the loss",
-   "Is liable but may charge extra premium",
-   "Is liable only for total loss"
+   "Remains liable if the vessel regains her route before the loss",
+   "Is discharged from liability from the time of deviation",
+   "Is liable but may charge an additional premium for the deviation",
+   "Is liable only for a total loss of the vessel"
   ],
   "a": 1,
-  "e": "Deviation discharges the insurer from the time of deviation; excuses include saving life, authorised deviation, and ensuring safety of ship or subject-matter. ICC include a held-covered provision for deviation.",
+  "e": "Deviation discharges the insurer from the time of deviation; excuses include saving life, authorised deviation, and ensuring safety of ship or subject-matter. ICC include a held-covered provision for deviation. Full answer: Is discharged from liability from the time of deviation, even if the vessel has regained her route before the loss.",
   "d": "m"
  },
  {
@@ -221,10 +221,10 @@
   "topic": "Marine Insurance Act – definition",
   "t": "Section 1 of the Marine Insurance Act defines a contract of marine insurance as one in which the insurer undertakes to indemnify the assured against:",
   "o": [
-   "All losses whatsoever",
+   "All losses whatsoever suffered by the assured during the voyage",
    "Marine losses – losses incident to a marine adventure – in the manner and to the extent agreed",
-   "Loss of profit only",
-   "Liability only"
+   "Loss of profit only arising from the marine adventure",
+   "Liability only of the assured to third parties"
   ],
   "a": 1,
   "e": "The definition contains three ideas: indemnity (not a benefit), marine adventure (property, freight or liability exposed to maritime perils) and \"in the manner and to the extent agreed\" (the policy terms govern). Section 2 allows the contract to extend to inland waters and land risks incidental to a sea voyage – the basis of warehouse-to-warehouse cover.",
@@ -266,12 +266,12 @@
   "t": "Why should a cargo underwriter examine the sale contract (Incoterms) before accepting a risk?",
   "o": [
    "To fix the premium only",
-   "Because the terms of sale decide when risk passes from seller to buyer and therefore who has insurable interest during each leg of the transit – a policy cannot create interest where none exists",
+   "Because the terms of sale decide",
    "Incoterms are irrelevant to insurance",
    "To calculate GST"
   ],
   "a": 1,
-  "e": "Issuing a warehouse-to-warehouse policy to a buyer whose risk starts only on loading (FOB/CFR) leaves the pre-loading leg uninsured for the buyer and insured by nobody. Insurable interest must exist at the time of loss; the Incoterm shows whether it did.",
+  "e": "Issuing a warehouse-to-warehouse policy to a buyer whose risk starts only on loading (FOB/CFR) leaves the pre-loading leg uninsured for the buyer and insured by nobody. Insurable interest must exist at the time of loss; the Incoterm shows whether it did. Full answer: Because the terms of sale decide when risk passes from seller to buyer and therefore who has insurable interest during each leg of the transit – a policy cannot create interest where none exists.",
   "d": "m"
  },
  {
@@ -387,10 +387,10 @@
    "Rights only",
    "Title only",
    "Rights and title but not liabilities",
-   "The rights, title and liabilities attaching to the subject-matter"
+   "The rights"
   ],
   "a": 3,
-  "e": "On acceptance of abandonment the insurer takes over whatever remains of the subject-matter with all rights and also liabilities (e.g. wreck removal); this is why insurers normally decline to accept abandonment while settling as a total loss.",
+  "e": "On acceptance of abandonment the insurer takes over whatever remains of the subject-matter with all rights and also liabilities (e.g. wreck removal); this is why insurers normally decline to accept abandonment while settling as a total loss. Full answer: The rights, title and liabilities attaching to the subject-matter.",
   "d": "m"
  },
  {
@@ -413,10 +413,10 @@
   "topic": "Documents",
   "t": "A marine cover note is:",
   "o": [
-   "The final policy",
+   "The final policy evidencing the contract of insurance",
    "A temporary document evidencing that insurance has been granted pending issue of the policy",
-   "An endorsement",
-   "A certificate under an open cover"
+   "An endorsement altering the terms of the policy",
+   "A certificate issued under an open cover"
   ],
   "a": 1,
   "e": "Endorsements record alterations; certificates evidence declarations under open covers/policies (e-marine lets the insured generate them).",
@@ -457,12 +457,12 @@
   "t": "The aviation insurance market worldwide is centred on:",
   "o": [
    "Mumbai",
-   "The London market (Lloyd's and company underwriters), with other centres in the USA and Europe, using standard wordings and clauses issued by the Aviation Insurance Clauses Group (AVN clauses)",
+   "The London market",
    "Tokyo only",
    "The ICAO headquarters"
   ],
   "a": 1,
-  "e": "London's lead underwriters set terms for most airline fleets, and the AVN series of clauses (for example AVN 1C hull and liability policy, AVN 48B war exclusion, AVN 52 extended war liability) provide a common language. Indian airline programmes are placed with Indian insurers fronting and reinsuring on these forms.",
+  "e": "London's lead underwriters set terms for most airline fleets, and the AVN series of clauses (for example AVN 1C hull and liability policy, AVN 48B war exclusion, AVN 52 extended war liability) provide a common language. Indian airline programmes are placed with Indian insurers fronting and reinsuring on these forms. Full answer: The London market (Lloyd's and company underwriters), with other centres in the USA and Europe, using standard wordings and clauses issued by the Aviation Insurance Clauses Group (AVN clauses).",
   "d": "e"
  },
  {
@@ -499,27 +499,27 @@
   "topic": "Aviation – drones",
   "t": "Insurance of remotely piloted aircraft systems (drones) in India:",
   "o": [
-   "Is prohibited",
-   "Is regulated under the Drone Rules 2021 (DGCA), with third-party liability cover required for operations and hull cover available, rated on the drone's category, use and operator's certification",
-   "Falls under motor insurance",
-   "Requires no DGCA registration"
+   "Is prohibited under the Aircraft Rules",
+   "Is regulated under the Drone Rules 2021",
+   "Falls under motor insurance as a vehicle",
+   "Requires no registration with the DGCA"
   ],
   "a": 1,
-  "e": "The Drone Rules 2021 created categories by weight, a Digital Sky registration platform and remote-pilot certificates. Operators in commercial use must carry third-party liability insurance; Indian insurers offer hull plus liability products priced on category, payload and operating zone. It is the fastest-growing aviation sub-class.",
+  "e": "The Drone Rules 2021 created categories by weight, a Digital Sky registration platform and remote-pilot certificates. Operators in commercial use must carry third-party liability insurance; Indian insurers offer hull plus liability products priced on category, payload and operating zone. It is the fastest-growing aviation sub-class. Full answer: Is regulated under the Drone Rules 2021 (DGCA), with third-party liability cover required for operations and hull cover available, rated on the drone's category, use and operator's certification.",
   "d": "t"
  },
  {
   "n": 36,
   "topic": "Aviation underwriting",
-  "t": "Assertion (A): General aviation pilots on average are less proficient than airline pilots.\nReason (R): Pilots start in general aviation and graduate to airlines with experience and training.",
+  "t": "Consider the following statements:\n(I) General aviation pilots on average are less proficient than airline pilots.\n(II) Pilots start in general aviation and graduate to airlines with experience and training.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"General aviation pilots on average are less proficient than airline pilots.\" – true; \"Pilots start in general aviation and graduate to airlines with experience and training.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"General aviation pilots on average are less proficient than airline pilots.\" – true; \"Pilots start in general aviation and graduate to airlines with experience and training.\" – true.",
   "d": "m"
  },
  {
@@ -660,8 +660,8 @@
   "o": [
    "Export claims where the insurer is satisfied that ownership of the goods vests in a non-resident claimant",
    "Any claim where the claimant is an Indian entity that paid premium in rupees",
-   "Inland transit claims of exporters",
-   "All import claims of Indian importers"
+   "Inland transit claims of exporters for goods sent to the port",
+   "All import claims of Indian importers for goods from abroad"
   ],
   "a": 0,
   "e": "Exchange control permits foreign currency settlement for exports where the overseas buyer owns the goods, for government imports to facilitate replacement, and for merchanting trade; Indian claimants are paid in rupees.",
@@ -672,27 +672,27 @@
   "topic": "Types of cargo policies",
   "t": "The main difference between an open cover and an open policy is that",
   "o": [
-   "An open cover is for inland transits only",
-   "An open cover is an unstamped agreement under which stamped certificates/policies are issued per declaration, whereas an open policy is itself a stamped policy",
-   "An open policy requires no declarations",
+   "An open cover is for inland transits only and an open policy for overseas",
+   "An open cover is an unstamped agreement under which stamped certificates/policies are issued per declaration",
+   "An open policy requires no declarations of shipments",
    "An open cover is issued for 24 months and an open policy for 12 months"
   ],
   "a": 1,
-  "e": "Both run for 12 months and oblige the insured to declare all shipments; the open cover is an agreement to insure (export/import) under which individual certificates are issued, while the open policy (mainly inland) is a stamped contract for a sum insured.",
+  "e": "Both run for 12 months and oblige the insured to declare all shipments; the open cover is an agreement to insure (export/import) under which individual certificates are issued, while the open policy (mainly inland) is a stamped contract for a sum insured. Full answer: An open cover is an unstamped agreement under which stamped certificates/policies are issued per declaration, whereas an open policy is itself a stamped policy.",
   "d": "m"
  },
  {
   "n": 48,
   "topic": "Types of covers",
-  "t": "Assertion (A): Premium under an open policy is paid in advance on the full sum insured.\nReason (R): Section 64VB requires premium before risk assumption, and declarations only exhaust the sum insured.",
+  "t": "Consider the following statements:\n(I) Premium under an open policy is paid in advance on the full sum insured.\n(II) Section 64VB requires premium before risk assumption, and declarations only exhaust the sum insured.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Premium under an open policy is paid in advance on the full sum insured.\" – true; \"Section 64VB requires premium before risk assumption, and declarations only exhaust the sum insured.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Premium under an open policy is paid in advance on the full sum insured.\" – true; \"Section 64VB requires premium before risk assumption, and declarations only exhaust the sum insured.\" – true.",
   "d": "m"
  },
  {
@@ -701,12 +701,12 @@
   "t": "The 'Inchmaree' (additional perils) clause of ITC Hulls covers loss of or damage to the vessel caused by",
   "o": [
    "Ordinary wear and tear of machinery",
-   "Negligence of master, officers, crew or pilots, latent defects and bursting of boilers, provided it did not result from want of due diligence by the owners or managers",
+   "Negligence of master",
    "War, strikes and malicious acts",
    "Deliberate scuttling by the owner"
   ],
   "a": 1,
-  "e": "Clause 6.2 (named after the Inchmaree case) adds bursting of boilers, latent defect in machinery/hull, negligence of master/crew/pilots/repairers/charterers, barratry and contact with aircraft, subject to the due diligence proviso.",
+  "e": "Clause 6.2 (named after the Inchmaree case) adds bursting of boilers, latent defect in machinery/hull, negligence of master/crew/pilots/repairers/charterers, barratry and contact with aircraft, subject to the due diligence proviso. Full answer: Negligence of master, officers, crew or pilots, latent defects and bursting of boilers, provided it did not result from want of due diligence by the owners or managers.",
   "d": "m"
  },
  {

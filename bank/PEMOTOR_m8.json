@@ -16,14 +16,14 @@
  {
   "n": 2,
   "topic": "Surveyor",
-  "t": "Assertion (A): A motor OD claim with an estimate of Rs 40,000 need not be assessed by a licensed surveyor.\nReason (R): The Master Circular 2024 makes a registered surveyor mandatory only where the estimated loss exceeds Rs 50,000.",
+  "t": "Consider the following statements:\n(I) A motor OD claim with an estimate of Rs 40,000 need not be assessed by a licensed surveyor.\n(II) The Master Circular 2024 makes a registered surveyor mandatory only where the estimated loss exceeds Rs 50,000.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Threshold Rs 50,000 (earlier Rs 20,000 under the Insurance Act rules). In short: \"A motor OD claim with an estimate of Rs 40,000 need not be assessed by a licensed surveyor.\" – true; \"The Master Circular 2024 makes a registered surveyor mandatory only where the estimated loss exceeds Rs 50,000.\" – true.",
   "d": "m"
  },
@@ -89,12 +89,12 @@
   "t": "After a cash-loss settlement the insured repairs the car cheaply and continues to use it. He:",
   "o": [
    "Must submit the repair bills to the insurer",
-   "Need not submit bills or prove repair, but the insurer may have cancelled the OD cover from the date of damage and may cancel TP once the RC is cancelled or fresh TP cover is produced",
+   "Need not submit bills or prove repair",
    "Must transfer ownership to the insurer",
    "Is entitled to NCB at renewal"
   ],
   "a": 1,
-  "e": "Cash-loss settlement consequences per the write-up. Cash-loss settlement = IDV less assessed salvage; the insured keeps the wreck, so the insurer need not retain any OD interest and the TP position must be regularised.",
+  "e": "Cash-loss settlement consequences per the write-up. Cash-loss settlement = IDV less assessed salvage; the insured keeps the wreck, so the insurer need not retain any OD interest and the TP position must be regularised. Full answer: Need not submit bills or prove repair, but the insurer may have cancelled the OD cover from the date of damage and may cancel TP once the RC is cancelled or fresh TP cover is produced.",
   "d": "t"
  },
  {
@@ -103,9 +103,9 @@
   "t": "Under GR 23 a Certificate of Insurance for a motor vehicle is to be issued only in",
   "o": [
    "the insurer's own format approved by IRDAI",
-   "Form 19 under CMVR",
+   "Form 19 in terms of Rule 34 of the Central Motor Vehicles Rules",
    "Form 51 in terms of Rule 141 of the Central Motor Vehicles Rules 1989",
-   "Form 52 in terms of Rule 142 of CMVR"
+   "Form 52 in terms of Rule 142 of the Central Motor Vehicles Rules"
   ],
   "a": 2,
   "e": "GR 23: the certificate of insurance is issued in Form 51 under Rule 141 CMVR; the cover note (GR 22) is in Form 52 under Rule 142 and is valid for 60 days.",
@@ -144,13 +144,13 @@
   "topic": "IMT endorsements",
   "t": "IMT 57 is used to adapt the standard Motor Trade policy for",
   "o": [
-   "trailers in road transit",
-   "motorised two wheelers bearing a trade certificate, substituting 'Motorised Two Wheeler' for 'Motor Vehicle'",
-   "cars loaned to customers",
-   "vintage cars held by a dealer"
+   "trailers under a motor trade road transit policy",
+   "motorised two wheelers bearing a trade certificate",
+   "cars loaned to customers whose vehicles are under repair",
+   "vintage cars held in stock by a dealer"
   ],
   "a": 1,
-  "e": "IMT 57 (Motorised Two Wheelers - Motor Trade only) substitutes item 5 of the schedule to cover any motorised two wheeler (with sidecar) in the insured's custody bearing the stated trade certificate number.",
+  "e": "IMT 57 (Motorised Two Wheelers - Motor Trade only) substitutes item 5 of the schedule to cover any motorised two wheeler (with sidecar) in the insured's custody bearing the stated trade certificate number. Full answer: motorised two wheelers bearing a trade certificate, substituting 'Motorised Two Wheeler' for 'Motor Vehicle'.",
   "d": "e"
  },
  {
@@ -212,14 +212,14 @@
  {
   "n": 16,
   "topic": "MISP",
-  "t": "Assertion (A): An MISP may be sponsored by two insurers at the same time.\nReason (R): An MISP can work for one or more insurers but not for more than one insurance intermediary, and not for insurers and an intermediary both.",
+  "t": "Consider the following statements:\n(I) An MISP may be sponsored by two insurers at the same time.\n(II) An MISP can work for one or more insurers but not for more than one insurance intermediary, and not for insurers and an intermediary both.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Multiple insurers are permitted; the restriction is on intermediaries and on mixing the two. In short: \"An MISP may be sponsored by two insurers at the same time.\" – true; \"An MISP can work for one or more insurers but not for more than one insurance intermediary, and not for insurers and an intermediary both.\" – true.",
   "d": "m"
  },
@@ -242,10 +242,10 @@
   "topic": "Survey fees",
   "t": "For an outstation survey involving overnight stay away from the normal place of work, the fee payable is",
   "o": [
-   "100% of scale plus halting allowance only",
-   "125% of scale",
+   "100% of the scale plus the halting allowance only",
+   "125% of the amount determined as per the scale",
    "150% of the amount determined as per the scale",
-   "Double the scale"
+   "Double the amount determined as per the scale"
   ],
   "a": 2,
   "e": "Surveyor fees follow a scale linked to the assessed loss. Where the surveyor has to travel outstation and stay overnight away from the normal place of work, the fee is 150% of the scale amount, in addition to travel and halting expenses as prescribed, to compensate for the time lost. Local surveys are paid at 100% of scale.",
@@ -256,10 +256,10 @@
   "topic": "Cancellation",
   "t": "A bank requires the earlier-dated of two policies on a financed car to be cancelled. The refund is",
   "o": [
-   "Pro-rata",
-   "100% of premium",
+   "Pro-rata for the unexpired period of the policy",
+   "100% of the premium of the cancelled policy",
    "On short period scale for the period in force",
-   "Not permitted"
+   "Not permitted, as both policies must run till expiry"
   ],
   "a": 2,
   "e": "Where the earlier policy is cancelled at the written requirement of a financial institution, premium is retained on short period scale and the balance refunded.",
@@ -341,8 +341,8 @@
   "t": "The 2019 amendment inserted Section 164B providing for a:",
   "o": [
    "Motor Vehicle Accident Fund for compulsory insurance cover to all road users",
-   "National Insurance Academy",
-   "Special court for motor offences",
+   "National Insurance Academy for training of insurers",
+   "Special court for the trial of motor offences",
    "Solatium Fund administered by GIC Re"
   ],
   "a": 0,
@@ -354,10 +354,10 @@
   "topic": "OD claims procedure",
   "t": "The previous claim history of a vehicle presented for an OD claim can be verified through",
   "o": [
-   "the Parivahan website",
-   "the IRDAI grievance portal",
+   "the Parivahan website of the Ministry of Road Transport",
+   "the IRDAI grievance portal Bima Bharosa",
    "the IIB (Insurance Information Bureau) portal",
-   "the Tariff Advisory Committee database"
+   "the Tariff Advisory Committee database of claims"
   ],
   "a": 2,
   "e": "RC and DL particulars are verified on the Parivahan website, while the vehicle's previous claim history is checked on the IIB portal.",
@@ -369,12 +369,12 @@
   "t": "A vegetable vendor travelling in the cabin of a loaded truck with his bag of vegetables (with the driver's permission) dies when the truck hits a tree. Under section 147 as amended:",
   "o": [
    "The insurer has no liability as he is a gratuitous passenger",
-   "The insurer is liable – the owner of goods or his authorised representative carried in a goods vehicle is covered under s.147(1)",
+   "The insurer is liable",
    "Only Rs 2 lakh is payable",
    "Liability depends on the permit"
   ],
   "a": 1,
-  "e": "Section 147 covers death/injury of the owner of goods or his representative carried in the vehicle; only gratuitous passengers (persons carried free without goods) in a goods vehicle are excluded. The 1994 amendment brought owners of goods within the compulsory cover.",
+  "e": "Section 147 covers death/injury of the owner of goods or his representative carried in the vehicle; only gratuitous passengers (persons carried free without goods) in a goods vehicle are excluded. The 1994 amendment brought owners of goods within the compulsory cover. Full answer: The insurer is liable – the owner of goods or his authorised representative carried in a goods vehicle is covered under s.147(1).",
   "d": "m"
  },
  {
@@ -397,12 +397,12 @@
   "t": "A car is insured under a package policy by the owner and also under a policy arranged by the financing bank. On an OD claim, as per the IRDAI Master Circular of 11.06.2024:",
   "o": [
    "Each insurer pays its rateable proportion under the contribution clause",
-   "The insurer will not apply the contribution clause where more than one policy involving a bank or financial entity covers the same risk",
+   "The insurer will not apply the contribution clause",
    "The bank's policy alone responds",
    "The later policy is void"
   ],
   "a": 1,
-  "e": "The circular modified the contribution condition for this situation so that the insured is not sent from one insurer to another. Double insurance under GR 24 is a separate matter – the later policy is to be cancelled with refund.",
+  "e": "The circular modified the contribution condition for this situation so that the insured is not sent from one insurer to another. Double insurance under GR 24 is a separate matter – the later policy is to be cancelled with refund. Full answer: The insurer will not apply the contribution clause where more than one policy involving a bank or financial entity covers the same risk.",
   "d": "t"
  },
  {
@@ -467,9 +467,9 @@
   "t": "Under the amended Act, which statutory provision on 'pay and recover' by the insurer was deleted?",
   "o": [
    "Section 149(4) of the pre-amendment Act",
-   "Section 170",
-   "Section 166(4)",
-   "Section 147(5)"
+   "Section 170 of the pre-amendment Act",
+   "Section 166(4) of the pre-amendment Act",
+   "Section 147(5) of the pre-amendment Act"
   ],
   "a": 0,
   "e": "The pay-and-recover provision in old s.149(4) was deleted in 2019; however the Supreme Court continues to apply the pay-and-recover principle (K. Nagendra, 2025) in cases of technical breach.",
@@ -480,8 +480,8 @@
   "topic": "GR 17 NCB on transfer",
   "t": "A package policy showing NCB is transferred to a purchaser who is not entitled to any NCB. The insurer should",
   "o": [
-   "Cancel the policy and issue a fresh one",
-   "Recover the full year's NCB",
+   "Cancel the policy and issue a fresh one without NCB",
+   "Recover the full year's NCB from the purchaser",
    "Allow the purchaser to continue the NCB till expiry",
    "Recover the NCB on pro-rata basis for the unexpired period"
   ],
@@ -494,10 +494,10 @@
   "topic": "Hit and run case",
   "t": "A cyclist is killed by an unidentified vehicle. His widow applies under the 2022 Scheme. The Claims Enquiry Officer rejects the claim without reasons. This is:",
   "o": [
-   "Valid",
+   "Valid, as the Claims Enquiry Officer has discretion",
    "Invalid – rejection requires a speaking order communicating the reasons",
-   "Valid if within 15 days",
-   "Valid if approved by the GI Council"
+   "Valid if the rejection is communicated within 15 days",
+   "Valid if approved by the General Insurance Council"
   ],
   "a": 1,
   "e": "Correct answer: Invalid – rejection requires a speaking order communicating the reasons. The scheme requires a speaking order; contravention of the scheme attracts Rs 1–5 lakh penalty.",
@@ -509,9 +509,9 @@
   "t": "Per the trainers' limitation table, where the insurer makes an offer under Section 149 and it is accepted, payment must follow within:",
   "o": [
    "30 days of recording the settlement",
-   "15 days of acceptance",
-   "90 days of the offer",
-   "6 months of the accident"
+   "15 days of acceptance of the offer by the claimant",
+   "90 days of the date of the offer by the insurer",
+   "6 months of the date of the accident"
   ],
   "a": 0,
   "e": "Offer within 30 days; payment within 30 days of the Tribunal recording the settlement; Tribunal's inquiry within 12 months where contested.",
@@ -536,10 +536,10 @@
   "topic": "No Claim Bonus",
   "t": "A policy expired on 1 March and the insured approaches for renewal on 15 June of the same year. His NCB entitlement is",
   "o": [
-   "Retained in full",
-   "Reduced by one slab",
+   "Retained in full, as the break is less than six months",
+   "Reduced by one slab for the break in insurance",
    "Nil, as renewal is beyond 90 days of expiry",
-   "Retained if a no-claim declaration is given"
+   "Retained if a no-claim declaration is given by the insured"
   ],
   "a": 2,
   "e": "GR-27: no NCB is allowed if the policy is not renewed within 90 days of expiry (365 days only for military personnel in forward areas with a declaration).",
@@ -550,13 +550,13 @@
   "topic": "IMT 33",
   "t": "Accessories are stolen from a parked two-wheeler but the vehicle itself is not stolen. Under the standard two-wheeler package policy the loss is:",
   "o": [
-   "Payable in full",
-   "Payable at 50%",
-   "Not payable unless the vehicle is stolen at the same time, or the insured has taken IMT 33 – loss of accessories",
-   "Payable only under IMT 24"
+   "Payable in full under Section I of the policy",
+   "Payable at 50% as a non-standard settlement",
+   "Not payable unless the vehicle is stolen at the same time",
+   "Payable only if IMT 24 is attached to the policy"
   ],
   "a": 2,
-  "e": "The two-wheeler policy excludes theft of accessories unless the vehicle is stolen too; IMT 33 buys back accessory theft cover at additional premium.",
+  "e": "The two-wheeler policy excludes theft of accessories unless the vehicle is stolen too; IMT 33 buys back accessory theft cover at additional premium. Full answer: Not payable unless the vehicle is stolen at the same time, or the insured has taken IMT 33 – loss of accessories.",
   "d": "m"
  },
  {
@@ -593,8 +593,8 @@
   "t": "Under Section 147(3), a motor policy is of no effect for the purposes of Chapter XI unless and until:",
   "o": [
    "The policy is endorsed by the registering authority",
-   "The vehicle has a valid fitness certificate",
-   "The premium is paid in cash",
+   "The vehicle has a valid fitness certificate on the date of accident",
+   "The premium is paid in cash before the risk commences",
    "A certificate of insurance in the prescribed form is issued by the insurer"
   ],
   "a": 3,
@@ -648,13 +648,13 @@
   "topic": "Third party – who is a third party",
   "t": "A cleaner of a goods truck is injured while the truck is in motion due to the driver's negligence. After the 2019 amendment, under the Act policy he is:",
   "o": [
-   "A third party, since 'third party' now includes the driver and any co-worker on a transport vehicle",
+   "A third party",
    "Not covered because he was not carrying goods",
    "Covered only if a Workmen's Compensation endorsement was taken",
    "A gratuitous passenger excluded from cover"
   ],
   "a": 0,
-  "e": "Section 145(i) as amended includes the driver and any other co-worker on a transport vehicle as third parties; the earlier requirement to pay extra premium for named employees under the WC Act was deleted.",
+  "e": "Section 145(i) as amended includes the driver and any other co-worker on a transport vehicle as third parties; the earlier requirement to pay extra premium for named employees under the WC Act was deleted. Full answer: A third party, since 'third party' now includes the driver and any co-worker on a transport vehicle.",
   "d": "m"
  },
  {

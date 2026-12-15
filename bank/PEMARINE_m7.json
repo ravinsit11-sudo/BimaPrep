@@ -5,9 +5,9 @@
   "t": "The 'Reasonable Despatch' clause of the ICC requires the assured to",
   "o": [
    "Act with reasonable despatch in all circumstances within their control",
-   "Ship the goods within 30 days of attachment",
-   "Use only the fastest available vessel",
-   "Notify insurers of each delay"
+   "Ship the goods within 30 days of attachment of the insurance",
+   "Use only the fastest vessel available for the voyage",
+   "Notify the insurers of each delay during the transit"
   ],
   "a": 0,
   "e": "Clause 18 is a condition requiring the assured to avoid delays within their control; unreasonable delay may prejudice the claim.",
@@ -32,13 +32,13 @@
   "topic": "ICC (C) – overturning case",
   "t": "Food products insured under ICC (C) were being carried by road when the vehicle overturned; the cargo fell on the ground and bystanders carried some of it away. Which part of the loss is recoverable under ICC (C)?",
   "o": [
-   "Nothing – theft is excluded",
-   "The loss or damage reasonably attributable to the overturning of the land conveyance is covered; the loss by pilferage after the accident is not a named peril under ICC (C) and is recoverable only if theft/pilferage was added or ICC (A) was taken",
-   "Only the theft",
-   "The whole loss, since the overturning started it"
+   "Nothing – theft by the onlookers is an excluded peril",
+   "The loss or damage reasonably attributable to the overturning of the land conveyance is covered",
+   "Only the theft of the goods by the onlookers",
+   "The whole loss, since the overturning started the chain of events"
   ],
   "a": 1,
-  "e": "ICC (C) is a named-perils cover: fire, explosion, stranding, sinking, capsizing, overturning or derailment of land conveyance, collision, discharge at a port of distress, general average sacrifice and jettison. Theft and pilferage are not in the list, so losses from looting after the accident need ICC (A) or a theft extension. Adjusters separate the two causes.",
+  "e": "ICC (C) is a named-perils cover: fire, explosion, stranding, sinking, capsizing, overturning or derailment of land conveyance, collision, discharge at a port of distress, general average sacrifice and jettison. Theft and pilferage are not in the list, so losses from looting after the accident need ICC (A) or a theft extension. Adjusters separate the two causes. Full answer: The loss or damage reasonably attributable to the overturning of the land conveyance is covered; the loss by pilferage after the accident is not a named peril under ICC (C) and is recoverable only if theft/pilferage was added or ICC (A) was taken.",
   "d": "t"
  },
  {
@@ -62,12 +62,12 @@
   "t": "Food products are insured ICC (C) from Australia to Guwahati via Haldia. The truck overturns; onlookers loot the fallen cargo. The insurer should pay:",
   "o": [
    "The whole loss – all reasonably attributable to the overturning",
-   "Only the damage caused by the overturning; the looting is an intervening cause (theft is not a (C) peril)",
+   "Only the damage caused by the overturning",
    "Nothing – theft voids the policy",
    "The looting but not the overturning damage"
   ],
   "a": 1,
-  "e": "Theft by third parties is a new and independent cause; under a named-peril policy the assured must link the loss to a named peril.",
+  "e": "Theft by third parties is a new and independent cause; under a named-peril policy the assured must link the loss to a named peril. Full answer: Only the damage caused by the overturning; the looting is an intervening cause (theft is not a (C) peril).",
   "d": "m"
  },
  {
@@ -137,7 +137,7 @@
    "Copy of estimate for the cost of Repairing/Replacement of the affected component",
    "Copy of the bill sumitted for the cost of Repairing or Replacement of the machine",
    "Copy of estimate of labour charges for dismantling and re-fitting of the machine",
-   "Copy of bill, cashmemo, certificates , money receipts and proof of payment of all expenses to prevent the loss"
+   "Copy of bill"
   ],
   "a": 4,
   "e": "Correct answer: Copy of bill, cashmemo, certificates , money receipts and proof of payment of all expenses to prevent the loss.",
@@ -205,15 +205,15 @@
  {
   "n": 15,
   "topic": "ITC clauses",
-  "t": "Assertion (A): The hull deductible is applied to a sue and labour claim where the vessel nevertheless becomes a total loss.\nReason (R): The deductible under clause 12 does not apply to total loss claims.",
+  "t": "Consider the following statements:\n(I) The hull deductible is applied to a sue and labour claim where the vessel nevertheless becomes a total loss.\n(II) The deductible under clause 12 does not apply to total loss claims.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"The hull deductible is applied to a sue and labour claim where the vessel nevertheless becomes a total loss.\" – false; \"The deductible under clause 12 does not apply to total loss claims.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"The hull deductible is applied to a sue and labour claim where the vessel nevertheless becomes a total loss.\" – false; \"The deductible under clause 12 does not apply to total loss claims.\" – true.",
   "d": "m"
  },
  {
@@ -236,12 +236,12 @@
   "t": "The Institute Cargo Clauses (Air) (excluding sendings by post) provide cover on:",
   "o": [
    "Named perils only",
-   "All-risks terms similar to ICC (A), with transit cover attaching from first movement for loading and terminating at the destination warehouse or 30 days after unloading from the aircraft at the final place of discharge, whichever first",
+   "All-risks terms similar to ICC",
    "Fire only",
    "Theft only"
   ],
   "a": 1,
-  "e": "Air transits are quick, so the post-discharge tail is 30 days (not the 60 days of the sea clauses). Postal sendings are excluded and are insured separately. War risks for air cargo attach while the goods are on the aircraft, under the Institute War Clauses (Air Cargo).",
+  "e": "Air transits are quick, so the post-discharge tail is 30 days (not the 60 days of the sea clauses). Postal sendings are excluded and are insured separately. War risks for air cargo attach while the goods are on the aircraft, under the Institute War Clauses (Air Cargo). Full answer: All-risks terms similar to ICC (A), with transit cover attaching from first movement for loading and terminating at the destination warehouse or 30 days after unloading from the aircraft at the final place of discharge, whichever first.",
   "d": "m"
  },
  {
@@ -249,10 +249,10 @@
   "topic": "Open policy",
   "t": "An open cover in export/import business can normally be cancelled by either party on giving",
   "o": [
-   "15 days' notice",
+   "15 days' notice for all risks including war and strikes",
    "30 days' notice (7 days for war and strikes risks)",
-   "60 days' notice",
-   "No notice; it runs for a fixed 12 months"
+   "60 days' notice for all risks including war and strikes",
+   "No notice at all; it runs for a fixed period of 12 months"
   ],
   "a": 1,
   "e": "Open covers contain a cancellation clause of 30 days' notice for marine risks and 7 days for war/strikes (48 hours for US strikes); shipments already declared remain covered.",
@@ -321,13 +321,13 @@
   "topic": "Aviation – IC-11: airline general TPL",
   "t": "\"Airline general third party liability\" covers liabilities arising from:",
   "o": [
-   "The use of aircraft only",
-   "Aviation occurrences other than the use of aircraft – premises, hangar-keepers' and products liability at airports and other locations connected with the airline's business, the carriage of passengers and cargo, and sale of goods or services to the aviation industry",
-   "Motor vehicles of the airline on public roads",
-   "Employees' injuries"
+   "The use of aircraft only and not other operations",
+   "Aviation occurrences other than the use of aircraft",
+   "Motor vehicles of the airline used on public roads",
+   "Injuries to the employees of the airline on duty"
   ],
   "a": 1,
-  "e": "An airline's exposure does not end with the aircraft: a passenger injured in its check-in area, an aircraft damaged in its hangar, or a defective part it sold all create liability. Airline general TPL is usually placed within the main liability programme on a combined single limit (bodily injury and property damage together).",
+  "e": "An airline's exposure does not end with the aircraft: a passenger injured in its check-in area, an aircraft damaged in its hangar, or a defective part it sold all create liability. Airline general TPL is usually placed within the main liability programme on a combined single limit (bodily injury and property damage together). Full answer: Aviation occurrences other than the use of aircraft – premises, hangar-keepers' and products liability at airports and other locations connected with the airline's business, the carriage of passengers and cargo, and sale of goods or services to the aviation industry.",
   "d": "m"
  },
  {
@@ -399,7 +399,7 @@
    "The safety and reliability of propulsion and steering system",
    "It provides set of rules and regulations to take proper care and conduct of the owner and the operator",
    "It provides design and rules for constructig a vessel",
-   "Classification society has no control over how a vessel is manned, operated and maintained between the periodical survey"
+   "Classification society has no control over how a vessel is manned"
   ],
   "a": 4,
   "e": "Correct answer: Classification society has no control over how a vessel is manned, operated and maintained between the periodical survey.",
@@ -410,9 +410,9 @@
   "topic": "Incoterms & sale contracts",
   "t": "Under an FOB contract, risk of loss passes from seller to buyer",
   "o": [
-   "When the goods leave the seller's warehouse",
-   "When the goods are discharged at the destination port",
-   "When the buyer pays for the goods",
+   "When the goods leave the seller's warehouse for the port",
+   "When the goods are discharged at the port of destination",
+   "When the buyer pays for the goods under the contract",
    "When the goods are placed on board the vessel at the port of shipment"
   ],
   "a": 3,
@@ -437,15 +437,15 @@
  {
   "n": 31,
   "topic": "Aviation claims",
-  "t": "Assertion (A): Hot-start damage to a turbine engine is normally excluded.\nReason (R): A hot start occurs when temperature limits are exceeded during engine start.",
+  "t": "Consider the following statements:\n(I) Hot-start damage to a turbine engine is normally excluded.\n(II) A hot start occurs when temperature limits are exceeded during engine start.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false – such claims are normally covered; R is true. In short: \"Hot-start damage to a turbine engine is normally excluded.\" – false; \"A hot start occurs when temperature limits are exceeded during engine start.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false – such claims are normally covered; statement II is true. In short: \"Hot-start damage to a turbine engine is normally excluded.\" – false; \"A hot start occurs when temperature limits are exceeded during engine start.\" – true.",
   "d": "m"
  },
  {
@@ -512,12 +512,12 @@
   "t": "Goods bought FCA from China were damaged at the port of loading after customs clearance but before being loaded on the vessel. The insurer says the risk had not passed to the buyer. This view is:",
   "o": [
    "Correct – risk passes on loading",
-   "Incorrect – under FCA the seller delivers (and risk passes) when the goods are handed to the carrier nominated by the buyer at the named place, which precedes loading on the vessel; the buyer therefore had insurable interest and may claim",
+   "Incorrect – under FCA the seller delivers",
    "Correct, because FCA is the same as FOB",
    "Irrelevant, since customs clearance ends cover"
   ],
   "a": 1,
-  "e": "FCA (free carrier) is designed for containerised and multimodal transport: delivery occurs when the seller hands the goods to the buyer's carrier at the agreed point (the seller's premises or a terminal). From then the goods are at the buyer's risk even while they wait at the port. Confusing FCA with FOB produces wrong claim decisions.",
+  "e": "FCA (free carrier) is designed for containerised and multimodal transport: delivery occurs when the seller hands the goods to the buyer's carrier at the agreed point (the seller's premises or a terminal). From then the goods are at the buyer's risk even while they wait at the port. Confusing FCA with FOB produces wrong claim decisions. Full answer: Incorrect – under FCA the seller delivers (and risk passes) when the goods are handed to the carrier nominated by the buyer at the named place, which precedes loading on the vessel; the buyer therefore had insurable interest and may claim.",
   "d": "m"
  },
  {
@@ -587,7 +587,7 @@
    "A National Flag Society is a classification society of flag of convenience country",
    "A National Flag Society is a classification society for the Sailing vessels",
    "A National Flag Society is a classification Society for the fishing vessel",
-   "A National Flag Society is a Classification Society which is domiciled in the same country as the owner of the vessel in question which must also operate under the Flag of that country"
+   "A National Flag Society is a Classification Society which is domiciled in the same country"
   ],
   "a": 4,
   "e": "Correct answer: A National Flag Society is a Classification Society which is domiciled in the same country as the owner of the vessel in question which must also operate under the Flag of that country.",
@@ -598,10 +598,10 @@
   "topic": "Duration",
   "t": "Clause 9 of ICC deals with:",
   "o": [
-   "Change of voyage by the assured",
+   "Change of voyage by the assured after attachment",
    "Termination of the contract of carriage short of destination for reasons beyond the assured's control",
-   "Forwarding charges",
-   "Constructive total loss"
+   "Forwarding charges after termination of transit",
+   "Constructive total loss of the subject-matter insured"
   ],
   "a": 1,
   "e": "Correct answer: Termination of the contract of carriage short of destination for reasons beyond the assured's control. Clause 10 is change of voyage; clause 12 forwarding charges; clause 13 CTL.",
@@ -628,12 +628,12 @@
   "t": "Containers are pilfered before loading on the vessel; the CFR buyer discovers the theft at his final warehouse. Under ICC clause 11 the buyer's insurer:",
   "o": [
    "Pays – the loss was discovered during the insured transit",
-   "Does not pay – the loss occurred before the buyer acquired insurable interest",
+   "Does not pay",
    "Pays 50%",
    "Pays only if the carrier is insolvent"
   ],
   "a": 1,
-  "e": "Clause 11.2 protects losses before the contract was concluded only where the assured had insurable interest at the time of loss; a CFR buyer has none before loading.",
+  "e": "Clause 11.2 protects losses before the contract was concluded only where the assured had insurable interest at the time of loss; a CFR buyer has none before loading. Full answer: Does not pay – the loss occurred before the buyer acquired insurable interest.",
   "d": "m"
  },
  {
@@ -642,9 +642,9 @@
   "t": "The Pollution Hazard clause of ITC Hulls covers",
   "o": [
    "Loss of or damage to the vessel caused by a governmental authority acting to prevent or mitigate a pollution hazard resulting from damage to the vessel",
-   "Liability for oil pollution of the sea",
+   "Liability of the owner for oil pollution of the sea",
    "Cost of cleaning up pollution caused by the vessel",
-   "Fines imposed for pollution"
+   "Fines imposed on the owner for causing pollution"
   ],
   "a": 0,
   "e": "Clause 7 covers damage to the vessel itself (e.g. destruction by the authorities to prevent an oil spill); liability for pollution is excluded from hull cover and is a P&I risk.",

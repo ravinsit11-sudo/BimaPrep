@@ -5,9 +5,9 @@
   "t": "Compensation under which policies is fixed exactly as per statute?",
   "o": [
    "Employees' Compensation and Public Liability Insurance (Act) policies",
-   "Burglary policy",
-   "Fire policy",
-   "All risks policy"
+   "Burglary policy and money policy",
+   "Fire policy and householders policy",
+   "All risks policy and baggage policy"
   ],
   "a": 0,
   "e": "Both are statutory liability covers. The EC Act fixes the formula and minimums; the PL Act's Schedule fixes relief amounts. Motor TP (Act only) is also statutory in nature but the compensation is awarded by tribunals rather than fixed by a schedule (except hit-and-run amounts).",
@@ -77,7 +77,7 @@
    "Importer, wholesaler and consumer",
    "Manufacturer, insurer and surveyor",
    "Manufacturer, advertiser and endorser",
-   "Product manufacturer, product service provider and product seller"
+   "Product manufacturer"
   ],
   "a": 3,
   "e": "The product liability chapter brings within its scope the product manufacturer, product service provider and product seller for claims arising from a defective product or deficient service.",
@@ -89,9 +89,9 @@
   "t": "An insured did not disclose a disease diagnosed 32 months before inception. A claim for it is made in the 42nd month of continuous cover. The claim is:",
   "o": [
    "Not payable – non-disclosure of a PED and the policy is within the 60-month moratorium",
-   "Payable, because the 36-month PED waiting period has been served",
-   "Payable, because diagnosis older than 24 months is not a PED",
-   "Payable at 50%"
+   "Payable, because the 36-month PED waiting period has been served by the insured",
+   "Payable, because a diagnosis older than 24 months before inception is not a PED",
+   "Payable at 50% as a compromise for the non-disclosure of the disease"
   ],
   "a": 0,
   "e": "Separate the two concepts. A condition diagnosed within 36 months before inception is a pre-existing disease and had to be disclosed. Serving the 36-month PED waiting period helps only a disclosed PED. Here the PED was concealed, and the claim comes in month 42 – inside the 60-month moratorium – so the insurer can still contest on non-disclosure. Had the claim come after month 60, it would be payable.",
@@ -103,7 +103,7 @@
   "t": "A group PA policy can be issued for a group as small as 25 persons, but:",
   "o": [
    "At double premium",
-   "Without group discount, which needs more than 100 persons",
+   "Without group discount",
    "Only for employees",
    "Only with death cover"
   ],
@@ -116,13 +116,13 @@
   "topic": "Money – premium basis",
   "t": "Premium for the cash-in-transit section is based on:",
   "o": [
-   "The number of employees",
-   "The estimated annual amount of cash in transit, with a limit per carrying, adjusted at expiry on actual turnover",
-   "The value of the safe",
-   "The distance to the bank"
+   "The number of employees carrying the cash",
+   "The estimated annual amount of cash in transit",
+   "The value of the safe at the premises",
+   "The distance from the premises to the bank"
   ],
   "a": 1,
-  "e": "The rate is applied to the estimated annual carryings (turnover), subject to a single-carrying limit which is the maximum in any one loss. Because the annual figure is an estimate, the policy is adjustable – the insured declares actual carryings at year end and premium is adjusted. The transit limit and the cash-in-safe limit are separate.",
+  "e": "The rate is applied to the estimated annual carryings (turnover), subject to a single-carrying limit which is the maximum in any one loss. Because the annual figure is an estimate, the policy is adjustable – the insured declares actual carryings at year end and premium is adjusted. The transit limit and the cash-in-safe limit are separate. Full answer: The estimated annual amount of cash in transit, with a limit per carrying, adjusted at expiry on actual turnover.",
   "d": "t"
  },
  {
@@ -130,10 +130,10 @@
   "topic": "Money – disbursement",
   "t": "Loss of wages while they are being disbursed to employees at the premises is:",
   "o": [
-   "Covered under the basic transit section",
+   "Covered under the basic transit section of the money policy",
    "Not covered unless the \"disbursement risk\" extension is taken at extra premium",
-   "Covered under the fidelity policy",
-   "Never insurable"
+   "Covered under the fidelity guarantee policy of the employer",
+   "Never insurable under any policy of the employer"
   ],
   "a": 1,
   "e": "Transit cover ends when the money reaches the premises; cash in premises cover applies only in a locked safe or during business hours in the till. The gap – cash on the table while wages are paid out – is covered by a specific extension for disbursement risk, usually for a limited number of hours.",
@@ -173,12 +173,12 @@
   "t": "Under the Master Circular, when a claim is intimated, the responsibility for collecting documents such as hospital registration proof lies with:",
   "o": [
    "The policyholder, who must obtain all documents from the hospital",
-   "The insurer or TPA, which must collect such documents directly from the hospital",
+   "The insurer or TPA",
    "The treating doctor",
    "The Insurance Ombudsman"
   ],
   "a": 1,
-  "e": "The circular shifted the burden: insurers and TPAs must obtain hospital-side documents (registration, clarifications, records) directly from the hospital. The policyholder's duty is limited to intimating the claim and submitting what is in their own possession. This was a deliberate step to stop claims being delayed for \"documents awaited\".",
+  "e": "The circular shifted the burden: insurers and TPAs must obtain hospital-side documents (registration, clarifications, records) directly from the hospital. The policyholder's duty is limited to intimating the claim and submitting what is in their own possession. This was a deliberate step to stop claims being delayed for \"documents awaited\". Full answer: The insurer or TPA, which must collect such documents directly from the hospital.",
   "d": "m"
  },
  {
@@ -187,12 +187,12 @@
   "t": "Pedigree records are essential for underwriting:",
   "o": [
    "Cattle insurance",
-   "Pet dog and bloodstock (race horse) insurance",
+   "Pet dog and bloodstock",
    "Poultry insurance",
    "Hut insurance"
   ],
   "a": 1,
-  "e": "Dogs and race horses are valued by breed and lineage, so pedigree and breed certificates establish identity and value. Cattle insurance uses ear tags for identification, poultry is insured by flock size and age bands, and huts are insured on an agreed-value basis.",
+  "e": "Dogs and race horses are valued by breed and lineage, so pedigree and breed certificates establish identity and value. Cattle insurance uses ear tags for identification, poultry is insured by flock size and age bands, and huts are insured on an agreed-value basis. Full answer: Pet dog and bloodstock (race horse) insurance.",
   "d": "m"
  },
  {
@@ -214,13 +214,13 @@
   "topic": "Burglary – floating",
   "t": "A floating burglary policy is one where:",
   "o": [
-   "Goods afloat in a ship are covered",
-   "A single sum insured covers stocks spread across several specified locations, the amount at each location being variable",
-   "The premium floats with claims",
-   "Cover applies on riverine barges"
+   "Goods afloat in a ship or barge are covered under the policy",
+   "A single sum insured covers stocks spread across several specified locations",
+   "The premium floats according to the claims during the year",
+   "Cover applies to stocks on riverine barges and country craft"
   ],
   "a": 1,
-  "e": "A trader with godowns in several places may not know how much stock is where on a given night. A floating policy puts one sum insured over all declared locations, with a premium rate typically loaded over the standard rate because of the flexibility. Each location must still be declared, and average applies on the aggregate.",
+  "e": "A trader with godowns in several places may not know how much stock is where on a given night. A floating policy puts one sum insured over all declared locations, with a premium rate typically loaded over the standard rate because of the flexibility. Each location must still be declared, and average applies on the aggregate. Full answer: A single sum insured covers stocks spread across several specified locations, the amount at each location being variable.",
   "d": "m"
  },
  {
@@ -242,10 +242,10 @@
   "topic": "Jewellers – IC-78",
   "t": "The jewellers' block policy was originally devised for:",
   "o": [
-   "Goldsmiths",
+   "Goldsmiths – establishments manufacturing gold ornaments",
    "Diamontaires – establishments dealing solely in diamonds",
-   "Banks",
-   "Pawnbrokers"
+   "Banks – establishments lending against gold ornaments",
+   "Pawnbrokers – establishments holding jewellery as pledge"
   ],
   "a": 1,
   "e": "Correct answer: Diamontaires – establishments dealing solely in diamonds. Now used for retail and wholesale jewellers.",
@@ -257,12 +257,12 @@
   "t": "A public liability (non-industrial / industrial) policy indemnifies the insured against legal liability to:",
   "o": [
    "Its own employees for injury at work",
-   "Third parties for accidental death, bodily injury or property damage arising out of the insured's premises or operations",
+   "Third parties for accidental death",
    "Customers for defective products only",
    "Shareholders"
   ],
   "a": 1,
-  "e": "Public liability answers claims from outsiders – a visitor slips on a wet floor, a wall collapses on a passer-by, an effluent leak damages a neighbour's crop. Employees are covered under employees' compensation / employer's liability, defective products under product liability, and professional negligence under professional indemnity.",
+  "e": "Public liability answers claims from outsiders – a visitor slips on a wet floor, a wall collapses on a passer-by, an effluent leak damages a neighbour's crop. Employees are covered under employees' compensation / employer's liability, defective products under product liability, and professional negligence under professional indemnity. Full answer: Third parties for accidental death, bodily injury or property damage arising out of the insured's premises or operations.",
   "d": "e"
  },
  {
@@ -296,15 +296,15 @@
  {
   "n": 22,
   "topic": "Money insurance",
-  "t": "Assertion (A): Infidelity of the cash-carrying employee is covered under the standard money policy only if discovered within 48 hours.\nReason (R): The 48-hour limit prevents fraud being concealed for long periods.",
+  "t": "Consider the following statements:\n(I) Infidelity of the cash-carrying employee is covered under the standard money policy only if discovered within 48 hours.\n(II) The 48-hour limit prevents fraud being concealed for long periods.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A; the infidelity extension widens it. In short: \"Infidelity of the cash-carrying employee is covered under the standard money policy only if discovered within 48 hours.\" – true; \"The 48-hour limit prevents fraud being concealed for long periods.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I; the infidelity extension widens it. In short: \"Infidelity of the cash-carrying employee is covered under the standard money policy only if discovered within 48 hours.\" – true; \"The 48-hour limit prevents fraud being concealed for long periods.\" – true.",
   "d": "m"
  },
  {
@@ -312,13 +312,13 @@
   "topic": "Day care – definition",
   "t": "Which of the following is a defining feature of \"day care treatment\"?",
   "o": [
-   "Treatment taken at home",
-   "Treatment under general or local anaesthesia in a hospital or day-care centre in less than 24 hours, which would otherwise have needed hospitalisation of more than 24 hours",
-   "Any OPD consultation",
-   "Treatment that lasts more than 24 hours"
+   "Treatment taken at home on the advice of the treating doctor",
+   "Treatment under general or local anaesthesia in a hospital or day-care centre in less than 24 hours",
+   "Any OPD consultation with a specialist in a hospital",
+   "Treatment in a hospital that lasts for more than 24 hours"
   ],
   "a": 1,
-  "e": "Three elements make a day-care treatment: anaesthesia, a hospital or day-care centre, and a procedure that earlier required a longer stay. Routine OPD consultations and investigations are expressly outside the definition, so an OPD visit cannot be dressed up as day care.",
+  "e": "Three elements make a day-care treatment: anaesthesia, a hospital or day-care centre, and a procedure that earlier required a longer stay. Routine OPD consultations and investigations are expressly outside the definition, so an OPD visit cannot be dressed up as day care. Full answer: Treatment under general or local anaesthesia in a hospital or day-care centre in less than 24 hours, which would otherwise have needed hospitalisation of more than 24 hours.",
   "d": "e"
  },
  {
@@ -355,12 +355,12 @@
   "t": "\"Product liability\" under the 2019 Act makes which of the following answerable for harm caused by a defective product?",
   "o": [
    "Only the manufacturer",
-   "The product manufacturer, product service provider and product seller (including e-commerce platforms)",
+   "The product manufacturer",
    "Only the retailer",
    "Only the importer"
   ],
   "a": 1,
-  "e": "Chapter VI created a statutory product liability action against all three – manufacturer, service provider and seller. A manufacturer is liable even without negligence for a manufacturing defect, design defect, deviation from specification or failure to warn. Sellers escape if the product was misused, altered or modified after sale.",
+  "e": "Chapter VI created a statutory product liability action against all three – manufacturer, service provider and seller. A manufacturer is liable even without negligence for a manufacturing defect, design defect, deviation from specification or failure to warn. Sellers escape if the product was misused, altered or modified after sale. Full answer: The product manufacturer, product service provider and product seller (including e-commerce platforms).",
   "d": "m"
  },
  {
@@ -382,13 +382,13 @@
   "topic": "Standard exclusions – rest cure",
   "t": "Admission primarily for enforced bed rest, custodial care or respite care is:",
   "o": [
-   "Covered as hospitalisation",
-   "Excluded under the standard exclusion \"rest cure, rehabilitation and respite care\"",
-   "Covered up to 10 days",
-   "Covered only in ICU"
+   "Covered as hospitalisation under the policy",
+   "Excluded under the standard exclusion \"rest cure",
+   "Covered up to 10 days in a policy year",
+   "Covered only if the admission is in the ICU"
   ],
   "a": 1,
-  "e": "Health insurance pays for active treatment, not for being looked after. Admissions whose main purpose is rest, help with daily living (bathing, dressing, moving about), or end-of-life comfort care fall under this exclusion. The companion exclusion \"investigation and evaluation\" removes admissions whose only purpose is diagnostic tests.",
+  "e": "Health insurance pays for active treatment, not for being looked after. Admissions whose main purpose is rest, help with daily living (bathing, dressing, moving about), or end-of-life comfort care fall under this exclusion. The companion exclusion \"investigation and evaluation\" removes admissions whose only purpose is diagnostic tests. Full answer: Excluded under the standard exclusion \"rest cure, rehabilitation and respite care\".",
   "d": "e"
  },
  {
@@ -438,10 +438,10 @@
   "topic": "CPA 2019 – Product liability",
   "t": "Compared with a product seller or service provider, the liability of a product manufacturer under the 2019 Act is:",
   "o": [
-   "Lower, since manufacturers are regulated by BIS",
-   "Identical",
+   "Lower, since manufacturers are regulated by the Bureau of Indian Standards",
+   "Identical, as all three are treated alike under the 2019 Act",
    "Higher, as the manufacturer is liable even without negligence or fraud in an express warranty",
-   "Nil if the product carries an ISI mark"
+   "Nil if the product carries an ISI mark certified by the BIS"
   ],
   "a": 2,
   "e": "The Act imposes stricter liability on manufacturers, who cannot escape by proving absence of negligence or fraud in making an express warranty, while sellers have defences such as misuse or alteration.",
@@ -452,13 +452,13 @@
   "topic": "PA – indemnity",
   "t": "Personal accident insurance is not a strict contract of indemnity because:",
   "o": [
-   "Human life cannot be valued in money, so the policy pays an agreed benefit rather than a measured loss",
-   "Premium is low",
-   "It has no exclusions",
-   "It is compulsory"
+   "Human life cannot be valued in money",
+   "The premium charged under the policy is low",
+   "The policy has no exclusions of any kind",
+   "The insurance is compulsory under the law"
   ],
   "a": 0,
-  "e": "Indemnity means restoring the insured to the pre-loss financial position; a lost limb or life has no measurable rupee value, so PA pays a pre-agreed capital sum (a benefit). Consequences: a person can hold multiple PA policies and claim under all, contribution does not apply, and subrogation does not apply except for the medical-expense extension.",
+  "e": "Indemnity means restoring the insured to the pre-loss financial position; a lost limb or life has no measurable rupee value, so PA pays a pre-agreed capital sum (a benefit). Consequences: a person can hold multiple PA policies and claim under all, contribution does not apply, and subrogation does not apply except for the medical-expense extension. Full answer: Human life cannot be valued in money, so the policy pays an agreed benefit rather than a measured loss.",
   "d": "m"
  },
  {
@@ -620,10 +620,10 @@
   "topic": "Case",
   "t": "A departmental store takes a burglary policy. Thieves enter during business hours, hide, and leave after closing with goods by breaking a rear door. The claim is:",
   "o": [
-   "Not payable – entry was not forcible",
+   "Not payable – the entry into the premises was not forcible",
    "Payable – forcible and violent exit is covered equally with forcible entry",
-   "Payable at 50%",
-   "Payable only under fire policy"
+   "Payable at 50% as the entry was during business hours",
+   "Payable only under the fire policy of the store"
   ],
   "a": 1,
   "e": "Correct answer: Payable – forcible and violent exit is covered equally with forcible entry. The policy covers forcible and violent entry into or exit from the premises.",
@@ -660,15 +660,15 @@
  {
   "n": 48,
   "topic": "Misc insurance – basics",
-  "t": "Assertion (A): An arbitration clause can be invoked when the insurer repudiates liability.\nReason (R): Arbitration under the policy is confined to disputes about the quantum of a claim where liability is admitted.",
+  "t": "Consider the following statements:\n(I) An arbitration clause can be invoked when the insurer repudiates liability.\n(II) Arbitration under the policy is confined to disputes about the quantum of a claim where liability is admitted.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"An arbitration clause can be invoked when the insurer repudiates liability.\" – false; \"Arbitration under the policy is confined to disputes about the quantum of a claim where liability is admitted.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"An arbitration clause can be invoked when the insurer repudiates liability.\" – false; \"Arbitration under the policy is confined to disputes about the quantum of a claim where liability is admitted.\" – true.",
   "d": "m"
  },
  {
@@ -676,10 +676,10 @@
   "topic": "Material facts",
   "t": "\"Material facts\" in the health proposal are facts that:",
   "o": [
-   "Only the doctor knows",
+   "Only the treating doctor of the proposer knows about",
    "Would influence a prudent insurer in deciding whether to accept the risk and on what terms",
-   "Relate only to income",
-   "Are listed in the Customer Information Sheet"
+   "Relate only to the income of the proposer",
+   "Are listed in the Customer Information Sheet of the policy"
   ],
   "a": 1,
   "e": "A fact is material if it affects the underwriter's judgement – past illnesses, surgeries, habits, family history. The proposal form asks for them; concealment lets the insurer avoid the policy, subject to the 60-month moratorium after which only established fraud can be raised.",
@@ -690,10 +690,10 @@
   "topic": "CPA 2019 – Misleading advertisement",
   "t": "To avoid liability for a misleading advertisement, the 2019 Act expects an endorser to:",
   "o": [
-   "Obtain CCPA approval before the shoot",
-   "Hold shares in the manufacturer",
+   "Obtain the approval of the CCPA before the shoot of the advertisement",
+   "Hold shares in the manufacturer of the product being endorsed",
    "Exercise due diligence to verify the veracity of the claims made in the advertisement",
-   "Sign the advertisement"
+   "Sign the advertisement and the script before it is released"
   ],
   "a": 2,
   "e": "The Act places an onus on endorsers to verify the claims they endorse; due diligence is the basis on which an endorser can refute liability.",

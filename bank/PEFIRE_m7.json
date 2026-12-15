@@ -19,7 +19,7 @@
   "t": "Loss or damage to property in cold storage due to change of temperature is:",
   "o": [
    "Covered under SFSP",
-   "Excluded under SFSP; available as an add-on where caused by insured-peril damage at the power station",
+   "Excluded under SFSP",
    "Covered under the explosion peril",
    "Covered free up to Rs 5 lakh"
   ],
@@ -102,9 +102,9 @@
   "topic": "Cancellation",
   "t": "When a fire policy is cancelled at the option of the insurer, refund of premium is",
   "o": [
-   "Not allowed",
-   "Limited to 50% of the premium",
-   "On short-period scale",
+   "Not allowed, since cancellation is at the option of the insurer",
+   "Limited to 50% of the premium for the unexpired term",
+   "On the short-period scale for the period the policy was in force",
    "On pro-rata basis for the unexpired term"
   ],
   "a": 3,
@@ -116,13 +116,13 @@
   "topic": "Warranties",
   "t": "A general store is rated as non-hazardous with the usual warranty on hazardous goods. At the time of a fire, hazardous goods formed 4% of the total stock value. The claim is",
   "o": [
-   "Payable in full, as the warranty permits hazardous goods up to 5% of the stock",
+   "Payable in full",
    "Payable as a non-standard claim with a deduction",
    "Payable only for the non-hazardous portion",
    "Not payable due to breach of warranty"
   ],
   "a": 0,
-  "e": "The storage warranty for non-hazardous rating is that hazardous goods shall not exceed 5% of the total stock; 4% is within the warranty.",
+  "e": "The storage warranty for non-hazardous rating is that hazardous goods shall not exceed 5% of the total stock; 4% is within the warranty. Full answer: Payable in full, as the warranty permits hazardous goods up to 5% of the stock.",
   "d": "m"
  },
  {
@@ -159,12 +159,12 @@
   "t": "A valued (agreed value) fire policy may be issued only for",
   "o": [
    "Stocks subject to frequent fluctuation in value",
-   "Property whose market value cannot be ascertained, such as curios and works of art",
+   "Property whose market value cannot be ascertained",
    "Any property on production of a chartered engineer's certificate",
    "Buildings in the course of construction"
   ],
   "a": 1,
-  "e": "AIFT GR 2: valued policies only for curios, works of art, manuscripts, obsolete machinery and the like, subject to an acceptable valuation certificate.",
+  "e": "AIFT GR 2: valued policies only for curios, works of art, manuscripts, obsolete machinery and the like, subject to an acceptable valuation certificate. Full answer: Property whose market value cannot be ascertained, such as curios and works of art.",
   "d": "e"
  },
  {
@@ -186,10 +186,10 @@
   "topic": "Period",
   "t": "If one part of a project (e.g. a gas turbine in a combined-cycle plant) is taken over and put into service before the rest, cover for that part under the EAR policy:",
   "o": [
-   "Continues till policy expiry",
+   "Continues till the expiry of the policy period",
    "Ceases on taking over / putting into service",
-   "Continues at a lower rate",
-   "Is converted to CAR"
+   "Continues at a lower rate for the operational phase",
+   "Is converted to a CAR policy for that part"
   ],
   "a": 1,
   "e": "Liability expires for parts taken over or put into operation; the insured should arrange operational covers for them.",
@@ -202,11 +202,11 @@
   "o": [
    "A change in the number of shifts only",
    "Replacement of consumable parts",
-   "Material change in the original risk, alteration or addition to the insured item, or change in the insured's interest",
+   "Material change in the original risk",
    "Routine annual overhaul"
   ],
   "a": 2,
-  "e": "Material change in risk, alteration/modification/addition to the insured item and change of the insured's interest all require the insurer's endorsement.",
+  "e": "Material change in risk, alteration/modification/addition to the insured item and change of the insured's interest all require the insurer's endorsement. Full answer: Material change in the original risk, alteration or addition to the insured item, or change in the insured's interest.",
   "d": "e"
  },
  {
@@ -228,13 +228,13 @@
   "topic": "De-notification",
   "t": "With effect from 1 April 2021, which risks continue to be governed by the erstwhile AIFT 2001?",
   "o": [
-   "Risks (other than dwellings) where the total value at risk exceeds ₹50 crore at any one location",
+   "Risks (other than dwellings)",
    "Only petrochemical risks",
    "All risks with sum insured up to ₹5 crore",
    "All dwellings irrespective of sum insured"
   ],
   "a": 0,
-  "e": "IRDAI notification of 28 December 2020 de-notified the AIFT for dwellings (any SI) and other risks up to ₹50 crore per location from 1 April 2021; larger risks continue under AIFT until further notification.",
+  "e": "IRDAI notification of 28 December 2020 de-notified the AIFT for dwellings (any SI) and other risks up to ₹50 crore per location from 1 April 2021; larger risks continue under AIFT until further notification. Full answer: Risks (other than dwellings) where the total value at risk exceeds ₹50 crore at any one location.",
   "d": "m"
  },
  {
@@ -270,9 +270,9 @@
   "topic": "Project insurance",
   "t": "An insured wants STFI perils deleted from an EAR policy to reduce the premium. The underwriter should advise that",
   "o": [
-   "STFI can be deleted only along with earthquake",
-   "A 10% reduction in rate is allowed",
-   "A reduction equal to the STFI loading is allowed",
+   "STFI can be deleted only along with the earthquake peril",
+   "A 10% reduction in the rate is allowed for deletion of STFI",
+   "A reduction equal to the STFI loading is allowed on deletion",
    "No reduction in rate is allowed for deletion of STFI or other act of God perils"
   ],
   "a": 3,
@@ -313,9 +313,9 @@
   "t": "Under the instalment facility for project policies, the first instalment is",
   "o": [
    "5% of the total premium plus an equal share of the remaining 95%",
-   "50% of the total premium",
-   "10% more than the other instalments",
-   "Equal to the other instalments"
+   "50% of the total premium, the balance in equal instalments",
+   "10% more than each of the other instalments",
+   "Equal to each of the other instalments"
   ],
   "a": 0,
   "e": "I1 = 0.05P + 0.95P/n; the remaining instalments are 0.95P/n each; the minimum interval is 3 months and the last instalment falls 6 months before expiry.",
@@ -368,9 +368,9 @@
   "topic": "Project insurance",
   "t": "A Contractor's All Risks policy differs from an Erection All Risks policy in that a CAR policy",
   "o": [
-   "Excludes storage risks at site",
-   "Covers testing but has a shorter minimum period",
-   "Cannot be extended to third party liability",
+   "Excludes storage risks at the project site",
+   "Covers testing but has a shorter minimum period of one month",
+   "Cannot be extended to cover third party liability",
    "Does not include testing cover and has a minimum period of 3 months"
   ],
   "a": 3,
@@ -383,9 +383,9 @@
   "t": "'Fire resistance' of a structural element is:",
   "o": [
    "Its capacity to withstand a standard fire for a definite period",
-   "Its distance from the fire brigade",
-   "Its insurance rating",
-   "Its weight"
+   "Its distance from the nearest fire brigade station",
+   "Its insurance rating under the fire tariff",
+   "Its weight and the load it can carry"
   ],
   "a": 0,
   "e": "Correct answer: Its capacity to withstand a standard fire for a definite period. Measured against a standard fire test for a specified time, e.g. 2-hour fire-resistant wall.",
@@ -396,10 +396,10 @@
   "topic": "Third party liability",
   "t": "For an EAR policy with sum insured ₹60 crore, the maximum third-party liability cover that may be granted is",
   "o": [
-   "10% of the completely erected value or ₹10 crore, whichever is lower",
-   "25% of the sum insured",
-   "₹1 crore",
-   "₹60 crore"
+   "10% of the completely erected value or ₹10 crore",
+   "25% of the sum insured, i.e. ₹15 crore",
+   "₹1 crore, the standard limit for all projects",
+   "₹60 crore, equal to the sum insured"
   ],
   "a": 0,
   "e": "TPL: for SI up to ₹10 crore the limit is up to ₹1 crore; above ₹10 crore it is 10% of completely erected value or ₹10 crore, whichever is lower. TPL cannot be reinstated.",
@@ -424,10 +424,10 @@
   "topic": "Book vs today",
   "t": "IC-77 states that engineering policies provide only cover and not inspection services because:",
   "o": [
-   "Insurers lack engineers",
-   "Statutory inspections are carried out by Government inspectors under the Factories, Boiler and Mines Acts",
-   "Inspection is too costly",
-   "IRDAI prohibits it"
+   "Insurers in India do not employ qualified engineers",
+   "Statutory inspections are carried out by Government inspectors under the Factories",
+   "Inspection services are too costly for insurers to provide",
+   "IRDAI prohibits insurers from providing inspection services"
   ],
   "a": 1,
   "e": "Correct answer: Statutory inspections are carried out by Government inspectors under the Factories, Boiler and Mines Acts. Unlike the UK where engineering insurers historically provided inspection services.",
@@ -508,10 +508,10 @@
   "topic": "Extensions",
   "t": "Under EAR/SCE/CAR the Third Party Liability extension does NOT cover",
   "o": [
-   "Legal liability for accidental damage to property of other persons",
-   "Costs and expenses of litigation recovered by a claimant",
+   "Legal liability for accidental damage to the property of other persons",
+   "Costs and expenses of litigation recovered by a claimant from the insured",
    "Legal liability for damage to property held in trust or in the custody of the insured",
-   "Costs incurred with the insurer's written consent"
+   "Costs and expenses incurred with the insurer's written consent"
   ],
   "a": 2,
   "e": "TPL covers liability to third parties and litigation costs but excludes property held in trust/custody of the insured, property used in connection with the erection, employees' injuries and road vehicles.",
@@ -548,15 +548,15 @@
  {
   "n": 40,
   "topic": "Exclusions",
-  "t": "Assertion (A): Earthquake damage is not payable under a basic SFSP policy.\nReason (R): Earthquake (fire and shock) is an exclusion that can be covered only by an add-on at an additional premium.",
+  "t": "Consider the following statements:\n(I) Earthquake damage is not payable under a basic SFSP policy.\n(II) Earthquake (fire and shock) is an exclusion that can be covered only by an add-on at an additional premium.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A; under Bharat Laghu and Sookshma Udyam Suraksha, earthquake is in-built. In short: \"Earthquake damage is not payable under a basic SFSP policy.\" – true; \"Earthquake (fire and shock) is an exclusion that can be covered only by an add-on at an additional premium.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I; under Bharat Laghu and Sookshma Udyam Suraksha, earthquake is in-built. In short: \"Earthquake damage is not payable under a basic SFSP policy.\" – true; \"Earthquake (fire and shock) is an exclusion that can be covered only by an add-on at an additional premium.\" – true.",
   "d": "m"
  },
  {
@@ -565,9 +565,9 @@
   "t": "Curios and works of art are excluded under SFSP for an amount exceeding",
   "o": [
    "₹10,000 unless otherwise expressly stated in the policy",
-   "₹1,00,000",
-   "₹50,000",
-   "₹25,000"
+   "₹1,00,000 unless otherwise expressly stated in the policy",
+   "₹50,000 unless otherwise expressly stated in the policy",
+   "₹25,000 unless otherwise expressly stated in the policy"
   ],
   "a": 0,
   "e": "General exclusion: bullion, unset precious stones, curios or works of art exceeding ₹10,000, manuscripts, plans, drawings, securities, stamps, coins, cheques, books of account, computer records and explosives unless expressly stated.",
@@ -620,10 +620,10 @@
   "topic": "Bharat Griha Raksha",
   "t": "The optional personal accident cover under Bharat Griha Raksha is:",
   "o": [
-   "Rs 1 lakh per person",
+   "Rs 1 lakh per person for the insured and spouse",
    "Rs 5 lakh each for the insured and spouse on death due to an insured peril",
-   "Rs 10 lakh for the family",
-   "Rs 2 lakh per person"
+   "Rs 10 lakh for the family as a whole",
+   "Rs 2 lakh per person for all family members"
   ],
   "a": 1,
   "e": "Optional PA of Rs 5 lakh each for the insured and spouse for death caused by an insured peril damaging the home.",
@@ -632,15 +632,15 @@
  {
   "n": 46,
   "topic": "Perils",
-  "t": "Assertion (A): Damage caused by firefighters breaking down a wall to control a fire is payable under the fire peril.\nReason (R): Loss caused by measures taken to extinguish or control the fire is treated as proximately caused by the fire.",
+  "t": "Consider the following statements:\n(I) Damage caused by firefighters breaking down a wall to control a fire is payable under the fire peril.\n(II) Loss caused by measures taken to extinguish or control the fire is treated as proximately caused by the fire.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Damage caused by firefighters breaking down a wall to control a fire is payable under the fire peril.\" – true; \"Loss caused by measures taken to extinguish or control the fire is treated as proximately caused by the fire.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Damage caused by firefighters breaking down a wall to control a fire is payable under the fire peril.\" – true; \"Loss caused by measures taken to extinguish or control the fire is treated as proximately caused by the fire.\" – true.",
   "d": "m"
  },
  {
@@ -648,10 +648,10 @@
   "topic": "Project stages",
   "t": "The defects liability / maintenance period of a works contract commences from:",
   "o": [
-   "The award of contract",
+   "The date of award of the contract to the contractor",
    "The date of the provisional certificate of completion issued by the principal",
-   "The arrival of the first consignment",
-   "The final payment"
+   "The date of arrival of the first consignment at site",
+   "The date of final payment to the contractor"
   ],
   "a": 1,
   "e": "Correct answer: The date of the provisional certificate of completion issued by the principal. Contractual responsibility continues during the maintenance period that starts with provisional taking over.",
@@ -663,9 +663,9 @@
   "t": "The Temporary Removal of Stocks clause covers stock temporarily removed to other premises for processing up to",
   "o": [
    "10% of the total sum insured on such stock",
-   "25% of the sum insured on stock",
-   "₹10 lakh",
-   "The full sum insured on stock"
+   "25% of the sum insured on such stock",
+   "₹10 lakh in the aggregate for all removals",
+   "The full sum insured on such stock"
   ],
   "a": 0,
   "e": "Stock up to 10% of the total stock SI is covered while temporarily removed for fabrication, processing or finishing; rated at 10% of the policy rate on the policy SI; average applies to both the limit and the stock SI.",

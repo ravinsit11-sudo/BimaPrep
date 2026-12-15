@@ -90,15 +90,15 @@
  {
   "n": 7,
   "topic": "Recoveries",
-  "t": "Assertion (A): A consignee who fails to lodge a claim with the railway within six months cannot recover from the railway.\nReason (R): Timely monetary claims and notices are conditions precedent to the carrier's liability and preserve the insurer's subrogation rights.",
+  "t": "Consider the following statements:\n(I) A consignee who fails to lodge a claim with the railway within six months cannot recover from the railway.\n(II) Timely monetary claims and notices are conditions precedent to the carrier's liability and preserve the insurer's subrogation rights.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"A consignee who fails to lodge a claim with the railway within six months cannot recover from the railway.\" – true; \"Timely monetary claims and notices are conditions precedent to the carrier's liability and preserve the insurer's subrogation rights.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"A consignee who fails to lodge a claim with the railway within six months cannot recover from the railway.\" – true; \"Timely monetary claims and notices are conditions precedent to the carrier's liability and preserve the insurer's subrogation rights.\" – true.",
   "d": "m"
  },
  {
@@ -120,13 +120,13 @@
   "topic": "Aviation – products liability",
   "t": "Aviation products liability insurance is bought by:",
   "o": [
-   "Passengers",
-   "Manufacturers and suppliers of aircraft, engines, components and services (including MRO workshops), for liability arising from defects in their products or work that cause an aircraft accident",
-   "Travel agents",
-   "Hotels"
+   "Passengers travelling on scheduled airlines",
+   "Manufacturers and suppliers of aircraft",
+   "Travel agents selling airline tickets",
+   "Hotels accommodating airline crews"
   ],
   "a": 1,
-  "e": "An accident attributed to a defective component leads to claims against the manufacturer by the airline and victims. Products liability for aviation is highly specialised and is placed in the London market; Indian MRO operators and component makers buy it to meet customer contracts.",
+  "e": "An accident attributed to a defective component leads to claims against the manufacturer by the airline and victims. Products liability for aviation is highly specialised and is placed in the London market; Indian MRO operators and component makers buy it to meet customer contracts. Full answer: Manufacturers and suppliers of aircraft, engines, components and services (including MRO workshops), for liability arising from defects in their products or work that cause an aircraft accident.",
   "d": "m"
  },
  {
@@ -134,10 +134,10 @@
   "topic": "Bill of lading & carriers' liability",
   "t": "Under the Railways Act, 1989 a claim for loss or damage must be preferred on the railway administration within",
   "o": [
-   "3 days from delivery",
-   "30 days from delivery",
+   "3 days from the date of delivery of the goods",
+   "30 days from the date of delivery of the goods",
    "6 months from the date of entrustment of the goods",
-   "1 year from delivery"
+   "1 year from the date of delivery of the goods"
   ],
   "a": 2,
   "e": "Section 106 requires notice of claim within six months of entrustment; a suit can be filed within three years under the Limitation Act.",
@@ -178,9 +178,9 @@
   "t": "Under ITC Hulls the policy deductible does NOT apply to",
   "o": [
    "A claim for total or constructive total loss of the vessel",
-   "A particular average claim for machinery damage",
-   "A 3/4ths collision liability claim",
-   "A general average contribution claim"
+   "A particular average claim for damage to the machinery",
+   "A claim under the 3/4ths collision liability clause",
+   "A claim for general average contribution by the ship"
   ],
   "a": 0,
   "e": "Clause 12.1 applies the deductible to the aggregate of all claims from one accident, but not to a total/constructive total loss or the associated sue and labour claim.",
@@ -195,7 +195,7 @@
    "A person or the company who is registered under GST Act for carrying out transport business",
    "A person or the company who is registered under Income Tax Act for transportation of goods business",
    "A person or the company who is registered under Shop and Establishment Act for doing transport business",
-   "When a person , other than the Government, engaged in the business of transporting property under multimodal transport document from place to place, by land or inland navigation, for all persons indiscriminantly"
+   "When a person"
   ],
   "a": 4,
   "e": "Correct answer: When a person , other than the Government, engaged in the business of transporting property under multimodal transport document from place to place, by land or inland navigation, for all persons indiscriminantly.",
@@ -236,13 +236,13 @@
   "topic": "Aviation – cancellation notice",
   "t": "Aviation hull war policies can be cancelled or re-rated by insurers on:",
   "o": [
-   "90 days' notice only",
-   "Short notice (commonly 7 days) in the event of hostilities, and automatically on the outbreak of war between major powers or hostile detonation of a nuclear weapon",
-   "No notice at all",
-   "One year's notice"
+   "90 days' notice only, as for the hull all-risks policy",
+   "Short notice (commonly 7 days) in the event of hostilities",
+   "No notice at all, since the policy is non-cancellable",
+   "One year's notice in the event of hostilities"
   ],
   "a": 1,
-  "e": "Because war risk can change overnight, the market reserves the right to withdraw or re-price on 7 days' notice, and policies terminate automatically in defined catastrophic circumstances. Financiers receive the same notice under AVN 67B. Ordinary hull policies cannot be cancelled by the insurer mid-term except for non-payment.",
+  "e": "Because war risk can change overnight, the market reserves the right to withdraw or re-price on 7 days' notice, and policies terminate automatically in defined catastrophic circumstances. Financiers receive the same notice under AVN 67B. Ordinary hull policies cannot be cancelled by the insurer mid-term except for non-payment. Full answer: Short notice (commonly 7 days) in the event of hostilities, and automatically on the outbreak of war between major powers or hostile detonation of a nuclear weapon.",
   "d": "m"
  },
  {
@@ -250,13 +250,13 @@
   "topic": "Aviation – spares and ground equipment",
   "t": "Aircraft spares and engines held in stores are insured under:",
   "o": [
-   "The hull policy automatically",
-   "A separate aviation spares all-risks policy covering them while in storage, in transit or on loan, since the hull policy covers only parts installed on the aircraft",
-   "A fire policy only",
-   "Motor policy"
+   "The hull policy automatically, as part of the aircraft",
+   "A separate aviation spares all-risks policy covering them while in storage",
+   "A fire policy only, as property in a store",
+   "A motor policy covering the vehicles used to carry them"
   ],
   "a": 1,
-  "e": "Spare engines can be worth tens of crores; the hull policy attaches to the aircraft as a unit. Spares cover is on all-risks terms with limits per location and in transit, excluding wear and tear and mechanical breakdown. Ground support equipment is insured under separate all-risks or motor covers.",
+  "e": "Spare engines can be worth tens of crores; the hull policy attaches to the aircraft as a unit. Spares cover is on all-risks terms with limits per location and in transit, excluding wear and tear and mechanical breakdown. Ground support equipment is insured under separate all-risks or motor covers. Full answer: A separate aviation spares all-risks policy covering them while in storage, in transit or on loan, since the hull policy covers only parts installed on the aircraft.",
   "d": "m"
  },
  {
@@ -264,13 +264,13 @@
   "topic": "Incoterms – FOB loss before loading",
   "t": "Goods sold FOB were damaged by rain at the port before loading on the vessel. The buyer's all-risks policy insurer declined. The correct explanation is:",
   "o": [
-   "Rain is excluded under all risks",
-   "Under FOB the seller bears the risk until the goods are on board; before loading the buyer had no insurable interest, so the buyer cannot recover – the seller should have insured the pre-shipment leg",
-   "The port authority is liable",
+   "Rain damage is excluded under all-risks cover",
+   "Under FOB the seller bears the risk until the goods are on board",
+   "The port authority is liable for goods in its custody",
    "The claim is payable as the policy was warehouse to warehouse"
   ],
   "a": 1,
-  "e": "FOB (free on board) places delivery, and the passing of risk, at loading on the vessel. The buyer's policy may be worded warehouse to warehouse, but the wording cannot give the buyer an interest in goods still at the seller's risk. Sellers should carry their own cover up to loading, or sell CIF.",
+  "e": "FOB (free on board) places delivery, and the passing of risk, at loading on the vessel. The buyer's policy may be worded warehouse to warehouse, but the wording cannot give the buyer an interest in goods still at the seller's risk. Sellers should carry their own cover up to loading, or sell CIF. Full answer: Under FOB the seller bears the risk until the goods are on board; before loading the buyer had no insurable interest, so the buyer cannot recover – the seller should have insured the pre-shipment leg.",
   "d": "t"
  },
  {
@@ -278,10 +278,10 @@
   "topic": "ITC clauses",
   "t": "The sistership clause provides that:",
   "o": [
-   "Sister ships are co-insured free",
-   "If the insured vessel collides with or is salved by a vessel under common ownership, rights are assessed as if the other vessel were separately owned",
-   "Sister ships share one deductible",
-   "Sister ships cannot be insured together"
+   "Sister ships are co-insured free under the same policy",
+   "If the insured vessel collides with or is salved by a vessel under common ownership",
+   "Sister ships share one deductible for any one accident",
+   "Sister ships cannot be insured together under one policy"
   ],
   "a": 1,
   "e": "Correct answer: If the insured vessel collides with or is salved by a vessel under common ownership, rights are assessed as if the other vessel were separately owned. Otherwise an owner could not claim against himself.",
@@ -304,15 +304,15 @@
  {
   "n": 22,
   "topic": "Duration",
-  "t": "Assertion (A): Goods awaiting shipment in a customs warehouse at the port are outside the insured transit.\nReason (R): The ordinary course of transit includes a period in a customs warehouse and at the port awaiting shipment.",
+  "t": "Consider the following statements:\n(I) Goods awaiting shipment in a customs warehouse at the port are outside the insured transit.\n(II) The ordinary course of transit includes a period in a customs warehouse and at the port awaiting shipment.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"Goods awaiting shipment in a customs warehouse at the port are outside the insured transit.\" – false; \"The ordinary course of transit includes a period in a customs warehouse and at the port awaiting shipment.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"Goods awaiting shipment in a customs warehouse at the port are outside the insured transit.\" – false; \"The ordinary course of transit includes a period in a customs warehouse and at the port awaiting shipment.\" – true.",
   "d": "m"
  },
  {
@@ -335,13 +335,13 @@
   "topic": "Marine adventure",
   "t": "Under section 3 of the Marine Insurance Act, a \"marine adventure\" exists where:",
   "o": [
-   "Only a ship is at sea",
-   "Ship, goods or other movables are exposed to maritime perils; or freight, commission or profit is endangered by that exposure; or a liability to third parties may be incurred by reason of maritime perils",
-   "The cargo is fully paid for",
-   "The voyage is within India"
+   "Only a ship is at sea on a voyage",
+   "Ship, goods or other movables are exposed to maritime perils",
+   "The cargo has been fully paid for by the buyer",
+   "The voyage is wholly within Indian waters"
   ],
   "a": 1,
-  "e": "The three limbs explain the three families of marine covers – hull and cargo (property), freight and disbursements (pecuniary interest), and collision liability or P&I (liability). The adventure must be lawful; a voyage prohibited by law cannot be insured.",
+  "e": "The three limbs explain the three families of marine covers – hull and cargo (property), freight and disbursements (pecuniary interest), and collision liability or P&I (liability). The adventure must be lawful; a voyage prohibited by law cannot be insured. Full answer: Ship, goods or other movables are exposed to maritime perils; or freight, commission or profit is endangered by that exposure; or a liability to third parties may be incurred by reason of maritime perils.",
   "d": "e"
  },
  {
@@ -349,10 +349,10 @@
   "topic": "Subrogation",
   "t": "An insurer that pays a total loss on a 'missing' ship which later arrives safely:",
   "o": [
-   "Must return the claim to the assured",
+   "Must return the claim amount to the assured on arrival",
    "Becomes owner of the ship and may keep the sale proceeds even above the insured value",
-   "Shares the proceeds equally",
-   "Has no rights in the ship"
+   "Shares the sale proceeds equally with the assured",
+   "Has no rights in the ship, which reverts to the assured"
   ],
   "a": 1,
   "e": "On payment of a total loss the insurer takes proprietary rights in what remains (abandonment) plus rights of subrogation.",
@@ -364,8 +364,8 @@
   "t": "After a GA act, the shipowner refuses to release the cargo until security is furnished. The consignee should",
   "o": [
    "Sign an average bond and obtain a GA guarantee from his cargo insurer in lieu of cash deposit",
-   "Pay the full value of the cargo as deposit",
-   "Refuse to take delivery and claim total loss",
+   "Pay the full value of the cargo as a cash deposit",
+   "Refuse to take delivery and claim a total loss",
    "Lodge a claim against the carrier for wrongful detention"
   ],
   "a": 0,
@@ -406,10 +406,10 @@
   "topic": "Incoterms – CFR capsizing",
   "t": "50,000 bags of rice were sold CFR for shipment to Bangladesh. After 40,000 bags were loaded the vessel capsized, destroying them. Who recovers, and is the loss covered?",
   "o": [
-   "The seller recovers – it still owns the goods",
+   "The seller recovers under his own policy – he still owns the goods until payment",
    "The 40,000 bags loaded were at the buyer's risk (risk passes on loading under CFR), so the buyer – who must arrange insurance under CFR – recovers under the buyer's policy; the 10,000 bags not loaded remain the seller's risk",
-   "Neither – capsizing is excluded",
-   "The carrier pays in full"
+   "Neither party recovers – capsizing of the vessel is an excluded peril",
+   "The carrier pays in full under the bill of lading without any limit"
   ],
   "a": 1,
   "e": "Under CFR the seller pays freight but risk transfers at loading; insurance is the buyer's responsibility (unlike CIF where the seller insures for the buyer). Capsizing is a classic peril covered under ICC (A), (B) and (C). The split answer – loaded bags to the buyer, unloaded bags to the seller – tests whether candidates apply the passing-of-risk rule bag by bag.",
@@ -421,7 +421,7 @@
   "t": "Paper worth Rs 2 crore is insured for Rs 2.20 crore (CIF + 10%) under ICC (A). The vessel grounds and the cargo is a total loss. The insurer offers Rs 2 crore saying the 10% was never incurred. The correct settlement is:",
   "o": [
    "Rs 2 crore",
-   "Rs 2.20 crore – the agreed value in a valued policy is conclusive in the absence of fraud (s.27)",
+   "Rs 2.20 crore",
    "Rs 2.10 crore",
    "Rs 1.80 crore after salvage"
   ],
@@ -521,13 +521,13 @@
   "topic": "Bill of lading & carriers' liability",
   "t": "Under the Multimodal Transportation of Goods Act, 1993 the multimodal transport operator is discharged from liability unless a suit is brought within",
   "o": [
-   "One year from delivery",
-   "Three years from delivery",
-   "Nine months from delivery or the date when the goods should have been delivered",
-   "Six months from booking"
+   "One year from the date of delivery of the goods",
+   "Three years from the date of delivery of the goods",
+   "Nine months from delivery or the date",
+   "Six months from the date of booking of the goods"
   ],
   "a": 2,
-  "e": "The Act (Section 24) fixes a nine-month limitation; liability limits follow Hague-Visby (666.67 SDR per package or 2 SDR per kg) when the stage of loss is unknown.",
+  "e": "The Act (Section 24) fixes a nine-month limitation; liability limits follow Hague-Visby (666.67 SDR per package or 2 SDR per kg) when the stage of loss is unknown. Full answer: Nine months from delivery or the date when the goods should have been delivered.",
   "d": "m"
  },
  {
@@ -535,10 +535,10 @@
   "topic": "Vessels",
   "t": "A 'flag of convenience' means:",
   "o": [
-   "The flag flown on holidays",
+   "The flag flown by a vessel on national holidays",
    "Operating a ship under the flag of a country other than the owner's, for the owner's convenience",
-   "A signal flag",
-   "A classification society mark"
+   "A signal flag used to call for a pilot",
+   "A mark of the classification society on the hull"
   ],
   "a": 1,
   "e": "Correct answer: Operating a ship under the flag of a country other than the owner's, for the owner's convenience. Registration confirms the nationality of the ship; the certificate of registry is valid until withdrawn.",
@@ -567,10 +567,10 @@
    "Covered under ICC (A) only",
    "Covered under ICC (B) and (C)",
    "Covered subject to a 3% franchise",
-   "Excluded under ICC (A), (B) and (C) alike"
+   "Excluded under ICC"
   ],
   "a": 3,
-  "e": "Clause 4.2 excludes these inevitable trade losses in all three sets; only fortuitous leakage or shortage is covered under ICC (A).",
+  "e": "Clause 4.2 excludes these inevitable trade losses in all three sets; only fortuitous leakage or shortage is covered under ICC (A). Full answer: Excluded under ICC (A), (B) and (C) alike.",
   "d": "e"
  },
  {
@@ -606,10 +606,10 @@
   "topic": "Good faith",
   "t": "An open policy allowed 56 days of intermediate storage. The insurer deleted the storage cover by an endorsement sent only to the agent; the insured was never informed. Cargo in storage was gutted by fire. The claim is:",
   "o": [
-   "Not payable – the endorsement was issued",
-   "Payable – utmost good faith binds the insurer too; withdrawal of cover without notice to the insured is ineffective",
-   "Payable at 50%",
-   "Payable only by the agent"
+   "Not payable – the endorsement was issued before the loss",
+   "Payable – utmost good faith binds the insurer too",
+   "Payable at 50% as a non-standard settlement",
+   "Payable only by the agent who failed to pass on the endorsement"
   ],
   "a": 1,
   "e": "Correct answer: Payable – utmost good faith binds the insurer too; withdrawal of cover without notice to the insured is ineffective. Section 17 applies to both parties; the insurer could not prove receipt of the endorsement by the insured.",
@@ -665,7 +665,7 @@
   "topic": "Cargo practice (III question bank)",
   "t": "What does Break bulk Cargo stand for?",
   "o": [
-   "Cargo transported in bags, boxes, crates, barrels etc., which can be counted",
+   "Cargo transported in bags",
    "Loose uncountable cargo stuffed into a container",
    "Loose uncountable cargo stowed in the vessel's hold",
    "Dry bulk cargo loaded in the ship's hold",

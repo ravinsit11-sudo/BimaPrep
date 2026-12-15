@@ -49,12 +49,12 @@
   "t": "Aviation insurance is written by specialist underwriters and reinsured heavily in the international market because:",
   "o": [
    "Aircraft are cheap",
-   "Exposures are very large (a single wide-body aircraft and its passenger liability can run into thousands of crores), losses are infrequent but catastrophic, and the technical knowledge required is specialised",
+   "Exposures are very large",
    "IRDAI prohibits Indian insurers from writing it",
    "Only the Government owns aircraft"
   ],
   "a": 1,
-  "e": "Aviation is a high-severity, low-frequency class – a hull plus liability loss from one crash can exceed an insurer's whole-year premium. Indian insurers therefore write it with heavy facultative and treaty reinsurance placed in London and other markets, often through co-insurance among Indian companies led by one insurer.",
+  "e": "Aviation is a high-severity, low-frequency class – a hull plus liability loss from one crash can exceed an insurer's whole-year premium. Indian insurers therefore write it with heavy facultative and treaty reinsurance placed in London and other markets, often through co-insurance among Indian companies led by one insurer. Full answer: Exposures are very large (a single wide-body aircraft and its passenger liability can run into thousands of crores), losses are infrequent but catastrophic, and the technical knowledge required is specialised.",
   "d": "e"
  },
  {
@@ -95,7 +95,7 @@
    "The Dead Weight of the vessel is the difference between Gross Tonnage and Net Registered Tonnage of the vessel",
    "The Dead Weight of the vessel is the actual weight of the vessel and corresponds to the weight of water displaced by her",
    "The Dead weight of the vessel is the gross weight of her wreck",
-   "The Dead Weight of the vessel indicates the carrying capacity of the vessel expressed in tons which includes cargo, passengers, crews , stores, fuel and water i.e. removable items carried by the vessel"
+   "The Dead Weight of the vessel indicates the carrying capacity of the vessel expressed in tons which includes cargo"
   ],
   "a": 4,
   "e": "Correct answer: The Dead Weight of the vessel indicates the carrying capacity of the vessel expressed in tons which includes cargo, passengers, crews , stores, fuel and water i.e. removable items carried by the vessel.",
@@ -151,10 +151,10 @@
   "topic": "Aviation – personal injury to crew",
   "t": "Crew members' death or injury in an aircraft accident is covered under:",
   "o": [
-   "Passenger liability",
+   "Passenger liability under Section III of the policy",
    "Separate crew personal accident / employer's liability covers, since crew are employees, not passengers, and are excluded from passenger liability",
-   "Hull cover",
-   "War cover"
+   "Hull cover under Section I of the policy",
+   "War cover under the hull war policy"
   ],
   "a": 1,
   "e": "Passenger liability excludes crew and employees; their protection comes from group PA, employees' compensation and loss-of-licence policies. Third-party liability also excludes employees. This division mirrors the general liability structure – employees are a separate risk.",
@@ -180,12 +180,12 @@
   "t": "A consignment insured for ₹2.20 crore (CIF + 10%) became a total loss by sea-water entry after grounding. The insurer offered ₹2 crore, arguing the 10% mark-up was \"not incurred\". The correct position is:",
   "o": [
    "The insurer is right – only incurred costs are payable",
-   "The insurer is wrong – under a valued policy the agreed value of ₹2.20 crore is conclusive and payable on total loss, absent fraud",
+   "The insurer is wrong",
    "The claim is ₹2 crore plus interest",
    "The claim is the invoice value only"
   ],
   "a": 1,
-  "e": "The agreed value is the insurable value; the extra 10% represents the assured's expected profit and incidental expenses, which section 27 makes conclusive. \"Not incurred\" is irrelevant to a valued policy – that logic belongs to unvalued policies, where insurable value is cost plus charges actually incurred.",
+  "e": "The agreed value is the insurable value; the extra 10% represents the assured's expected profit and incidental expenses, which section 27 makes conclusive. \"Not incurred\" is irrelevant to a valued policy – that logic belongs to unvalued policies, where insurable value is cost plus charges actually incurred. Full answer: The insurer is wrong – under a valued policy the agreed value of ₹2.20 crore is conclusive and payable on total loss, absent fraud.",
   "d": "t"
  },
  {
@@ -237,7 +237,7 @@
   "t": "A STOP for 1 April 2025–31 March 2026 (insurer X, Rs 500 crore) is renewed with insurer Y. An invoice for Rs 10 crore is dated 31 March 2026 but the goods leave the premises on 1 April 2026 and are damaged. Liability lies with:",
   "o": [
    "Insurer X – invoice raised during its period",
-   "Insurer Y – risk attaches when the goods are first moved for transit, i.e. 1 April",
+   "Insurer Y – risk attaches",
    "Both equally",
    "Neither"
   ],
@@ -248,15 +248,15 @@
  {
   "n": 18,
   "topic": "Good faith",
-  "t": "Assertion (A): Non-disclosure of the fact that cargo was shipped on an over-aged, unclassed vessel entitles the insurer to avoid the contract.\nReason (R): The vessel's age and class are material to the risk and premium.",
+  "t": "Consider the following statements:\n(I) Non-disclosure of the fact that cargo was shipped on an over-aged, unclassed vessel entitles the insurer to avoid the contract.\n(II) The vessel's age and class are material to the risk and premium.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Non-disclosure of the fact that cargo was shipped on an over-aged, unclassed vessel entitles the insurer to avoid the contract.\" – true; \"The vessel's age and class are material to the risk and premium.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Non-disclosure of the fact that cargo was shipped on an over-aged, unclassed vessel entitles the insurer to avoid the contract.\" – true; \"The vessel's age and class are material to the risk and premium.\" – true.",
   "d": "m"
  },
  {
@@ -338,10 +338,10 @@
   "topic": "GA",
   "t": "Before releasing cargo after a GA act the shipowner normally obtains from cargo interests:",
   "o": [
-   "A fresh bill of lading",
-   "A GA bond and a GA guarantee from the cargo insurer (or a cash deposit)",
-   "A letter of credit",
-   "An insurance certificate"
+   "A fresh bill of lading for the onward carriage",
+   "A GA bond and a GA guarantee from the cargo insurer",
+   "A letter of credit from the consignee's bank",
+   "An insurance certificate for the cargo"
   ],
   "a": 1,
   "e": "Correct answer: A GA bond and a GA guarantee from the cargo insurer (or a cash deposit). The average adjuster then prepares the GA statement under the York-Antwerp Rules.",
@@ -513,13 +513,13 @@
   "topic": "ICC (A) – exclusions",
   "t": "Which of the following is excluded even under Institute Cargo Clauses (A)?",
   "o": [
-   "Theft and pilferage",
-   "Loss caused by wilful misconduct of the assured, ordinary leakage or wear and tear, insufficiency of packing, inherent vice, delay, insolvency of carriers, and war and strikes (unless added)",
-   "Overturning of the land conveyance",
-   "Sea-water entry after a collision"
+   "Theft and pilferage of the goods during transit",
+   "Loss caused by wilful misconduct of the assured",
+   "Overturning of the land conveyance carrying the goods",
+   "Entry of sea water into the hold after a collision"
   ],
   "a": 1,
-  "e": "\"All risks\" covers fortuitous external causes, so theft, pilferage, non-delivery and handling damage are in. What stays out is the general exclusions of Clause 4 (misconduct, leakage, packing, inherent vice, delay, insolvency, nuclear), the unseaworthiness exclusion of Clause 5, and war and strikes of Clauses 6 and 7 – the last two being covered by the separate Institute War and Strikes Clauses at additional premium.",
+  "e": "\"All risks\" covers fortuitous external causes, so theft, pilferage, non-delivery and handling damage are in. What stays out is the general exclusions of Clause 4 (misconduct, leakage, packing, inherent vice, delay, insolvency, nuclear), the unseaworthiness exclusion of Clause 5, and war and strikes of Clauses 6 and 7 – the last two being covered by the separate Institute War and Strikes Clauses at additional premium. Full answer: Loss caused by wilful misconduct of the assured, ordinary leakage or wear and tear, insufficiency of packing, inherent vice, delay, insolvency of carriers, and war and strikes (unless added).",
   "d": "m"
  },
  {
@@ -528,12 +528,12 @@
   "t": "An importer holds three IV policies on one consignment. On a total loss the first two policies together exhaust 75% of the actual loss. The third IV policy",
   "o": [
    "Pays 75% of its own sum insured",
-   "Pays nothing, since contribution does not apply between IV policies and the 75% ceiling is reached",
+   "Pays nothing",
    "Shares the loss rateably with the other two",
    "Pays the balance 25% of the actual loss"
   ],
   "a": 1,
-  "e": "IV policies pay in the order taken until 75% of the actual loss is reached; later policies pay nothing and rateable contribution is not applied.",
+  "e": "IV policies pay in the order taken until 75% of the actual loss is reached; later policies pay nothing and rateable contribution is not applied. Full answer: Pays nothing, since contribution does not apply between IV policies and the 75% ceiling is reached.",
   "d": "m"
  },
  {
@@ -599,10 +599,10 @@
   "topic": "AVN 1C",
   "t": "Hull war risks (hijacking, confiscation, sabotage) are:",
   "o": [
-   "Included in AVN 1C",
+   "Included in AVN 1C under Section I of the policy",
    "Excluded from the hull all-risks policy by the war exclusion and written back under a separate hull war policy",
-   "Never insurable",
-   "Covered by P&I"
+   "Never insurable under any aviation policy",
+   "Covered by P&I Clubs of aircraft operators"
   ],
   "a": 1,
   "e": "Correct answer: Excluded from the hull all-risks policy by the war exclusion and written back under a separate hull war policy. Liability war risks are written back by a separate endorsement.",
@@ -613,10 +613,10 @@
   "topic": "ITC perils",
   "t": "Barratry means:",
   "o": [
-   "Negligence of the pilot",
+   "Negligence of the pilot while navigating the vessel",
    "Every wrongful act wilfully committed by the master or crew to the prejudice of the owner or charterer",
-   "Collision with a sister ship",
-   "Piracy by outsiders"
+   "Collision of the vessel with a sister ship",
+   "Piracy committed by persons from outside the vessel"
   ],
   "a": 1,
   "e": "Correct answer: Every wrongful act wilfully committed by the master or crew to the prejudice of the owner or charterer. Barratry is specifically insured under clause 6.2.",
@@ -627,13 +627,13 @@
   "topic": "Aviation – premium basis for airlines",
   "t": "Airline hull and liability premiums are usually calculated on:",
   "o": [
-   "The number of pilots",
-   "Fleet value (hull) and passenger numbers or revenue passenger-kilometres (liability), with deposit premium adjusted at year end on actual figures",
-   "Ticket revenue",
-   "Fuel consumption"
+   "The number of pilots employed by the airline",
+   "Fleet value (hull) and passenger numbers or revenue passenger-kilometres (liability)",
+   "The ticket revenue earned during the year",
+   "The fuel consumed by the fleet during the year"
   ],
   "a": 1,
-  "e": "Hull rate × agreed fleet value gives the hull premium; liability is rated per passenger or per 1,000 RPKs. Because fleets and schedules change, policies are adjustable: a deposit premium is paid and the final premium settled on declared actuals, with mid-term additions and deletions of aircraft endorsed at pro-rata rates.",
+  "e": "Hull rate × agreed fleet value gives the hull premium; liability is rated per passenger or per 1,000 RPKs. Because fleets and schedules change, policies are adjustable: a deposit premium is paid and the final premium settled on declared actuals, with mid-term additions and deletions of aircraft endorsed at pro-rata rates. Full answer: Fleet value (hull) and passenger numbers or revenue passenger-kilometres (liability), with deposit premium adjusted at year end on actual figures.",
   "d": "m"
  },
  {
@@ -655,7 +655,7 @@
   "topic": "Cargo claims",
   "t": "What will be the treatment of the claim under the Duty policy, where cargo claim is denied by the foreign Insurers under their cargo policy?",
   "o": [
-   "The claim is admissible under the Duty policy even if the cargo claim is denied by the foreign insurers under their policy",
+   "The claim is admissible under the Duty policy even",
    "The claim is not tenable under the Duty policy if the cargo claim is denied by the foreign insurers",
    "The claim under Duty policy is admissible provided the cargo claim is admissible",
    "The claim under the Duty policy is admissible subject to payment of 75% of the assessed amount of loss",
@@ -673,24 +673,24 @@
    "Pays the unrepaired damage in addition to the total loss",
    "Pays 50% of the unrepaired damage",
    "Pays the unrepaired damage only if it exceeds the deductible",
-   "Is not liable for the unrepaired damage, since a total loss has occurred during the policy period"
+   "Is not liable for the unrepaired damage"
   ],
   "a": 3,
-  "e": "Clause 18.3: insurers are not liable for unrepaired damage in the event of a subsequent total loss (whether or not covered) during the period of the insurance.",
+  "e": "Clause 18.3: insurers are not liable for unrepaired damage in the event of a subsequent total loss (whether or not covered) during the period of the insurance. Full answer: Is not liable for the unrepaired damage, since a total loss has occurred during the policy period.",
   "d": "t"
  },
  {
   "n": 48,
   "topic": "Insurable interest",
-  "t": "Assertion (A): A seller under FOB terms needs no marine insurance at all.\nReason (R): The FOB buyer insures the goods from loading on board.",
+  "t": "Consider the following statements:\n(I) A seller under FOB terms needs no marine insurance at all.\n(II) The FOB buyer insures the goods from loading on board.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false – the seller needs cover up to loading and may take seller's-interest contingency insurance; R is true. In short: \"A seller under FOB terms needs no marine insurance at all.\" – false; \"The FOB buyer insures the goods from loading on board.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false – the seller needs cover up to loading and may take seller's-interest contingency insurance; statement II is true. In short: \"A seller under FOB terms needs no marine insurance at all.\" – false; \"The FOB buyer insures the goods from loading on board.\" – true.",
   "d": "m"
  },
  {
@@ -698,10 +698,10 @@
   "topic": "Good faith",
   "t": "Sections 18 and 20 of the Marine Insurance Act deal respectively with:",
   "o": [
-   "Insurable interest and warranties",
+   "Insurable interest and express warranties",
    "Duty to disclose material facts and duty to avoid pre-contractual misrepresentation",
-   "Assignment and return of premium",
-   "Proximate cause and delay"
+   "Assignment of the policy and return of premium",
+   "Proximate cause and losses caused by delay"
   ],
   "a": 1,
   "e": "Correct answer: Duty to disclose material facts and duty to avoid pre-contractual misrepresentation. Section 17 states the overriding principle of utmost good faith.",

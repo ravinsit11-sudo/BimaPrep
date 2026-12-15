@@ -30,14 +30,14 @@
  {
   "n": 3,
   "topic": "Permit exemption",
-  "t": "Assertion (A): A goods vehicle of 2,500 kg vehicle weight used without a permit gives the insurer a section 150 defence.\nReason (R): Goods vehicles with vehicle weight not exceeding 3,000 kg are exempt from the permit requirement under section 66(3).",
+  "t": "Consider the following statements:\n(I) A goods vehicle of 2,500 kg vehicle weight used without a permit gives the insurer a section 150 defence.\n(II) Goods vehicles with vehicle weight not exceeding 3,000 kg are exempt from the permit requirement under section 66(3).\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. A false (no breach, so no defence), R true. In short: \"A goods vehicle of 2,500 kg vehicle weight used without a permit gives the insurer a section 150 defence.\" – false; \"Goods vehicles with vehicle weight not exceeding 3,000 kg are exempt from the permit requirement under section 66(3).\" – true.",
   "d": "m"
  },
@@ -48,11 +48,11 @@
   "o": [
    "Automatically convert into a death claim",
    "Survive to the legal heirs in all cases",
-   "Abate and not survive to the estate, by operation of Section 306 of the Indian Succession Act, unless death had nexus with the injuries",
+   "Abate and not survive to the estate",
    "Be transferred to the Lok Adalat"
   ],
   "a": 2,
-  "e": "Under the old law the claim survived only if death was connected with the injuries; the amendment now lets the right survive to legal representatives irrespective of nexus.",
+  "e": "Under the old law the claim survived only if death was connected with the injuries; the amendment now lets the right survive to legal representatives irrespective of nexus. Full answer: Abate and not survive to the estate, by operation of Section 306 of the Indian Succession Act, unless death had nexus with the injuries.",
   "d": "m"
  },
  {
@@ -117,12 +117,12 @@
   "t": "The Designated Person of an MISP and all persons distributing motor policies through it must be at least:",
   "o": [
    "Graduates",
-   "12th pass, having undergone POS training and examination",
+   "12th pass",
    "Licensed agents",
    "Chartered accountants"
   ],
   "a": 1,
-  "e": "The Designated Person is responsible for compliance and may work for multiple insurers; sales staff need the Point of Sales Person qualification. Appointment letters to POS are issued by the insurer or intermediary.",
+  "e": "The Designated Person is responsible for compliance and may work for multiple insurers; sales staff need the Point of Sales Person qualification. Appointment letters to POS are issued by the insurer or intermediary. Full answer: 12th pass, having undergone POS training and examination.",
   "d": "t"
  },
  {
@@ -243,9 +243,9 @@
   "t": "Which use of a private car is NOT excluded under the standard Limitations as to Use?",
   "o": [
    "Carrying samples in connection with the insured's business",
-   "Carriage of goods for trade",
-   "Use for hire or reward",
-   "Reliability trials"
+   "Carriage of goods in connection with any trade or business",
+   "Use of the car for hire or reward",
+   "Use of the car in reliability trials or speed tests"
   ],
   "a": 0,
   "e": "Carriage of samples or personal luggage is permitted; carriage of goods for trade, hire or reward, racing, pace making, speed testing, reliability trials and motor trade use are excluded.",
@@ -256,13 +256,13 @@
   "topic": "MV Act s.147 – Limits of liability",
   "t": "Under the old Section 147(2), the two limits of compulsory liability were:",
   "o": [
-   "The amount of liability incurred for death/injury, and ₹6,000 for third-party property damage",
+   "The amount of liability incurred for death/injury",
    "₹50,000 for death and ₹25,000 for injury",
    "₹5 lakh for death and ₹2.5 lakh for grievous hurt",
    "₹6,000 for death and unlimited for property"
   ],
   "a": 0,
-  "e": "Clause (a) required cover for the amount of liability incurred (unlimited) for death or bodily injury, and clause (b) fixed ₹6,000 for damage to third-party property.",
+  "e": "Clause (a) required cover for the amount of liability incurred (unlimited) for death or bodily injury, and clause (b) fixed ₹6,000 for damage to third-party property. Full answer: The amount of liability incurred for death/injury, and ₹6,000 for third-party property damage.",
   "d": "e"
  },
  {
@@ -284,13 +284,13 @@
   "topic": "Impleading insurer – s.170",
   "t": "The owner of a vehicle fails to contest a claim and the Tribunal suspects collusion between claimant and owner. The Tribunal may:",
   "o": [
-   "Implead the insurer, who may then contest on all grounds available to the owner",
+   "Implead the insurer",
    "Direct the insurer to pay the amount claimed without inquiry",
    "Transfer the case to the Lok Adalat",
    "Dismiss the claim for want of prosecution"
   ],
   "a": 0,
-  "e": "Section 170 permits the Tribunal, where it finds collusion or failure to contest, to implead the insurer, which may then contest the claim on all or any of the grounds available to the person against whom the claim is made.",
+  "e": "Section 170 permits the Tribunal, where it finds collusion or failure to contest, to implead the insurer, which may then contest the claim on all or any of the grounds available to the person against whom the claim is made. Full answer: Implead the insurer, who may then contest on all grounds available to the owner.",
   "d": "m"
  },
  {
@@ -298,9 +298,9 @@
   "topic": "IMT endorsements",
   "t": "Under IMT 41 (Motor Trade Class F) the geographical area for Section II(i) (liability under the MV Act) is",
   "o": [
-   "the State of registration",
-   "the district of the dealer's premises",
-   "the same 80 km radius as the OD section",
+   "the State in which the vehicle is registered",
+   "the district in which the dealer's premises are situated",
+   "the same 80 km radius as applies to the OD section",
    "India, while all other sections are limited to a radius of 80 or 120 km from the insured's address"
   ],
   "a": 3,
@@ -340,10 +340,10 @@
   "topic": "IMT 34",
   "t": "A goods vehicle that is also used by the owner's family for private purposes is covered under:",
   "o": [
-   "IMT 42",
+   "IMT 42 – use of a goods vehicle for carriage of passengers",
    "IMT 34 – use of commercial-type vehicles for both commercial and private purposes",
-   "IMT 59",
-   "IMT 13"
+   "IMT 59 – use of a motor trade vehicle for private purposes",
+   "IMT 13 – use confined to own premises"
   ],
   "a": 1,
   "e": "IMT 34 modifies the limitations-as-to-use clause. IMT 42 restricts a goods vehicle to carriage of the insured's own goods (private carrier); IMT 59 is private use of a vehicle by a motor dealer's director/employee.",
@@ -382,10 +382,10 @@
   "topic": "Book – proposal form",
   "t": "Answers in the motor proposal form become warranties because:",
   "o": [
-   "IRDAI regulations say so",
+   "IRDAI regulations specifically provide that they are warranties",
    "The declaration clause converts the common-law duty of utmost good faith into a contractual duty",
-   "The tariff fixes premium on them",
-   "The certificate of insurance is based on them"
+   "The tariff fixes the premium on the basis of the answers given",
+   "The certificate of insurance is issued on the basis of the answers"
   ],
   "a": 1,
   "e": "Correct answer: The declaration clause converts the common-law duty of utmost good faith into a contractual duty. GR 2 makes the written proposal mandatory and the declaration makes the answers the basis of the contract.",
@@ -410,10 +410,10 @@
   "topic": "EV – OD rating cars",
   "t": "For own-damage rating, an electric private car with motor capacity of 50 kW is rated equivalent to a petrol car of:",
   "o": [
-   "Up to 1,000 cc",
+   "Up to 1,000 cc, as motor power below 60 kW is the lowest band",
    "More than 1,000 cc and up to 1,500 cc",
-   "More than 1,500 cc",
-   "Rated on battery kWh only"
+   "More than 1,500 cc, as 50 kW exceeds the middle band",
+   "Rated on battery capacity in kWh and not on motor power"
   ],
   "a": 1,
   "e": "Private EVs: up to 30 kW = up to 1,000 cc; above 30 kW up to 65 kW = 1,000–1,500 cc; above 65 kW = above 1,500 cc. TP rates for EVs follow the IRDAI notice of 14.06.2019 (with a discount on the TP tariff for EVs).",
@@ -426,11 +426,11 @@
   "o": [
    "Rs 15 per 1000 sq m",
    "0.28% on wages plus Rs 150",
-   "0.065% on total wages subject to a minimum of Rs 50, excluding injury or damage from driving in a public place",
+   "0.065% on total wages",
    "5% of the policy premium"
   ],
   "a": 2,
-  "e": "IMT 65 deems the premises to include places where the insured performs work, at 0.065% on total wages (minimum Rs 50), but excludes injury or damage resulting from driving the vehicle in a public place; IMT 64 covers open-air car parks with 50% of area reckoned.",
+  "e": "IMT 65 deems the premises to include places where the insured performs work, at 0.065% on total wages (minimum Rs 50), but excludes injury or damage resulting from driving the vehicle in a public place; IMT 64 covers open-air car parks with 50% of area reckoned. Full answer: 0.065% on total wages subject to a minimum of Rs 50, excluding injury or damage from driving in a public place.",
   "d": "m"
  },
  {
@@ -438,10 +438,10 @@
   "topic": "Good Samaritan – s.134A",
   "t": "Under the Good Samaritan provisions, hospitals are required to:",
   "o": [
-   "Detain the Good Samaritan till the police arrive",
+   "Detain the Good Samaritan till the police arrive at the hospital",
    "Display a charter in multiple languages detailing the rights of Good Samaritans",
-   "Report the Good Samaritan's details to the insurer",
-   "Recover treatment charges from the Good Samaritan"
+   "Report the Good Samaritan's details to the insurer of the vehicle",
+   "Recover the treatment charges of the victim from the Good Samaritan"
   ],
   "a": 1,
   "e": "The rules under s.134A require hospitals to display a charter of Good Samaritan rights; a Good Samaritan cannot be compelled to disclose personal details or detained.",
@@ -453,9 +453,9 @@
   "t": "IMT 21 (special exclusions and compulsory deductible) is applicable to",
   "o": [
    "All commercial vehicles excluding taxis and two wheelers carrying passengers for hire",
-   "Private cars and two wheelers",
-   "Taxis only",
-   "Motor trade policies only"
+   "Private cars and two wheelers of individuals",
+   "Taxis only, under Class C-1 of the tariff",
+   "Motor trade policies only, under Classes E to G"
   ],
   "a": 0,
   "e": "IMT 21 / GR 40 applies to all commercial vehicles except taxis and motorised two wheelers carrying passengers for hire or reward, which use IMT 22.",
@@ -466,13 +466,13 @@
   "topic": "IMT 41",
   "t": "IMT 41 relates to:",
   "o": [
-   "Motor trade policy – Class F – road risks only",
+   "Motor trade policy",
    "Private carriers",
    "Theft and conversion risk",
    "Trailers in road transit"
   ],
   "a": 0,
-  "e": "Motor trade road-risk policies (tariff Section 4F) are issued on trade certificate/registration basis to dealers and garages; IMT 42 private carriers; IMT 43 theft and conversion; IMT 56 trailers road-transit only.",
+  "e": "Motor trade road-risk policies (tariff Section 4F) are issued on trade certificate/registration basis to dealers and garages; IMT 42 private carriers; IMT 43 theft and conversion; IMT 56 trailers road-transit only. Full answer: Motor trade policy – Class F – road risks only.",
   "d": "t"
  },
  {
@@ -480,10 +480,10 @@
   "topic": "MV Act s.147 – 2019 amendment",
   "t": "An insurer issued a three-year two-wheeler liability policy on 1 July 2019, before the 2019 Amendment Act commenced on 1 September 2019. Under the amended Section 147(4) this policy:",
   "o": [
-   "Lapses on 1 September 2019",
-   "Must be re-issued on amended terms",
+   "Lapses on 1 September 2019 when the amendment came into force",
+   "Must be re-issued on the amended terms with fresh premium",
    "Continues on its existing terms as if the Act had not been amended",
-   "Continues only if the premium is topped up"
+   "Continues only if the premium is topped up to the amended rate"
   ],
   "a": 2,
   "e": "Amended Section 147(4) provides that a policy issued before commencement of the Motor Vehicles (Amendment) Act, 2019 continues on the existing contractual terms and the Act applies as if it had not been amended.",
@@ -523,9 +523,9 @@
   "t": "A pedestrian is injured by an unidentified vehicle and treated cashlessly at a designated hospital for ₹60,000 under the 2025 Scheme. The hospital's claim for this treatment is reimbursed from:",
   "o": [
    "The Hit and Run Compensation Fund / uninsured and hit-and-run account of the Motor Vehicle Accident Fund",
-   "The Account for Insured Vehicles",
-   "The pedestrian's own health insurer",
-   "The State Road Safety Council's budget"
+   "The Account for Insured Vehicles of the Motor Vehicle Accident Fund",
+   "The pedestrian's own health insurer under the health policy",
+   "The State Road Safety Council's annual budget"
   ],
   "a": 0,
   "e": "Hospitals' cashless treatment claims for hit-and-run and uninsured-vehicle victims are met from the uninsured/hit-and-run account and the Hit and Run Compensation Fund, administered by GIC.",
@@ -536,13 +536,13 @@
   "topic": "CPA – pecuniary jurisdiction basis",
   "t": "Under the Consumer Protection Act 2019 (as amended), the pecuniary jurisdiction of the District, State and National Commissions is decided on the basis of:",
   "o": [
-   "The compensation claimed",
-   "The value of goods or services paid as consideration (the premium, in an insurance policy)",
-   "The sum insured",
-   "The value of the subject matter"
+   "The amount of compensation claimed by the complainant",
+   "The value of goods or services paid as consideration",
+   "The sum insured under the policy in dispute",
+   "The value of the subject matter of the complaint"
   ],
   "a": 1,
-  "e": "District Commission up to Rs 50 lakh, State Commission above 50 lakh up to Rs 2 crore, National Commission above Rs 2 crore – measured by consideration, not by the claim. A complaint may be filed where the consumer resides or works.",
+  "e": "District Commission up to Rs 50 lakh, State Commission above 50 lakh up to Rs 2 crore, National Commission above Rs 2 crore – measured by consideration, not by the claim. A complaint may be filed where the consumer resides or works. Full answer: The value of goods or services paid as consideration (the premium, in an insurance policy).",
   "d": "m"
  },
  {
@@ -593,12 +593,12 @@
   "t": "A goods vehicle with gross vehicle weight of 2,800 kg is used without a permit. On a claim the insurer:",
   "o": [
    "Can take the defence of use without permit",
-   "Cannot rely on that defence, since goods vehicles with GVW not exceeding 3,000 kg are exempt from the permit requirement",
+   "Cannot rely on that defence",
    "Must repudiate",
    "Pays 50%"
   ],
   "a": 1,
-  "e": "Section 66(3) exempts, among others, goods vehicles with vehicle weight not exceeding 3,000 kg, government/police/fire/ambulance vehicles, hearses, cranes towing disabled vehicles, temporarily registered vehicles going for registration and vehicles on diversion.",
+  "e": "Section 66(3) exempts, among others, goods vehicles with vehicle weight not exceeding 3,000 kg, government/police/fire/ambulance vehicles, hearses, cranes towing disabled vehicles, temporarily registered vehicles going for registration and vehicles on diversion. Full answer: Cannot rely on that defence, since goods vehicles with GVW not exceeding 3,000 kg are exempt from the permit requirement.",
   "d": "m"
  },
  {
@@ -621,9 +621,9 @@
   "t": "A Liability Only policy with fire and theft cover (GR 45B / IMT 27) cannot be issued for",
   "o": [
    "miscellaneous and special type vehicles rateable under Class D",
-   "goods vehicles above 16,500 kg GVW",
-   "private cars above 1500 cc",
-   "taxis under Class C-1"
+   "goods vehicles with a GVW above 16,500 kg",
+   "private cars with engine capacity above 1500 cc",
+   "taxis rateable under Class C-1 of the tariff"
   ],
   "a": 0,
   "e": "IMT 27 is not applicable to Class D vehicles. IMT 26 (fire and/or theft only, without liability) is additionally barred for motor trade Classes E, F and G.",
@@ -632,15 +632,15 @@
  {
   "n": 46,
   "topic": "Limitation",
-  "t": "Assertion (A): A claim petition filed 20 months after the accident can never be entertained.\nReason (R): Section 166(3) fixes six months, extendable by a further period not exceeding twelve months for sufficient cause.",
+  "t": "Consider the following statements:\n(I) A claim petition filed 20 months after the accident can never be entertained.\n(II) Section 166(3) fixes six months, extendable by a further period not exceeding twelve months for sufficient cause.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. 6 + 12 = 18 months is the outer limit, so a petition at 20 months is barred; R explains A. In short: \"A claim petition filed 20 months after the accident can never be entertained.\" – true; \"Section 166(3) fixes six months, extendable by a further period not exceeding twelve months for sufficient cause.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. 6 + 12 = 18 months is the outer limit, so a petition at 20 months is barred; statement II explains statement I. In short: \"A claim petition filed 20 months after the accident can never be entertained.\" – true; \"Section 166(3) fixes six months, extendable by a further period not exceeding twelve months for sufficient cause.\" – true.",
   "d": "m"
  },
  {
@@ -676,13 +676,13 @@
   "topic": "Future prospects – application",
   "t": "A salaried man aged 35 earning ₹30,000 per month dies in a road accident, leaving a wife and two children. Under Pranay Sethi and Sarla Verma, the annual loss of dependency before applying the multiplier is calculated as:",
   "o": [
-   "₹30,000 × 12 = ₹3,60,000",
-   "₹30,000 + 50% future prospects = ₹45,000 per month; less one-third for personal expenses (three dependants) = ₹30,000 per month; × 12 = ₹3,60,000, then multiplied by the multiplier of 16 for age 31–35",
-   "₹30,000 × 12 × 16 with no deductions",
-   "₹30,000 less 50% × 12"
+   "₹30,000 × 12 = ₹3,60,000 with no addition for future prospects",
+   "₹30,000 + 50% future prospects = ₹45,000 per month",
+   "₹30,000 × 12 × 16 with no deduction for personal expenses",
+   "₹30,000 less 50% × 12 with no future prospects"
   ],
   "a": 1,
-  "e": "Four steps: (1) add future prospects – 50% for a permanent employee below 40; (2) deduct personal and living expenses – one-third where dependants are two or three, one-fourth for four to six, one-half for a bachelor; (3) annualise; (4) apply the Sarla Verma multiplier – 16 for age 31–35. ₹3,60,000 × 16 = ₹57,60,000, plus conventional heads of ₹70,000 (as enhanced). Tribunals follow this formula in every death claim.",
+  "e": "Four steps: (1) add future prospects – 50% for a permanent employee below 40; (2) deduct personal and living expenses – one-third where dependants are two or three, one-fourth for four to six, one-half for a bachelor; (3) annualise; (4) apply the Sarla Verma multiplier – 16 for age 31–35. ₹3,60,000 × 16 = ₹57,60,000, plus conventional heads of ₹70,000 (as enhanced). Tribunals follow this formula in every death claim. Full answer: ₹30,000 + 50% future prospects = ₹45,000 per month; less one-third for personal expenses (three dependants) = ₹30,000 per month; × 12 = ₹3,60,000, then multiplied by the multiplier of 16 for age 31–35.",
   "d": "t"
  },
  {

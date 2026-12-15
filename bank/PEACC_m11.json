@@ -32,10 +32,10 @@
   "topic": "Rights shares",
   "t": "When rights shares are subscribed, their cost is:",
   "o": [
-   "Charged to P&L",
+   "Charged to the Profit and Loss Account as expense",
    "Added to the carrying amount of the original holding",
-   "Credited to the investment account",
-   "Ignored"
+   "Credited to the investment account as income",
+   "Ignored until the shares are sold"
   ],
   "a": 1,
   "e": "AS 13 – cost of rights taken up is added to the holding; on disposal the difference between carrying amount and net proceeds goes to P&L.",
@@ -116,7 +116,7 @@
   "topic": "Solvency Margin",
   "t": "A balance due from GIC Re has been outstanding for 200 days. For solvency computation the balance is:",
   "o": [
-   "Admissible at 50 percent",
+   "Admissible at 50 percent of the outstanding balance",
    "Valued at zero, as the limit is 90 days",
    "Admissible, as Indian reinsurers' balances are inadmissible only beyond 365 days",
    "Valued at zero, as the limit is 180 days"
@@ -175,10 +175,10 @@
    "Gross direct premium of the year",
    "Unearned premium reserve",
    "Premium deficiency reserve",
-   "Unallocated premium, shown under current liabilities"
+   "Unallocated premium"
   ],
   "a": 3,
-  "e": "Premium received where risk has not commenced is unallocated premium and is a current liability. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
+  "e": "Premium received where risk has not commenced is unallocated premium and is a current liability. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit. Full answer: Unallocated premium, shown under current liabilities.",
   "d": "t"
  },
  {
@@ -187,12 +187,12 @@
   "t": "Which of the following is an example of digital transformation in Indian general insurance?",
   "o": [
    "Manual cover notes",
-   "Online policy purchase and renewal, e-KYC, UPI premium payment, WhatsApp servicing, video-based motor claim surveys and cashless health claims through NHCX",
+   "Online policy purchase and renewal",
    "Typewritten policies",
    "Cash collection at counters only"
   ],
   "a": 1,
-  "e": "Digital channels cut cost, speed service and reach customers directly. Regulators enabled them through e-policies, e-KYC, video KYC and digital signatures, while requiring data protection, grievance mechanisms and accessibility for those without digital access.",
+  "e": "Digital channels cut cost, speed service and reach customers directly. Regulators enabled them through e-policies, e-KYC, video KYC and digital signatures, while requiring data protection, grievance mechanisms and accessibility for those without digital access. Full answer: Online policy purchase and renewal, e-KYC, UPI premium payment, WhatsApp servicing, video-based motor claim surveys and cashless health claims through NHCX.",
   "d": "m"
  },
  {
@@ -214,13 +214,13 @@
   "topic": "NPA in investments",
   "t": "A debt investment is classified as a non-performing asset (NPA) when:",
   "o": [
-   "Its price falls by 10%",
-   "Interest or principal remains overdue beyond the period prescribed in the regulations (generally 90 days), after which income is recognised only on receipt and provisioning is required",
-   "The issuer changes its name",
-   "The rating agency is changed"
+   "Its market price falls by more than 10%",
+   "Interest or principal remains overdue beyond the period prescribed in the regulations",
+   "The issuer company changes its name",
+   "The rating agency of the issuer is changed"
   ],
   "a": 1,
-  "e": "NPA classification stops the insurer from booking interest it has not received and forces provisions, so that the balance sheet reflects the true position. Form 7 reports NPAs quarterly, and the Investment Committee must track recovery action.",
+  "e": "NPA classification stops the insurer from booking interest it has not received and forces provisions, so that the balance sheet reflects the true position. Form 7 reports NPAs quarterly, and the Investment Committee must track recovery action. Full answer: Interest or principal remains overdue beyond the period prescribed in the regulations (generally 90 days), after which income is recognised only on receipt and provisioning is required.",
   "d": "m"
  },
  {
@@ -242,9 +242,9 @@
   "topic": "Premium Definitions",
   "t": "A premium cheque is received on 25 March for a policy whose risk incepts on 10 April. In the accounts for the year ending 31 March, the amount is shown as:",
   "o": [
-   "Sundry creditors",
+   "Sundry creditors under current liabilities",
    "Premium received in advance under current liabilities",
-   "Unearned premium reserve",
+   "Unearned premium reserve under provisions",
    "Gross direct premium of the current year"
   ],
   "a": 1,
@@ -270,27 +270,27 @@
   "topic": "Investment avenues",
   "t": "Which of the following is a permitted investment avenue for a general insurer?",
   "o": [
-   "Government securities, corporate bonds, listed equity, mutual funds, bank deposits, housing and infrastructure instruments and money-market instruments",
+   "Government securities",
    "Only gold",
    "Only real estate abroad",
    "Only unlisted start-ups"
   ],
   "a": 0,
-  "e": "The regulations list the universe: central and state government securities, approved securities, corporate debt with prescribed ratings, listed equity meeting dividend tests, mutual funds, fixed deposits of scheduled banks, housing and infrastructure bonds and equity, AIFs, REITs/InvITs and money-market instruments, each with its own limit.",
+  "e": "The regulations list the universe: central and state government securities, approved securities, corporate debt with prescribed ratings, listed equity meeting dividend tests, mutual funds, fixed deposits of scheduled banks, housing and infrastructure bonds and equity, AIFs, REITs/InvITs and money-market instruments, each with its own limit. Full answer: Government securities, corporate bonds, listed equity, mutual funds, bank deposits, housing and infrastructure instruments and money-market instruments.",
   "d": "e"
  },
  {
   "n": 21,
   "topic": "Private companies class",
-  "t": "Assertion (A): Investment in an eligible private limited company is counted towards the 15% ceiling on Other Investments.\nReason (R): Such investments are classified as Other Investments under Note XIV and aggregated with AIFs and venture funds within a 5% sub-cap.",
+  "t": "Consider the following statements:\n(I) Investment in an eligible private limited company is counted towards the 15% ceiling on Other Investments.\n(II) Such investments are classified as Other Investments under Note XIV and aggregated with AIFs and venture funds within a 5% sub-cap.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Investment in an eligible private limited company is counted towards the 15% ceiling on Other Investments.\" – true; \"Such investments are classified as Other Investments under Note XIV and aggregated with AIFs and venture funds within a 5% sub-cap.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Investment in an eligible private limited company is counted towards the 15% ceiling on Other Investments.\" – true; \"Such investments are classified as Other Investments under Note XIV and aggregated with AIFs and venture funds within a 5% sub-cap.\" – true.",
   "d": "m"
  },
  {
@@ -299,9 +299,9 @@
   "t": "The main components of a computer system are:",
   "o": [
    "CPU, primary memory, secondary memory, input devices and output devices",
-   "Keyboard and mouse only",
-   "Monitor and printer only",
-   "Internet and e-mail"
+   "Keyboard and mouse only, as the input devices",
+   "Monitor and printer only, as the output devices",
+   "Internet connection and e-mail for communication"
   ],
   "a": 0,
   "e": "The CPU executes instructions; primary memory (RAM/ROM) holds data the CPU is working on; secondary memory (hard disk, SSD, tape) stores data permanently; input devices bring data in and output devices present results. Every other feature – networking, software, security – builds on these five.",
@@ -354,13 +354,13 @@
   "topic": "Information and cyber security – social media",
   "t": "An employee posting internal circulars or customer details on social media is:",
   "o": [
-   "Permitted as freedom of speech",
-   "A breach of confidentiality and the conduct rules, and may violate data protection law",
-   "Encouraged for publicity",
-   "Harmless if the post is deleted later"
+   "Permitted as an exercise of freedom of speech",
+   "A breach of confidentiality and the conduct rules",
+   "Encouraged for publicity of the organisation",
+   "Harmless if the post is deleted later by the employee"
   ],
   "a": 1,
-  "e": "Information acquired in the course of employment is confidential; customer data is protected by the policyholder-protection regulations and the DPDP Act. Social-media policies require that only authorised spokespersons speak for the organisation and that no internal or customer information is disclosed.",
+  "e": "Information acquired in the course of employment is confidential; customer data is protected by the policyholder-protection regulations and the DPDP Act. Social-media policies require that only authorised spokespersons speak for the organisation and that no internal or customer information is disclosed. Full answer: A breach of confidentiality and the conduct rules, and may violate data protection law.",
   "d": "m"
  },
  {
@@ -412,8 +412,8 @@
   "o": [
    "A debt instrument issued by the Central Government",
    "A share in a public-sector company",
-   "A bond issued by a bank",
-   "A mutual fund unit"
+   "A bond issued by a scheduled bank",
+   "A unit of a mutual fund scheme"
   ],
   "a": 0,
   "e": "Central government dated securities (and treasury bills) carry the sovereign's credit and form the bedrock of insurers' portfolios. State development loans (SDLs) are the states' equivalent. \"Other approved securities\" are those guaranteed by the Central or State Governments.",
@@ -452,13 +452,13 @@
   "topic": "Core insurance system",
   "t": "A \"core insurance system\" in an insurer is the application that:",
   "o": [
-   "Manages only HR records",
-   "Handles the policy lifecycle end to end – proposal, underwriting, policy issuance, endorsements, renewals, claims and accounting – across all branches on a central database",
-   "Runs the website only",
-   "Replaces the auditors"
+   "Manages only the HR and payroll records",
+   "Handles the policy lifecycle end to end",
+   "Runs the website and e-mail only",
+   "Replaces the statutory auditors of the insurer"
   ],
   "a": 1,
-  "e": "Core systems replaced branch-wise stand-alone software with a single centralised platform, enabling anywhere servicing, uniform rating and real-time MIS. Integration with payment gateways, portals, agents' apps, IIB and the GST network is built around it.",
+  "e": "Core systems replaced branch-wise stand-alone software with a single centralised platform, enabling anywhere servicing, uniform rating and real-time MIS. Integration with payment gateways, portals, agents' apps, IIB and the GST network is built around it. Full answer: Handles the policy lifecycle end to end – proposal, underwriting, policy issuance, endorsements, renewals, claims and accounting – across all branches on a central database.",
   "d": "m"
  },
  {
@@ -466,9 +466,9 @@
   "topic": "IFRS and Ind AS",
   "t": "Under Ind AS 117, the 'risk adjustment' is the compensation an insurer requires for bearing:",
   "o": [
-   "Currency risk on foreign business",
-   "Investment market risk",
-   "Credit risk of reinsurers only",
+   "Currency risk on foreign reinsurance business",
+   "Investment market risk on the assets held",
+   "Credit risk of reinsurers only on recoverables",
    "Uncertainty about the amount and timing of cash flows from non-financial risk"
   ],
   "a": 3,
@@ -494,13 +494,13 @@
   "topic": "Investment assets definition",
   "t": "'Investment assets' of a general insurer means investments out of:",
   "o": [
-   "Shareholders' funds only",
-   "Policyholders' funds only",
-   "Shareholders' funds representing solvency margin and policyholders' funds, at carrying value, excluding miscellaneous expenditure",
-   "Total balance-sheet assets"
+   "Shareholders' funds only, excluding policyholders' funds",
+   "Policyholders' funds only, excluding shareholders' funds",
+   "Shareholders' funds representing solvency margin and policyholders' funds",
+   "Total balance-sheet assets of the insurer"
   ],
   "a": 2,
-  "e": "Carrying value per the balance sheet drawn under the IRDAI regulations, excluding items under miscellaneous expenditure.",
+  "e": "Carrying value per the balance sheet drawn under the IRDAI regulations, excluding items under miscellaneous expenditure. Full answer: Shareholders' funds representing solvency margin and policyholders' funds, at carrying value, excluding miscellaneous expenditure.",
   "d": "t"
  },
  {
@@ -523,12 +523,12 @@
   "t": "RAM in a computer specification (\"8 GB RAM\") stands for:",
   "o": [
    "Read and Manage",
-   "Random Access Memory – the volatile primary memory in which programs and data are held while in use",
+   "Random Access Memory",
    "Randomly Arranged Memory",
    "Read and Memorise"
   ],
   "a": 1,
-  "e": "RAM is fast, directly accessible by the processor, and volatile – its contents vanish when power is switched off. More RAM lets a computer run more programs simultaneously. ROM, by contrast, holds firmware that does not change, and the hard disk is non-volatile secondary storage.",
+  "e": "RAM is fast, directly accessible by the processor, and volatile – its contents vanish when power is switched off. More RAM lets a computer run more programs simultaneously. ROM, by contrast, holds firmware that does not change, and the hard disk is non-volatile secondary storage. Full answer: Random Access Memory – the volatile primary memory in which programs and data are held while in use.",
   "d": "e"
  },
  {
@@ -536,9 +536,9 @@
   "topic": "Companies Act 2013",
   "t": "Section 139(7) of the Companies Act, 2013 applies to:",
   "o": [
-   "Listed companies only",
-   "One-person companies",
-   "Foreign companies",
+   "Listed companies only on a recognised stock exchange",
+   "One-person companies and small companies",
+   "Foreign companies having a place of business in India",
    "Government companies and companies owned or controlled by the Central or State Government"
   ],
   "a": 3,
@@ -565,12 +565,12 @@
   "t": "In managing an IT implementation project, the project completion time is generally:",
   "o": [
    "Equal to the sum of all activity times",
-   "Less than the sum of all activity times, because many activities run in parallel; it equals the length of the critical path",
+   "Less than the sum of all activity times",
    "Greater than the sum of all activity times",
    "Unrelated to activity times"
   ],
   "a": 1,
-  "e": "Network techniques (PERT/CPM) show activities that can proceed simultaneously – hardware procurement while software is developed. The project takes as long as its longest chain of dependent activities (the critical path), which is shorter than the total of all activities.",
+  "e": "Network techniques (PERT/CPM) show activities that can proceed simultaneously – hardware procurement while software is developed. The project takes as long as its longest chain of dependent activities (the critical path), which is shorter than the total of all activities. Full answer: Less than the sum of all activity times, because many activities run in parallel; it equals the length of the critical path.",
   "d": "t"
  },
  {
@@ -649,12 +649,12 @@
   "t": "Which statement correctly distinguishes primary from secondary memory?",
   "o": [
    "Primary memory is slower and cheaper",
-   "Primary memory is faster, costlier, volatile and directly accessed by the CPU; secondary memory is slower, cheaper, non-volatile and holds data permanently",
+   "Primary memory is faster",
    "Secondary memory is volatile",
    "There is no difference"
   ],
   "a": 1,
-  "e": "Data on a disk must first be loaded into RAM before the processor can work on it, which is why \"saving a file\" means writing it to secondary storage and why a power cut loses unsaved work. Cost per unit of storage is lowest for tape and disk and highest for RAM.",
+  "e": "Data on a disk must first be loaded into RAM before the processor can work on it, which is why \"saving a file\" means writing it to secondary storage and why a power cut loses unsaved work. Cost per unit of storage is lowest for tape and disk and highest for RAM. Full answer: Primary memory is faster, costlier, volatile and directly accessed by the CPU; secondary memory is slower, cheaper, non-volatile and holds data permanently.",
   "d": "m"
  },
  {
@@ -663,12 +663,12 @@
   "t": "Under the IRDAI accounting norms, listed equity shares held by an insurer are valued in the balance sheet at:",
   "o": [
    "Cost",
-   "Fair value (market value), with the unrealised gain or loss taken to a \"fair value change account\" rather than the profit and loss account",
+   "Fair value (market value)",
    "Face value",
    "The highest price of the year"
   ],
   "a": 1,
-  "e": "Marking equity to market shows the true asset position for solvency, but routing unrealised gains through the fair value change account prevents them from being distributed as dividend. Debt securities held to maturity are carried at amortised cost, and mutual fund units at NAV.",
+  "e": "Marking equity to market shows the true asset position for solvency, but routing unrealised gains through the fair value change account prevents them from being distributed as dividend. Debt securities held to maturity are carried at amortised cost, and mutual fund units at NAV. Full answer: Fair value (market value), with the unrealised gain or loss taken to a \"fair value change account\" rather than the profit and loss account.",
   "d": "m"
  },
  {
@@ -691,9 +691,9 @@
   "t": "Which authority's prior written approval is required for changing the method of UPR provisioning?",
   "o": [
    "The Competent Authority under the IRDAI regulations",
-   "The statutory auditors",
-   "The Appointed Actuary",
-   "The Ministry of Finance"
+   "The statutory auditors of the insurer",
+   "The Appointed Actuary of the insurer",
+   "The Ministry of Finance, Government of India"
   ],
   "a": 0,
   "e": "Any change in the method of provisioning requires prior written approval of the Competent Authority. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",

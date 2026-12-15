@@ -4,9 +4,9 @@
   "topic": "Lok Adalat",
   "t": "Which constitutional provision underpins the Lok Adalat system of alternative dispute resolution?",
   "o": [
-   "Article 32 (writ jurisdiction)",
-   "Article 14 (equality)",
-   "Article 21 (right to life)",
+   "Article 32 (right to constitutional remedies and writ jurisdiction)",
+   "Article 14 (equality before law and equal protection of laws)",
+   "Article 21 (protection of life and personal liberty)",
    "Article 39-A (equal justice and free legal aid)"
   ],
   "a": 3,
@@ -60,13 +60,13 @@
   "topic": "Restricted covers",
   "t": "Under GR 45B (liability only with fire and/or theft) for a private car, which discounts are permissible?",
   "o": [
-   "NCB on the fire/theft components, voluntary deductible discount and Automobile Association discount",
+   "NCB on the fire/theft components",
    "Only the NCB on the liability premium",
    "No discount at all",
    "Only the anti-theft device discount"
   ],
   "a": 0,
-  "e": "GR 45B N.B. permits NCB on fire and/or theft components, discounts for voluntary deductibles for private cars/two wheelers, and the Automobile Association discount under GR 28.",
+  "e": "GR 45B N.B. permits NCB on fire and/or theft components, discounts for voluntary deductibles for private cars/two wheelers, and the Automobile Association discount under GR 28. Full answer: NCB on the fire/theft components, voluntary deductible discount and Automobile Association discount.",
   "d": "e"
  },
  {
@@ -75,9 +75,9 @@
   "t": "A Motor Trade Road Transit Risk (Class E) policy is issued on",
   "o": [
    "The Commercial Vehicles package/liability policy form without NCB and CPA",
-   "The Motor Trade Internal Risks policy form",
-   "The Private Car policy form",
-   "The Motor Trade Package policy form"
+   "The Motor Trade Internal Risks policy form with NCB and CPA",
+   "The Private Car package policy form without NCB",
+   "The Motor Trade Package policy form with the standard CPA"
   ],
   "a": 0,
   "e": "Class E uses the commercial vehicle policy form without NCB and CPA clauses; premium depends on IDV and distance; the risks covered are transit risks.",
@@ -102,10 +102,10 @@
   "topic": "Insurance Act 1938 – key sections",
   "t": "Section 41 of the Insurance Act 1938 prohibits:",
   "o": [
-   "Assignment of a life policy",
+   "Assignment of a life policy without the consent of the insurer",
    "Payment of any rebate of premium or commission as an inducement to buy insurance",
-   "Nomination by a minor",
-   "Issue of a policy without a medical examination"
+   "Nomination by a minor in a motor or life policy",
+   "Issue of a policy without a prior medical examination of the proposer"
   ],
   "a": 1,
   "e": "★ Core fact (asked across III papers). Section 41 bars rebating; contravention attracts a penalty of up to ₹10 lakh.",
@@ -119,10 +119,10 @@
    "Partial loss on repair basis",
    "Cash loss limited to ₹3,00,000",
    "Total loss payable at ₹3,20,000",
-   "Constructive total loss, since repair cost exceeds 75% of IDV"
+   "Constructive total loss"
   ],
   "a": 3,
-  "e": "Repair cost is 80% of IDV; GR-8 treats the vehicle as CTL when aggregate retrieval/repair cost exceeds 75% of IDV.",
+  "e": "Repair cost is 80% of IDV; GR-8 treats the vehicle as CTL when aggregate retrieval/repair cost exceeds 75% of IDV. Full answer: Constructive total loss, since repair cost exceeds 75% of IDV.",
   "d": "t"
  },
  {
@@ -212,14 +212,14 @@
  {
   "n": 16,
   "topic": "MISP solicit",
-  "t": "Assertion (A): An MISP may renew the policy of a customer who bought his car from another dealer that has since closed.\nReason (R): The code bars an MISP from soliciting business from persons who did not buy the vehicle from it, except where the customer himself approaches it on transfer, sale of the vehicle or closure of the earlier dealership.",
+  "t": "Consider the following statements:\n(I) An MISP may renew the policy of a customer who bought his car from another dealer that has since closed.\n(II) The code bars an MISP from soliciting business from persons who did not buy the vehicle from it, except where the customer himself approaches it on transfer, sale of the vehicle or closure of the earlier dealership.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R is the exception that explains A. In short: \"An MISP may renew the policy of a customer who bought his car from another dealer that has since closed.\" – true; \"The code bars an MISP from soliciting business from persons who did not buy the vehicle from it, except where the customer himself approaches it on transfer, sale of the vehicle or closure of the earlier dealership.\" – true.",
   "d": "m"
  },
@@ -272,11 +272,11 @@
   "o": [
    "a Class G internal risks policy",
    "IMT 1 geographical extension",
-   "a Motor Trade Road Transit (Class E) policy, one policy for each transit",
+   "a Motor Trade Road Transit",
    "IMT 41 extending the radius to 400 km at 15% extra"
   ],
   "a": 2,
-  "e": "For new vehicles the Class F radius is 80 km, extendable only to 120 km at 15% extra; beyond 120 km the dealer needs a Motor Trade Road Transit policy, one for each transit.",
+  "e": "For new vehicles the Class F radius is 80 km, extendable only to 120 km at 15% extra; beyond 120 km the dealer needs a Motor Trade Road Transit policy, one for each transit. Full answer: a Motor Trade Road Transit (Class E) policy, one policy for each transit.",
   "d": "m"
  },
  {
@@ -313,12 +313,12 @@
   "t": "A car owner holding a liability-only policy issued by insurer X in October 2026 wants to add Section II (legal liability to occupants) in January 2027. Under the four-layer structure:",
   "o": [
    "He must cancel the TP policy and buy a fresh four-layer policy",
-   "He may add Section II on payment of additional premium, with risk starting from the endorsement date, but only from insurer X which issued the TP policy; no cancellation is needed",
+   "He may add Section II on payment of additional premium",
    "He can buy Section II from any insurer",
    "Section II cannot be added mid-term"
   ],
   "a": 1,
-  "e": "The write-up states that for existing policies Section II may be sought during currency on extra premium, risk commencing from the date and time of the endorsement, and the option can be availed only from the insurer that issued the third-party policy. Neither insurer nor insured need cancel the existing TP policy.",
+  "e": "The write-up states that for existing policies Section II may be sought during currency on extra premium, risk commencing from the date and time of the endorsement, and the option can be availed only from the insurer that issued the third-party policy. Neither insurer nor insured need cancel the existing TP policy. Full answer: He may add Section II on payment of additional premium, with risk starting from the endorsement date, but only from insurer X which issued the TP policy; no cancellation is needed.",
   "d": "t"
  },
  {
@@ -369,7 +369,7 @@
   "t": "An owner holds CPA on his car but not on his scooter. He dies while riding the scooter. The CPA claim is:",
   "o": [
    "Not payable – the scooter had no CPA",
-   "Payable under the car policy, since the claim is payable under any other motor policy of the insured carrying the cover when the involved vehicle has none",
+   "Payable under the car policy",
    "Payable under both policies",
    "Payable at 50%"
   ],
@@ -385,10 +385,10 @@
    "the insured",
    "the independent surveyor",
    "the insurer's in-house surveyor",
-   "the dealer, who also intimates the claim in the insurer's system"
+   "the dealer"
   ],
   "a": 3,
-  "e": "Tie-up flow: intimation to dealer, policy validation and claim intimation by the dealer, claim form, estimate prepared by the dealer, online survey appointment, survey, record verification and liability confirmation by the surveyor, bills and satisfaction note, approval and NEFT to the dealer.",
+  "e": "Tie-up flow: intimation to dealer, policy validation and claim intimation by the dealer, claim form, estimate prepared by the dealer, online survey appointment, survey, record verification and liability confirmation by the surveyor, bills and satisfaction note, approval and NEFT to the dealer. Full answer: the dealer, who also intimates the claim in the insurer's system.",
   "d": "m"
  },
  {
@@ -410,9 +410,9 @@
   "topic": "MV Act – Chapters X–XII",
   "t": "The 'golden hour' under Section 2(12A) of the amended MV Act means:",
   "o": [
-   "The hour within which the police must reach the spot",
-   "The hour within which the insurer must appoint a surveyor",
-   "The first hour after sunrise",
+   "The hour within which the police must reach the spot of an accident",
+   "The hour within which the insurer must appoint a surveyor for the claim",
+   "The first hour after sunrise when visibility is poorest for drivers",
    "The one-hour period following a traumatic injury during which prompt medical care is most likely to prevent death"
   ],
   "a": 3,
@@ -454,11 +454,11 @@
   "o": [
    "The State Government from the Consolidated Fund of the State",
    "IRDAI from the policyholders' protection fund",
-   "GIC as the nodal agency, under the supervision of the Ministry of Road Transport and Highways, from the Hit and Run Compensation Fund",
+   "GIC as the nodal agency",
    "The Claims Tribunal from court deposits"
   ],
   "a": 2,
-  "e": "The Hit and Run Compensation Fund of the Motor Vehicle Accident Fund is administered by GIC under MoRTH's supervision; a Central Government scheme (2022) governs claims.",
+  "e": "The Hit and Run Compensation Fund of the Motor Vehicle Accident Fund is administered by GIC under MoRTH's supervision; a Central Government scheme (2022) governs claims. Full answer: GIC as the nodal agency, under the supervision of the Ministry of Road Transport and Highways, from the Hit and Run Compensation Fund.",
   "d": "e"
  },
  {
@@ -466,10 +466,10 @@
   "topic": "Discounts",
   "t": "Under GR-32, mid-term inclusion or cancellation of extra benefits in a policy is permitted",
   "o": [
-   "Any number of times",
+   "Any number of times, subject to payment of the additional premium",
    "Not more than once during the policy currency",
-   "Only in the first month",
-   "Only at renewal"
+   "Only in the first month of the policy currency",
+   "Only at renewal and never during the policy currency"
   ],
   "a": 1,
   "e": "GR-32 prohibits mid-term inclusion/cancellation of extra benefits more than once during the currency of a policy.",
@@ -478,14 +478,14 @@
  {
   "n": 35,
   "topic": "CPA limitation",
-  "t": "Assertion (A): A consumer complaint filed three years after repudiation is time-barred unless the delay is condoned.\nReason (R): Section 69 of the CPA 2019 fixes two years from the cause of action with power to condone delay.",
+  "t": "Consider the following statements:\n(I) A consumer complaint filed three years after repudiation is time-barred unless the delay is condoned.\n(II) Section 69 of the CPA 2019 fixes two years from the cause of action with power to condone delay.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"A consumer complaint filed three years after repudiation is time-barred unless the delay is condoned.\" – true; \"Section 69 of the CPA 2019 fixes two years from the cause of action with power to condone delay.\" – true.",
   "d": "e"
  },
@@ -495,12 +495,12 @@
   "t": "On the death of a permit holder, the person succeeding to possession of the vehicle may use the permit for:",
   "o": [
    "1 month",
-   "3 months, provided the RTO is informed within 30 days of the death",
+   "3 months",
    "6 months",
    "Till expiry of the permit"
   ],
   "a": 1,
-  "e": "Three months with intimation within 30 days. Permits are valid five years (except temporary/special), renewed from the date of expiry even after a gap, on application at least 15 days before expiry (s.81).",
+  "e": "Three months with intimation within 30 days. Permits are valid five years (except temporary/special), renewed from the date of expiry even after a gap, on application at least 15 days before expiry (s.81). Full answer: 3 months, provided the RTO is informed within 30 days of the death.",
   "d": "t"
  },
  {
@@ -511,10 +511,10 @@
    "Payable at 75% on non-standard basis",
    "Payable only if the son holds a valid licence",
    "Payable to the legal heir on production of papers",
-   "Not payable, as the OD cover stands suspended after three months from the death without transfer"
+   "Not payable"
   ],
   "a": 3,
-  "e": "The policy continues for the legal heirs for three months after death; thereafter the OD portion is suspended unless the policy has been transferred. The loss on 15 May is beyond the period.",
+  "e": "The policy continues for the legal heirs for three months after death; thereafter the OD portion is suspended unless the policy has been transferred. The loss on 15 May is beyond the period. Full answer: Not payable, as the OD cover stands suspended after three months from the death without transfer.",
   "d": "t"
  },
  {
@@ -551,7 +551,7 @@
   "t": "A manufacturer discovers a brake defect, informs the Central Government and starts a voluntary recall. Under section 110A it:",
   "o": [
    "Must pay the fine",
-   "Is not liable to the fine, though it must refund, replace or repair",
+   "Is not liable to the fine",
    "Loses its licence",
    "Pays double"
   ],
@@ -564,10 +564,10 @@
   "topic": "Types of policies",
   "t": "Which of the following is covered under the liability section of a private car Package Policy but not under a Liability Only Policy?",
   "o": [
-   "Death of a pedestrian",
-   "Damage to a third party's shop",
+   "Death of a pedestrian caused by the insured car on a public road",
+   "Damage to a third party's shop caused by the insured car",
    "Injury to a passenger carried free of charge in the car",
-   "Injury to the paid driver"
+   "Injury to the paid driver while driving the insured car"
   ],
   "a": 2,
   "e": "The Package Policy liability section covers occupants not carried for hire or reward, a provision absent in the Liability Only Policy.",
@@ -620,13 +620,13 @@
   "topic": "Engine protect – hydrostatic lock",
   "t": "A car stalls in a flooded underpass; the driver tries to restart it and the engine seizes due to water ingress (hydrostatic lock). Under the standard package policy without add-ons, the engine damage is:",
   "o": [
-   "Covered as flood damage",
-   "Not covered – damage from attempting to start a water-logged engine is treated as aggravation of loss/consequential mechanical damage, which is why the \"engine protect\" add-on exists",
-   "Covered at 50%",
-   "Covered if the car is under one year old"
+   "Covered as flood damage, since inundation is a named peril under Section I",
+   "Not covered – damage from attempting to start a water-logged engine is treated as aggravation of loss/consequential mechanical damage",
+   "Covered at 50%, as the loss is partly due to the flood and partly to the driver",
+   "Covered in full if the car is less than one year old"
   ],
   "a": 1,
-  "e": "The flood itself is an insured peril, but the engine seizure results from the insured's act of cranking a submerged engine – consequential loss and mechanical breakdown, both excluded. The engine protect add-on (available for most newer vehicles) pays for such hydrostatic losses and for damage from oil or coolant leakage after an accident. Surveyors look for water in the cylinders to decide.",
+  "e": "The flood itself is an insured peril, but the engine seizure results from the insured's act of cranking a submerged engine – consequential loss and mechanical breakdown, both excluded. The engine protect add-on (available for most newer vehicles) pays for such hydrostatic losses and for damage from oil or coolant leakage after an accident. Surveyors look for water in the cylinders to decide. Full answer: Not covered – damage from attempting to start a water-logged engine is treated as aggravation of loss/consequential mechanical damage, which is why the \"engine protect\" add-on exists.",
   "d": "t"
  },
  {
@@ -635,9 +635,9 @@
   "t": "During a Lok Adalat the presiding members propose a compromise figure for a death claim. Which statement about the forum is correct?",
   "o": [
    "The Lok Adalat has the powers of a civil court under the CPC and its proceedings are deemed judicial proceedings",
-   "The Lok Adalat can impose a settlement even if one party dissents",
-   "A Lok Adalat award can be appealed to the District Court",
-   "Lok Adalat awards are mere recommendations with no binding force"
+   "The Lok Adalat can impose a settlement figure even if one party dissents",
+   "A Lok Adalat award can be appealed to the District Court within 30 days",
+   "Lok Adalat awards are mere recommendations with no binding force on the parties"
   ],
   "a": 0,
   "e": "Under the Legal Services Authorities Act, 1987, a Lok Adalat has civil-court powers, its proceedings are judicial proceedings and its consent award is final and binding.",

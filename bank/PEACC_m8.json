@@ -74,10 +74,10 @@
   "topic": "Approved fixed deposits",
   "t": "Fixed deposits qualify as approved investments if placed with:",
   "o": [
-   "Any cooperative society",
-   "Banks included in the Second Schedule to the Reserve Bank of India Act (scheduled banks)",
-   "Non-banking finance companies only",
-   "Foreign banks abroad"
+   "Any cooperative society registered under the state law",
+   "Banks included in the Second Schedule to the Reserve Bank of India Act",
+   "Non-banking finance companies only, registered with RBI",
+   "Foreign banks abroad having a branch in India"
   ],
   "a": 1,
   "e": "Scheduled banks are supervised by the RBI and covered by deposit insurance, which satisfies the safety test. Fixed deposits and certificates of deposit with scheduled banks together are limited to 15% of investment assets.",
@@ -214,13 +214,13 @@
   "topic": "Asset–liability matching",
   "t": "Why does an insurer match the duration of its investments to the expected timing of its liabilities?",
   "o": [
-   "To maximise trading profits",
-   "So that assets mature or can be realised when claims fall due, reducing the risk of having to sell long-dated securities at a loss when interest rates have risen",
-   "Because the Companies Act requires it",
-   "To avoid paying tax"
+   "To maximise the trading profits on the investments",
+   "So that assets mature or can be realised",
+   "Because the Companies Act requires it for all companies",
+   "To avoid paying tax on the investment income"
   ],
   "a": 1,
-  "e": "A general insurer's liabilities are mostly short to medium term (motor, health, fire claims), so its portfolio holds more short-dated and liquid paper than a life insurer's. Mismatch exposes the insurer to interest-rate risk – forced sales in a rising-rate market crystallise losses that would otherwise be unrealised.",
+  "e": "A general insurer's liabilities are mostly short to medium term (motor, health, fire claims), so its portfolio holds more short-dated and liquid paper than a life insurer's. Mismatch exposes the insurer to interest-rate risk – forced sales in a rising-rate market crystallise losses that would otherwise be unrealised. Full answer: So that assets mature or can be realised when claims fall due, reducing the risk of having to sell long-dated securities at a loss when interest rates have risen.",
   "d": "t"
  },
  {
@@ -299,12 +299,12 @@
   "t": "Which is good practice when sending official e-mail?",
   "o": [
    "Writing the whole message in capital letters",
-   "A clear subject line, concise body, correct recipients (To for action, Cc for information), and checking attachments before sending",
+   "A clear subject line",
    "Marking every mail as high importance",
    "Forwarding chain messages"
   ],
   "a": 1,
-  "e": "E-mail is a record. Clear subjects aid retrieval; the To/Cc distinction tells recipients what is expected of them; capitals read as shouting; unnecessary \"reply all\" clutters inboxes. Official mail should not be sent from personal accounts, and sensitive data should be encrypted or password-protected.",
+  "e": "E-mail is a record. Clear subjects aid retrieval; the To/Cc distinction tells recipients what is expected of them; capitals read as shouting; unnecessary \"reply all\" clutters inboxes. Official mail should not be sent from personal accounts, and sensitive data should be encrypted or password-protected. Full answer: A clear subject line, concise body, correct recipients (To for action, Cc for information), and checking attachments before sending.",
   "d": "e"
  },
  {
@@ -312,8 +312,8 @@
   "topic": "IFRS and Ind AS",
   "t": "IFRS 17 deals with:",
   "o": [
-   "Leases",
-   "Financial instruments",
+   "Leases and lease accounting of assets",
+   "Financial instruments and their measurement",
    "Revenue from contracts with customers",
    "Insurance contracts of an insurer and reinsurance"
   ],
@@ -326,13 +326,13 @@
   "topic": "E-insurance",
   "t": "An e-Insurance Account (eIA) opened with an Insurance Repository allows a policyholder to:",
   "o": [
-   "Pay premium in cash",
-   "Hold all insurance policies in electronic form in one account, with a single KYC, easy servicing and nomination updates",
-   "Trade policies on the stock exchange",
-   "Avoid paying premium"
+   "Pay the premium in cash at any branch",
+   "Hold all insurance policies in electronic form in one account",
+   "Trade the policies on the stock exchange",
+   "Avoid paying the premium on the policies"
   ],
   "a": 1,
-  "e": "Insurance repositories (licensed by IRDAI) hold policies electronically, like a demat account for securities. Benefits: no loss of documents, one-time KYC, consolidated view of all policies, online servicing. Insurers must issue policies electronically where the policyholder has an eIA.",
+  "e": "Insurance repositories (licensed by IRDAI) hold policies electronically, like a demat account for securities. Benefits: no loss of documents, one-time KYC, consolidated view of all policies, online servicing. Insurers must issue policies electronically where the policyholder has an eIA. Full answer: Hold all insurance policies in electronic form in one account, with a single KYC, easy servicing and nomination updates.",
   "d": "m"
  },
  {
@@ -355,7 +355,7 @@
   "t": "Chapter II of the IRDAI AFI Regulations, 2024 contains:",
   "o": [
    "Penalty provisions",
-   "Guiding principles for actuarial, finance and investment functions",
+   "Guiding principles for actuarial",
    "Preliminary definitions",
    "Miscellaneous provisions"
   ],
@@ -369,12 +369,12 @@
   "t": "Backups of critical data should be:",
   "o": [
    "Taken once a year",
-   "Taken regularly, verified by restoration tests, and stored at a separate location (or in the cloud) so that data can be recovered after loss or ransomware",
+   "Taken regularly",
    "Kept on the same disk as the original",
    "Avoided to save space"
   ],
   "a": 1,
-  "e": "A backup that was never tested, or that sits on the same server, is no backup. Good practice is the \"3-2-1\" rule – three copies, on two media, one off-site – with retention periods matching regulatory record-keeping requirements (for instance, policy records for the prescribed years).",
+  "e": "A backup that was never tested, or that sits on the same server, is no backup. Good practice is the \"3-2-1\" rule – three copies, on two media, one off-site – with retention periods matching regulatory record-keeping requirements (for instance, policy records for the prescribed years). Full answer: Taken regularly, verified by restoration tests, and stored at a separate location (or in the cloud) so that data can be recovered after loss or ransomware.",
   "d": "m"
  },
  {
@@ -411,12 +411,12 @@
   "t": "A company wants a method where the depreciation charge is higher in the early years and falls later, suitable for electronic equipment. It should use:",
   "o": [
    "Straight line method",
-   "Written down value (diminishing balance) method",
+   "Written down value",
    "Depreciation fund method",
    "Annuity method"
   ],
   "a": 1,
-  "e": "WDV applies a fixed percentage to the written-down value, giving a declining charge; SLM charges equally every year; the depreciation fund method is for funding replacement of costly plant.",
+  "e": "WDV applies a fixed percentage to the written-down value, giving a declining charge; SLM charges equally every year; the depreciation fund method is for funding replacement of costly plant. Full answer: Written down value (diminishing balance) method.",
   "d": "m"
  },
  {
@@ -438,10 +438,10 @@
   "topic": "Virus spread",
   "t": "The most common way a computer virus spreads is:",
   "o": [
-   "By installing hardware",
+   "By installing new hardware on the computer",
    "Through e-mail attachments containing malicious code and infected downloads",
    "Through data files containing only numbers",
-   "Through printers"
+   "Through printers connected to the network"
   ],
   "a": 1,
   "e": "Viruses are executable code that replicate; they ride on attachments, downloads, infected USB drives and compromised websites. Never open unexpected attachments, keep antivirus updated, and apply patches – the basic hygiene that most IT security policies prescribe.",
@@ -466,10 +466,10 @@
   "topic": "Premium Definitions",
   "t": "Net Premium is also referred to as:",
   "o": [
-   "Net Earned Premium",
+   "Net Earned Premium or Net Retained Premium",
    "Net Written Premium or Net Retained Premium",
-   "Gross Direct Premium",
-   "Unallocated Premium"
+   "Gross Direct Premium or Net Written Premium",
+   "Unallocated Premium or Net Retained Premium"
   ],
   "a": 1,
   "e": "Net premium (GWP less ceded) is the insurer's retention and is also called net written or net retained premium.",
@@ -480,10 +480,10 @@
   "topic": "ALAE",
   "t": "Allocated Loss Adjustment Expenses are:",
   "o": [
-   "Overheads of the claims department",
+   "Overheads of the claims department of the insurer",
    "Claim-related expenses directly attributable to a specific claim",
-   "Commission on claims",
-   "Reinsurance recoveries"
+   "Commission paid on the settlement of claims",
+   "Reinsurance recoveries on the claims paid"
   ],
   "a": 1,
   "e": "Correct answer: Claim-related expenses directly attributable to a specific claim. ALAE (e.g. surveyor fees, legal costs on a particular claim) are included in IBNR/IBNER reserves.",
@@ -536,10 +536,10 @@
   "topic": "Premium Definitions",
   "t": "Gross Direct Premium, as defined, specifically excludes:",
   "o": [
-   "Reinsurance premium accepted",
+   "Reinsurance premium accepted from other insurers",
    "GST element and premium received in advance",
-   "Reinsurance premium ceded",
-   "Commission paid to agents"
+   "Reinsurance premium ceded to reinsurers",
+   "Commission paid to agents and intermediaries"
   ],
   "a": 1,
   "e": "Gross Direct Premium is premium booked directly from policyholders for the accounting year excluding GST and premium received in advance.",
@@ -550,13 +550,13 @@
   "topic": "Approved equity",
   "t": "For equity shares to count as an approved investment, the investee company must have:",
   "o": [
-   "Paid a dividend of not less than 10% for at least two of the immediately preceding three years, and be listed and actively traded",
-   "Been incorporated for 20 years",
-   "A foreign promoter",
-   "No debt"
+   "Paid a dividend of not less than 10% for at least two of the immediately preceding three years",
+   "Been incorporated for not less than 20 years before the investment",
+   "A foreign promoter holding not less than 26% of the equity",
+   "No debt in its balance sheet for the preceding three years"
   ],
   "a": 0,
-  "e": "The dividend-track-record test screens for established, profitable companies. Preference shares require dividends on equity for at least two of the preceding three years; debentures must be secured by a first charge on assets of a company that has paid interest in full without default. Investments failing these tests fall into \"other investments\".",
+  "e": "The dividend-track-record test screens for established, profitable companies. Preference shares require dividends on equity for at least two of the preceding three years; debentures must be secured by a first charge on assets of a company that has paid interest in full without default. Investments failing these tests fall into \"other investments\". Full answer: Paid a dividend of not less than 10% for at least two of the immediately preceding three years, and be listed and actively traded.",
   "d": "m"
  },
  {
@@ -576,14 +576,14 @@
  {
   "n": 42,
   "topic": "Section 8 company",
-  "t": "Assertion (A): An insurer cannot invest in a Section 8 company without specific permission.\nReason (R): Section 8 companies are formed for charitable objects and cannot distribute dividends.",
+  "t": "Consider the following statements:\n(I) An insurer cannot invest in a Section 8 company without specific permission.\n(II) Section 8 companies are formed for charitable objects and cannot distribute dividends.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 1,
+  "a": 2,
   "e": "Both true; the regulation simply prohibits such investment unless permitted – R is a background fact, not the stated reason.",
   "d": "m"
  },
@@ -592,10 +592,10 @@
   "topic": "UPR method change",
   "t": "A change in the method of providing for unearned premium (percentage basis to pro-rata) requires:",
   "o": [
-   "Board approval only",
+   "Approval of the Board of Directors only",
    "Prior written approval of the Competent Authority",
-   "Auditor's consent",
-   "No approval"
+   "Consent of the statutory auditors of the company",
+   "No approval, as both methods are permitted"
   ],
   "a": 1,
   "e": "The presentation states any change in the method of provisioning needs prior written approval of the Competent Authority.",
@@ -634,13 +634,13 @@
   "topic": "Infrastructure company",
   "t": "For investment purposes, an \"infrastructure company\" is one engaged in an activity included in:",
   "o": [
-   "The Companies Act schedule",
-   "The Harmonised Master List of Infrastructure Sub-sectors notified by the Department of Economic Affairs, Ministry of Finance",
-   "The SEBI list of top 100 companies",
-   "The RBI's priority sector list"
+   "The schedule to the Companies Act 2013",
+   "The Harmonised Master List of Infrastructure Sub-sectors notified by the Department of Economic Affairs",
+   "The SEBI list of the top 100 companies",
+   "The priority sector list of the RBI"
   ],
   "a": 1,
-  "e": "The Harmonised Master List (updated periodically, most recently in 2022) covers transport, energy, water, communication and social and commercial infrastructure. Investments in these companies count towards the 15% minimum for housing and infrastructure.",
+  "e": "The Harmonised Master List (updated periodically, most recently in 2022) covers transport, energy, water, communication and social and commercial infrastructure. Investments in these companies count towards the 15% minimum for housing and infrastructure. Full answer: The Harmonised Master List of Infrastructure Sub-sectors notified by the Department of Economic Affairs, Ministry of Finance.",
   "d": "m"
  },
  {

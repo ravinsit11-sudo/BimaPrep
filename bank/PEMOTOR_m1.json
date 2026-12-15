@@ -46,9 +46,9 @@
   "topic": "MV Act s.147 – Cover note",
   "t": "The seven-day notification requirement in Section 147 is triggered when:",
   "o": [
-   "A vehicle is transferred",
-   "A claim is intimated",
-   "A policy is cancelled for non-payment",
+   "A vehicle is transferred and the buyer has not applied for transfer of the policy",
+   "A claim is intimated more than seven days after the accident",
+   "A policy is cancelled by the insurer for non-payment of premium",
    "A cover note is not followed by a policy within the prescribed/specified time"
   ],
   "a": 3,
@@ -58,15 +58,15 @@
  {
   "n": 5,
   "topic": "s.150 defence",
-  "t": "Assertion (A): Non-receipt of premium is a valid defence for the insurer before the Claims Tribunal.\nReason (R): The 2019 amendment added non-receipt of premium under section 64VB of the Insurance Act to the defences in section 150(2).",
+  "t": "Consider the following statements:\n(I) Non-receipt of premium is a valid defence for the insurer before the Claims Tribunal.\n(II) The 2019 amendment added non-receipt of premium under section 64VB of the Insurance Act to the defences in section 150(2).\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains A. In short: \"Non-receipt of premium is a valid defence for the insurer before the Claims Tribunal.\" – true; \"The 2019 amendment added non-receipt of premium under section 64VB of the Insurance Act to the defences in section 150(2).\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; statement II explains statement I. In short: \"Non-receipt of premium is a valid defence for the insurer before the Claims Tribunal.\" – true; \"The 2019 amendment added non-receipt of premium under section 64VB of the Insurance Act to the defences in section 150(2).\" – true.",
   "d": "m"
  },
  {
@@ -86,14 +86,14 @@
  {
   "n": 7,
   "topic": "s.161 adjustment",
-  "t": "Assertion (A): Compensation paid under the hit-and-run scheme is refunded to the insurer if the Tribunal later awards compensation for the same death.\nReason (R): Section 163 requires the Tribunal to verify and direct refund of amounts already paid under section 161, though ex-gratia payments are not refundable.",
+  "t": "Consider the following statements:\n(I) Compensation paid under the hit-and-run scheme is refunded to the insurer if the Tribunal later awards compensation for the same death.\n(II) Section 163 requires the Tribunal to verify and direct refund of amounts already paid under section 161, though ex-gratia payments are not refundable.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"Compensation paid under the hit-and-run scheme is refunded to the insurer if the Tribunal later awards compensation for the same death.\" – true; \"Section 163 requires the Tribunal to verify and direct refund of amounts already paid under section 161, though ex-gratia payments are not refundable.\" – true.",
   "d": "m"
  },
@@ -147,7 +147,7 @@
    "an NOC from the transferor and nothing else",
    "only the transferee's letter of request",
    "payment of the full premium afresh",
-   "acceptable evidence of sale, a fresh proposal form, surrender of the old certificate of insurance and a fee of Rs 50"
+   "acceptable evidence of sale"
   ],
   "a": 3,
   "e": "GR 17: transfer of the OD section requires a specific request from the transferee with the transferor's consent, acceptable evidence of sale, a fresh proposal form, surrender of the old certificate and Rs 50 for the fresh certificate; NCB is adjusted to the transferee's entitlement.",
@@ -158,10 +158,10 @@
   "topic": "General Regulations",
   "t": "A goods carriage with a private carrier permit is proposed for insurance as a public carrier so that hired goods can be carried. Under GR 34 the office",
   "o": [
-   "may insure it as a public carrier at 25% loading",
+   "may insure it as a public carrier after charging a 25% loading on the premium",
    "cannot insure the vehicle for a purpose other than that permitted by the RTA",
-   "may insure it with IMT 42 attached",
-   "may insure it as a public carrier if the insured gives an undertaking"
+   "may insure it as a public carrier provided IMT 42 is attached to the policy",
+   "may insure it as a public carrier if the insured gives a written undertaking"
   ],
   "a": 1,
   "e": "GR 34 prohibits insuring a vehicle in a name other than the registered owner's or for a purpose other than that permitted by the registering authority.",
@@ -172,10 +172,10 @@
   "topic": "Permit exemption negative",
   "t": "Which vehicle is NOT exempt from the permit requirement under section 66(3)?",
   "o": [
-   "An ambulance",
-   "A hearse",
+   "An ambulance used for carrying patients to and from hospital",
+   "A hearse used for carrying the dead",
    "A goods vehicle of 4,500 kg vehicle weight carrying the owner's own goods",
-   "A transport vehicle proceeding empty for repairs"
+   "A transport vehicle proceeding empty to a workshop for repairs"
   ],
   "a": 2,
   "e": "Correct answer: A goods vehicle of 4,500 kg vehicle weight carrying the owner's own goods. The exemption covers goods vehicles with vehicle weight not exceeding 3,000 kg; 4,500 kg needs a permit.",
@@ -200,13 +200,13 @@
   "topic": "Cashless treatment – s.162",
   "t": "The Cashless Treatment of Road Accident Victims Scheme, 2025 is implemented through designated hospitals with which nodal agency and IT platform?",
   "o": [
-   "State Road Safety Council as nodal agency, using the National Health Authority's IT platform",
+   "State Road Safety Council as nodal agency",
    "IRDAI as nodal agency, using the IIB portal",
    "GIC Re as nodal agency, using the Parivahan portal",
    "The Claims Tribunal as nodal agency, using e-Courts"
   ],
   "a": 0,
-  "e": "The 2025 Scheme (notified 5 May 2025) is managed by the State Road Safety Council in coordination with the National Health Authority, whose IT platform handles registration, verification and claims.",
+  "e": "The 2025 Scheme (notified 5 May 2025) is managed by the State Road Safety Council in coordination with the National Health Authority, whose IT platform handles registration, verification and claims. Full answer: State Road Safety Council as nodal agency, using the National Health Authority's IT platform.",
   "d": "m"
  },
  {
@@ -214,13 +214,13 @@
   "topic": "Knock-for-knock",
   "t": "Under a knock-for-knock agreement between insurers:",
   "o": [
-   "The negligent party's insurer pays for both vehicles",
-   "Each insurer pays for the damage to the vehicle insured with it, if covered, irrespective of who was responsible, waiving subrogation",
-   "Claims are shared equally",
-   "The matter is referred to arbitration"
+   "The insurer of the negligent party pays for the damage to both vehicles",
+   "Each insurer pays for the damage to the vehicle insured with it",
+   "The two insurers share the total damage equally irrespective of fault",
+   "The dispute on liability is referred to arbitration between the insurers"
   ],
   "a": 1,
-  "e": "The agreement avoids inter-company litigation over negligence, lets insureds recover from their own insurer at once, and lowers claims cost; it modifies the principle of subrogation in motor insurance.",
+  "e": "The agreement avoids inter-company litigation over negligence, lets insureds recover from their own insurer at once, and lowers claims cost; it modifies the principle of subrogation in motor insurance. Full answer: Each insurer pays for the damage to the vehicle insured with it, if covered, irrespective of who was responsible, waiving subrogation.",
   "d": "m"
  },
  {
@@ -285,12 +285,12 @@
   "t": "A motorised three wheeler of 600 cc used for private purposes is to be rated as",
   "o": [
    "a commercial three wheeler under Class C-1",
-   "a private car with 50% discount on OD premium, but not less than the two wheeler premium for the same cc",
+   "a private car with 50% discount on OD premium",
    "a Class D miscellaneous vehicle",
    "a two wheeler with side car"
   ],
   "a": 1,
-  "e": "Motorised three wheelers used for private purposes are rated under Private Car; those below 750 cc get a 50% discount on OD premium subject to the premium not being less than that of a two wheeler of the same cc.",
+  "e": "Motorised three wheelers used for private purposes are rated under Private Car; those below 750 cc get a 50% discount on OD premium subject to the premium not being less than that of a two wheeler of the same cc. Full answer: a private car with 50% discount on OD premium, but not less than the two wheeler premium for the same cc.",
   "d": "e"
  },
  {
@@ -340,10 +340,10 @@
   "topic": "IMT endorsements",
   "t": "IMT 59 extends a motor trade policy to use of a vehicle by the insured, a member, director or employee of the insured for",
   "o": [
-   "driving tuition",
-   "demonstration to prospective buyers",
+   "driving tuition given to prospective purchasers",
+   "demonstration of the vehicle to prospective buyers",
    "social, domestic or pleasure purposes",
-   "hire or reward"
+   "carriage of passengers for hire or reward"
   ],
   "a": 2,
   "e": "IMT 59 (private use by member/director/employee) makes the policy operative for social, domestic or pleasure use, treating such person as the insured for Section II provided he is not indemnified elsewhere and has not been refused insurance.",
@@ -356,11 +356,11 @@
   "o": [
    "It is renewed from the date of expiry",
    "It is renewed from the date of renewal",
-   "The application is more than one year after expiry, so renewal is refused unless he passes a fresh test",
+   "The application is more than one year after expiry",
    "It is automatically renewed for 5 years"
   ],
   "a": 2,
-  "e": "Within one year before or one year after expiry, renewal is effective from the date of renewal; beyond one year after expiry a fresh test is required. Every licence remains effective for 30 days after expiry.",
+  "e": "Within one year before or one year after expiry, renewal is effective from the date of renewal; beyond one year after expiry a fresh test is required. Every licence remains effective for 30 days after expiry. Full answer: The application is more than one year after expiry, so renewal is refused unless he passes a fresh test.",
   "d": "m"
  },
  {
@@ -439,12 +439,12 @@
   "t": "Per Mukund Dewangan, the insertion of 'transport vehicle' in Form 4 of the CMV Rules in 1994 applies to:",
   "o": [
    "Tractors and road rollers only",
-   "Only the categories substituted in 1994 – medium and heavy goods/passenger vehicles – and not to LMV-class transport vehicles",
+   "Only the categories substituted in 1994",
    "Two-wheelers used for delivery services",
    "All vehicles used for hire or reward including motor cabs"
   ],
   "a": 1,
-  "e": "The Court held that the procedure for an LMV licence was unchanged by the 1994 amendment; a separate transport endorsement is needed only for vehicles above 7,500 kg.",
+  "e": "The Court held that the procedure for an LMV licence was unchanged by the 1994 amendment; a separate transport endorsement is needed only for vehicles above 7,500 kg. Full answer: Only the categories substituted in 1994 – medium and heavy goods/passenger vehicles – and not to LMV-class transport vehicles.",
   "d": "m"
  },
  {
@@ -480,9 +480,9 @@
   "topic": "Restricted covers",
   "t": "Which discount is permissible on a fire and/or theft only cover under GR 45A for a private car?",
   "o": [
-   "NCB and Automobile Association discount",
-   "Anti-theft device discount",
-   "Vintage car discount",
+   "NCB and the Automobile Association discount, but not the voluntary deductible discount",
+   "Only the anti-theft device discount, since theft is a covered peril",
+   "All discounts normally available under a package policy",
    "Discount for voluntary deductible only; no other discount is permissible"
   ],
   "a": 3,
@@ -511,10 +511,10 @@
    "Is transferred only at 50% of the earned rate",
    "Is available only if he buys a new vehicle",
    "Lapses, as NCB follows the insured and not the vehicle",
-   "Can be transferred to him since the vehicle was used exclusively by him"
+   "Can be transferred to him"
   ],
   "a": 3,
-  "e": "GR 27 permits transfer of NCB where a vehicle owned by an institution and used exclusively by one person is transferred to that person.",
+  "e": "GR 27 permits transfer of NCB where a vehicle owned by an institution and used exclusively by one person is transferred to that person. Full answer: Can be transferred to him since the vehicle was used exclusively by him.",
   "d": "m"
  },
  {
@@ -537,9 +537,9 @@
   "t": "A fire tender insured with IMT 13 (use confined to insured's own premises) is driven out on public roads to fight a fire at a neighbouring factory and is damaged. The claim is",
   "o": [
    "payable, since use outside the premises for a mission to fight a fire is specifically excepted from the exclusion",
-   "payable at 66.67% because the discount of 33.33% was availed",
-   "not payable, as the vehicle left the insured's premises",
-   "payable only under Section II"
+   "payable at 66.67% because the discount of 33.33% for restricted use was availed",
+   "not payable, as the vehicle was being used outside the insured's premises",
+   "payable only under Section II of the policy as a liability claim"
   ],
   "a": 0,
   "e": "IMT 13 excludes liability while the vehicle is used elsewhere than in the insured's premises, except where the vehicle is specifically required for a mission to fight a fire.",
@@ -551,12 +551,12 @@
   "t": "The concept of 'product liability' introduced by the CPA 2019 brings within its scope:",
   "o": [
    "Only the manufacturer",
-   "The product manufacturer, product service provider and product seller – including e-commerce platforms, which cannot plead that they are mere aggregators",
+   "The product manufacturer",
    "Only the seller",
    "Only imported goods"
   ],
   "a": 1,
-  "e": "Manufacturers are liable even without negligence in making an express warranty; sellers escape where the product was misused, altered or modified. Unfair trade practices now include disclosing confidential personal information.",
+  "e": "Manufacturers are liable even without negligence in making an express warranty; sellers escape where the product was misused, altered or modified. Unfair trade practices now include disclosing confidential personal information. Full answer: The product manufacturer, product service provider and product seller – including e-commerce platforms, which cannot plead that they are mere aggregators.",
   "d": "t"
  },
  {
@@ -578,9 +578,9 @@
   "topic": "Class D vehicles",
   "t": "To decide whether a vehicle is to be classified as a miscellaneous (Class D) vehicle, the underwriter should verify",
   "o": [
-   "The driving licence of the driver",
-   "The fitness certificate only",
-   "The invoice only",
+   "The driving licence of the driver and the fitness certificate",
+   "The fitness certificate and the previous policy only",
+   "The purchase invoice and the dealer certificate only",
    "The registration certificate and the permit"
   ],
   "a": 3,
@@ -592,9 +592,9 @@
   "topic": "Defences – s.150(2)",
   "t": "A fatal accident is caused by an insured bus during a riot in which the driver was forced to speed through a mob. The insurer can plead:",
   "o": [
-   "No defence at all",
-   "Use for hire without a permit",
-   "Driving by an unlicensed person",
+   "No defence at all, since the vehicle was insured and the death occurred on a road",
+   "Use of the vehicle for hire or reward without a valid permit",
+   "Driving of the vehicle by a person not holding an effective licence",
    "Breach of the policy condition excluding liability for injury caused or contributed to by riot or civil commotion"
   ],
   "a": 3,
@@ -649,9 +649,9 @@
   "t": "GR-1 provides that motor insurance in India",
   "o": [
    "Cannot be transacted outside the purview of the India Motor Tariff",
-   "May be transacted outside the tariff with IRDAI approval",
-   "Is optional for government vehicles",
-   "Is governed by the Marine tariff for transit"
+   "May be transacted outside the tariff with the prior approval of IRDAI",
+   "Is optional in respect of vehicles owned by the Central and State Governments",
+   "Is governed by the Marine tariff when the vehicle is in transit"
   ],
   "a": 0,
   "e": "GR-1 is the opening rule of the India Motor Tariff: motor insurance in India cannot be transacted outside its purview, and the Tariff Advisory Committee's interpretations are binding (GR-49). After detariffing in 2007 only the rates and discounts were freed; the policy forms, terms, conditions and endorsements of the Tariff continue to govern.",
@@ -677,7 +677,7 @@
   "t": "IDV Rs 4,00,000; retrieval and repair estimate Rs 3,10,000. The claim is treated as:",
   "o": [
    "Partial loss, since the estimate is below IDV",
-   "Constructive total loss, since 3,10,000 exceeds 75% of IDV (3,00,000)",
+   "Constructive total loss",
    "Cash loss",
    "Repair claim with 50% depreciation"
   ],

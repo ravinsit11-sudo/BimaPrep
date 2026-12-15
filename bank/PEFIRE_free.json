@@ -4,10 +4,10 @@
   "topic": "Clauses",
   "t": "Under the Agreed Bank Clause, the insurance in favour of the bank does not cease by operation of Condition 3 (alteration of risk), except where",
   "o": [
-   "The bank has more than one mortgagor on the same property",
-   "The property is insured under more than one policy",
+   "The bank has more than one mortgagor on the same property insured",
+   "The property is insured under more than one policy with different insurers",
    "The breach of the condition has been committed by the bank or its authorised agents",
-   "The insured fails to pay premium in advance"
+   "The insured fails to pay the premium in advance before the risk commences"
   ],
   "a": 2,
   "e": "Clause (v): the bank's interest is protected notwithstanding Condition 3 unless the breach is committed by the bank itself; the bank must notify the insurer of any increase of hazard as soon as it comes to its knowledge.",
@@ -18,10 +18,10 @@
   "topic": "Business interruption",
   "t": "A business has departments A, B and C with turnovers 100, 100 and 50 before loss. After a fire in A, turnovers are 50, 125 and 75 (total unchanged). With the Departmental Clause, the loss of turnover for the claim is",
   "o": [
-   "Nil, since total turnover is unchanged",
-   "100, the full turnover of department A",
+   "Nil, since the total turnover of the business is unchanged after the loss",
+   "100, the full turnover of department A for the period",
    "50, since the results of each department affected are considered separately",
-   "25, the net of increases and decreases"
+   "25, the net of the increases and decreases across all departments"
   ],
   "a": 2,
   "e": "Departmental clause: the reduction in turnover and ICW provisions apply separately to each affected department; without the clause the claim would be nil as total turnover was maintained.",
@@ -130,9 +130,9 @@
   "topic": "Policy period",
   "t": "An EAR proposal is received on 15 May, but the first consignment reached site on 1 May. The premium rate is charged",
   "o": [
-   "From the date of beginning of erection",
-   "From the date of payment of premium",
-   "From the date the proposal was received",
+   "From the date of beginning of erection work at the project site",
+   "From the date of payment of the premium by the principal",
+   "From the date the proposal was received by the insurer",
    "For the total project period commencing from the date of arrival of the first consignment"
   ],
   "a": 3,
@@ -158,10 +158,10 @@
   "topic": "Claims",
   "t": "Under machinery insurance, an item is treated as totally destroyed when:",
   "o": [
-   "It is more than 10 years old",
+   "It is more than 10 years old and spares are not available",
    "The repair cost equals or exceeds its actual value immediately before the accident",
-   "Repair takes more than 3 months",
-   "The insured says so"
+   "The repair of the item takes more than 3 months to complete",
+   "The insured declares in writing that the item is a total loss"
   ],
   "a": 1,
   "e": "Correct answer: The repair cost equals or exceeds its actual value immediately before the accident. Then the pre-accident value less salvage is paid.",
@@ -242,13 +242,13 @@
   "topic": "De-notification",
   "t": "With effect from 1 April 2021, which risks continue to be governed by the erstwhile AIFT 2001?",
   "o": [
-   "Risks (other than dwellings) where the total value at risk exceeds ₹50 crore at any one location",
+   "Risks (other than dwellings)",
    "Only petrochemical risks",
    "All risks with sum insured up to ₹5 crore",
    "All dwellings irrespective of sum insured"
   ],
   "a": 0,
-  "e": "IRDAI notification of 28 December 2020 de-notified the AIFT for dwellings (any SI) and other risks up to ₹50 crore per location from 1 April 2021; larger risks continue under AIFT until further notification.",
+  "e": "IRDAI notification of 28 December 2020 de-notified the AIFT for dwellings (any SI) and other risks up to ₹50 crore per location from 1 April 2021; larger risks continue under AIFT until further notification. Full answer: Risks (other than dwellings) where the total value at risk exceeds ₹50 crore at any one location.",
   "d": "m"
  },
  {
@@ -256,10 +256,10 @@
   "topic": "Rating",
   "t": "A factory rateable under Section IV stops all manufacturing and storage activity continuously for 45 days. The premium retention for the silent period is",
   "o": [
-   "The appropriate storage rate or the silent risk rate of ₹1.00‰, whichever is higher",
-   "Nil, as the risk is silent",
-   "50% of the manufacturing rate",
-   "The full manufacturing rate"
+   "The appropriate storage rate or the silent risk rate of ₹1.00‰",
+   "Nil, as the risk is silent and no premium is chargeable",
+   "50% of the manufacturing rate for the period of silence",
+   "The full manufacturing rate applicable before the stoppage"
   ],
   "a": 0,
   "e": "AIFT Rule 19: silent risk = no manufacturing/storage for 30 days or more; retention at storage rate or ₹1.00‰ whichever is higher; silent rates not allowed after a loss and no discounts apply.",
@@ -340,9 +340,9 @@
   "topic": "Industrial all risks",
   "t": "An IAR policy insured's loss is ₹50 lakh and under-insurance is found to be 12%. The under-insurance deduction is",
   "o": [
-   "₹7.5 lakh",
-   "₹6 lakh",
-   "₹1.5 lakh",
+   "₹7.5 lakh, being 15% of the loss amount",
+   "₹6 lakh, being 12% of the loss amount",
+   "₹1.5 lakh, being the excess of 12% over the 15% waiver",
    "Nil, as under-insurance up to 15% is waived"
   ],
   "a": 3,
@@ -356,11 +356,11 @@
   "o": [
    "Repair cost of the damaged equipment",
    "Cost of replacing damaged external data media",
-   "Cost of hiring substitute equipment, personnel expenses and transportation of materials",
+   "Cost of hiring substitute equipment",
    "Cost of regenerating lost data from back-up"
   ],
   "a": 2,
-  "e": "EEI has three sections: I material damage, II external data media (replacement of media and data from back-up), III increased cost of working (substitute equipment, personnel, transport).",
+  "e": "EEI has three sections: I material damage, II external data media (replacement of media and data from back-up), III increased cost of working (substitute equipment, personnel, transport). Full answer: Cost of hiring substitute equipment, personnel expenses and transportation of materials.",
   "d": "m"
  },
  {

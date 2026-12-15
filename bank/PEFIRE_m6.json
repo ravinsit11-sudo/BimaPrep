@@ -18,9 +18,9 @@
   "topic": "Machinery breakdown",
   "t": "A gear box of a mill is proposed for MBD cover on its own. The underwriter should",
   "o": [
-   "Accept it only on agreed value basis",
-   "Accept it as a stand-alone item",
-   "Decline it as a declined-list item",
+   "Accept it only on an agreed value basis",
+   "Accept it as a stand-alone item at the standard rate",
+   "Decline it, since gear boxes are on the declined list",
    "Require it to be insured together with the drive or the driven equipment"
   ],
   "a": 3,
@@ -104,7 +104,7 @@
   "o": [
    "Damage by heat from a fire in the neighbouring building",
    "Loss caused by the fire brigade's water used to put out the fire",
-   "Destruction by its own fermentation, natural heating or spontaneous combustion",
+   "Destruction by its own fermentation",
    "Property damaged while being removed from a burning building"
   ],
   "a": 2,
@@ -156,15 +156,15 @@
  {
   "n": 12,
   "topic": "Claims",
-  "t": "Assertion (A): Fire claims are settled on the basis of the proximate cause.\nReason (R): Where two causes operate, the one that is the active efficient cause setting the chain of events in motion is the proximate cause.",
+  "t": "Consider the following statements:\n(I) Fire claims are settled on the basis of the proximate cause.\n(II) Where two causes operate, the one that is the active efficient cause setting the chain of events in motion is the proximate cause.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Fire claims are settled on the basis of the proximate cause.\" – true; \"Where two causes operate, the one that is the active efficient cause setting the chain of events in motion is the proximate cause.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Fire claims are settled on the basis of the proximate cause.\" – true; \"Where two causes operate, the one that is the active efficient cause setting the chain of events in motion is the proximate cause.\" – true.",
   "d": "m"
  },
  {
@@ -172,13 +172,13 @@
   "topic": "Exclusions",
   "t": "The policy excess under SFSP for non-AOG perils is:",
   "o": [
-   "5% of the claim subject to a minimum of Rs 10,000",
+   "5% of the claim",
    "5% subject to a minimum of Rs 25,000",
    "1% of sum insured",
    "Rs 5,000 flat"
   ],
   "a": 0,
-  "e": "5% of each claim subject to minimum Rs 10,000; for AOG perils (STFI, subsidence/landslide) the minimum is Rs 25,000; no excess applies under Bharat Griha Raksha.",
+  "e": "5% of each claim subject to minimum Rs 10,000; for AOG perils (STFI, subsidence/landslide) the minimum is Rs 25,000; no excess applies under Bharat Griha Raksha. Full answer: 5% of the claim subject to a minimum of Rs 10,000.",
   "d": "e"
  },
  {
@@ -215,12 +215,12 @@
   "t": "Under contingent BI extension, the limit for named customers and suppliers is",
   "o": [
    "30 days of gross profit",
-   "20% of the BI sum insured/loss limit, restricted to FLEXA perils for overseas and FLEXA plus AOG for domestic",
+   "20% of the BI sum insured/loss limit",
    "17% of the BI SI for all perils",
    "10% of the BI SI, FLEXA perils only"
   ],
   "a": 1,
-  "e": "Contingent BI limits: named customers/suppliers 20%; unnamed Indian customers/suppliers 10% (FLEXA only, none overseas); public utilities 17%; prevention of access 30 days within 5 km for mega policies.",
+  "e": "Contingent BI limits: named customers/suppliers 20%; unnamed Indian customers/suppliers 10% (FLEXA only, none overseas); public utilities 17%; prevention of access 30 days within 5 km for mega policies. Full answer: 20% of the BI sum insured/loss limit, restricted to FLEXA perils for overseas and FLEXA plus AOG for domestic.",
   "d": "m"
  },
  {
@@ -257,12 +257,12 @@
   "t": "The Contract Price Insurance Clause can be attached only to a policy covering",
   "o": [
    "Stocks in process at the insured's factory",
-   "Imported goods sold but not delivered, where the sale contract is cancelled by reason of the insured perils",
+   "Imported goods sold but not delivered",
    "Goods of local manufacture held in a bonded warehouse",
    "Goods held in trust by a transporter"
   ],
   "a": 1,
-  "e": "The clause applies only to imported goods (not local manufacture); liability is based on contract price when the sale contract is cancelled wholly or partly due to loss by an insured peril.",
+  "e": "The clause applies only to imported goods (not local manufacture); liability is based on contract price when the sale contract is cancelled wholly or partly due to loss by an insured peril. Full answer: Imported goods sold but not delivered, where the sale contract is cancelled by reason of the insured perils.",
   "d": "e"
  },
  {
@@ -270,13 +270,13 @@
   "topic": "RIV vs MV",
   "t": "Under an RIV policy, if the insured does not carry out reinstatement within the stipulated period, the claim is settled",
   "o": [
-   "On market value basis (reinstatement value less depreciation)",
+   "On market value basis",
    "Not at all",
    "On reinstatement value basis in any case",
    "At 50% of the reinstatement value"
   ],
   "a": 0,
-  "e": "If reinstatement is not completed within 12 months (or extended period), no payment beyond the amount payable without the memorandum, i.e. market value (RIV − depreciation), is made.",
+  "e": "If reinstatement is not completed within 12 months (or extended period), no payment beyond the amount payable without the memorandum, i.e. market value (RIV − depreciation), is made. Full answer: On market value basis (reinstatement value less depreciation).",
   "d": "t"
  },
  {
@@ -327,12 +327,12 @@
   "t": "Under Bharat Griha Raksha, long-term policies are permitted up to",
   "o": [
    "15 years with 2% escalation",
-   "10 years, with escalation of 5% per year on the inception sum insured",
+   "10 years",
    "5 years with 10% escalation",
    "3 years without escalation"
   ],
   "a": 1,
-  "e": "BGR allows long-term policies up to 10 years with automatic escalation of 5% per year; inbuilt covers include loss of rent, alternative accommodation rent, 5% professional fees and 2% debris removal.",
+  "e": "BGR allows long-term policies up to 10 years with automatic escalation of 5% per year; inbuilt covers include loss of rent, alternative accommodation rent, 5% professional fees and 2% debris removal. Full answer: 10 years, with escalation of 5% per year on the inception sum insured.",
   "d": "e"
  },
  {
@@ -340,10 +340,10 @@
   "topic": "Maintenance cover",
   "t": "A contractor asks for maintenance visits cover three months after the EAR policy was issued, before completion. The request should be",
   "o": [
-   "Accepted at short-period premium",
+   "Accepted on payment of short-period premium for the balance period",
    "Declined, since maintenance covers can be granted only at inception",
-   "Accepted only if testing has not begun",
-   "Accepted at pro-rata premium"
+   "Accepted only if testing of the plant has not yet begun",
+   "Accepted on payment of pro-rata premium for the balance period"
   ],
   "a": 1,
   "e": "Maintenance visits cover and extended maintenance cover can be granted only at inception of the policy; no refund is allowed if cancelled after the maintenance period begins.",
@@ -354,13 +354,13 @@
   "topic": "EEI",
   "t": "A hospital's MRI machine suffers damage from a voltage surge caused by lightning striking the supply line. Under EEI the loss is:",
   "o": [
-   "Excluded – lightning",
-   "Covered – electrical damage from surge is an insured peril under EEI (unlike fire policy)",
-   "Covered only under the fire policy",
-   "Covered only under MBD"
+   "Excluded – damage by lightning is a fire policy peril",
+   "Covered – electrical damage from surge is an insured peril under EEI",
+   "Covered only under the fire policy as lightning damage",
+   "Covered only under the MBD policy as electrical breakdown"
   ],
   "a": 1,
-  "e": "EEI covers short circuit, over-voltage and similar electrical causes to electronic equipment; the fire policy excludes damage to the machine itself.",
+  "e": "EEI covers short circuit, over-voltage and similar electrical causes to electronic equipment; the fire policy excludes damage to the machine itself. Full answer: Covered – electrical damage from surge is an insured peril under EEI (unlike fire policy).",
   "d": "m"
  },
  {
@@ -382,10 +382,10 @@
   "topic": "Electronic equipment",
   "t": "In EEI, the term 'computer equipment' covers the entire system comprising",
   "o": [
-   "CPU and monitor only",
-   "Hardware excluding system software",
+   "CPU and monitor only, the peripherals being separate items",
+   "Hardware only, excluding system software of any kind",
    "CPU, keyboard, monitor, printers, stabilisers, UPS and system software",
-   "CPU, keyboard and monitor only"
+   "CPU, keyboard and monitor only, excluding UPS and stabilisers"
   ],
   "a": 2,
   "e": "The whole computer system including peripherals, stabilisers, UPS and pre-loaded system software is the insured 'equipment' under EEI.",
@@ -396,10 +396,10 @@
   "topic": "CMI",
   "t": "Comprehensive Machinery Insurance (CMI) offers:",
   "o": [
-   "Breakdown cover only",
-   "All-risks cover of a predominantly engineering nature including breakdown, fire, lightning, chemical explosion and natural perils for the entire plant",
-   "Only loss of profits",
-   "Only natural perils"
+   "Breakdown cover only for the whole plant",
+   "All-risks cover of a predominantly engineering nature including breakdown",
+   "Only loss of profits following breakdown of key machines",
+   "Only natural perils affecting the plant and machinery"
   ],
   "a": 1,
   "e": "Correct answer: All-risks cover of a predominantly engineering nature including breakdown, fire, lightning, chemical explosion and natural perils for the entire plant. Premium = MBD + MLOP rating plus fire/natural-peril extras for property and BI.",
@@ -411,9 +411,9 @@
   "t": "The Start-up Expenses add-on covers",
   "o": [
    "Start-up costs necessarily and reasonably incurred consequent upon a loss covered by the policy",
-   "Loss of profit during re-start",
-   "Cost of training new workers",
-   "Expenses of setting up a new business"
+   "Loss of profit during the period of re-starting the plant",
+   "Cost of training new workers after the loss",
+   "Expenses of setting up a new business after the loss"
   ],
   "a": 0,
   "e": "Start-up expenses extension (policy rate on specified SI) pays start-up costs following an insured loss; BSUS provides ₹1 lakh and BLUS ₹5 lakh inbuilt.",
@@ -439,12 +439,12 @@
   "t": "Condition 7 of the SFSP policy empowers the insurer, on the happening of loss, to",
   "o": [
    "Repudiate the claim if the insured obstructs the surveyor",
-   "Recover the premium for the unexpired period",
-   "Enter and take possession of the premises and deal with or sell the salvage, without being deemed to have accepted abandonment",
-   "Cancel the policy with immediate effect"
+   "Recover the premium for the unexpired period of the policy",
+   "Enter and take possession of the premises and deal with or sell the salvage",
+   "Cancel the policy with immediate effect from the date of loss"
   ],
   "a": 2,
-  "e": "Condition 7: insurer may enter the premises, take possession of and dispose of property; the insured cannot abandon property to the insurer. Obstruction forfeits benefits.",
+  "e": "Condition 7: insurer may enter the premises, take possession of and dispose of property; the insured cannot abandon property to the insurer. Obstruction forfeits benefits. Full answer: Enter and take possession of the premises and deal with or sell the salvage, without being deemed to have accepted abandonment.",
   "d": "m"
  },
  {
@@ -466,10 +466,10 @@
   "topic": "Project insurance",
   "t": "Delay in Start-Up (DSU) insurance is a",
   "o": [
-   "Operational-phase machinery cover",
+   "Operational-phase machinery cover for key plant",
    "Project-stage cover for financial loss from delayed commencement of operations",
-   "Liability cover for contractors",
-   "Marine transit cover"
+   "Liability cover for contractors executing the project",
+   "Marine transit cover for the project equipment"
   ],
   "a": 1,
   "e": "Delay in Start-Up (DSU) – also called Advance Loss of Profit – is bought by the principal during construction to cover the loss of anticipated profit (and continuing fixed costs, debt service) when commissioning is delayed by an insured material-damage loss under the CAR/EAR/MCE policy. It is a project-stage financial cover; Machinery Loss of Profit is its operational-phase counterpart, attaching to the Machinery Breakdown policy.",
@@ -480,10 +480,10 @@
   "topic": "Declaration policy",
   "t": "Under a declaration policy, monthly declarations may be based on",
   "o": [
-   "Book value at cost on any day",
+   "Book value at cost on any day of the month",
    "The closing stock on the last day of the month only",
    "The average of values at risk on each day of the month or the highest value at risk during the month",
-   "The opening stock of the month only"
+   "The opening stock on the first day of the month only"
   ],
   "a": 2,
   "e": "AIFT Rule 14(b): two modes – average of daily values at risk or highest value during the month; declaration due by the last day of the succeeding month.",
@@ -578,10 +578,10 @@
   "topic": "Period",
   "t": "A CAR policy is issued from 1 January but the first consignment arrives on 15 February and work begins on 20 February. Cover attaches from:",
   "o": [
-   "1 January",
+   "1 January, the date from which the policy was issued",
    "15 February – arrival of the first consignment",
-   "20 February – commencement of work",
-   "1 March"
+   "20 February, the date of commencement of work at site",
+   "1 March, the first day of the month following arrival"
   ],
   "a": 1,
   "e": "Cover starts on commencement of work or arrival of the first consignment at site, whichever is earlier, after unloading.",
@@ -592,9 +592,9 @@
   "topic": "Conditions",
   "t": "Under Condition 13 (Arbitration) of the SFSP policy, a dispute can be referred to arbitration only when",
   "o": [
-   "Both parties agree to waive court proceedings",
-   "The insurer has repudiated the claim",
-   "The claim exceeds ₹1 crore",
+   "Both parties agree in writing to waive court proceedings",
+   "The insurer has repudiated the claim in full",
+   "The claim amount in dispute exceeds ₹1 crore",
    "Liability is admitted and the dispute relates only to quantum"
   ],
   "a": 3,
@@ -606,13 +606,13 @@
   "topic": "Business interruption",
   "t": "Under a Fire LOP policy, increased cost of working is payable subject to",
   "o": [
-   "The time excess only",
-   "A maximum of the loss of gross profit thereby avoided, and under-insurance in the ratio of insured to total standing charges",
-   "A maximum of 10% of the sum insured",
+   "The time excess only, without any other limit",
+   "A maximum of the loss of gross profit thereby avoided",
+   "A maximum of 10% of the sum insured on gross profit",
    "No limit, provided it is reasonably incurred"
   ],
   "a": 1,
-  "e": "ICW is payable up to the amount of GP loss saved; it is subject to under-insurance (ICW × insured standing charges / total standing charges) and any savings in standing charges are deducted.",
+  "e": "ICW is payable up to the amount of GP loss saved; it is subject to under-insurance (ICW × insured standing charges / total standing charges) and any savings in standing charges are deducted. Full answer: A maximum of the loss of gross profit thereby avoided, and under-insurance in the ratio of insured to total standing charges.",
   "d": "m"
  },
  {
@@ -634,10 +634,10 @@
   "topic": "EEI",
   "t": "A bank's data centre server is destroyed; restoring the backed-up data costs Rs 5 lakh and running on a hired substitute for two weeks costs Rs 8 lakh extra. These are claimed under EEI:",
   "o": [
-   "Section 1 only",
-   "Section 2 (data media) Rs 5 lakh and Section 3 (ICOW) Rs 8 lakh subject to the time excess",
-   "Section 3 only",
-   "Not covered"
+   "Section 1 only, as material damage to the server",
+   "Section 2 (data media) Rs 5 lakh and Section 3 (ICOW) Rs 8 lakh",
+   "Section 3 only, as increased cost of working",
+   "Not covered, since data and hired equipment are excluded"
   ],
   "a": 1,
   "e": "Correct answer: Section 2 (data media) Rs 5 lakh and Section 3 (ICOW) Rs 8 lakh subject to the time excess. Section 1 pays the server replacement; Sections 2 and 3 need separate sums insured.",
@@ -660,15 +660,15 @@
  {
   "n": 48,
   "topic": "Deductibles",
-  "t": "Assertion (A): The deductible under a CAR policy for a Rs 3,000 crore dam project is 15 times the erstwhile tariff deductible.\nReason (R): Specialised risks such as dams attract 15 times the tariff deductible regardless of size, and the sum insured is also above Rs 2,500 crore.",
+  "t": "Consider the following statements:\n(I) The deductible under a CAR policy for a Rs 3,000 crore dam project is 15 times the erstwhile tariff deductible.\n(II) Specialised risks such as dams attract 15 times the tariff deductible regardless of size, and the sum insured is also above Rs 2,500 crore.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"The deductible under a CAR policy for a Rs 3,000 crore dam project is 15 times the erstwhile tariff deductible.\" – true; \"Specialised risks such as dams attract 15 times the tariff deductible regardless of size, and the sum insured is also above Rs 2,500 crore.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"The deductible under a CAR policy for a Rs 3,000 crore dam project is 15 times the erstwhile tariff deductible.\" – true; \"Specialised risks such as dams attract 15 times the tariff deductible regardless of size, and the sum insured is also above Rs 2,500 crore.\" – true.",
   "d": "m"
  },
  {

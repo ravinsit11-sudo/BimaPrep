@@ -7,10 +7,10 @@
    "At the time of effecting the insurance only",
    "Throughout the currency of the policy",
    "At the time of commencement of the voyage",
-   "At the time of the loss, though he need not be interested when the insurance is effected"
+   "At the time of the loss"
   ],
   "a": 3,
-  "e": "Section 8: the assured must be interested at the time of loss; a buyer who acquires interest after the goods are lost ('lost or not lost') may still recover unless he knew of the loss when insuring.",
+  "e": "Section 8: the assured must be interested at the time of loss; a buyer who acquires interest after the goods are lost ('lost or not lost') may still recover unless he knew of the loss when insuring. Full answer: At the time of the loss, though he need not be interested when the insurance is effected.",
   "d": "m"
  },
  {
@@ -33,10 +33,10 @@
   "topic": "Types of cargo policies",
   "t": "A seller's interest contingency policy",
   "o": [
-   "Can be assigned to the buyer along with the documents",
+   "Can be assigned to the buyer along with the shipping documents",
    "Cannot be assigned and its existence should not be disclosed to the buyer",
-   "Can be assigned only to the bankers",
-   "Can be assigned only to the carriers"
+   "Can be assigned only to the bankers financing the export",
+   "Can be assigned only to the carriers of the goods"
   ],
   "a": 1,
   "e": "Seller's contingency insurance protects the unpaid seller (FOB/CFR sales) when the buyer rejects damaged goods; it is a non-assignable, confidential cover so that the buyer is not encouraged to default.",
@@ -64,8 +64,8 @@
   "o": [
    "There is an implied warranty that the goods are seaworthy",
    "There is no implied warranty that the goods are seaworthy",
-   "Goods must be surveyed before loading",
-   "Goods must be classed"
+   "The goods must be surveyed before loading on the vessel",
+   "The goods must be classed by a recognised society"
   ],
   "a": 1,
   "e": "The implied warranty of seaworthiness applies to the ship (voyage policy at commencement), not to goods; but the insurer is not liable for loss from unseaworthiness where the assured is privy (ICC cl. 5).",
@@ -178,13 +178,13 @@
   "topic": "Duration – unloading at consignee",
   "t": "On arrival at the consignee's premises the trailer waited for de-stuffing; while unloading, the cargo was dropped and damaged. The claim is:",
   "o": [
-   "Not payable, as the transit had ended on arrival",
-   "Payable – cover continues until completion of unloading at the final warehouse, so damage during unloading is within the policy (where loading/unloading risks are covered under the terms)",
-   "Payable only against the stevedores",
-   "Payable only if a surveyor was present"
+   "Not payable, as the transit had ended on arrival at the premises",
+   "Payable – cover continues until completion of unloading at the final warehouse",
+   "Payable only against the stevedores who handled the goods",
+   "Payable only if a surveyor was present during de-stuffing"
   ],
   "a": 1,
-  "e": "Clause 8 ends cover on \"completion of unloading\" at the destination warehouse, so unloading itself is inside the period. Under ICC (A) the dropping is an accidental cause; under ITC (B) or (C) the assured needs loading/unloading cover expressly included. Prompt notice to the carrier and a joint survey protect recovery rights.",
+  "e": "Clause 8 ends cover on \"completion of unloading\" at the destination warehouse, so unloading itself is inside the period. Under ICC (A) the dropping is an accidental cause; under ITC (B) or (C) the assured needs loading/unloading cover expressly included. Prompt notice to the carrier and a joint survey protect recovery rights. Full answer: Payable – cover continues until completion of unloading at the final warehouse, so damage during unloading is within the policy (where loading/unloading risks are covered under the terms).",
   "d": "t"
  },
  {
@@ -220,15 +220,15 @@
  {
   "n": 16,
   "topic": "GA",
-  "t": "Assertion (A): Cargo sacrificed in general average contributes to the GA on its made-good value.\nReason (R): Otherwise the sacrificed interest would be better off than the interests that were saved and bear the loss.",
+  "t": "Consider the following statements:\n(I) Cargo sacrificed in general average contributes to the GA on its made-good value.\n(II) Otherwise the sacrificed interest would be better off than the interests that were saved and bear the loss.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Cargo sacrificed in general average contributes to the GA on its made-good value.\" – true; \"Otherwise the sacrificed interest would be better off than the interests that were saved and bear the loss.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Cargo sacrificed in general average contributes to the GA on its made-good value.\" – true; \"Otherwise the sacrificed interest would be better off than the interests that were saved and bear the loss.\" – true.",
   "d": "m"
  },
  {
@@ -294,13 +294,13 @@
   "topic": "Aviation – ingestion damage",
   "t": "Damage to a jet engine from ingesting a bird or foreign object (FOD) is treated under the hull policy as:",
   "o": [
-   "Mechanical breakdown and excluded",
-   "Accidental damage covered under hull all risks, subject to the deductible, since the cause is external and fortuitous",
-   "War risk",
-   "Wear and tear"
+   "Mechanical breakdown of the engine and therefore excluded",
+   "Accidental damage covered under hull all risks",
+   "A war risk to be covered under the hull war policy",
+   "Wear and tear of the engine and therefore excluded"
   ],
   "a": 1,
-  "e": "FOD and bird strike are external accidental causes, unlike internal mechanical failure. Insurers may apply an \"ingestion clause\" treating each engine event as a separate deductible, so that a flock of birds damaging two engines attracts two deductibles. Claims are frequent and are a major driver of hull deductibles.",
+  "e": "FOD and bird strike are external accidental causes, unlike internal mechanical failure. Insurers may apply an \"ingestion clause\" treating each engine event as a separate deductible, so that a flock of birds damaging two engines attracts two deductibles. Claims are frequent and are a major driver of hull deductibles. Full answer: Accidental damage covered under hull all risks, subject to the deductible, since the cause is external and fortuitous.",
   "d": "t"
  },
  {
@@ -352,10 +352,10 @@
   "topic": "Claims documents",
   "t": "Which document evidences loss of cargo overboard during loading or unloading operations?",
   "o": [
-   "Bill of entry",
-   "Note of protest by the master",
+   "Bill of entry filed with the customs authorities",
+   "Note of protest sworn by the master of the vessel",
    "L.O.B. (Lost Overboard) certificate",
-   "Draft survey report"
+   "Draft survey report prepared at the port of discharge"
   ],
   "a": 2,
   "e": "The LOB certificate issued by the port/stevedores/ship confirms packages lost overboard during handling (sling loss) and supports claims under ICC (A)/(B).",
@@ -367,12 +367,12 @@
   "t": "The difference between a marine open policy and an open cover is that:",
   "o": [
    "They are identical",
-   "An open policy is a stamped, legally enforceable policy for an agreed sum insured, declared against as shipments are made; an open cover is an agreement to insure declared shipments within limits, under which certificates or policies are issued for each declaration",
+   "An open policy is a stamped",
    "Open cover is for imports only",
    "Open policy is for one shipment"
   ],
   "a": 1,
-  "e": "Both automate regular shipments. The open policy (common for inland transits) is issued for a sum insured that reduces as declarations are made and is renewed when exhausted; the open cover is typically annual, for exports and imports, with per-bottom and per-location limits, and each shipment gets its own certificate for the bank. Both require declaration of all shipments – good faith continues.",
+  "e": "Both automate regular shipments. The open policy (common for inland transits) is issued for a sum insured that reduces as declarations are made and is renewed when exhausted; the open cover is typically annual, for exports and imports, with per-bottom and per-location limits, and each shipment gets its own certificate for the bank. Both require declaration of all shipments – good faith continues. Full answer: An open policy is a stamped, legally enforceable policy for an agreed sum insured, declared against as shipments are made; an open cover is an agreement to insure declared shipments within limits, under which certificates or policies are issued for each declaration.",
   "d": "e"
  },
  {
@@ -394,10 +394,10 @@
   "topic": "Marine Insurance Act & principles",
   "t": "The duty of utmost good faith in marine insurance requires the assured to disclose",
   "o": [
-   "Only facts specifically asked for in the proposal",
+   "Only the facts specifically asked for in the proposal form",
    "Every material circumstance known to him which would influence a prudent insurer in fixing the premium or deciding to accept the risk",
-   "Only facts relating to previous claims",
-   "Only the value of the goods"
+   "Only the facts relating to previous claims and losses",
+   "Only the value of the goods and the voyage"
   ],
   "a": 1,
   "e": "Sections 19-20 of the MIA 1963: non-disclosure of a material circumstance entitles the insurer to avoid the contract; the assured is deemed to know what he ought to know in the ordinary course of business.",
@@ -540,13 +540,13 @@
   "topic": "Claims documents",
   "t": "For an overseas cargo claim where the loss occurs abroad, surveys and settlements are usually handled through",
   "o": [
-   "The claim settling agent named in the policy/certificate (e.g. Lloyd's agent) at the destination",
-   "The Indian consulate",
-   "The carrier's local office",
-   "The buyer's bank"
+   "The claim settling agent named in the policy/certificate",
+   "The Indian consulate in the country of destination",
+   "The carrier's local office at the port of discharge",
+   "The buyer's bank that opened the letter of credit"
   ],
   "a": 0,
-  "e": "Open covers for exports name overseas settling agents who survey, settle in foreign currency up to authorised limits and pursue recoveries on the insurer's behalf.",
+  "e": "Open covers for exports name overseas settling agents who survey, settle in foreign currency up to authorised limits and pursue recoveries on the insurer's behalf. Full answer: The claim settling agent named in the policy/certificate (e.g. Lloyd's agent) at the destination.",
   "d": "m"
  },
  {
@@ -555,9 +555,9 @@
   "t": "Under the ICC, loss, damage or expense caused by delay is",
   "o": [
    "Excluded even when the delay is caused by an insured peril",
-   "Covered to the full extent",
+   "Covered to the full extent of the loss suffered",
    "Covered only if the delay arises from an insured peril",
-   "Covered on payment of additional premium"
+   "Covered on payment of an additional premium"
   ],
   "a": 0,
   "e": "Clause 4.5 excludes loss proximately caused by delay 'even though the delay be caused by a risk insured against' (except expenses payable under the GA clause).",
@@ -627,7 +627,7 @@
   "t": "'Negligent entrustment' makes a lessor liable when:",
   "o": [
    "The aircraft is overdue for maintenance",
-   "It gives an aircraft (a dangerous instrumentality) to an operator it knew or should have known was not competent to operate it safely",
+   "It gives an aircraft",
    "The lessee defaults on rent",
    "The aircraft is wet-leased"
   ],
@@ -671,26 +671,26 @@
   "t": "Which of the following parties has an insurable interest in an aircraft?",
   "o": [
    "Only the pilot",
-   "The owner, the lessor or financier with a security interest, the operator or lessee responsible for it, and the repairer while it is in their custody",
+   "The owner",
    "Only the passengers",
    "The airport only"
   ],
   "a": 1,
-  "e": "Interest follows ownership, financial exposure and responsibility. Modern airliners are mostly leased, so owner-lessors and financiers are named as additional insureds and loss payees, the operator insures as the party in possession and liable to third parties, and MRO workshops carry hangar-keepers' cover for aircraft in their care.",
+  "e": "Interest follows ownership, financial exposure and responsibility. Modern airliners are mostly leased, so owner-lessors and financiers are named as additional insureds and loss payees, the operator insures as the party in possession and liable to third parties, and MRO workshops carry hangar-keepers' cover for aircraft in their care. Full answer: The owner, the lessor or financier with a security interest, the operator or lessee responsible for it, and the repairer while it is in their custody.",
   "d": "m"
  },
  {
   "n": 48,
   "topic": "AVN 1C",
-  "t": "Assertion (A): AVN 1C is designed primarily for airline operations.\nReason (R): AVN 1C has three sections – hull, third-party liability and passenger liability.",
+  "t": "Consider the following statements:\n(I) AVN 1C is designed primarily for airline operations.\n(II) AVN 1C has three sections – hull, third-party liability and passenger liability.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false – it caters to general aviation; R is true. In short: \"AVN 1C is designed primarily for airline operations.\" – false; \"AVN 1C has three sections – hull, third-party liability and passenger liability.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false – it caters to general aviation; statement II is true. In short: \"AVN 1C is designed primarily for airline operations.\" – false; \"AVN 1C has three sections – hull, third-party liability and passenger liability.\" – true.",
   "d": "m"
  },
  {
@@ -699,12 +699,12 @@
   "t": "The Indian classification society for ships is",
   "o": [
    "Lloyd's Register of Shipping",
-   "Indian Register of Shipping (IRS)",
+   "Indian Register of Shipping",
    "Bureau Veritas",
    "Det Norske Veritas"
   ],
   "a": 1,
-  "e": "The Indian Register of Shipping, a member of IACS, classifies Indian vessels; hull underwriters insist on class with an IACS member society and automatic termination applies on loss of class.",
+  "e": "The Indian Register of Shipping, a member of IACS, classifies Indian vessels; hull underwriters insist on class with an IACS member society and automatic termination applies on loss of class. Full answer: Indian Register of Shipping (IRS).",
   "d": "e"
  },
  {

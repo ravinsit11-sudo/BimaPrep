@@ -5,9 +5,9 @@
   "t": "Under Section 64VB of the Insurance Act, 1938, an insurer may assume a risk only when:",
   "o": [
    "The premium is received in advance or guaranteed to be paid in the prescribed manner",
-   "The proposal form is signed by the proposer",
-   "The policy document has been issued",
-   "The agent has collected the premium cheque"
+   "The proposal form is signed by the proposer and the agent",
+   "The policy document has been issued to the proposer",
+   "The agent has collected the premium cheque from the proposer"
   ],
   "a": 0,
   "e": "Section 64VB prohibits assumption of risk unless the premium is received in advance or is guaranteed/deposited as prescribed.",
@@ -72,14 +72,14 @@
  {
   "n": 6,
   "topic": "Trojan",
-  "t": "Assertion (A): A Trojan horse spreads by injecting itself into other files.\nReason (R): Trojans appear to perform a desirable function while facilitating unauthorised access.",
+  "t": "Consider the following statements:\n(I) A Trojan horse spreads by injecting itself into other files.\n(II) Trojans appear to perform a desirable function while facilitating unauthorised access.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. Trojans do not self-replicate or inject into files (that is a virus); A false, R true. In short: \"A Trojan horse spreads by injecting itself into other files.\" – false; \"Trojans appear to perform a desirable function while facilitating unauthorised access.\" – true.",
   "d": "m"
  },
@@ -188,11 +188,11 @@
   "o": [
    "Can be sanctioned with Board approval only",
    "Can be sanctioned up to ₹2 crore",
-   "Cannot be sanctioned in full, as aggregate loans would exceed ₹1 crore",
+   "Cannot be sanctioned in full",
    "Can be sanctioned as housing loans are outside the cap"
   ],
   "a": 2,
-  "e": "Aggregate loans to an employee cannot exceed ₹1 crore; 95 + 10 = ₹1.05 crore breaches the limit. Concept: IRDAI restricts loans to full-time employees of insurers so that policyholders' funds are not diverted: the aggregate of loans to an employee is capped at ₹1 crore and linked to fixed remuneration, only specified purposes (housing, vehicle, festival advance and the like) are permitted, and such loans are inadmissible assets for solvency. Loans to directors and KMP need board and regulatory approval.",
+  "e": "Aggregate loans to an employee cannot exceed ₹1 crore; 95 + 10 = ₹1.05 crore breaches the limit. Concept: IRDAI restricts loans to full-time employees of insurers so that policyholders' funds are not diverted: the aggregate of loans to an employee is capped at ₹1 crore and linked to fixed remuneration, only specified purposes (housing, vehicle, festival advance and the like) are permitted, and such loans are inadmissible assets for solvency. Loans to directors and KMP need board and regulatory approval. Full answer: Cannot be sanctioned in full, as aggregate loans would exceed ₹1 crore.",
   "d": "m"
  },
  {
@@ -243,12 +243,12 @@
   "t": "Accounting Standards notified under the Companies Act, 2013 apply to general insurers:",
   "o": [
    "In full without any modification",
-   "To the extent applicable, with specific modifications to AS 3, AS 13 and AS 17",
+   "To the extent applicable",
    "Only if the insurer is listed",
    "Only to the shareholders' account"
   ],
   "a": 1,
-  "e": "AS apply to insurers to the extent applicable, except that AS 3 is direct-method only, AS 13 does not apply and AS 17 applies to all.",
+  "e": "AS apply to insurers to the extent applicable, except that AS 3 is direct-method only, AS 13 does not apply and AS 17 applies to all. Full answer: To the extent applicable, with specific modifications to AS 3, AS 13 and AS 17.",
   "d": "m"
  },
  {
@@ -368,10 +368,10 @@
   "topic": "Principles",
   "t": "Non-disclosure of a material fact by the proposer makes the contract:",
   "o": [
-   "Void ab initio",
+   "Void ab initio without any option to the insurer",
    "Voidable at the option of the insurer",
-   "Illegal",
-   "Automatically continued on revised terms"
+   "Illegal and unenforceable by either party",
+   "Automatically continued on revised terms with loading"
   ],
   "a": 1,
   "e": "★ Core fact (asked across III papers). Breach of utmost good faith renders the contract voidable, not void; the insurer may elect to avoid it (subject to Section 45 for life).",
@@ -396,10 +396,10 @@
   "topic": "Capital of Insurers",
   "t": "'Other forms of capital' that an insurer may issue under the 2024 Registration and Capital Structure regulations are:",
   "o": [
-   "Bonus shares and rights shares",
-   "Equity shares and debentures",
+   "Bonus shares and rights shares issued to members",
+   "Equity shares and convertible debentures",
    "Preference share capital and subordinated debt",
-   "Commercial paper and fixed deposits"
+   "Commercial paper and fixed deposits with banks"
   ],
   "a": 2,
   "e": "Insurers may raise funds through preference share capital and subordinated debt. Concept: analytical ratios summarise an insurer's health. The combined ratio = incurred claims ratio (net incurred claims ÷ net earned premium) + expense ratio (expenses of management including net commission ÷ net written premium); above 100% means an underwriting loss that must be covered by investment income. Other ratios include net retention, net earnings (PAT ÷ net premium), technical reserves to net premium, return on net worth and debt-equity. IRDAI requires these to be disclosed in the annual accounts.",

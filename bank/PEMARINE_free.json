@@ -4,10 +4,10 @@
   "topic": "Principles",
   "t": "Non-disclosure of a material fact by the proposer makes the contract:",
   "o": [
-   "Void ab initio",
+   "Void ab initio without any option to the insurer",
    "Voidable at the option of the insurer",
-   "Illegal",
-   "Automatically continued on revised terms"
+   "Illegal and unenforceable by either party",
+   "Automatically continued on revised terms with loading"
   ],
   "a": 1,
   "e": "★ Core fact (asked across III papers). Breach of utmost good faith renders the contract voidable, not void; the insurer may elect to avoid it (subject to Section 45 for life).",
@@ -116,13 +116,13 @@
   "topic": "ICC duration",
   "t": "Imported goods insured under ICC (A) were discharged at the Indian port but, owing to the importer's delay in clearance, lay in the port warehouse for 75 days before being destroyed by fire. The claim is",
   "o": [
-   "Not payable, since cover terminated on expiry of 60 days after completion of discharge",
+   "Not payable",
    "Payable, since the goods had not yet reached the final warehouse",
    "Payable, since fire is a named peril",
    "Payable subject to an additional premium for the delay"
   ],
   "a": 0,
-  "e": "Under the Duration clause (clause 8) the insurance ends on delivery to the final warehouse, on use for storage other than in the ordinary course of transit, or on expiry of 60 days after completion of discharge at the final port, whichever first occurs.",
+  "e": "Under the Duration clause (clause 8) the insurance ends on delivery to the final warehouse, on use for storage other than in the ordinary course of transit, or on expiry of 60 days after completion of discharge at the final port, whichever first occurs. Full answer: Not payable, since cover terminated on expiry of 60 days after completion of discharge.",
   "d": "m"
  },
  {
@@ -144,8 +144,8 @@
   "topic": "Institute clauses & trade clauses",
   "t": "A new machine insured for ₹50 lakh under ICC (A) with the Institute Replacement Clause arrives with one component damaged. The component costs ₹2 lakh and ₹30,000 is needed to forward and refit it. The insurer is liable for",
   "o": [
-   "₹50 lakh as the machine cannot be used",
-   "₹2 lakh for the part only",
+   "₹50 lakh, as the machine cannot be used without the part",
+   "₹2 lakh for the cost of the part only, without charges",
    "₹2,30,000 (cost of the part plus forwarding and refitting charges) and not the whole machine value",
    "₹2,30,000 less depreciation for the age of the machine"
   ],
@@ -174,11 +174,11 @@
   "o": [
    "Remotely connected with an insured peril",
    "Caused by delay arising from an insured peril",
-   "Proximately caused by a peril insured against, but not for any loss not proximately so caused",
+   "Proximately caused by a peril insured against",
    "Caused by wilful misconduct of the assured"
   ],
   "a": 2,
-  "e": "Section 57 codifies the doctrine of proximate cause: the dominant, effective cause determines liability; losses from delay, wear and tear and wilful misconduct are excluded unless the policy provides otherwise.",
+  "e": "Section 57 codifies the doctrine of proximate cause: the dominant, effective cause determines liability; losses from delay, wear and tear and wilful misconduct are excluded unless the policy provides otherwise. Full answer: Proximately caused by a peril insured against, but not for any loss not proximately so caused.",
   "d": "m"
  },
  {
@@ -242,9 +242,9 @@
   "topic": "Marine hull",
   "t": "Which of the following is a peril insured under clause 6.1 of ITC Hulls without the due diligence proviso?",
   "o": [
-   "Negligence of repairers",
-   "Latent defect in the machinery",
-   "Barratry of master and crew",
+   "Negligence of repairers who are not the assured",
+   "Latent defect in the machinery or hull of the vessel",
+   "Barratry of the master, officers and crew",
    "Violent theft by persons from outside the vessel"
   ],
   "a": 3,
@@ -300,8 +300,8 @@
   "o": [
    "The 60-day period after discharge was reduced to 30 days",
    "The word 'servants' was replaced by 'employees' and the term 'goods' by 'subject-matter insured'",
-   "ICC (C) was widened to include earthquake",
-   "War risks were included in ICC (A)"
+   "ICC (C) was widened to include earthquake and volcanic eruption",
+   "War risks were included within the scope of ICC (A)"
   ],
   "a": 1,
   "e": "The 2009 revision modernised the wording (employees, subject-matter insured), advanced the attachment of transit to first movement for loading, narrowed the unseaworthiness and insolvency exclusions and added the terrorism motive clause.",
@@ -312,13 +312,13 @@
   "topic": "War & SRCC",
   "t": "Under the Termination of Transit Clause (Terrorism) 2009, cover against terrorism is available",
   "o": [
-   "Only while the goods are in the ordinary course of transit, not during storage",
-   "Both during transit and during storage at destination",
-   "Only during storage at destination",
-   "Not at all"
+   "Only while the goods are in the ordinary course of transit",
+   "Both during the transit and during storage at destination",
+   "Only during storage at the destination warehouse",
+   "Not at all under any of the cargo clauses"
   ],
   "a": 0,
-  "e": "The clause restricts strikes/terrorism cover to the ordinary course of transit and terminates it on arrival at the final warehouse or on expiry of the stated days, excluding storage.",
+  "e": "The clause restricts strikes/terrorism cover to the ordinary course of transit and terminates it on arrival at the final warehouse or on expiry of the stated days, excluding storage. Full answer: Only while the goods are in the ordinary course of transit, not during storage.",
   "d": "m"
  },
  {
@@ -369,9 +369,9 @@
   "t": "Under clause 7 of ICC 2009, loss caused by any person acting from a political, ideological or religious motive is",
   "o": [
    "Excluded from the cargo clauses and insurable only under the Institute Strikes Clauses",
-   "Covered under ICC (A) only",
-   "Covered under all three sets of clauses",
-   "Covered under the Institute War Clauses"
+   "Covered under ICC (A) only as an all-risks peril",
+   "Covered under all three sets of Institute Cargo Clauses",
+   "Covered under the Institute War Clauses (Cargo)"
   ],
   "a": 0,
   "e": "Clause 7.4 was added in 2009 to exclude such acts along with terrorism (7.3); both are bought back under the Institute Strikes Clauses (Cargo) 2009.",

@@ -18,13 +18,13 @@
   "topic": "Marine hull",
   "t": "A Builders' Risks policy covers the vessel",
   "o": [
-   "Only during sea trials",
-   "Only after delivery for the first 12 months",
-   "Only while on the slipway",
-   "From laying of the keel through construction, launching and trials until delivery to the owner"
+   "Only during the sea trials of the vessel",
+   "Only after delivery for the first 12 months of operation",
+   "Only while the vessel is on the slipway",
+   "From laying of the keel through construction"
   ],
   "a": 3,
-  "e": "Builders' risks (Institute Clauses for Builders' Risks) are issued to the shipyard for the construction period, often exceeding 12 months, including launching and trial trips.",
+  "e": "Builders' risks (Institute Clauses for Builders' Risks) are issued to the shipyard for the construction period, often exceeding 12 months, including launching and trial trips. Full answer: From laying of the keel through construction, launching and trials until delivery to the owner.",
   "d": "e"
  },
  {
@@ -62,13 +62,13 @@
   "topic": "Aviation – unairworthiness",
   "t": "A loss occurring when an aircraft is flown without a valid Certificate of Airworthiness is:",
   "o": [
-   "Covered in full",
-   "Excluded – flying in breach of airworthiness and regulatory requirements (with the insured's knowledge or consent) is excluded under the policy conditions",
-   "Covered at 50%",
-   "Covered if the pilot was unaware"
+   "Covered in full under the hull all-risks policy",
+   "Excluded – flying in breach of airworthiness and regulatory requirements",
+   "Covered at 50% as a non-standard settlement",
+   "Covered if the pilot was unaware of the lapse of the certificate"
   ],
   "a": 1,
-  "e": "The Certificate of Airworthiness evidences that the aircraft meets DGCA standards; flying without it, or outside the limits of the Flight Manual, or with an unlicensed crew, breaches policy conditions. The exclusion typically requires knowledge or consent of the insured or its management, so that a pilot's unauthorised act does not defeat the owner's claim.",
+  "e": "The Certificate of Airworthiness evidences that the aircraft meets DGCA standards; flying without it, or outside the limits of the Flight Manual, or with an unlicensed crew, breaches policy conditions. The exclusion typically requires knowledge or consent of the insured or its management, so that a pilot's unauthorised act does not defeat the owner's claim. Full answer: Excluded – flying in breach of airworthiness and regulatory requirements (with the insured's knowledge or consent) is excluded under the policy conditions.",
   "d": "m"
  },
  {
@@ -122,9 +122,9 @@
   "t": "Under clause 7 of ICC 2009, loss caused by any person acting from a political, ideological or religious motive is",
   "o": [
    "Excluded from the cargo clauses and insurable only under the Institute Strikes Clauses",
-   "Covered under ICC (A) only",
-   "Covered under all three sets of clauses",
-   "Covered under the Institute War Clauses"
+   "Covered under ICC (A) only as an all-risks peril",
+   "Covered under all three sets of Institute Cargo Clauses",
+   "Covered under the Institute War Clauses (Cargo)"
   ],
   "a": 0,
   "e": "Clause 7.4 was added in 2009 to exclude such acts along with terrorism (7.3); both are bought back under the Institute Strikes Clauses (Cargo) 2009.",
@@ -135,7 +135,7 @@
   "topic": "Hull & vessels",
   "t": "What types of shipping bills are commonly used?",
   "o": [
-   "Duty free shipping bills, Dutiable shipping bill, Shipping bill under Duty draw back, Ex-Bond shipping bills",
+   "Duty free shipping bills",
    "Import duty/Cess, Entitlement to duty draw back, Free of duty/cess, Re- import of goods",
    "Export duty/Cess , Entitlement to duty draw back, Free of duty/cess",
    "Export duty/Cess, Free of duty/Cess, Re-import of goods",
@@ -237,8 +237,8 @@
   "topic": "Institute clauses & trade clauses",
   "t": "A new machine insured for ₹50 lakh under ICC (A) with the Institute Replacement Clause arrives with one component damaged. The component costs ₹2 lakh and ₹30,000 is needed to forward and refit it. The insurer is liable for",
   "o": [
-   "₹50 lakh as the machine cannot be used",
-   "₹2 lakh for the part only",
+   "₹50 lakh, as the machine cannot be used without the part",
+   "₹2 lakh for the cost of the part only, without charges",
    "₹2,30,000 (cost of the part plus forwarding and refitting charges) and not the whole machine value",
    "₹2,30,000 less depreciation for the age of the machine"
   ],
@@ -297,7 +297,7 @@
   "o": [
    "To open the packages upon receipt of the consignment to ascertain the extent of damage for lodging claim on the carrier",
    "To intimate the Steamer Company for necessary survey of the consignment in presence of the Insured's representative",
-   "To arrange for joint survey with the master of the vessel or the local steamer agent immediately upon receipt of the consignment in damaged condition or within 3 days of the landing of the goods, if damage is not immediately identified",
+   "To arrange for joint survey with the master of the vessel or the local steamer agent immediately upon receipt of the consignment in damaged condition or within 3 days of the landing of the goods",
    "To initiate legal proceedings against the Carriers within the limitation period",
    "To submit all the shipping documents to the Shipping Company within 5 days of landing"
   ],
@@ -310,10 +310,10 @@
   "topic": "Incoterms – CIF insurance",
   "t": "Under a CIF sale, the seller must arrange cargo insurance for the buyer's benefit with minimum cover of:",
   "o": [
-   "Institute Cargo Clauses (A)",
+   "Institute Cargo Clauses (A) for 110% of the contract value",
    "Institute Cargo Clauses (C) (or equivalent) for 110% of the contract value, unless the parties agree higher cover",
-   "War risks only",
-   "No insurance is required"
+   "War risks only for the contract value",
+   "No insurance is required to be arranged by the seller"
   ],
   "a": 1,
   "e": "Incoterms 2020 kept CIF's minimum at ICC (C) – the narrowest named-perils cover – for 110% of the CIF value, while raising the minimum for CIP (the multimodal equivalent) to ICC (A). Buyers who want all-risks protection under CIF must negotiate it or buy a difference-in-conditions policy.",
@@ -415,10 +415,10 @@
    "Damage caused by strikers or locked-out workmen",
    "Damage caused by rioters",
    "Loss caused by an act of terrorism",
-   "Loss arising from the absence, shortage or withholding of labour resulting from a strike"
+   "Loss arising from the absence"
   ],
   "a": 3,
-  "e": "Strikes clauses cover physical damage by strikers, locked-out workmen, rioters and terrorists, but not the consequential loss of the strike itself (e.g. goods deteriorating because labour is unavailable).",
+  "e": "Strikes clauses cover physical damage by strikers, locked-out workmen, rioters and terrorists, but not the consequential loss of the strike itself (e.g. goods deteriorating because labour is unavailable). Full answer: Loss arising from the absence, shortage or withholding of labour resulting from a strike.",
   "d": "e"
  },
  {
@@ -513,29 +513,29 @@
  {
   "n": 36,
   "topic": "Incoterms",
-  "t": "Assertion (A): Under CIF the buyer should still check the policy terms even though the seller arranges insurance.\nReason (R): The seller's obligation under CIF is only minimum cover (ICC (C)) for 110% of the contract value.",
+  "t": "Consider the following statements:\n(I) Under CIF the buyer should still check the policy terms even though the seller arranges insurance.\n(II) The seller's obligation under CIF is only minimum cover (ICC (C)) for 110% of the contract value.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Under CIF the buyer should still check the policy terms even though the seller arranges insurance.\" – true; \"The seller's obligation under CIF is only minimum cover (ICC (C)) for 110% of the contract value.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Under CIF the buyer should still check the policy terms even though the seller arranges insurance.\" – true; \"The seller's obligation under CIF is only minimum cover (ICC (C)) for 110% of the contract value.\" – true.",
   "d": "m"
  },
  {
   "n": 37,
   "topic": "ITC clauses",
-  "t": "Assertion (A): The 3/4ths collision liability clause pays the assured's liability for the death of a passenger on the other vessel.\nReason (R): Loss of life, injury and illness are excluded under the collision clause and covered by P&I.",
+  "t": "Consider the following statements:\n(I) The 3/4ths collision liability clause pays the assured's liability for the death of a passenger on the other vessel.\n(II) Loss of life, injury and illness are excluded under the collision clause and covered by P&I.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"The 3/4ths collision liability clause pays the assured's liability for the death of a passenger on the other vessel.\" – false; \"Loss of life, injury and illness are excluded under the collision clause and covered by P&I.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"The 3/4ths collision liability clause pays the assured's liability for the death of a passenger on the other vessel.\" – false; \"Loss of life, injury and illness are excluded under the collision clause and covered by P&I.\" – true.",
   "d": "m"
  },
  {
@@ -545,7 +545,7 @@
   "o": [
    "Take delivery and inform the insurer within 30 days",
    "Obtain a non-delivery/shortage certificate from the carrier and lodge a monetary claim on the carrier within the time limit",
-   "Sell the remaining goods to minimise loss",
+   "Sell the remaining goods immediately to minimise the loss",
    "Wait for the insurer's surveyor and refuse to accept the goods"
   ],
   "a": 1,
@@ -572,7 +572,7 @@
   "t": "DGCA requires TCAS on an aircraft having maximum certified take-off mass of:",
   "o": [
    "2,500 kg and above",
-   "5,700 kg and above (or >463 km/h with >30 seats, or payload >3 tonnes)",
+   "5,700 kg and above",
    "10,000 kg and above",
    "Any aircraft with 10 seats"
   ],
@@ -614,10 +614,10 @@
   "topic": "Marine Insurance Act & principles",
   "t": "Particular average means",
   "o": [
-   "Any expense incurred to prevent a loss",
+   "Any expense incurred to prevent or minimise a loss",
    "A partial loss of the subject-matter caused by an insured peril which is not a general average loss",
-   "A total loss of part of the cargo",
-   "A loss to be shared by all interests in the voyage"
+   "A total loss of a part of the cargo insured",
+   "A loss to be shared by all the interests in the voyage"
   ],
   "a": 1,
   "e": "Section 66 (MIA 1963): a particular average loss is a partial loss proximately caused by an insured peril and not a GA loss; particular charges are not included in particular average.",
@@ -643,13 +643,13 @@
   "topic": "Aviation – deductibles",
   "t": "Hull deductibles in airline policies are:",
   "o": [
-   "Nil",
-   "Substantial fixed amounts per aircraft type (often hundreds of thousands of US dollars for jets), applying to partial losses but not to total losses, with a separate deductible buy-back insurance available",
-   "1% of value for all aircraft",
-   "Applicable only to war risks"
+   "Nil for all airlines irrespective of fleet size",
+   "Substantial fixed amounts per aircraft type",
+   "1% of the agreed value for all types of aircraft",
+   "Applicable only to war risks and not to all risks"
   ],
   "a": 1,
-  "e": "High deductibles keep attritional losses (bird strikes, ground handling damage, hard landings) with the operator and reduce premium. Airlines often buy a separate deductible insurance in a different market to smooth those costs. Deductibles do not apply to total losses, which are paid at agreed value.",
+  "e": "High deductibles keep attritional losses (bird strikes, ground handling damage, hard landings) with the operator and reduce premium. Airlines often buy a separate deductible insurance in a different market to smooth those costs. Deductibles do not apply to total losses, which are paid at agreed value. Full answer: Substantial fixed amounts per aircraft type (often hundreds of thousands of US dollars for jets), applying to partial losses but not to total losses, with a separate deductible buy-back insurance available.",
   "d": "m"
  },
  {
@@ -661,7 +661,7 @@
    "Where Private Companies require early repalacement of import cargo lost/damaged",
    "Where Partnership company requires early repalacement of import cargo lost/ damaged",
    "Where Large Corprate House requires early replacement of import cargo lost/damaged",
-   "Where Central Government department, Public sector and Private sector undertaking require early replacement of import cargo lost/damaged"
+   "Where Central Government department"
   ],
   "a": 4,
   "e": "Correct answer: Where Central Government department, Public sector and Private sector undertaking require early replacement of import cargo lost/damaged.",

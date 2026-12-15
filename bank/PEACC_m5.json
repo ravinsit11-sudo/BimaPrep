@@ -19,12 +19,12 @@
   "t": "In an Excel formula, the reference $B$2 means:",
   "o": [
    "The cell B2 contains currency",
-   "An absolute reference – the row and column stay fixed when the formula is copied to other cells",
+   "An absolute reference",
    "The cell is protected",
    "The value is in dollars"
   ],
   "a": 1,
-  "e": "A relative reference (B2) shifts when copied; an absolute reference ($B$2) does not – essential when every row must multiply by a single rate held in one cell. Mixed references ($B2 or B$2) fix only the column or the row. F4 cycles through these while editing.",
+  "e": "A relative reference (B2) shifts when copied; an absolute reference ($B$2) does not – essential when every row must multiply by a single rate held in one cell. Mixed references ($B2 or B$2) fix only the column or the row. F4 cycles through these while editing. Full answer: An absolute reference – the row and column stay fixed when the formula is copied to other cells.",
   "d": "t"
  },
  {
@@ -33,12 +33,12 @@
   "t": "An electronic record can be legally authenticated by:",
   "o": [
    "Inserting the company logo",
-   "Affixing a digital signature (or electronic signature) as recognised under the Information Technology Act 2000",
+   "Affixing a digital signature",
    "Naming the directors in the document",
    "Printing it in colour"
   ],
   "a": 1,
-  "e": "The IT Act gives legal recognition to electronic records and to digital signatures issued by licensed Certifying Authorities, and to Aadhaar-based e-sign. A digital signature uses public-key cryptography to prove who signed and that the content has not changed – the basis of e-policies and e-proposals.",
+  "e": "The IT Act gives legal recognition to electronic records and to digital signatures issued by licensed Certifying Authorities, and to Aadhaar-based e-sign. A digital signature uses public-key cryptography to prove who signed and that the content has not changed – the basis of e-policies and e-proposals. Full answer: Affixing a digital signature (or electronic signature) as recognised under the Information Technology Act 2000.",
   "d": "m"
  },
  {
@@ -61,12 +61,12 @@
   "t": "Derivative instruments traded in active markets are measured at:",
   "o": [
    "Historical cost less impairment",
-   "Fair value, with unrealised gains/losses taken to the Fair Value Change Account",
+   "Fair value",
    "Historical cost",
    "Face value"
   ],
   "a": 1,
-  "e": "Actively traded equity and derivatives are carried at fair value with changes going to the FVCA under equity. Concept: IRDAI's valuation rules depend on the type of investment: listed and actively traded equity and derivatives are carried at fair value, with unrealised gains and losses parked in the Fair Value Change Account under equity (not in profit, so they cannot be distributed); debt securities including government securities are held to maturity at amortised historical cost; unlisted or thinly traded equity, derivatives and loans are at historical cost subject to impairment; and revaluation of real estate goes to the Revaluation Reserve. The aim is prudence – profits are recognised only when realised.",
+  "e": "Actively traded equity and derivatives are carried at fair value with changes going to the FVCA under equity. Concept: IRDAI's valuation rules depend on the type of investment: listed and actively traded equity and derivatives are carried at fair value, with unrealised gains and losses parked in the Fair Value Change Account under equity (not in profit, so they cannot be distributed); debt securities including government securities are held to maturity at amortised historical cost; unlisted or thinly traded equity, derivatives and loans are at historical cost subject to impairment; and revaluation of real estate goes to the Revaluation Reserve. The aim is prudence – profits are recognised only when realised. Full answer: Fair value, with unrealised gains/losses taken to the Fair Value Change Account.",
   "d": "m"
  },
  {
@@ -74,13 +74,13 @@
   "topic": "Office – PDF",
   "t": "The main advantage of distributing a document as a PDF is that:",
   "o": [
-   "It can be edited by anyone",
-   "It preserves formatting and layout on any device and is not easily altered, and it can be digitally signed",
-   "It is always smaller than a Word file",
-   "It cannot be printed"
+   "It can be edited by anyone who receives it",
+   "It preserves formatting and layout on any device and is not easily altered",
+   "It is always smaller in size than a Word file",
+   "It cannot be printed without the permission of the author"
   ],
   "a": 1,
-  "e": "Portable Document Format renders identically everywhere, supports digital signatures and passwords, and is the standard for policy documents, circulars and forms. Insurers issue e-policies as PDFs signed digitally under the IT Act.",
+  "e": "Portable Document Format renders identically everywhere, supports digital signatures and passwords, and is the standard for policy documents, circulars and forms. Insurers issue e-policies as PDFs signed digitally under the IT Act. Full answer: It preserves formatting and layout on any device and is not easily altered, and it can be digitally signed.",
   "d": "e"
  },
  {
@@ -102,13 +102,13 @@
   "topic": "IP address",
   "t": "An IPv4 address is written as:",
   "o": [
-   "Four numbers (octets) separated by dots, such as 192.168.2.10",
-   "A single 10-digit number",
-   "A word",
-   "An e-mail address"
+   "Four numbers (octets) separated by dots",
+   "A single 10-digit number like a telephone number",
+   "A word followed by the domain name",
+   "An e-mail address with the @ symbol"
   ],
   "a": 0,
-  "e": "Every device on a network has a unique IP address; IPv4 uses four 8-bit numbers (0–255), giving about four billion addresses – which ran out, hence IPv6 with 128-bit addresses written in hexadecimal groups. Domain names (www.example.com) map to IP addresses through DNS.",
+  "e": "Every device on a network has a unique IP address; IPv4 uses four 8-bit numbers (0–255), giving about four billion addresses – which ran out, hence IPv6 with 128-bit addresses written in hexadecimal groups. Domain names (www.example.com) map to IP addresses through DNS. Full answer: Four numbers (octets) separated by dots, such as 192.168.2.10.",
   "d": "m"
  },
  {
@@ -228,9 +228,9 @@
   "topic": "Solvency Margin",
   "t": "The Required Solvency Margin is computed as the higher of RSM 1 and RSM 2:",
   "o": [
-   "For the company as a whole only",
-   "Only for the Motor segment",
-   "Only for lines with underwriting losses",
+   "For the company as a whole only, not by line",
+   "Only for the Motor segment of the business",
+   "Only for the lines of business with underwriting losses",
    "For each specified line of business separately"
   ],
   "a": 3,
@@ -244,8 +244,8 @@
   "o": [
    "Increasing the pass book balance relative to the cash book",
    "Decreasing the pass book balance relative to the cash book",
-   "No effect on reconciliation",
-   "Reducing both balances equally"
+   "No effect on the reconciliation of the two balances",
+   "Reducing both the balances equally"
   ],
   "a": 0,
   "e": "Interest credited by the bank raises the pass book balance until the cash book is updated. Concept: a bank reconciliation explains the difference between the cash book (the firm's record) and the pass book (the bank's record). Starting from the cash book balance: add cheques issued but not yet presented (the bank has not reduced the balance yet) and amounts the bank has credited that the firm has not recorded (interest, dividends, direct deposits); subtract cheques deposited but not yet collected and amounts the bank has debited that the firm has not recorded (bank charges, dishonoured cheques). For an overdraft the signs reverse. Reconciliation is a control against errors and fraud and is mandatory at every office.",
@@ -256,10 +256,10 @@
   "topic": "IFRS and Ind AS",
   "t": "From 2018, Ind AS adoption was widened to NBFCs having net worth:",
   "o": [
-   "Of any amount",
-   "More than ₹100 crore",
+   "Of any amount, irrespective of the size",
+   "More than ₹100 crore but less than ₹250 crore",
    "More than ₹250 crore but less than ₹500 crore",
-   "More than ₹1,000 crore"
+   "More than ₹1,000 crore but less than ₹5,000 crore"
   ],
   "a": 2,
   "e": "The 2018 phase covered NBFCs with net worth of ₹250 crore or more but below ₹500 crore, besides all listed companies.",
@@ -326,10 +326,10 @@
   "topic": "Cyber security – ransomware",
   "t": "Ransomware is malware that:",
   "o": [
-   "Speeds up the computer",
+   "Speeds up the computer by deleting unwanted files and clearing the memory of the system automatically",
    "Encrypts the victim's files or locks the system and demands payment for the key, often spreading through phishing mails and unpatched systems",
-   "Prints documents",
-   "Deletes e-mail only"
+   "Prints documents on the network printer without the knowledge of the user and wastes the stationery",
+   "Deletes e-mail only from the inbox of the user and spreads through the address book of the mail client"
   ],
   "a": 1,
   "e": "Ransomware has become the most damaging cyber threat to organisations, including insurers and hospitals. Defences: offline backups, patching, least-privilege access, e-mail filtering, user awareness and an incident-response plan. Paying the ransom is discouraged and does not guarantee recovery.",
@@ -439,12 +439,12 @@
   "t": "A PivotTable in Excel is used to:",
   "o": [
    "Rotate the screen",
-   "Summarise large tables of data – totals, counts, averages – by categories such as branch, product and month, with drag-and-drop rearrangement",
+   "Summarise large tables of data",
    "Draw pictures",
    "Send e-mail"
   ],
   "a": 1,
-  "e": "Pivot tables turn a claims register of thousands of rows into a summary of claims by branch and month in seconds, and can be refreshed when data changes. They are the spreadsheet equivalent of OLAP analysis and the most powerful everyday MIS tool for an office.",
+  "e": "Pivot tables turn a claims register of thousands of rows into a summary of claims by branch and month in seconds, and can be refreshed when data changes. They are the spreadsheet equivalent of OLAP analysis and the most powerful everyday MIS tool for an office. Full answer: Summarise large tables of data – totals, counts, averages – by categories such as branch, product and month, with drag-and-drop rearrangement.",
   "d": "m"
  },
  {
@@ -494,13 +494,13 @@
   "topic": "Investment risk – concentration",
   "t": "Exposure norms (investee company, group and industry limits) primarily address:",
   "o": [
-   "Interest-rate risk",
-   "Concentration risk – the danger that a default or collapse in one company, group or sector causes a disproportionate loss to the portfolio",
-   "Liquidity risk",
-   "Currency risk"
+   "Interest-rate risk – the fall in bond prices",
+   "Concentration risk – the danger that a default or collapse in one company",
+   "Liquidity risk – the inability to sell assets",
+   "Currency risk – the loss on foreign holdings"
   ],
   "a": 1,
-  "e": "Diversification is the one free lunch in investing. By capping how much can be placed with any single issuer, group or sector, the regulations ensure that even a large default is survivable. Interest-rate and liquidity risks are managed through duration matching and the money-market allocation.",
+  "e": "Diversification is the one free lunch in investing. By capping how much can be placed with any single issuer, group or sector, the regulations ensure that even a large default is survivable. Interest-rate and liquidity risks are managed through duration matching and the money-market allocation. Full answer: Concentration risk – the danger that a default or collapse in one company, group or sector causes a disproportionate loss to the portfolio.",
   "d": "t"
  },
  {
@@ -562,14 +562,14 @@
  {
   "n": 41,
   "topic": "Rating unrated",
-  "t": "Assertion (A): An insurer may invest in a debenture that could be rated but has not been rated.\nReason (R): Investments can be made only on the basis of credit rating by a SEBI-registered agency.",
+  "t": "Consider the following statements:\n(I) An insurer may invest in a debenture that could be rated but has not been rated.\n(II) Investments can be made only on the basis of credit rating by a SEBI-registered agency.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. A false (IC-46 bars instruments capable of being rated but unrated); R true. In short: \"An insurer may invest in a debenture that could be rated but has not been rated.\" – false; \"Investments can be made only on the basis of credit rating by a SEBI-registered agency.\" – true.",
   "d": "m"
  },
@@ -607,12 +607,12 @@
   "t": "A listed company paid 12% dividend in year 1, nothing in year 2 and 11% in year 3. Its equity for an insurer is:",
   "o": [
    "Not an approved investment",
-   "An approved investment – it paid not less than 10% dividend in at least two of the immediately preceding three years",
+   "An approved investment",
    "Approved only if the share price rises",
    "Approved only with IRDAI's permission"
   ],
   "a": 1,
-  "e": "The test is \"not less than 10% in two out of three years\". Two qualifying years (12% and 11%) satisfy it; the gap year does not disqualify. Had the company paid 8% in year 3, only one year would qualify and the shares would fall into other investments, subject to the 15% cap.",
+  "e": "The test is \"not less than 10% in two out of three years\". Two qualifying years (12% and 11%) satisfy it; the gap year does not disqualify. Had the company paid 8% in year 3, only one year would qualify and the shares would fall into other investments, subject to the 15% cap. Full answer: An approved investment – it paid not less than 10% dividend in at least two of the immediately preceding three years.",
   "d": "t"
  },
  {
@@ -649,9 +649,9 @@
   "t": "Which benefit of accounting standards relates to evaluating how well the management has run the entity?",
   "o": [
    "Measuring the performance of the management",
-   "Assisting the auditors",
-   "Uniformity in accounting",
-   "Comparability"
+   "Assisting the auditors in their work",
+   "Uniformity in accounting across companies",
+   "Comparability of the financial statements"
   ],
   "a": 0,
   "e": "The study notes lists helping to measure management performance as a benefit of standards. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts.",
@@ -662,9 +662,9 @@
   "topic": "Solvency Margin",
   "t": "Sundry debts, advances and receivables are placed at zero value for solvency:",
   "o": [
-   "In full, regardless of recoverability",
-   "If outstanding beyond 90 days",
-   "If outstanding beyond 30 days",
+   "In full, regardless of their recoverability",
+   "If outstanding beyond 90 days from the due date",
+   "If outstanding beyond 30 days from the due date",
    "To the extent they are of unrealisable nature"
   ],
   "a": 3,
@@ -676,13 +676,13 @@
   "topic": "Solvency Margin",
   "t": "A co-insurance balance receivable from the leader is outstanding for 100 days as on the balance sheet date. For solvency purposes it is:",
   "o": [
-   "Valued at zero, as co-insurer balances beyond 90 days are inadmissible",
+   "Valued at zero",
    "Admissible at 50 percent",
    "Admissible until it crosses 180 days",
    "Admissible in full"
   ],
   "a": 0,
-  "e": "Co-insurers' balances outstanding for more than 90 days are placed at zero value for solvency computation. Concept: for solvency, IRDAI treats doubtful or illiquid assets as worthless so that the margin is measured prudently. The ageing limits to remember are: agents' balances and outstanding premium in India – 30 days; co-insurers' balances – 90 days; GST input credit – 120 days; balances with other reinsurers – 180 days; balances with Indian reinsurers and foreign reinsurer branches – 365 days. Deferred tax assets from accumulated losses, deferred expenses, furniture, fictitious assets, employee loans and the debit balance of the P&L appropriation account are wholly excluded, and 75% of other DTA is excluded.",
+  "e": "Co-insurers' balances outstanding for more than 90 days are placed at zero value for solvency computation. Concept: for solvency, IRDAI treats doubtful or illiquid assets as worthless so that the margin is measured prudently. The ageing limits to remember are: agents' balances and outstanding premium in India – 30 days; co-insurers' balances – 90 days; GST input credit – 120 days; balances with other reinsurers – 180 days; balances with Indian reinsurers and foreign reinsurer branches – 365 days. Deferred tax assets from accumulated losses, deferred expenses, furniture, fictitious assets, employee loans and the debit balance of the P&L appropriation account are wholly excluded, and 75% of other DTA is excluded. Full answer: Valued at zero, as co-insurer balances beyond 90 days are inadmissible.",
   "d": "m"
  },
  {

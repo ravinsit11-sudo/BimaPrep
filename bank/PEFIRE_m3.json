@@ -5,9 +5,9 @@
   "t": "Which of the following is excluded under a CPM policy?",
   "o": [
    "Loss or damage due to total or partial immersion in tidal waters",
-   "Damage by collision at the project site",
-   "Theft of equipment from the site",
-   "Damage by riot at the site"
+   "Damage by collision between two machines at the project site",
+   "Theft of equipment from the project site during the night",
+   "Damage by riot and strike at the project site"
   ],
   "a": 0,
   "e": "CPM exclusions include breakdown, consumables, internal explosion, road vehicles, underground machines (exclusion K), wear and tear, transit, war, abandonment in mines/tunnels, pay loaders on barges and immersion in tidal waters.",
@@ -16,15 +16,15 @@
  {
   "n": 2,
   "topic": "Sum insured",
-  "t": "Assertion (A): Insuring a building on market value basis can leave the insured unable to rebuild after a total loss.\nReason (R): Market value deducts depreciation whereas rebuilding costs the current new construction price.",
+  "t": "Consider the following statements:\n(I) Insuring a building on market value basis can leave the insured unable to rebuild after a total loss.\n(II) Market value deducts depreciation whereas rebuilding costs the current new construction price.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A; reinstatement value basis avoids the gap. In short: \"Insuring a building on market value basis can leave the insured unable to rebuild after a total loss.\" – true; \"Market value deducts depreciation whereas rebuilding costs the current new construction price.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I; reinstatement value basis avoids the gap. In short: \"Insuring a building on market value basis can leave the insured unable to rebuild after a total loss.\" – true; \"Market value deducts depreciation whereas rebuilding costs the current new construction price.\" – true.",
   "d": "m"
  },
  {
@@ -47,9 +47,9 @@
   "t": "Before a claim can be admitted under an MLOP policy,",
   "o": [
    "A claim must be admissible under the underlying MI or BPP material damage policy",
-   "A claim must be paid under the fire policy",
-   "The machine must be declared a total loss",
-   "The indemnity period must have fully expired"
+   "A claim must have been paid under the fire policy on the plant",
+   "The machine must have been declared a total loss by the surveyor",
+   "The indemnity period selected must have fully expired"
   ],
   "a": 0,
   "e": "Material damage proviso: MLOP responds only when the loss is admissible under the machinery insurance/BPP policy.",
@@ -60,10 +60,10 @@
   "topic": "Principles",
   "t": "Non-disclosure of a material fact by the proposer makes the contract:",
   "o": [
-   "Void ab initio",
+   "Void ab initio without any option to the insurer",
    "Voidable at the option of the insurer",
-   "Illegal",
-   "Automatically continued on revised terms"
+   "Illegal and unenforceable by either party",
+   "Automatically continued on revised terms with loading"
   ],
   "a": 1,
   "e": "★ Core fact (asked across III papers). Breach of utmost good faith renders the contract voidable, not void; the insurer may elect to avoid it (subject to Section 45 for life).",
@@ -118,11 +118,11 @@
   "o": [
    "Repair cost of the damaged equipment",
    "Cost of replacing damaged external data media",
-   "Cost of hiring substitute equipment, personnel expenses and transportation of materials",
+   "Cost of hiring substitute equipment",
    "Cost of regenerating lost data from back-up"
   ],
   "a": 2,
-  "e": "EEI has three sections: I material damage, II external data media (replacement of media and data from back-up), III increased cost of working (substitute equipment, personnel, transport).",
+  "e": "EEI has three sections: I material damage, II external data media (replacement of media and data from back-up), III increased cost of working (substitute equipment, personnel, transport). Full answer: Cost of hiring substitute equipment, personnel expenses and transportation of materials.",
   "d": "e"
  },
  {
@@ -161,10 +161,10 @@
    "50% of the building sum insured",
    "₹5 lakh flat",
    "10% of the building sum insured without any cap",
-   "20% of the home building sum insured, subject to a maximum of ₹10 lakh"
+   "20% of the home building sum insured"
   ],
   "a": 3,
-  "e": "BGR automatically covers general contents at 20% of the building SI (max ₹10 lakh); higher contents or contents-only cover is optional, and valuables are on agreed value.",
+  "e": "BGR automatically covers general contents at 20% of the building SI (max ₹10 lakh); higher contents or contents-only cover is optional, and valuables are on agreed value. Full answer: 20% of the home building sum insured, subject to a maximum of ₹10 lakh.",
   "d": "m"
  },
  {
@@ -186,10 +186,10 @@
   "topic": "Bharat Griha Raksha",
   "t": "A home-owner runs a tailoring business from her residence employing three workers and asks for Bharat Griha Raksha for the building and sewing machines. The correct advice is:",
   "o": [
-   "Issue Griha Raksha for everything",
+   "Issue Griha Raksha for the building and all its contents including the machines",
    "Griha Raksha is for residential use only – commercial activity with employees needs Bharat Sookshma Udyam Suraksha",
-   "Issue Griha Raksha with a 10% loading",
-   "Refuse cover altogether"
+   "Issue Griha Raksha with a 10% loading for the business use",
+   "Refuse cover altogether, since mixed use is not insurable"
   ],
   "a": 1,
   "e": "Griha Raksha covers homes used for residence; where business activity with paid employees is carried on, the appropriate product is the commercial (Sookshma) policy.",
@@ -228,9 +228,9 @@
   "topic": "Rating",
   "t": "On renewal of a large risk where certified claims experience details are not available, a provisional loading is charged of",
   "o": [
-   "5%",
-   "10%",
-   "25%",
+   "5%, to be adjusted on receipt of the exact claims experience",
+   "10%, to be adjusted on receipt of the exact claims experience",
+   "25%, to be adjusted on receipt of the exact claims experience",
    "15%, to be adjusted on receipt of exact claims experience"
   ],
   "a": 3,
@@ -272,11 +272,11 @@
   "o": [
    "Payable to the original insured",
    "Payable to the new owner",
-   "Not payable, as the interest in the property passed otherwise than by will or operation of law",
+   "Not payable",
    "Payable to both jointly"
   ],
   "a": 2,
-  "e": "Condition 3(d): the insurance ceases to attach if the interest passes from the insured otherwise than by will or operation of law; a fire policy is not freely assignable.",
+  "e": "Condition 3(d): the insurance ceases to attach if the interest passes from the insured otherwise than by will or operation of law; a fire policy is not freely assignable. Full answer: Not payable, as the interest in the property passed otherwise than by will or operation of law.",
   "d": "m"
  },
  {
@@ -298,10 +298,10 @@
   "topic": "Rating",
   "t": "In the AIFT sequence for computation of rate, the discount for a voluntary deductible is applied",
   "o": [
-   "Only on the STFI portion of the rate",
-   "On the basic rate before the sprinkler reduction",
+   "Only on the STFI portion of the rate after the deletion",
+   "On the basic rate before the sprinkler reduction is applied",
    "On the total premium calculated at the final rate after all other adjustments",
-   "Before the kutcha loading"
+   "Before the loading for kutcha construction is applied"
   ],
   "a": 2,
   "e": "Rule 21: basic rate → 5% sprinkler reduction → deletion of STFI/RSMTD → kutcha extra → claims experience discount/loading → FEA discount → voluntary deductible discount on the total premium.",
@@ -342,8 +342,8 @@
   "o": [
    "The insured may select the key machines to be covered under the MBD section",
    "Fire Loss of Profit cover is compulsory while MLOP is optional",
-   "Under-insurance up to 15% is waived",
-   "Stocks are covered on market value basis"
+   "Under-insurance up to 15% is waived under the policy",
+   "Stocks are covered on market value basis under the policy"
   ],
   "a": 0,
   "e": "IAR requires all property at the premises to be covered; no selection of machinery is allowed (unlike a stand-alone MBD/MLOP policy).",
@@ -354,7 +354,7 @@
   "topic": "Add-on covers",
   "t": "Once add-on covers have been included mid-term, cancellation of the add-on alone mid-term",
   "o": [
-   "Attracts no refund unless the policy is cancelled or replaced simultaneously",
+   "Attracts no refund",
    "Is not permitted",
    "Attracts short-period refund",
    "Attracts pro-rata refund"
@@ -438,9 +438,9 @@
   "topic": "Machinery breakdown",
   "t": "When insuring a turbo-generator under MBD, which break-up of values is acceptable?",
   "o": [
-   "Turbine blades and casing separately",
-   "Rotor, stator and bearings",
-   "Any break-up the insured chooses",
+   "Turbine blades and casing as separate items",
+   "Rotor, stator and bearings as separate items",
+   "Any break-up of values that the insured chooses",
    "Turbine, alternator, gear box, control panel and cables"
   ],
   "a": 3,
@@ -450,15 +450,15 @@
  {
   "n": 33,
   "topic": "Bharat products",
-  "t": "Assertion (A): Under Bharat Sookshma Udyam Suraksha, a loss is paid in full even when the sum insured is 10% short of the value at risk.\nReason (R): Under-insurance up to 15% is waived under the Sookshma and Laghu products.",
+  "t": "Consider the following statements:\n(I) Under Bharat Sookshma Udyam Suraksha, a loss is paid in full even when the sum insured is 10% short of the value at risk.\n(II) Under-insurance up to 15% is waived under the Sookshma and Laghu products.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A; above 15% the proportionate average applies. In short: \"Under Bharat Sookshma Udyam Suraksha, a loss is paid in full even when the sum insured is 10% short of the value at risk.\" – true; \"Under-insurance up to 15% is waived under the Sookshma and Laghu products.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I; above 15% the proportionate average applies. In short: \"Under Bharat Sookshma Udyam Suraksha, a loss is paid in full even when the sum insured is 10% short of the value at risk.\" – true; \"Under-insurance up to 15% is waived under the Sookshma and Laghu products.\" – true.",
   "d": "m"
  },
  {
@@ -510,11 +510,11 @@
   "o": [
    "Nothing is payable since the proximate cause is short circuit",
    "All three motors are payable as fire is an insured peril",
-   "Only motor no. 3 is excluded; motors 4 and 5 damaged by the ensuing fire are payable",
+   "Only motor no. 3 is excluded",
    "All three motors are excluded as electrical risks"
   ],
   "a": 2,
-  "e": "The electrical exclusion applies only to the particular electrical machine affected by short-circuiting etc., not to other property destroyed or damaged by the fire so set up.",
+  "e": "The electrical exclusion applies only to the particular electrical machine affected by short-circuiting etc., not to other property destroyed or damaged by the fire so set up. Full answer: Only motor no. 3 is excluded; motors 4 and 5 damaged by the ensuing fire are payable.",
   "d": "m"
  },
  {
@@ -522,13 +522,13 @@
   "topic": "Testing",
   "t": "Catalyst included in the EAR sum insured is",
   "o": [
-   "Covered only under the marine policy",
-   "Automatically covered for storage and erection risks at the normal rate, and covered during hot testing on payment of additional premium",
-   "Never covered under EAR",
-   "Covered during hot testing without additional premium"
+   "Covered only under the marine policy during transit",
+   "Automatically covered for storage and erection risks at the normal rate",
+   "Never covered under the EAR policy at any stage",
+   "Covered during hot testing without any additional premium"
   ],
   "a": 1,
-  "e": "Catalyst is covered for storage/erection when its value is in the SI; hot-testing cover for catalyst requires additional premium.",
+  "e": "Catalyst is covered for storage/erection when its value is in the SI; hot-testing cover for catalyst requires additional premium. Full answer: Automatically covered for storage and erection risks at the normal rate, and covered during hot testing on payment of additional premium.",
   "d": "e"
  },
  {
@@ -537,9 +537,9 @@
   "t": "Under Bharat Laghu Udyam Suraksha, cover for personal effects of employees, directors and visitors is inbuilt up to",
   "o": [
    "₹15,000 per person for a maximum of 20 persons",
-   "₹50,000 in aggregate",
+   "₹50,000 in the aggregate for all persons",
    "₹5,000 per person for a maximum of 10 persons",
-   "₹1 lakh in aggregate"
+   "₹1 lakh in the aggregate for all persons"
   ],
   "a": 0,
   "e": "BSUS/BLUS specific contents: money ₹50,000, documents ₹50,000, computer programmes and data ₹5 lakh, personal effects ₹15,000 per person up to 20 persons.",
@@ -550,9 +550,9 @@
   "topic": "Machinery breakdown",
   "t": "Under an MBD policy, which of the following is NOT excluded?",
   "o": [
-   "Damage by fire and lightning",
-   "Explosion of a boiler",
-   "Overloading experiments",
+   "Damage caused by fire and lightning to the machinery",
+   "Explosion of a boiler forming part of the plant",
+   "Damage during overloading experiments or tests",
    "Bursting of a flywheel due to centrifugal force"
   ],
   "a": 3,
@@ -578,10 +578,10 @@
   "topic": "Conditions",
   "t": "Under Condition 5 of the SFSP policy, the insurer may cancel the policy by giving notice of",
   "o": [
-   "15 days, with no refund",
+   "15 days, with no refund of premium to the insured",
    "15 days, refunding pro-rata premium for the unexpired term",
-   "7 days, refunding pro-rata premium",
-   "30 days, refunding short-period premium"
+   "7 days, refunding pro-rata premium for the unexpired term",
+   "30 days, refunding premium on the short-period scale"
   ],
   "a": 1,
   "e": "Condition 5: the insured may cancel at any time (short-period retention); the insurer may cancel on 15 days' notice with rateable (pro-rata) refund for the unexpired term.",
@@ -607,12 +607,12 @@
   "t": "Under a Fire Loss of Profit policy, the indemnity period ends when",
   "o": [
    "The material damage claim is paid",
-   "The business ceases to be affected by the damage, subject to the maximum period stated in the policy",
+   "The business ceases to be affected by the damage",
    "Twelve months have elapsed from the date of damage in every case",
    "The policy expires"
   ],
   "a": 1,
-  "e": "The indemnity period runs from the date of damage until the results of the business cease to be affected (normal production restored), limited to the maximum indemnity period selected.",
+  "e": "The indemnity period runs from the date of damage until the results of the business cease to be affected (normal production restored), limited to the maximum indemnity period selected. Full answer: The business ceases to be affected by the damage, subject to the maximum period stated in the policy.",
   "d": "e"
  },
  {
@@ -648,13 +648,13 @@
   "topic": "Machinery breakdown",
   "t": "In MBD claims, the correct sequence of adjustment is",
   "o": [
-   "Depreciation (if any), then salvage, then under-insurance, then excess",
+   "Depreciation (if any)",
    "Excess, then under-insurance, then salvage",
    "Salvage, then excess, then under-insurance",
    "Under-insurance before salvage, then excess"
   ],
   "a": 0,
-  "e": "Salvage is deducted after depreciation if any; under-insurance is applied after deduction of salvage; excess is deducted from the net amount after average.",
+  "e": "Salvage is deducted after depreciation if any; under-insurance is applied after deduction of salvage; excess is deducted from the net amount after average. Full answer: Depreciation (if any), then salvage, then under-insurance, then excess.",
   "d": "e"
  },
  {
@@ -662,9 +662,9 @@
   "topic": "Contractors plant and machinery",
   "t": "A tipper truck registered for use on public roads is used by a contractor both at the project site and on the highway. Under a CPM policy it is",
   "o": [
-   "Covered only against fire and theft",
-   "Covered, since it is construction plant",
-   "Covered for site use and excluded on the highway",
+   "Covered only against fire and theft while on the site",
+   "Covered in full, since it is construction plant used at site",
+   "Covered for use on the site and excluded while on the highway",
    "Excluded, as vehicles licensed for road use are covered only if used exclusively on the construction site"
   ],
   "a": 3,

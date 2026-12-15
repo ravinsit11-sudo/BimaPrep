@@ -4,13 +4,13 @@
   "topic": "Criminal case and departmental inquiry",
   "t": "Can a departmental inquiry proceed while a criminal trial on the same facts is pending?",
   "o": [
-   "No, never",
-   "Yes – the two proceed independently because their standards of proof differ (preponderance of probability versus beyond reasonable doubt); a stay is granted only in complex cases where the charge is grave and the defence would be prejudiced",
-   "Only if the employee consents",
-   "Only after the trial ends"
+   "No, never, as it would prejudice the criminal trial",
+   "Yes – the two proceed independently",
+   "Only if the employee consents to the inquiry in writing",
+   "Only after the criminal trial ends with a conviction"
   ],
   "a": 1,
-  "e": "The Supreme Court (Capt. M. Paul Anthony, Kendriya Vidyalaya Sangathan cases) held that simultaneous proceedings are permissible; a departmental inquiry need not await the criminal verdict, though it may be deferred where the charges are identical and serious and disclosing the defence would prejudice the trial. Acquittal on technical grounds does not bar departmental action.",
+  "e": "The Supreme Court (Capt. M. Paul Anthony, Kendriya Vidyalaya Sangathan cases) held that simultaneous proceedings are permissible; a departmental inquiry need not await the criminal verdict, though it may be deferred where the charges are identical and serious and disclosing the defence would prejudice the trial. Acquittal on technical grounds does not bar departmental action. Full answer: Yes – the two proceed independently because their standards of proof differ (preponderance of probability versus beyond reasonable doubt); a stay is granted only in complex cases where the charge is grave and the defence would be prejudiced.",
   "d": "t"
  },
  {
@@ -18,10 +18,10 @@
   "topic": "RTI Act 2005",
   "t": "An RTI applicant seeks a competitor's underwriting data held by a PSU insurer. The PIO may refuse under Section 8(1)(d) because the information:",
   "o": [
-   "Is older than 20 years",
+   "Is older than 20 years and has been weeded out under the record retention policy of the insurer",
    "Involves commercial confidence or trade secrets whose disclosure would harm the competitive position of a third party",
-   "Was received from a foreign government",
-   "Relates to the applicant himself"
+   "Was received in confidence from a foreign government and its disclosure would affect relations with that state",
+   "Relates to the applicant himself and is held by the insurer in a fiduciary capacity"
   ],
   "a": 1,
   "e": "Section 8(1)(d) exempts commercial confidence, trade secrets or intellectual property whose disclosure would harm a third party's competitive position, unless larger public interest warrants disclosure.",
@@ -33,12 +33,12 @@
   "t": "The OSH Code prohibits employment in any establishment of a person below the age of:",
   "o": [
    "12 years",
-   "14 years, with adolescents (14–18) barred from hazardous work and employed only under prescribed conditions",
+   "14 years",
    "16 years",
    "21 years"
   ],
   "a": 1,
-  "e": "Child labour below 14 is prohibited in all occupations (the Child and Adolescent Labour Act works alongside the Code), and adolescents may work only in non-hazardous processes with limited hours and a fitness certificate. Contravention attracts imprisonment and fine, and principal employers are liable for contractors' violations.",
+  "e": "Child labour below 14 is prohibited in all occupations (the Child and Adolescent Labour Act works alongside the Code), and adolescents may work only in non-hazardous processes with limited hours and a fitness certificate. Contravention attracts imprisonment and fine, and principal employers are liable for contractors' violations. Full answer: 14 years, with adolescents (14–18) barred from hazardous work and employed only under prescribed conditions.",
   "d": "e"
  },
  {
@@ -60,10 +60,10 @@
   "topic": "Mid academic year allowance",
   "t": "Mid Academic Year Allowance, payable to an officer transferred in the middle of an academic year whose children are left behind to continue education, is:",
   "o": [
-   "Rs 1,625 p.m. per child",
+   "Rs 1,625 p.m. per child for a maximum of two children",
    "Rs 2,715 p.m. irrespective of the number of children",
-   "Rs 2,715 p.m. per child",
-   "Rs 3,300 p.m."
+   "Rs 2,715 p.m. per child for a maximum of two children",
+   "Rs 3,300 p.m. irrespective of the number of children"
   ],
   "a": 1,
   "e": "Revised from Rs 1,625 to Rs 2,715 p.m. w.e.f. 01.08.2022 (outside the Amendment Scheme). It is a flat amount regardless of the number of children, paid from joining at the new station till the end of the academic year; for the North-Eastern Region it is paid for the whole posting if the children do not stay at the place of posting.",
@@ -100,14 +100,14 @@
  {
   "n": 8,
   "topic": "Gratuity – wage revision",
-  "t": "Assertion (A): Gratuity paid to officers who retired after 01.08.2022 was recalculated after Wage Revision 2026 and the difference released. Reason (R): Revised basic pay and revised FPA reckon for gratuity from the date of fixation in the revised scale.",
+  "t": "Consider the following statements:\n(I) Gratuity paid to officers who retired after 01.08.2022 was recalculated after Wage Revision 2026 and the difference released.\n(II) Revised basic pay and revised FPA reckon for gratuity from the date of fixation in the revised scale.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R explains A",
-   "Both A and R are true but R does not explain A",
-   "A is true, R is false",
-   "A is false, R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "The rules of gratuity did not change, but the inputs (basic and FPA) did, so every gratuity that became payable on or after 01.08.2022 was reworked and the difference between the recalculated gross and the gross already paid was released by 18.03.2026.",
   "d": "m"
  },
@@ -172,10 +172,10 @@
   "topic": "GMC – twins",
   "t": "Company contribution under staff GMC is extended to three children where:",
   "o": [
-   "Any third child is born",
+   "Any third child is born after 01.04.2026",
    "Twins are born at the time of the second delivery",
-   "The third child is adopted",
-   "The employee is a single parent"
+   "The third child is adopted by the employee",
+   "The employee is a single parent with three children"
   ],
   "a": 1,
   "e": "The normal limit is two children; twins at the second delivery push the count to three, and the 2026-27 renewal extended the Company's contribution to cover such a third child, subject to policy terms.",
@@ -187,9 +187,9 @@
   "t": "A Public Information Officer of a PSU insurer replies to an RTI application 50 days after receipt without reasonable cause. The penalty the Information Commission may impose is:",
   "o": [
    "₹250 per day for the 20 days' delay, i.e. ₹5,000",
-   "₹250 per day for all 50 days, i.e. ₹12,500",
-   "A flat ₹25,000",
-   "₹100 per day, i.e. ₹2,000"
+   "₹250 per day for all 50 days, i.e. ₹12,500, as the whole period counts",
+   "A flat penalty of ₹25,000 irrespective of the number of days of delay",
+   "₹100 per day for the 20 days of delay, i.e. ₹2,000, as per the Act"
   ],
   "a": 0,
   "e": "Section 7 requires a reply within 30 days; Section 20 imposes ₹250 per day of delay, subject to a maximum of ₹25,000. The delay is 20 days, so ₹5,000.",
@@ -200,10 +200,10 @@
   "topic": "PwBD conveyance allowance",
   "t": "Special Conveyance Allowance to differently-abled (blind, orthopaedically handicapped, deaf and dumb) employees was revised w.e.f. 01.02.2025 from Rs 400 to:",
   "o": [
-   "Rs 500 p.m.",
+   "Rs 500 p.m., payable only at the 13 named cities in lieu of transport allowance",
    "Rs 600 p.m., payable uniformly at all places in addition to transport allowance",
-   "Rs 1,000 p.m.",
-   "Rs 600 p.m. in lieu of transport allowance"
+   "Rs 1,000 p.m., payable uniformly at all places in lieu of transport allowance",
+   "Rs 600 p.m., payable at all places in lieu of transport allowance"
   ],
   "a": 1,
   "e": "The revision followed a DFS letter of 24.01.2025 and applies to all classes of employees. The allowance is paid in addition to the normal transport allowance – it is a disability-related supplement, not a substitute. The 2026 administrative instructions confirm there is no change in it.",
@@ -215,12 +215,12 @@
   "t": "A car purchased under Conveyance Scheme 9A(V) 2025 is registered in the name of:",
   "o": [
    "The user officer",
-   "The Company, with an agreement executed between the Company and the officer",
+   "The Company",
    "Jointly",
    "The Regional Office"
   ],
   "a": 1,
-  "e": "Company ownership is why the WDV/net value must be paid by the officer to take over the car on exit, and why the Company bears registration, insurance, taxes and the stamp duty on the agreement.",
+  "e": "Company ownership is why the WDV/net value must be paid by the officer to take over the car on exit, and why the Company bears registration, insurance, taxes and the stamp duty on the agreement. Full answer: The Company, with an agreement executed between the Company and the officer.",
   "d": "t"
  },
  {
@@ -242,13 +242,13 @@
   "topic": "CDA – secrecy",
   "t": "The obligation to maintain secrecy under Rule 8 applies:",
   "o": [
-   "Only while in service",
-   "While in service and also after retirement, resignation or discharge",
-   "Only to officers",
-   "Only to vigilance matters"
+   "Only while in service and ceases on retirement",
+   "While in service and also after retirement",
+   "Only to officers and not to Class III and IV employees",
+   "Only to vigilance matters and not to other official information"
   ],
   "a": 1,
-  "e": "Rule 8 bars communication of official documents or information to unauthorised persons both during and after service, except under general or special orders or in good-faith performance of assigned duties.",
+  "e": "Rule 8 bars communication of official documents or information to unauthorised persons both during and after service, except under general or special orders or in good-faith performance of assigned duties. Full answer: While in service and also after retirement, resignation or discharge.",
   "d": "m"
  },
  {
@@ -256,10 +256,10 @@
   "topic": "HR planning",
   "t": "Human resource planning primarily involves:",
   "o": [
-   "Planning the annual picnic",
+   "Planning the annual welfare activities, picnics and get-togethers of the employees to improve the morale of the staff and build a sense of belonging",
    "Forecasting the organisation's future demand for people by number and skill, assessing supply (internal and external), and planning recruitment, training, redeployment or separation to close the gap",
-   "Deciding office locations",
-   "Preparing the balance sheet"
+   "Deciding the locations of the offices and branches of the organisation based on the business potential and the availability of manpower in each area",
+   "Preparing the balance sheet and the profit and loss account of the organisation and allocating the manpower cost to the various departments"
   ],
   "a": 1,
   "e": "HRP links business plans to people plans. For an insurer, growth targets and retirement profiles drive recruitment numbers, while digitisation shifts skill needs from clerical processing to analytics and customer service, requiring reskilling and redeployment.",
@@ -284,13 +284,13 @@
   "topic": "CDA – outside employment",
   "t": "Under Rules 6 and 7, an employee may accept outside employment or part-time work for fees:",
   "o": [
-   "Freely outside office hours",
-   "Only with the previous sanction of the Competent Authority, which is given only in exceptional cases and may require fees to be paid to the Company",
-   "If the work is honorary",
-   "If the income is below Rs 5,000"
+   "Freely outside office hours, provided it does not affect his duties",
+   "Only with the previous sanction of the Competent Authority",
+   "If the work is honorary and no remuneration is received",
+   "If the income from the work is below Rs 5,000 per month"
   ],
   "a": 1,
-  "e": "Rule 5 places the whole time of the employee at the Company's disposal. Even honorary office needs sanction (Rule 6); part-time work for a private or public body needs sanction that is granted only exceptionally, with the Company free to claim the fees (Rule 7).",
+  "e": "Rule 5 places the whole time of the employee at the Company's disposal. Even honorary office needs sanction (Rule 6); part-time work for a private or public body needs sanction that is granted only exceptionally, with the Company free to claim the fees (Rule 7). Full answer: Only with the previous sanction of the Competent Authority, which is given only in exceptional cases and may require fees to be paid to the Company.",
   "d": "m"
  },
  {
@@ -298,10 +298,10 @@
   "topic": "Pension – notification of 2026",
   "t": "The General Insurance (Employees') Pension (Amendment) Scheme 2026 came into force on:",
   "o": [
-   "01.08.2022",
-   "The date of its publication in the Gazette (11.02.2026)",
-   "01.04.2026",
-   "28.07.2025"
+   "01.08.2022, the date of the wage revision",
+   "The date of its publication in the Gazette",
+   "01.04.2026, the beginning of the financial year",
+   "28.07.2025, the date of the Board resolution"
   ],
   "a": 1,
   "e": "Unlike the pay-scale amendments (deemed from 01.08.2022), the pension amendment on uniform 30% family pension took effect on publication, 11.02.2026, as the Company's circular of 18.02.2026 notes ('w.e.f. date of notification').",
@@ -312,13 +312,13 @@
   "topic": "9A(V) – procurement",
   "t": "Purchase of cars under Scheme 9A(V) 2025 is to be made:",
   "o": [
-   "From any dealer the officer chooses",
-   "As per the Board-approved procurement policy and Government e-marketplace guidelines, with GeM procurement encouraged and dealer purchase allowed only where the model is unavailable on GeM, with Competent Authority's approval",
-   "Only through GeM, no exceptions",
-   "Through LIC"
+   "From any dealer the officer chooses, subject to the ceiling",
+   "As per the Board-approved procurement policy and Government e-marketplace guidelines",
+   "Only through the Government e-marketplace, with no exceptions",
+   "Through LIC under the group purchase arrangement"
   ],
   "a": 1,
-  "e": "The earlier scheme was silent on procurement policy; the 2025 scheme aligns with Government procurement norms. The car is registered in the Company's name and an agreement is executed with the officer.",
+  "e": "The earlier scheme was silent on procurement policy; the 2025 scheme aligns with Government procurement norms. The car is registered in the Company's name and an agreement is executed with the officer. Full answer: As per the Board-approved procurement policy and Government e-marketplace guidelines, with GeM procurement encouraged and dealer purchase allowed only where the model is unavailable on GeM, with Competent Authority's approval.",
   "d": "t"
  },
  {
@@ -326,10 +326,10 @@
   "topic": "Wage revision – strike deduction",
   "t": "An employee took part in a one-day strike in 2024. On payment of wage-revision arrears:",
   "o": [
-   "No further deduction is made",
+   "No further deduction is made as the strike day was already deducted",
    "Additional deduction for the strike day on the basis of the revised salary is made from the arrears",
-   "The strike day is condoned",
-   "He forfeits all arrears"
+   "The strike day is condoned on payment of the wage-revision arrears",
+   "He forfeits all the arrears for having participated in the strike"
   ],
   "a": 1,
   "e": "Strike, walkout, extraordinary leave and half-pay sick leave between 01.08.2022 and the payment date are re-valued on revised pay and the extra deduction recovered from arrears.",
@@ -354,10 +354,10 @@
   "topic": "CDA – written briefs",
   "t": "After completion of evidence in a major-penalty inquiry, the employee and the Presenting Officer may file written briefs within:",
   "o": [
-   "7 days",
+   "7 days of completion of production of evidence",
    "15 days of completion of production of evidence",
-   "30 days",
-   "45 days"
+   "30 days of completion of production of evidence",
+   "45 days of completion of production of evidence"
   ],
   "a": 1,
   "e": "Rule 25(16): 15 days. Fifteen days is also the period for the employee's representation on the inquiry report (Rule 26) and for the defence statement in minor-penalty proceedings (Rule 27).",
@@ -368,10 +368,10 @@
   "topic": "IR Code – retrenchment permission",
   "t": "Under the IR Code, prior permission of the appropriate Government for lay-off, retrenchment or closure is required for an industrial establishment (factory, mine or plantation) employing not less than:",
   "o": [
-   "50 workers",
-   "100 workers",
+   "50 workers (or a higher number notified by the Government)",
+   "100 workers (or a higher number notified by the Government)",
    "300 workers (or a higher number notified)",
-   "1,000 workers"
+   "1,000 workers (or a higher number notified by the Government)"
   ],
   "a": 2,
   "e": "Chapter X of the Code applies to establishments with 300 or more workers (the appropriate Government may raise the threshold by notification). Smaller units need only give notice and pay compensation. This was the most debated change from the Industrial Disputes Act's threshold of 100.",
@@ -382,10 +382,10 @@
   "topic": "Deemed suspension",
   "t": "An employee arrested and detained in police custody for more than 48 hours on a criminal charge is:",
   "o": [
-   "Automatically dismissed",
+   "Automatically dismissed from service from the date of arrest",
    "Deemed to have been placed under suspension from the date of detention",
-   "Treated as on leave",
-   "Unaffected in service"
+   "Treated as on leave of the kind due for the period of detention",
+   "Unaffected in service until the charge-sheet is filed in court"
   ],
   "a": 1,
   "e": "The deeming provision avoids the absurdity of an employee in custody being on duty. Suspension begins from the date of detention and continues until revoked; the employee is paid subsistence allowance and the outcome of the criminal case feeds into the departmental action. Conviction for moral turpitude can itself justify a major penalty without a fresh inquiry.",
@@ -424,13 +424,13 @@
   "topic": "Lease rent – in-charges",
   "t": "Under the lease rent circular of 21.09.2026, in-charges of Business Offices, Hubs and Service Centres are entitled to:",
   "o": [
-   "The same limit as their cadre",
-   "10% higher lease rent limits than their cadre, reverting to cadre limits on ceasing to be in-charge",
-   "Double the cadre limit",
-   "Limits fixed case to case by ED/CMD"
+   "The same limit as their cadre, with no enhancement",
+   "10% higher lease rent limits than their cadre",
+   "Double the cadre limit for the period of such posting",
+   "Limits fixed case to case by the ED or the CMD"
   ],
   "a": 1,
-  "e": "The 10% enhancement recognises the in-charge's position; it lapses from the date of joining a non-in-charge post. Scale VI officers may get up to 200% (Mumbai) / 150% (elsewhere) of the Scale V limit with ED/CMD approval; Scale VII is case to case.",
+  "e": "The 10% enhancement recognises the in-charge's position; it lapses from the date of joining a non-in-charge post. Scale VI officers may get up to 200% (Mumbai) / 150% (elsewhere) of the Scale V limit with ED/CMD approval; Scale VII is case to case. Full answer: 10% higher lease rent limits than their cadre, reverting to cadre limits on ceasing to be in-charge.",
   "d": "t"
  },
  {
@@ -480,10 +480,10 @@
   "topic": "Recruitment – age",
   "t": "An OBC candidate aged 32 years applies for direct recruitment as AO. He is:",
   "o": [
-   "Ineligible – maximum age is 30",
+   "Ineligible – the maximum age for AO recruitment is 30 years",
    "Eligible – OBC candidates get 3 years' relaxation, making the upper limit 33",
-   "Eligible only if an ex-serviceman",
-   "Eligible with 5 years' relaxation"
+   "Eligible only if he is an ex-serviceman with 5 years of service",
+   "Eligible – OBC candidates get 5 years' relaxation, making the upper limit 35"
   ],
   "a": 1,
   "e": "Maximum age 30; relaxation 3 years for OBC (upper limit 33) and 5 years for SC/ST (35); ex-servicemen up to 40 (UR) / 45 (SC/ST). Minimum age is 21.",
@@ -494,13 +494,13 @@
   "topic": "9A(V) – loan-car switch",
   "t": "An officer with an interest-bearing car loan is promoted to Scale V (eligible for a scheme car). If his car is less than 5 years old:",
   "o": [
-   "He must close the loan and buy a new car",
-   "The outstanding loan on the first of the following month is transferred to the Company as the car's cost and ownership passes to the Company",
-   "He cannot join the scheme till the loan is repaid",
-   "The car is sold"
+   "He must close the loan and buy a new car under the scheme",
+   "The outstanding loan on the first of the following month is transferred to the Company",
+   "He cannot join the scheme till the loan is fully repaid",
+   "The car is sold and the sale proceeds adjusted against the loan"
   ],
   "a": 1,
-  "e": "Conversion from loan to scheme is allowed from the date of taking charge; if the car is over five years old he may close the loan and get a new car on expiry of five years from its purchase.",
+  "e": "Conversion from loan to scheme is allowed from the date of taking charge; if the car is over five years old he may close the loan and get a new car on expiry of five years from its purchase. Full answer: The outstanding loan on the first of the following month is transferred to the Company as the car's cost and ownership passes to the Company.",
   "d": "t"
  },
  {
@@ -522,10 +522,10 @@
   "topic": "Vigilance Awareness Week",
   "t": "Vigilance Awareness Week is observed every year in the week that includes:",
   "o": [
-   "2 October – Gandhi Jayanti",
+   "2 October – the birth anniversary of Mahatma Gandhi",
    "31 October – the birth anniversary of Sardar Vallabhbhai Patel",
-   "26 January – Republic Day",
-   "15 August – Independence Day"
+   "26 January – Republic Day of India",
+   "15 August – Independence Day of India"
   ],
   "a": 1,
   "e": "The CVC observes Vigilance Awareness Week around 31 October, Sardar Patel's birthday, with an integrity pledge, outreach to the public and vendors, and campaigns under an annual theme. PSU insurers hold branch-level programmes, essay competitions and awareness sessions during the week.",
@@ -536,13 +536,13 @@
   "topic": "Limitation Act – insurance claims",
   "t": "Under the Limitation Act 1963, a civil suit on an insurance policy must ordinarily be filed within:",
   "o": [
-   "One year from the date of loss",
-   "Three years from the date the cause of action arises (usually the date of repudiation)",
-   "Five years",
-   "There is no limitation"
+   "One year from the date of loss or damage",
+   "Three years from the date the cause of action arises",
+   "Five years from the date the cause of action arises",
+   "There is no limitation for a suit on an insurance policy"
   ],
   "a": 1,
-  "e": "The residuary article of the Limitation Act gives three years for a suit on a contract, running from when the right to sue accrues – for an insurance claim, the date the insurer repudiates or the claim becomes due. Consumer complaints have their own two-year limit under the Consumer Protection Act, and fire policies traditionally include a 12-month clause requiring suit within a year of rejection.",
+  "e": "The residuary article of the Limitation Act gives three years for a suit on a contract, running from when the right to sue accrues – for an insurance claim, the date the insurer repudiates or the claim becomes due. Consumer complaints have their own two-year limit under the Consumer Protection Act, and fire policies traditionally include a 12-month clause requiring suit within a year of rejection. Full answer: Three years from the date the cause of action arises (usually the date of repudiation).",
   "d": "m"
  },
  {
@@ -551,12 +551,12 @@
   "t": "Under the 2024 regulations, an insurer should collect all documents required for claim processing:",
   "o": [
    "At the time of claim intimation",
-   "At the underwriting stage, so that claims are not rejected for want of documents already available",
+   "At the underwriting stage",
    "Only after the surveyor's report",
    "Only through the agent"
   ],
   "a": 1,
-  "e": "The regulations require insurers to collect necessary documents at the proposal/underwriting stage and bar rejection of claims for want of documents that should have been collected then.",
+  "e": "The regulations require insurers to collect necessary documents at the proposal/underwriting stage and bar rejection of claims for want of documents that should have been collected then. Full answer: At the underwriting stage, so that claims are not rejected for want of documents already available.",
   "d": "m"
  },
  {
@@ -606,13 +606,13 @@
   "topic": "Delegation",
   "t": "Delegation of authority means that:",
   "o": [
-   "The manager gives up responsibility along with authority",
-   "The manager assigns tasks and the authority to perform them to subordinates, while remaining accountable for the results",
-   "The subordinate becomes the manager",
-   "Authority is transferred permanently"
+   "The manager gives up the responsibility along with the authority",
+   "The manager assigns tasks and the authority to perform them to subordinates",
+   "The subordinate becomes the manager for the delegated tasks",
+   "The authority is transferred permanently to the subordinate"
   ],
   "a": 1,
-  "e": "Authority can be delegated; accountability cannot. The manager who delegates a claim-settlement power to an officer remains answerable to the organisation for how it is used. Effective delegation requires clarity of the task, matching authority to responsibility, and follow-up without interference.",
+  "e": "Authority can be delegated; accountability cannot. The manager who delegates a claim-settlement power to an officer remains answerable to the organisation for how it is used. Effective delegation requires clarity of the task, matching authority to responsibility, and follow-up without interference. Full answer: The manager assigns tasks and the authority to perform them to subordinates, while remaining accountable for the results.",
   "d": "m"
  },
  {
@@ -620,13 +620,13 @@
   "topic": "Exit interview",
   "t": "An exit interview is conducted to:",
   "o": [
-   "Persuade the employee to stay at any cost",
-   "Learn the reasons for leaving and gather feedback on supervision, culture and systems to reduce future attrition",
-   "Recover company property only",
-   "Complete tax formalities"
+   "Persuade the employee to stay with the organisation at any cost",
+   "Learn the reasons for leaving and gather feedback on supervision",
+   "Recover the company property and settle the dues only",
+   "Complete the income-tax formalities of the employee"
   ],
   "a": 1,
-  "e": "Departing employees speak freely, so exit interviews reveal patterns – a particular manager, lack of growth, pay gaps – that stay surveys miss. The data feeds retention strategy. Separation formalities (clearance, dues, property return) are handled alongside but are not the purpose of the interview.",
+  "e": "Departing employees speak freely, so exit interviews reveal patterns – a particular manager, lack of growth, pay gaps – that stay surveys miss. The data feeds retention strategy. Separation formalities (clearance, dues, property return) are handled alongside but are not the purpose of the interview. Full answer: Learn the reasons for leaving and gather feedback on supervision, culture and systems to reduce future attrition.",
   "d": "e"
  },
  {
@@ -634,10 +634,10 @@
   "topic": "Lease rent – reversion",
   "t": "When an officer ceases to be in-charge of a Business Office where the 10% enhanced lease rent limit applied:",
   "o": [
-   "He retains the enhanced limit till the lease expires",
+   "He retains the enhanced limit till the existing lease expires",
    "His limit reverts to the cadre-wise limit from the date of joining the new post",
-   "The enhanced limit continues for one year",
-   "The lease is cancelled"
+   "The enhanced limit continues for one year after the change",
+   "The lease is cancelled and a fresh lease is to be taken"
   ],
   "a": 1,
   "e": "Enhancement is tied to the post; it lapses on joining a post that does not carry it. Kashmiri-migrant employees, Sr Assistants/Stenographers and direct-recruit Assistants (2013 onwards) have their own lease tables.",
@@ -676,13 +676,13 @@
   "topic": "LTS – special trains",
   "t": "Per the circular of 22.03.2022, an employee entitled to 2nd AC Rajdhani fare under LTS who actually travels by a 'special train' with a higher fare:",
   "o": [
-   "Gets only the Rajdhani 2nd AC fare",
-   "Gets the special-train fare reimbursed on the same basis as Rajdhani fare, except for luxury trains like Deccan Odyssey and Maharaja Express",
-   "Gets 125% of Rajdhani fare",
-   "Gets nothing"
+   "Gets only the Rajdhani 2nd AC fare for the sector",
+   "Gets the special-train fare reimbursed on the same basis as Rajdhani fare",
+   "Gets 125% of the Rajdhani fare for the sector",
+   "Gets nothing, as special trains are not covered"
   ],
   "a": 1,
-  "e": "Special trains run by the Railways from time to time are treated like Rajdhani trains for reimbursement if travel is actually undertaken; the relaxation does not extend to luxury tourist trains.",
+  "e": "Special trains run by the Railways from time to time are treated like Rajdhani trains for reimbursement if travel is actually undertaken; the relaxation does not extend to luxury tourist trains. Full answer: Gets the special-train fare reimbursed on the same basis as Rajdhani fare, except for luxury trains like Deccan Odyssey and Maharaja Express.",
   "d": "t"
  },
  {

@@ -18,10 +18,10 @@
   "topic": "Master Circular – framework",
   "t": "The IRDAI Master Circular on Health Insurance Business (2024) is best described as:",
   "o": [
-   "A new Act of Parliament governing health insurance",
+   "A new Act of Parliament governing health insurance business that replaced the earlier regulations",
    "A single consolidated circular that repealed 55 earlier circulars and brings all key policyholder entitlements into one document",
-   "A tariff fixing health insurance premium rates",
-   "A circular applicable only to standalone health insurers"
+   "A tariff fixing the health insurance premium rates for all insurers for the standard products",
+   "A circular applicable only to the standalone health insurers and not to the general insurers"
   ],
   "a": 1,
   "e": "The Master Circular is a consolidation exercise by the regulator, not a law passed by Parliament. It repealed 55 earlier circulars so that insurers and policyholders can find every entitlement (free look, grace period, portability, moratorium, claim timelines) in one place. It applies to all insurers writing health business, and it does not fix premium rates – pricing stays with the insurer's actuary.",
@@ -46,10 +46,10 @@
   "topic": "Public Liability Insurance Act 1991",
   "t": "The Public Liability Insurance Act, 1991 imposes on the owner handling a hazardous substance a liability that is:",
   "o": [
-   "Fault-based, like ordinary tort",
+   "Fault-based, like ordinary liability in tort, with the victim proving negligence",
    "No-fault, i.e. relief is payable without the victim proving negligence",
-   "Payable only on conviction",
-   "Limited to employees of the owner"
+   "Payable only on the conviction of the owner by a criminal court",
+   "Limited to the employees of the owner handling the hazardous substance"
   ],
   "a": 1,
   "e": "Section 3 makes the owner liable to give relief for death, injury or property damage from an accident involving a hazardous substance without the claimant having to plead or prove fault.",
@@ -60,10 +60,10 @@
   "topic": "Proportionate deduction",
   "t": "If an insured occupies a room costlier than the eligible category, the proportionate deduction applies to:",
   "o": [
-   "All expenses including medicines and implants",
+   "All expenses including medicines, consumables and implants in the same proportion",
    "Associated medical expenses only – it cannot be applied to pharmacy, consumables, implants and diagnostics",
-   "Room rent only",
-   "Nothing – proportionate deduction is prohibited"
+   "Room rent only, and not the other associated medical expenses",
+   "Nothing – proportionate deduction is prohibited by the Master Circular"
   ],
   "a": 1,
   "e": "Proportionate deduction reduces \"associated medical expenses\" (surgeon fee, OT charges, nursing) in the ratio of eligible room rent to actual room rent. The standardisation rules exempt items whose price does not change with the room – medicines, consumables, implants and diagnostics. And it may be applied only where the hospital actually follows differential billing by room category.",
@@ -72,15 +72,15 @@
  {
   "n": 6,
   "topic": "Health – TPA",
-  "t": "Assertion (A): A TPA cannot repudiate a claim.\nReason (R): The insurer alone decides admissibility; the TPA only processes and recommends.",
+  "t": "Consider the following statements:\n(I) A TPA cannot repudiate a claim.\n(II) The insurer alone decides admissibility; the TPA only processes and recommends.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"A TPA cannot repudiate a claim.\" – true; \"The insurer alone decides admissibility; the TPA only processes and recommends.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"A TPA cannot repudiate a claim.\" – true; \"The insurer alone decides admissibility; the TPA only processes and recommends.\" – true.",
   "d": "m"
  },
  {
@@ -187,7 +187,7 @@
   "t": "Agricultural pump set insurance is granted on:",
   "o": [
    "Any pump",
-   "Centrifugal pump sets (electrical and diesel) used for agricultural purposes only",
+   "Centrifugal pump sets",
    "Submersible pumps only",
    "Industrial pumps"
   ],
@@ -214,13 +214,13 @@
   "topic": "Burglary – covered peril",
   "t": "A burglary (business premises) policy covers loss of property by:",
   "o": [
-   "Theft without any forcible entry",
-   "Shortage discovered at stock-taking",
-   "Theft following actual forcible and violent entry into or exit from the premises, and hold-up",
-   "Larceny by employees"
+   "Theft without any forcible entry into the premises",
+   "Shortage discovered at the time of stock-taking",
+   "Theft following actual forcible and violent entry into or exit from the premises",
+   "Larceny by the employees of the insured"
   ],
   "a": 2,
-  "e": "Burglary insurance requires evidence of force – broken locks, smashed doors or windows – or robbery by violence (hold-up). Simple theft without force (larceny), inventory shortage and employee dishonesty are excluded; the last is the province of fidelity guarantee. Damage to the premises caused by burglars is also covered.",
+  "e": "Burglary insurance requires evidence of force – broken locks, smashed doors or windows – or robbery by violence (hold-up). Simple theft without force (larceny), inventory shortage and employee dishonesty are excluded; the last is the province of fidelity guarantee. Damage to the premises caused by burglars is also covered. Full answer: Theft following actual forcible and violent entry into or exit from the premises, and hold-up.",
   "d": "e"
  },
  {
@@ -270,13 +270,13 @@
   "topic": "All risks",
   "t": "An \"all risks\" policy on jewellery and valuables covers:",
   "o": [
-   "Only fire and theft",
-   "Accidental loss or damage from any cause not specifically excluded, worldwide if so agreed",
-   "Only burglary with forcible entry",
-   "Only loss while in a bank locker"
+   "Only fire and theft of the insured items",
+   "Accidental loss or damage from any cause not specifically excluded",
+   "Only burglary with forcible entry into the premises",
+   "Only loss while the items are in a bank locker"
   ],
   "a": 1,
-  "e": "\"All risks\" reverses the burden: the insured need show only an accidental loss, and the insurer must then bring it within an exclusion. Excluded are wear and tear, inherent defect, mechanical or electrical breakdown, moth and vermin, breakage of brittle articles unless caused by an accident, and consequential loss. Valuation is normally by jeweller's valuation certificate, and agreed value is possible for paintings and antiques.",
+  "e": "\"All risks\" reverses the burden: the insured need show only an accidental loss, and the insurer must then bring it within an exclusion. Excluded are wear and tear, inherent defect, mechanical or electrical breakdown, moth and vermin, breakage of brittle articles unless caused by an accident, and consequential loss. Valuation is normally by jeweller's valuation certificate, and agreed value is possible for paintings and antiques. Full answer: Accidental loss or damage from any cause not specifically excluded, worldwide if so agreed.",
   "d": "e"
  },
  {
@@ -298,13 +298,13 @@
   "topic": "CPA 2019 – Misleading advertisement",
   "t": "The 2019 Act fixes liability on endorsers of advertisements primarily because:",
   "o": [
-   "Endorsers are treated as product manufacturers",
-   "Advertising agencies are not legal persons",
-   "Endorsers receive a share of sales revenue",
-   "Consumers have fallen prey to unfair trade practices under the influence of celebrities, so endorsers must exercise due diligence"
+   "Endorsers are treated as the manufacturers of the product under the Act",
+   "Advertising agencies are not legal persons who can be held liable",
+   "Endorsers receive a share of the sales revenue of the product",
+   "Consumers have fallen prey to unfair trade practices under the influence of celebrities"
   ],
   "a": 3,
-  "e": "The Act expects endorsers to verify the veracity of claims they endorse; absent due diligence they share liability for misleading advertisements.",
+  "e": "The Act expects endorsers to verify the veracity of claims they endorse; absent due diligence they share liability for misleading advertisements. Full answer: Consumers have fallen prey to unfair trade practices under the influence of celebrities, so endorsers must exercise due diligence.",
   "d": "e"
  },
  {
@@ -326,9 +326,9 @@
   "topic": "Free look period",
   "t": "The free look period available on a health insurance policy with a term of one year or more is:",
   "o": [
-   "15 days from the date of issue",
+   "15 days from the date of issue of the policy document",
    "30 days from the date of receipt of the policy document",
-   "45 days from the date of proposal",
+   "45 days from the date of the proposal for the policy",
    "7 days from the date of receipt of the policy document"
   ],
   "a": 1,
@@ -352,15 +352,15 @@
  {
   "n": 26,
   "topic": "Rural & social covers",
-  "t": "Assertion (A): Cattle insurance requires a pedigree certificate for every animal.\nReason (R): Identification of insured cattle is by ear tag.",
+  "t": "Consider the following statements:\n(I) Cattle insurance requires a pedigree certificate for every animal.\n(II) Identification of insured cattle is by ear tag.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false – pedigree is for dogs and bloodstock; R is true. In short: \"Cattle insurance requires a pedigree certificate for every animal.\" – false; \"Identification of insured cattle is by ear tag.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false – pedigree is for dogs and bloodstock; statement II is true. In short: \"Cattle insurance requires a pedigree certificate for every animal.\" – false; \"Identification of insured cattle is by ear tag.\" – true.",
   "d": "m"
  },
  {
@@ -369,7 +369,7 @@
   "t": "A chemical factory's PLI Act policy has AOA Rs 5 crore. A gas leak injures 300 villagers. Relief is paid on:",
   "o": [
    "Proof of negligence",
-   "No-fault basis as per the schedule, awarded by the District Collector",
+   "No-fault basis as per the schedule",
    "Court award only",
    "Insurer's discretion"
   ],
@@ -396,10 +396,10 @@
   "topic": "Case",
   "t": "An employee insured under an 'on-duty' group PA is injured in a road accident while returning home after office hours. The claim is:",
   "o": [
-   "Payable",
+   "Payable, as the employee was insured under the group policy",
    "Not payable – the accident did not arise in the course of employment",
-   "Payable at 50%",
-   "Payable under WC"
+   "Payable at 50% as the accident was outside working hours",
+   "Payable under the Employees Compensation policy of the employer"
   ],
   "a": 1,
   "e": "On-duty cover is restricted to accidents arising out of and in the course of employment; 24-hour cover would pay.",
@@ -411,12 +411,12 @@
   "t": "Damage to the building or safe caused by burglars while committing or attempting burglary is:",
   "o": [
    "Excluded",
-   "Covered under the burglary policy, within the sum insured",
+   "Covered under the burglary policy",
    "Covered only under the fire policy",
    "Covered only if the building is also insured"
   ],
   "a": 1,
-  "e": "The policy pays for the damage done in breaking in – smashed windows, broken locks, damaged safes – provided the insured is responsible for the damage (owner or liable tenant). A broken window is paid including the glass and the frame repair.",
+  "e": "The policy pays for the damage done in breaking in – smashed windows, broken locks, damaged safes – provided the insured is responsible for the damage (owner or liable tenant). A broken window is paid including the glass and the frame repair. Full answer: Covered under the burglary policy, within the sum insured.",
   "d": "m"
  },
  {
@@ -424,13 +424,13 @@
   "topic": "PA – cumulative bonus",
   "t": "Cumulative bonus under an individual PA policy:",
   "o": [
-   "Increases the capital sum insured by a percentage for each claim-free renewal, up to a maximum",
-   "Reduces the premium at renewal",
-   "Is not available in PA at all",
-   "Is available only in group PA"
+   "Increases the capital sum insured by a percentage for each claim-free renewal",
+   "Reduces the premium at the renewal of the policy",
+   "Is not available in personal accident policies at all",
+   "Is available only in group personal accident policies"
   ],
   "a": 0,
-  "e": "The individual PA policy rewards claim-free years by increasing the capital sum insured (commonly 5% per year up to 50%) without extra premium, applicable to death and PTD. Cumulative bonus, education fund and some free extensions are features of the individual policy and are not available in group PA.",
+  "e": "The individual PA policy rewards claim-free years by increasing the capital sum insured (commonly 5% per year up to 50%) without extra premium, applicable to death and PTD. Cumulative bonus, education fund and some free extensions are features of the individual policy and are not available in group PA. Full answer: Increases the capital sum insured by a percentage for each claim-free renewal, up to a maximum.",
   "d": "m"
  },
  {
@@ -438,10 +438,10 @@
   "topic": "Health – contract",
   "t": "Where an insured holds two indemnity health policies, under current IRDAI rules:",
   "o": [
-   "Only the older policy pays",
+   "Only the older of the two policies pays the claim",
    "The policyholder chooses the policy to claim from and the balance is claimed from the other",
-   "Each pays 50%",
-   "The newer policy pays"
+   "Each of the two policies pays 50% of the claim",
+   "The newer of the two policies pays the claim"
   ],
   "a": 1,
   "e": "Correct answer: The policyholder chooses the policy to claim from and the balance is claimed from the other. Fixed-benefit policies (hospital cash) pay independently.",
@@ -467,12 +467,12 @@
   "t": "Along with the premium for a Public Liability Insurance (Act) policy, the owner must contribute to the Environment Relief Fund an amount:",
   "o": [
    "Of ₹25,000 fixed",
-   "Equal to the premium (exclusive of tax), collected by the insurer and remitted to the Fund",
+   "Equal to the premium",
    "Of 10% of premium",
    "Of ₹1 lakh"
   ],
   "a": 1,
-  "e": "The ERF supplements the insurer's liability. The owner pays an amount equal to the premium as contribution; the insurer collects it with the premium and remits it to the Fund administered by the Central Government. Relief beyond the insurer's limit is met from the Fund.",
+  "e": "The ERF supplements the insurer's liability. The owner pays an amount equal to the premium as contribution; the insurer collects it with the premium and remits it to the Fund administered by the Central Government. Relief beyond the insurer's limit is met from the Fund. Full answer: Equal to the premium (exclusive of tax), collected by the insurer and remitted to the Fund.",
   "d": "m"
  },
  {
@@ -524,7 +524,7 @@
   "o": [
    "Prospectus",
    "Policy wording",
-   "Customer Information Sheet (CIS)",
+   "Customer Information Sheet",
    "Proposal form"
   ],
   "a": 2,
@@ -564,13 +564,13 @@
   "topic": "PA – carriage of dead body",
   "t": "The \"carriage of dead body\" benefit under a PA policy pays:",
   "o": [
-   "Funeral rites",
-   "The cost of transporting the mortal remains from the place of accident to the residence or cremation ground, up to a stated limit, in the event of accidental death",
-   "Ambulance for the injured",
-   "Travel of relatives"
+   "The funeral rites of the insured at the place of residence",
+   "The cost of transporting the mortal remains from the place of accident to the residence or cremation ground",
+   "The ambulance charges for the injured insured to the hospital",
+   "The travel expenses of the relatives to the place of accident"
   ],
   "a": 1,
-  "e": "This is a free extension in many individual PA policies: a fixed amount (for example 2% of capital sum, up to a limit) towards carriage of the body after accidental death. It is a benefit payable with the death claim and is not available in most group PA policies.",
+  "e": "This is a free extension in many individual PA policies: a fixed amount (for example 2% of capital sum, up to a limit) towards carriage of the body after accidental death. It is a benefit payable with the death claim and is not available in most group PA policies. Full answer: The cost of transporting the mortal remains from the place of accident to the residence or cremation ground, up to a stated limit, in the event of accidental death.",
   "d": "e"
  },
  {
@@ -579,9 +579,9 @@
   "t": "The Explanation to Section 2(7) relating to 'commercial purpose' applies to:",
   "o": [
    "Goods bought and used exclusively for earning a livelihood by self-employment",
-   "Goods bought for resale",
-   "Corporate purchases",
-   "Services only"
+   "Goods bought for resale by a trader in the course of business",
+   "Corporate purchases of goods for use in the business",
+   "Services only, and not goods bought by the consumer"
   ],
   "a": 0,
   "e": "The Explanation clarifies that for sub-clause (i) (goods), 'commercial purpose' does not include use by a consumer of goods bought and used exclusively for earning his livelihood by means of self-employment.",
@@ -607,12 +607,12 @@
   "t": "The Central Consumer Protection Authority (CCPA) established under the 2019 Act has power to:",
   "o": [
    "Decide individual consumer complaints",
-   "Take suo motu action, order recall of unsafe goods, order refunds, impose penalties for misleading advertisements and file class-action complaints",
+   "Take suo motu action",
    "Fix prices of goods",
    "License insurers"
   ],
   "a": 1,
-  "e": "The CCPA is a regulator, not a court. It investigates through a Director-General, protects consumers as a class, and can penalise a manufacturer or endorser up to ₹10 lakh (₹50 lakh for repeat offences) for misleading advertisements, and bar an endorser for one to three years. Individual disputes still go to the Consumer Commissions.",
+  "e": "The CCPA is a regulator, not a court. It investigates through a Director-General, protects consumers as a class, and can penalise a manufacturer or endorser up to ₹10 lakh (₹50 lakh for repeat offences) for misleading advertisements, and bar an endorser for one to three years. Individual disputes still go to the Consumer Commissions. Full answer: Take suo motu action, order recall of unsafe goods, order refunds, impose penalties for misleading advertisements and file class-action complaints.",
   "d": "m"
  },
  {
@@ -634,10 +634,10 @@
   "topic": "Health – break in policy",
   "t": "A \"break in policy\" occurs when:",
   "o": [
-   "The policy is ported",
+   "The policy is ported to another insurer by the policyholder",
    "Premium due for renewal or an instalment is not paid on or before the due date or within the grace period",
-   "A claim is made",
-   "The TPA is changed"
+   "A claim is made under the policy by the insured",
+   "The TPA is changed by the insurer during the policy term"
   ],
   "a": 1,
   "e": "A break is the gap that opens when premium is not paid within the due date plus grace period. Its consequence is loss of continuity – waiting periods restart and the moratorium clock resets – which is why the grace period and the right to condone delay within it are so valuable to policyholders.",
@@ -649,12 +649,12 @@
   "t": "Legal liability covered by a public liability policy arises mainly under:",
   "o": [
    "The Companies Act",
-   "The common law of tort (negligence, nuisance) and statute",
+   "The common law of tort",
    "The Income-tax Act",
    "The Contract Act only"
   ],
   "a": 1,
-  "e": "A tort is a civil wrong independent of contract – chiefly negligence: a duty of care, its breach, and resulting damage. English common law, adopted in India, is the source. Statutes (such as the Public Liability Insurance Act 1991) add \"no-fault\" liabilities. Contractual liability – a promise to pay regardless of fault – is excluded unless specifically covered.",
+  "e": "A tort is a civil wrong independent of contract – chiefly negligence: a duty of care, its breach, and resulting damage. English common law, adopted in India, is the source. Statutes (such as the Public Liability Insurance Act 1991) add \"no-fault\" liabilities. Contractual liability – a promise to pay regardless of fault – is excluded unless specifically covered. Full answer: The common law of tort (negligence, nuisance) and statute.",
   "d": "e"
  },
  {

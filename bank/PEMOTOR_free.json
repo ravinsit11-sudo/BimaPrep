@@ -46,7 +46,7 @@
   "topic": "IMT endorsements",
   "t": "A two wheeler package policy is extended under IMT 31 for a rally. During the rally the deductible under Section I is",
   "o": [
-   "Rs 2,500 or the IMT 22 deductible, whichever is higher",
+   "Rs 2,500 or the IMT 22 deductible",
    "nil, as the rally premium replaces the deductible",
    "Rs 100 as per IMT 22",
    "Rs 5,000"
@@ -62,7 +62,7 @@
   "o": [
    "Rs 50 per vehicle",
    "15% of the OD premium (IMT 23)",
-   "1% of the basic OD premium (IMT 62)",
+   "1% of the basic OD premium",
    "no additional premium"
   ],
   "a": 2,
@@ -117,9 +117,9 @@
   "t": "A fire and/or theft only policy under GR 45A (without liability cover) may be issued only when",
   "o": [
    "the insured specifically requests in writing that the vehicle will not be used at all during the entire policy period",
-   "the vehicle is more than 10 years old",
-   "the insured has a Liability Only policy with another insurer",
-   "the vehicle is a commercial vehicle under Class D"
+   "the vehicle is more than 10 years old and has no valid fitness certificate for the policy period",
+   "the insured already holds a Liability Only policy for the same vehicle with another insurer",
+   "the vehicle is a commercial vehicle rated under Class D and is used only within the insured premises"
   ],
   "a": 0,
   "e": "GR 45A permits fire and/or theft only cover at the specific written request of the insured that during the entire policy period the vehicle will not be used at all; it is prohibited for Classes D, E, F and G.",
@@ -214,10 +214,10 @@
   "topic": "General Regulations",
   "t": "In addition to the 25% OD discount, a certified vintage car is allowed a discount on TP premium of",
   "o": [
-   "25%",
-   "10%",
+   "25%, the same as the OD discount, as directed by IRDA from 1.4.2018",
+   "10%, the general tariff concession for vintage vehicles on liability premium",
    "50%, as directed by IRDA with effect from 1.4.2018",
-   "nil - TP premium is never discounted"
+   "nil – the liability premium is a statutory tariff and cannot be discounted"
   ],
   "a": 2,
   "e": "★ Key fact (repeated across the mocks of this paper). GR 29 gives 25% discount on OD premium to vintage cars certified by the Vintage and Classic Car Club of India; a 50% discount on TP premium was additionally allowed from 1.4.2018.",
@@ -270,10 +270,10 @@
   "topic": "OD claims procedure",
   "t": "A particular surveyor repeatedly fails to submit reports within 7 days. The office should",
   "o": [
-   "deduct 10% from his fee for each delayed report",
+   "deduct 10% from his fee for each report delayed beyond seven days",
    "bring the recurrence of delay to the notice of the Regional Office",
-   "settle the claims without survey",
-   "appoint only in-house surveyors thereafter"
+   "settle the pending claims without a survey report to avoid delay",
+   "stop appointing him and use only in-house surveyors thereafter"
   ],
   "a": 1,
   "e": "If the surveyor delays he must give a status report with reasons; in case of recurrence of delay by a particular surveyor it should be brought to the Regional Office's notice.",
@@ -342,11 +342,11 @@
   "o": [
    "Rs 600",
    "Rs 1,000",
-   "Rs 800, the difference between short period premium (30%) and pro-rata premium",
+   "Rs 800",
    "Rs 1,800"
   ],
   "a": 2,
-  "e": "GR 11: extension for less than 12 months is allowed on pro-rata premium (2/12 x 6,000 = Rs 1,000) provided the policy is renewed with the same insurer; otherwise the insured pays the difference between short period (30% = Rs 1,800) and pro-rata rates = Rs 800.",
+  "e": "GR 11: extension for less than 12 months is allowed on pro-rata premium (2/12 x 6,000 = Rs 1,000) provided the policy is renewed with the same insurer; otherwise the insured pays the difference between short period (30% = Rs 1,800) and pro-rata rates = Rs 800. Full answer: Rs 800, the difference between short period premium (30%) and pro-rata premium.",
   "d": "m"
  },
  {

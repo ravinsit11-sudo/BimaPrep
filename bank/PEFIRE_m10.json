@@ -5,12 +5,12 @@
   "t": "A declaration basis DOS policy may be issued only if",
   "o": [
    "The policy period is at least 7 months and monthly declarations are made",
-   "The policy period is 12 months and the value of stock exceeds ₹50 lakh, with fortnightly declarations",
-   "The cold storage has stand-by DG sets",
-   "The stock is potatoes only"
+   "The policy period is 12 months and the value of stock exceeds ₹50 lakh",
+   "The cold storage has stand-by DG sets coupled to the compressors",
+   "The stock stored is potatoes only and not other perishables"
   ],
   "a": 1,
-  "e": "DOS declaration policies need a 12-month period, stock value above ₹50 lakh and fortnightly declarations; refund is limited to 50%. The minimum DOS policy period otherwise is 7 months.",
+  "e": "DOS declaration policies need a 12-month period, stock value above ₹50 lakh and fortnightly declarations; refund is limited to 50%. The minimum DOS policy period otherwise is 7 months. Full answer: The policy period is 12 months and the value of stock exceeds ₹50 lakh, with fortnightly declarations.",
   "d": "e"
  },
  {
@@ -20,8 +20,8 @@
   "o": [
    "Allow no refund, as short-period premium is non-refundable",
    "Refund the difference between the short-period and pro-rata premium charged for the increase",
-   "Refund the full mid-term premium",
-   "Charge the short-period differential again on renewal"
+   "Refund the full mid-term premium charged for the increase",
+   "Charge the short-period differential again at the next renewal"
   ],
   "a": 1,
   "e": "For operational engineering and BI policies, mid-term increase is charged on short-period scale; if renewed with the same insurer at the enhanced SI, the difference over pro-rata is refunded.",
@@ -58,15 +58,15 @@
  {
   "n": 5,
   "topic": "EEI",
-  "t": "Assertion (A): A laptop used by sales staff across cities cannot be insured under EEI at the basic rate.\nReason (R): Portable/movable equipment attracts a 10% loading and pre-acceptance inspection.",
+  "t": "Consider the following statements:\n(I) A laptop used by sales staff across cities cannot be insured under EEI at the basic rate.\n(II) Portable/movable equipment attracts a 10% loading and pre-acceptance inspection.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"A laptop used by sales staff across cities cannot be insured under EEI at the basic rate.\" – true; \"Portable/movable equipment attracts a 10% loading and pre-acceptance inspection.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"A laptop used by sales staff across cities cannot be insured under EEI at the basic rate.\" – true; \"Portable/movable equipment attracts a 10% loading and pre-acceptance inspection.\" – true.",
   "d": "m"
  },
  {
@@ -74,9 +74,9 @@
   "topic": "Industrial all risks",
   "t": "Under an IAR policy, which statement about the Business Interruption section is correct?",
   "o": [
-   "Both FLOP and MLOP are optional",
-   "Only MLOP is available",
-   "MLOP is compulsory and FLOP optional",
+   "Both FLOP and MLOP are optional sections under IAR",
+   "Only MLOP is available as a business interruption section",
+   "MLOP is compulsory and FLOP is optional under IAR",
    "Fire LOP is compulsory and Machinery LOP is optional"
   ],
   "a": 3,
@@ -88,13 +88,13 @@
   "topic": "Machinery breakdown",
   "t": "The basis of sum insured under an MBD policy is",
   "o": [
-   "Written down value as per books",
-   "Agreed value fixed at inception",
-   "Current new replacement value including freight, customs duty and erection cost",
-   "Market value less depreciation"
+   "Written down value of the machine as per the books of account",
+   "Agreed value fixed at inception between insurer and insured",
+   "Current new replacement value including freight",
+   "Market value of the machine less depreciation for its age"
   ],
   "a": 2,
-  "e": "SI under MBD, EEI, BPP and CPM is the current new replacement value (CNRV) of the equipment; increase/decrease of SI mid-term is on short-period scale.",
+  "e": "SI under MBD, EEI, BPP and CPM is the current new replacement value (CNRV) of the equipment; increase/decrease of SI mid-term is on short-period scale. Full answer: Current new replacement value including freight, customs duty and erection cost.",
   "d": "e"
  },
  {
@@ -116,10 +116,10 @@
   "topic": "Premium adjustment",
   "t": "On completion of a project, the EAR premium can be adjusted on the basis of actual values of",
   "o": [
-   "Escalation premium collected",
-   "Prime cost of plant and machinery",
+   "Escalation premium collected at the inception of the policy",
+   "Prime cost of the plant and machinery erected",
    "Freight, customs duty, handling charges and cost of erection",
-   "Only customs duty"
+   "Only the customs duty paid on imported equipment"
   ],
   "a": 2,
   "e": "Premium adjustment after expiry is possible for freight, customs duty, handling charges and erection cost; not for prime cost of P&M or escalation premium.",
@@ -144,10 +144,10 @@
   "topic": "Declaration policy",
   "t": "Under a declaration policy, a reduction in sum insured during the currency is",
   "o": [
-   "Allowed once a year",
-   "Allowed pro-rata",
+   "Allowed once a year on the anniversary of the policy",
+   "Allowed on a pro-rata basis for the unexpired period",
    "Not allowed under any circumstances",
-   "Allowed on short-period scale"
+   "Allowed with premium retained on the short-period scale"
   ],
   "a": 2,
   "e": "AIFT Rule 14(c): reduction in SI is not allowed under declaration policies; the SI may be increased by endorsement with additional provisional premium.",
@@ -158,9 +158,9 @@
   "topic": "Deterioration of stocks",
   "t": "The racks in a cold storage collapse, crushing the stored potatoes. Under a DOS policy this loss is",
   "o": [
-   "Payable subject to the 10% excess",
-   "Payable if the MBD policy on the plant is in force",
-   "Payable as accidental damage to stock",
+   "Payable subject to the 10% excess under the DOS policy",
+   "Payable if the MBD policy on the refrigeration plant is in force",
+   "Payable as accidental damage to the stock in the cold store",
    "Excluded, since rack collapse is not a machinery breakdown risk"
   ],
   "a": 3,
@@ -284,10 +284,10 @@
   "topic": "Electronic equipment",
   "t": "Which of the following is excluded under Section I of an EEI policy?",
   "o": [
-   "Damage by over-voltage",
+   "Damage caused by over-voltage in the power supply",
    "Scratches on painted or polished surfaces",
-   "Damage by short circuit",
-   "Theft of the equipment"
+   "Damage caused by a short circuit within the equipment",
+   "Theft of the equipment from the insured premises"
   ],
   "a": 1,
   "e": "EEI Section I covers fire, lightning, EQ, short circuit, over-voltage, flood, breakdown, burglary, theft and impact; it excludes wear and tear, pre-existing defects, failure of gas/water supply, aesthetic defects, bulbs/valves and consequential loss.",
@@ -312,10 +312,10 @@
   "topic": "Testing",
   "t": "For a thermal power plant, the testing period ends when",
   "o": [
-   "The plant achieves 50% load",
-   "Steam is first introduced into the turbine",
-   "The TG set is synchronised with the grid",
-   "The TG set operates at full load for a continuous period of 72 hours or on expiry of the testing period, whichever is earlier"
+   "The plant achieves 50% of its rated load for the first time",
+   "Steam is first introduced into the turbine for rolling",
+   "The TG set is synchronised with the grid for the first time",
+   "The TG set operates at full load for a continuous period of 72 hours or on expiry of the testing period"
   ],
   "a": 3,
   "e": "End of testing: 72 hours continuous full-load operation or policy expiry of the testing period, whichever is earlier; maximum testing period for thermal plants is 6 months.",
@@ -326,10 +326,10 @@
   "topic": "CECR",
   "t": "Civil Engineering Completed Risks (CECR) insurance is:",
   "o": [
-   "An all-risks policy for projects under construction",
-   "A named-perils policy for completed civil structures (dams, bridges, tunnels, roads) against external hazards",
-   "A liability policy",
-   "An annual floater for contractors"
+   "An all-risks policy for civil projects under construction",
+   "A named-perils policy for completed civil structures",
+   "A liability policy for owners of completed civil structures",
+   "An annual floater for contractors executing several works"
   ],
   "a": 1,
   "e": "Correct answer: A named-perils policy for completed civil structures (dams, bridges, tunnels, roads) against external hazards. SI not less than replacement cost new; attention must be paid to exclusions.",
@@ -340,13 +340,13 @@
   "topic": "EEI",
   "t": "The sum insured under EEI Section 1 should be:",
   "o": [
-   "Depreciated book value",
-   "Cost of replacement by new equipment of the same kind and capacity including freight, duty and erection",
-   "Purchase price",
-   "Market value"
+   "The depreciated book value as shown in the balance sheet",
+   "Cost of replacement by new equipment of the same kind and capacity including freight",
+   "The original purchase price paid for the equipment",
+   "The market value of similar second-hand equipment"
   ],
   "a": 1,
-  "e": "Section 2 SI = cost of restoring data media and reproducing information; Section 3 selects hourly, per-occurrence and aggregate limits.",
+  "e": "Section 2 SI = cost of restoring data media and reproducing information; Section 3 selects hourly, per-occurrence and aggregate limits. Full answer: Cost of replacement by new equipment of the same kind and capacity including freight, duty and erection.",
   "d": "m"
  },
  {
@@ -354,13 +354,13 @@
   "topic": "Book vs today",
   "t": "The Tariff Advisory Committee (TAC) that framed the fire tariff:",
   "o": [
-   "Still fixes fire rates",
-   "Lost its rate-making role with detariffing in 2007; IIB now publishes minimum rates",
-   "Was merged with GIC Re",
-   "Only regulates engineering insurance"
+   "Still fixes the fire rates applicable to all insurers",
+   "Lost its rate-making role with detariffing in 2007",
+   "Was merged with GIC Re on the formation of the national reinsurer",
+   "Now regulates only engineering insurance rates"
   ],
   "a": 1,
-  "e": "Detariffing from 1 January 2007 freed rates; after a period of steep discounting, IIB minimum rates were introduced from 2020.",
+  "e": "Detariffing from 1 January 2007 freed rates; after a period of steep discounting, IIB minimum rates were introduced from 2020. Full answer: Lost its rate-making role with detariffing in 2007; IIB now publishes minimum rates.",
   "d": "m"
  },
  {
@@ -368,10 +368,10 @@
   "topic": "ALOP",
   "t": "In India the demand for ALOP/DSU cover comes mainly from:",
   "o": [
-   "Government departments",
-   "Private owners of infrastructure projects financed by banks – especially power and road projects",
-   "Small contractors",
-   "Housing societies"
+   "Government departments executing infrastructure projects",
+   "Private owners of infrastructure projects financed by banks",
+   "Small contractors executing building works",
+   "Housing societies constructing residential complexes"
   ],
   "a": 1,
   "e": "Correct answer: Private owners of infrastructure projects financed by banks – especially power and road projects. Lenders require ALOP to protect debt servicing during delay.",
@@ -411,12 +411,12 @@
   "t": "A consequential loss (fire) policy covers:",
   "o": [
    "Physical damage to stocks",
-   "Loss of net profit, standing charges and increased cost of working following insured-peril damage",
+   "Loss of net profit",
    "Loss of goodwill",
    "Liability to third parties"
   ],
   "a": 1,
-  "e": "The CL policy makes good the trading loss from interruption measured by reduction in turnover; material damage is covered by the fire policy.",
+  "e": "The CL policy makes good the trading loss from interruption measured by reduction in turnover; material damage is covered by the fire policy. Full answer: Loss of net profit, standing charges and increased cost of working following insured-peril damage.",
   "d": "e"
  },
  {
@@ -424,13 +424,13 @@
   "topic": "Machinery loss of profit",
   "t": "The term 'relative importance' in MLOP rating means",
   "o": [
-   "The percentage effect that breakdown of a particular machine will have on the total gross profit, disregarding loss-minimising measures",
-   "The age of the machine relative to the others",
-   "The machine with the highest production capacity",
-   "The percentage of the machine's value to the total plant value"
+   "The percentage effect that breakdown of a particular machine will have on the total gross profit",
+   "The age of the machine relative to the other machines in the plant",
+   "The machine with the highest production capacity in the plant",
+   "The percentage of the machine's value to the total value of the plant"
   ],
   "a": 0,
-  "e": "MLOP rating factors include type and age of machine, criticality (relative importance, i.e. % contribution to GP), availability of spares, shifts, indemnity period and claims history.",
+  "e": "MLOP rating factors include type and age of machine, criticality (relative importance, i.e. % contribution to GP), availability of spares, shifts, indemnity period and claims history. Full answer: The percentage effect that breakdown of a particular machine will have on the total gross profit, disregarding loss-minimising measures.",
   "d": "e"
  },
  {
@@ -452,10 +452,10 @@
   "topic": "Add-on covers",
   "t": "Start-up expenses add-on covers:",
   "o": [
-   "Expenses of starting a new business",
+   "Expenses of starting a new business after the loss",
    "Expenses necessarily incurred to restart the plant after a shutdown caused by an insured peril",
-   "Interest on capital",
-   "Advertising costs"
+   "Interest on capital borrowed to restart the plant",
+   "Advertising costs to regain the market after the loss"
   ],
   "a": 1,
   "e": "Correct answer: Expenses necessarily incurred to restart the plant after a shutdown caused by an insured peril. Start-up expenses following interruption by an insured peril; in-built up to Rs 5 lakh under Laghu.",
@@ -468,8 +468,8 @@
   "o": [
    "The equipment leaves the manufacturer's or supplier's warehouse",
    "The first consignment arrives at the project site",
-   "Erection work starts at site",
-   "Steam is first introduced into the turbine"
+   "Erection work actually starts at the project site",
+   "Steam is first introduced into the turbine during testing"
   ],
   "a": 0,
   "e": "MCE covers transit, erection and testing: from the moment equipment leaves the manufacturer's warehouse up to final commissioning.",
@@ -508,10 +508,10 @@
   "topic": "ALOP",
   "t": "In an ALOP claim, the surveyor must",
   "o": [
-   "Settle multiple claims for each delay event",
+   "Settle multiple claims separately for each delay event",
    "Segregate insured delay from uninsured delay and compute the GP loss for the insured delay only",
-   "Apply depreciation to the project cost",
-   "Pay the full indemnity period GP irrespective of cause"
+   "Apply depreciation to the project cost before computing the loss",
+   "Pay the full indemnity period GP irrespective of the cause of delay"
   ],
   "a": 1,
   "e": "ALOP responds only to delay caused by physical damage admissible under CAR/EAR; only one claim is payable, and uninsured delays (e.g. financial or supplier delays) are segregated.",
@@ -536,9 +536,9 @@
   "topic": "Clauses",
   "t": "Which statement about the Local Authorities clause is correct?",
   "o": [
-   "It is granted at 50% of the policy rate",
-   "It covers the cost of capital appreciation taxes",
-   "It covers undamaged portions of the building",
+   "It is granted at 50% of the policy rate on the sum insured",
+   "It covers the cost of capital appreciation taxes on the new building",
+   "It covers the undamaged portions of the building that must be rebuilt",
    "Costs of complying with regulations under which notice was served before the loss are not recoverable"
   ],
   "a": 3,
@@ -550,9 +550,9 @@
   "topic": "Industrial all risks",
   "t": "An IAR policy insured's loss is ₹50 lakh and under-insurance is found to be 12%. The under-insurance deduction is",
   "o": [
-   "₹7.5 lakh",
-   "₹6 lakh",
-   "₹1.5 lakh",
+   "₹7.5 lakh, being 15% of the loss amount",
+   "₹6 lakh, being 12% of the loss amount",
+   "₹1.5 lakh, being the excess of 12% over the 15% waiver",
    "Nil, as under-insurance up to 15% is waived"
   ],
   "a": 3,
@@ -676,9 +676,9 @@
   "topic": "Boiler & pressure plant",
   "t": "A recovery boiler in a paper mill explodes due to smelt–water reaction. Under the BPP policy this is",
   "o": [
-   "Excluded as a chemical explosion",
-   "Excluded as a flue gas explosion",
-   "Covered only under the MBD policy",
+   "Excluded as a chemical explosion under the BPP policy",
+   "Excluded as a flue gas explosion under the BPP policy",
+   "Covered only under the MBD policy and not under BPP",
    "Covered, as smelt–water explosion in recovery boilers is specifically covered"
   ],
   "a": 3,

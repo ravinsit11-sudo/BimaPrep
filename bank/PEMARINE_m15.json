@@ -5,7 +5,7 @@
   "t": "EU Regulation on air carrier liability provides that for passenger death or injury:",
   "o": [
    "Liability is capped at SDR 100,000",
-   "There is no financial limit; the carrier cannot contest claims up to SDR 100,000",
+   "There is no financial limit",
    "Liability is capped at US$ 75,000",
    "Only baggage is covered"
   ],
@@ -18,13 +18,13 @@
   "topic": "War & SRCC",
   "t": "Loss by terrorism on cargo is covered under",
   "o": [
-   "The Institute Strikes Clauses (SRCC)",
+   "The Institute Strikes Clauses",
    "The Institute War Clauses",
    "ICC (A)",
    "ITC (A) without any extension"
   ],
   "a": 0,
-  "e": "Terrorism and acts of persons acting from a political, ideological or religious motive are excluded by clause 7 of the ICC and are bought back under the Institute Strikes Clauses (Cargo).",
+  "e": "Terrorism and acts of persons acting from a political, ideological or religious motive are excluded by clause 7 of the ICC and are bought back under the Institute Strikes Clauses (Cargo). Full answer: The Institute Strikes Clauses (SRCC).",
   "d": "e"
  },
  {
@@ -107,10 +107,10 @@
   "topic": "ICC perils",
   "t": "'Loss reasonably attributable to' (ICC cl. 1.1) compared with 'loss caused by' (cl. 1.2) is:",
   "o": [
-   "Narrower",
+   "Narrower – a direct causal link is required",
    "Wider – a looser causal link suffices",
-   "Identical",
-   "Applicable only to (A)"
+   "Identical – both require proximate causation",
+   "Applicable only to ICC (A) and not to (B) or (C)"
   ],
   "a": 1,
   "e": "Perils in 1.1 need only be reasonably attributable; 1.2 (GA sacrifice, jettison, water entry) need direct causation.",
@@ -121,10 +121,10 @@
   "topic": "Constructive total loss – numerical",
   "t": "Machinery insured for ₹20 lakh is damaged at an intermediate port. Repair and forwarding to destination would cost ₹12 lakh; its value on arrival would be ₹11 lakh. Notice of abandonment is given. The claim is",
   "o": [
-   "₹12 lakh",
+   "₹12 lakh, the cost of repairs and forwarding",
    "₹20 lakh as a constructive total loss",
-   "₹11 lakh",
-   "₹1 lakh"
+   "₹11 lakh, the cost of repairs only",
+   "₹1 lakh, the difference between the cost and the value"
   ],
   "a": 1,
   "e": "Where the cost of repairing and forwarding exceeds the value on arrival, the goods may be abandoned as a CTL and the insured value is payable; the insurer takes over the goods.",
@@ -136,12 +136,12 @@
   "t": "War risks and strikes, riots and civil commotion (SRCC) risks on cargo are:",
   "o": [
    "Automatically included in ICC (A)",
-   "Excluded from ICC (A), (B) and (C) and insured separately under the Institute War Clauses (Cargo) and Institute Strikes Clauses (Cargo), with war cover attaching only while the goods are waterborne (plus limited time on land at ports)",
+   "Excluded from ICC",
    "Uninsurable",
    "Covered only by the Government"
   ],
   "a": 1,
-  "e": "War cover on cargo follows the \"waterborne agreement\" – it attaches when the goods are loaded on the overseas vessel and ends on discharge or 15 days after arrival, whichever first, because war risk accumulations on land are not insurable in the private market. Strikes cover follows the ordinary transit duration. Premiums are revised by the market as conflicts arise.",
+  "e": "War cover on cargo follows the \"waterborne agreement\" – it attaches when the goods are loaded on the overseas vessel and ends on discharge or 15 days after arrival, whichever first, because war risk accumulations on land are not insurable in the private market. Strikes cover follows the ordinary transit duration. Premiums are revised by the market as conflicts arise. Full answer: Excluded from ICC (A), (B) and (C) and insured separately under the Institute War Clauses (Cargo) and Institute Strikes Clauses (Cargo), with war cover attaching only while the goods are waterborne (plus limited time on land at ports).",
   "d": "m"
  },
  {
@@ -193,10 +193,10 @@
   "topic": "Aviation law",
   "t": "The Roman maxim 'cuius est solum, eius est usque ad coelum' means:",
   "o": [
-   "The sea is free",
+   "The sea is free for navigation by all nations",
    "Who owns the land owns up to the skies",
-   "Carriers are liable",
-   "Contracts must be honoured"
+   "Carriers are liable for the goods in their custody",
+   "Contracts must be honoured by the parties"
   ],
   "a": 1,
   "e": "Correct answer: Who owns the land owns up to the skies. The basis of early air-law thinking on rights over airspace.",
@@ -222,10 +222,10 @@
   "topic": "Duty & IV",
   "t": "The premium rate for duty insurance is:",
   "o": [
-   "50% of the CIF rate",
-   "75% of the rate charged for the CIF cargo insurance (including 75% of extras and war/SRCC)",
-   "100% of the CIF rate",
-   "125% of the CIF rate"
+   "50% of the rate charged for the CIF cargo insurance",
+   "75% of the rate charged for the CIF cargo insurance",
+   "100% of the rate charged for the CIF cargo insurance",
+   "125% of the rate charged for the CIF cargo insurance"
   ],
   "a": 1,
   "e": "Correct answer: 75% of the rate charged for the CIF cargo insurance (including 75% of extras and war/SRCC). Increased value insurance is charged at 100% of the CIF rate.",
@@ -296,11 +296,11 @@
   "o": [
    "Nil, since repairs are possible",
    "₹65 crore",
-   "₹60 crore, since the cost of repair exceeds the insured value",
+   "₹60 crore",
    "₹55 crore after deducting scrap value"
   ],
   "a": 2,
-  "e": "Clause 19 of ITC Hulls: the insured value is taken as the repaired value and a CTL exists when the cost of recovery and/or repair exceeds the insured value; no account is taken of the damaged or break-up value. The insurer pays the insured value.",
+  "e": "Clause 19 of ITC Hulls: the insured value is taken as the repaired value and a CTL exists when the cost of recovery and/or repair exceeds the insured value; no account is taken of the damaged or break-up value. The insurer pays the insured value. Full answer: ₹60 crore, since the cost of repair exceeds the insured value.",
   "d": "t"
  },
  {
@@ -353,13 +353,13 @@
   "topic": "Marine Insurance Act & principles",
   "t": "A trader insured goods he had no interest in and no expectation of acquiring, merely betting on the safe arrival of a ship. Under the Marine Insurance Act, 1963 the contract is",
   "o": [
-   "Void as a wagering contract (including 'PPI' or 'interest or no interest' policies)",
+   "Void as a wagering contract",
    "Valid if the premium is paid",
    "Valid if the insurer agrees in writing",
    "Voidable at the option of the insurer"
   ],
   "a": 0,
-  "e": "Section 6 declares every contract of marine insurance by way of wagering void, including policies made 'interest or no interest', 'without further proof of interest than the policy itself' (PPI) or 'without benefit of salvage'.",
+  "e": "Section 6 declares every contract of marine insurance by way of wagering void, including policies made 'interest or no interest', 'without further proof of interest than the policy itself' (PPI) or 'without benefit of salvage'. Full answer: Void as a wagering contract (including 'PPI' or 'interest or no interest' policies).",
   "d": "m"
  },
  {
@@ -367,13 +367,13 @@
   "topic": "Aviation – regulators",
   "t": "Civil aviation in India is regulated by:",
   "o": [
-   "IRDAI",
-   "The Directorate General of Civil Aviation (DGCA) under the Aircraft Act 1934 and the Aircraft Rules 1937 (now the Bharatiya Vayuyan Adhiniyam 2024), with the Airports Authority of India managing airports and air navigation",
-   "The Railway Board",
-   "SEBI"
+   "The Insurance Regulatory and Development Authority of India",
+   "The Directorate General of Civil Aviation",
+   "The Railway Board of the Ministry of Railways",
+   "The Securities and Exchange Board of India"
   ],
   "a": 1,
-  "e": "DGCA licenses operators, pilots and engineers, certifies airworthiness and investigates safety; insurers rely on its certificates (Certificate of Airworthiness, Air Operator Permit) as underwriting evidence. The Aircraft Accident Investigation Bureau investigates accidents. IRDAI regulates the insurance, not the aviation.",
+  "e": "DGCA licenses operators, pilots and engineers, certifies airworthiness and investigates safety; insurers rely on its certificates (Certificate of Airworthiness, Air Operator Permit) as underwriting evidence. The Aircraft Accident Investigation Bureau investigates accidents. IRDAI regulates the insurance, not the aviation. Full answer: The Directorate General of Civil Aviation (DGCA) under the Aircraft Act 1934 and the Aircraft Rules 1937 (now the Bharatiya Vayuyan Adhiniyam 2024), with the Airports Authority of India managing airports and air navigation.",
   "d": "e"
  },
  {
@@ -381,10 +381,10 @@
   "topic": "Aviation finance",
   "t": "An airline takes an aircraft on dry lease. Who must arrange hull, liability and war covers?",
   "o": [
-   "The lessor",
-   "The lessee – a dry lease transfers the aircraft without crew, maintenance or insurance",
-   "The manufacturer",
-   "The financier"
+   "The lessor, who remains the owner of the aircraft",
+   "The lessee – a dry lease transfers the aircraft without crew",
+   "The manufacturer, under the warranty for the aircraft",
+   "The financier, who has lent for the purchase"
   ],
   "a": 1,
   "e": "Correct answer: The lessee – a dry lease transfers the aircraft without crew, maintenance or insurance. The lessor will still require its interest to be noted and AVN 67B protection.",
@@ -395,13 +395,13 @@
   "topic": "Marine – certificate of insurance",
   "t": "A marine certificate of insurance issued under an open cover serves to:",
   "o": [
-   "Replace the bill of lading",
-   "Evidence that the shipment is insured under the open cover, in a form negotiable with the shipping documents so that the bank or the buyer can claim at destination",
-   "Fix the freight",
-   "Prove ownership of the vessel"
+   "Replace the bill of lading as a document of title",
+   "Evidence that the shipment is insured under the open cover",
+   "Fix the freight payable for the shipment",
+   "Prove ownership of the carrying vessel"
   ],
   "a": 1,
-  "e": "Letters of credit under UCP 600 require an insurance document (policy or certificate, not a cover note) issued and signed by the insurer or its agent, for at least 110% of CIF value, in the currency of the credit, dated no later than shipment. The certificate is assignable to the consignee, who presents it with the claim.",
+  "e": "Letters of credit under UCP 600 require an insurance document (policy or certificate, not a cover note) issued and signed by the insurer or its agent, for at least 110% of CIF value, in the currency of the credit, dated no later than shipment. The certificate is assignable to the consignee, who presents it with the claim. Full answer: Evidence that the shipment is insured under the open cover, in a form negotiable with the shipping documents so that the bank or the buyer can claim at destination.",
   "d": "m"
  },
  {
@@ -426,11 +426,11 @@
   "o": [
    "Excluded under the insolvency exclusion in all cases",
    "Payable only under ICC (B)",
-   "Payable, because the insolvency exclusion does not apply where the assured bought the goods under a binding contract without being aware of the carrier's insolvency",
+   "Payable, because the insolvency exclusion does not apply",
    "Excluded unless the shipping line is declared bankrupt by a court"
   ],
   "a": 2,
-  "e": "Clause 4.6 of ICC 2009 excludes insolvency only where the assured, at the time of loading, were aware or should have been aware that it could prevent the voyage; it does not apply to a bona fide purchaser bound to buy.",
+  "e": "Clause 4.6 of ICC 2009 excludes insolvency only where the assured, at the time of loading, were aware or should have been aware that it could prevent the voyage; it does not apply to a bona fide purchaser bound to buy. Full answer: Payable, because the insolvency exclusion does not apply where the assured bought the goods under a binding contract without being aware of the carrier's insolvency.",
   "d": "t"
  },
  {
@@ -468,12 +468,12 @@
   "t": "Aviation liability has two dimensions. \"Internal\" liability refers to:",
   "o": [
    "Liability to persons and property outside the aircraft",
-   "Liability in respect of passengers, baggage, cargo and mail carried on the aircraft, normally governed by the contract of carriage (ticket or air waybill) which may limit the airline's liability",
+   "Liability in respect of passengers",
    "Liability to the airport",
    "Liability to the insurer"
   ],
   "a": 1,
-  "e": "Internal liability arises from what the airline is set up to do – carry people and goods – and is governed by the Warsaw/Montreal regime through the ticket and air waybill. External liability (\"aircraft third party liability\") is to persons and property outside the aircraft – on the ground or in other aircraft – and arises in tort. Both are usually covered in one liability policy.",
+  "e": "Internal liability arises from what the airline is set up to do – carry people and goods – and is governed by the Warsaw/Montreal regime through the ticket and air waybill. External liability (\"aircraft third party liability\") is to persons and property outside the aircraft – on the ground or in other aircraft – and arises in tort. Both are usually covered in one liability policy. Full answer: Liability in respect of passengers, baggage, cargo and mail carried on the aircraft, normally governed by the contract of carriage (ticket or air waybill) which may limit the airline's liability.",
   "d": "e"
  },
  {
@@ -496,10 +496,10 @@
   "topic": "Aviation underwriting",
   "t": "'Autorotation' in helicopter operation is:",
   "o": [
-   "A normal landing",
+   "A normal landing with the engine running",
    "A power-off glide landing using rotor energy after engine or drive failure",
-   "A hovering manoeuvre",
-   "An aerobatic turn"
+   "A hovering manoeuvre close to the ground",
+   "An aerobatic turn performed in display flying"
   ],
   "a": 1,
   "e": "Correct answer: A power-off glide landing using rotor energy after engine or drive failure. Additional GA hazards: mountain flying, EMS, slung cargo, night flying, offshore.",
@@ -513,10 +513,10 @@
    "Payable, since the final warehouse was not reached",
    "Payable, as fire is a named peril",
    "Payable up to 60 days of storage",
-   "Not payable, since the transit terminated when the goods were placed in storage other than in the ordinary course of transit"
+   "Not payable"
   ],
   "a": 3,
-  "e": "Clause 8.1.2 terminates cover when the assured elects to use a warehouse for storage other than in the ordinary course of transit; a fire policy or special storage cover is needed thereafter.",
+  "e": "Clause 8.1.2 terminates cover when the assured elects to use a warehouse for storage other than in the ordinary course of transit; a fire policy or special storage cover is needed thereafter. Full answer: Not payable, since the transit terminated when the goods were placed in storage other than in the ordinary course of transit.",
   "d": "t"
  },
  {
@@ -539,10 +539,10 @@
   "topic": "Duration",
   "t": "Under ICC 1.1.2009 clause 8, the insurance attaches:",
   "o": [
-   "When the goods leave the warehouse",
+   "When the goods leave the warehouse at the place named in the policy",
    "From the time the goods are first moved in the warehouse for the purpose of immediate loading for the commencement of transit",
-   "When loaded on the vessel",
-   "When the bill of lading is issued"
+   "When the goods are loaded on board the overseas vessel",
+   "When the bill of lading is issued by the carrier"
   ],
   "a": 1,
   "e": "Correct answer: From the time the goods are first moved in the warehouse for the purpose of immediate loading for the commencement of transit. ICC 1982 attached when goods left the warehouse; 2009 moved attachment to the first movement for loading.",
@@ -595,29 +595,29 @@
  {
   "n": 42,
   "topic": "Types of covers",
-  "t": "Assertion (A): An open cover is a stamped policy.\nReason (R): An open cover is an agreement to insure declared shipments, with certificates issued per shipment.",
+  "t": "Consider the following statements:\n(I) An open cover is a stamped policy.\n(II) An open cover is an agreement to insure declared shipments, with certificates issued per shipment.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false – the open policy is the stamped document; R is true. In short: \"An open cover is a stamped policy.\" – false; \"An open cover is an agreement to insure declared shipments, with certificates issued per shipment.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false – the open policy is the stamped document; statement II is true. In short: \"An open cover is a stamped policy.\" – false; \"An open cover is an agreement to insure declared shipments, with certificates issued per shipment.\" – true.",
   "d": "m"
  },
  {
   "n": 43,
   "topic": "Recoveries",
-  "t": "Assertion (A): Marine insurers recover from carriers after paying the insured.\nReason (R): On payment the insurer is subrogated to the insured's rights against carriers and bailees.",
+  "t": "Consider the following statements:\n(I) Marine insurers recover from carriers after paying the insured.\n(II) On payment the insurer is subrogated to the insured's rights against carriers and bailees.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Marine insurers recover from carriers after paying the insured.\" – true; \"On payment the insurer is subrogated to the insured's rights against carriers and bailees.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Marine insurers recover from carriers after paying the insured.\" – true; \"On payment the insurer is subrogated to the insured's rights against carriers and bailees.\" – true.",
   "d": "m"
  },
  {
@@ -641,7 +641,7 @@
   "t": "Undeclared goods lost by the Railways are compensated at a maximum of:",
   "o": [
    "Rs 20 per kg",
-   "Rs 50 per kg (Rs 100 per kg for booked baggage)",
+   "Rs 50 per kg",
    "Rs 100 per kg",
    "Rs 450 per kg"
   ],
@@ -683,10 +683,10 @@
   "topic": "Institute Cargo Clauses – perils",
   "t": "Which of the following perils is covered under ICC (B) but is NOT covered under ICC (C)?",
   "o": [
-   "Fire or explosion",
-   "Jettison",
+   "Fire or explosion in the vessel or conveyance",
+   "Jettison of the goods for the common safety",
    "Earthquake, volcanic eruption or lightning",
-   "Discharge of cargo at a port of distress"
+   "Discharge of the cargo at a port of distress"
   ],
   "a": 2,
   "e": "ICC (C) is the restricted cover of major casualties (fire/explosion, stranding/sinking, overturning/derailment, collision, discharge at port of distress, GA sacrifice, jettison). Earthquake, volcanic eruption and lightning, washing overboard, entry of sea/river water and total loss of a package during loading/unloading are added only in ICC (B).",
@@ -697,13 +697,13 @@
   "topic": "Aviation – underwriting factors",
   "t": "Which factors are considered in underwriting an aircraft hull and liability risk?",
   "o": [
-   "Colour of the aircraft",
-   "Type, age and value of the aircraft, use (airline, charter, corporate, agricultural, training), pilots' qualifications and experience, routes and airports used, maintenance standards and the operator's loss record",
+   "Colour of the aircraft and its livery",
+   "Type, age and value of the aircraft, use",
    "Number of cabin crew only",
-   "Ticket prices"
+   "Ticket prices charged by the operator"
   ],
   "a": 1,
-  "e": "Pilot experience on type and total hours drive general-aviation rating; for airlines, fleet value, seat numbers, passenger-kilometres and loss record drive hull and liability rates. Use is critical – crop-dusting and flying training are far riskier than scheduled airline operations, and policies restrict use to that declared.",
+  "e": "Pilot experience on type and total hours drive general-aviation rating; for airlines, fleet value, seat numbers, passenger-kilometres and loss record drive hull and liability rates. Use is critical – crop-dusting and flying training are far riskier than scheduled airline operations, and policies restrict use to that declared. Full answer: Type, age and value of the aircraft, use (airline, charter, corporate, agricultural, training), pilots' qualifications and experience, routes and airports used, maintenance standards and the operator's loss record.",
   "d": "m"
  },
  {

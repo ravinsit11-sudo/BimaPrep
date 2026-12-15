@@ -4,10 +4,10 @@
   "topic": "File extension – presentation",
   "t": "A file with the extension .pps or .ppsx is used for:",
   "o": [
-   "Creating an e-mail",
+   "Creating an e-mail with an attachment",
    "A presentation that opens directly in slide-show mode",
-   "Preparing a graph",
-   "Storing a database"
+   "Preparing a graph from spreadsheet data",
+   "Storing a database of customer records"
   ],
   "a": 1,
   "e": ".ppt/.pptx are editable PowerPoint presentations; .pps/.ppsx open straight into the slide show. Other common extensions: .docx (Word), .xlsx (Excel), .pdf (portable document), .csv (comma-separated data), .jpg/.png (images), .zip (compressed archive).",
@@ -19,12 +19,12 @@
   "t": "Insurers invest the premiums they collect mainly because:",
   "o": [
    "They have no claims to pay",
-   "Premium is received in advance of claims, so the funds must be deployed safely to earn returns that support profitability and solvency, within regulatory limits that protect policyholders",
+   "Premium is received in advance of claims",
    "IRDAI pays interest on idle cash",
    "Investment income is tax-free"
   ],
   "a": 1,
-  "e": "General insurance works on an inverted cycle – money comes in before the cost of claims is known. The float earns investment income, which in many years is what makes an insurer profitable despite underwriting losses. Because the money belongs in substance to policyholders, the law prescribes where and how much may be invested.",
+  "e": "General insurance works on an inverted cycle – money comes in before the cost of claims is known. The float earns investment income, which in many years is what makes an insurer profitable despite underwriting losses. Because the money belongs in substance to policyholders, the law prescribes where and how much may be invested. Full answer: Premium is received in advance of claims, so the funds must be deployed safely to earn returns that support profitability and solvency, within regulatory limits that protect policyholders.",
   "d": "e"
  },
  {
@@ -32,13 +32,13 @@
   "topic": "Training on software",
   "t": "To use an application software effectively, a user should be trained on:",
   "o": [
-   "The programming language it was written in",
-   "The hardware features",
-   "The functional features of the software – what it does and how to do the work in it",
-   "Soft skills only"
+   "The programming language in which it was written",
+   "The hardware features of the computer system",
+   "The functional features of the software",
+   "Soft skills only, such as communication"
   ],
   "a": 2,
-  "e": "A claims officer needs to know how to register, assess and settle a claim in the system, not how the code works. Functional training, with practice on a test environment and quick-reference guides, is what makes an implementation succeed.",
+  "e": "A claims officer needs to know how to register, assess and settle a claim in the system, not how the code works. Functional training, with practice on a test environment and quick-reference guides, is what makes an implementation succeed. Full answer: The functional features of the software – what it does and how to do the work in it.",
   "d": "e"
  },
  {
@@ -62,11 +62,11 @@
   "o": [
    "In RAM",
    "In ROM",
-   "On the secondary storage device (hard disk, SSD, cloud storage)",
+   "On the secondary storage device",
    "In the printer"
   ],
   "a": 2,
-  "e": "Saving writes the file from volatile RAM to non-volatile secondary storage so that it survives power-off. Until saved, the document exists only in RAM; auto-save features write periodic copies to disk to limit loss. Cloud storage is secondary storage on a remote server.",
+  "e": "Saving writes the file from volatile RAM to non-volatile secondary storage so that it survives power-off. Until saved, the document exists only in RAM; auto-save features write periodic copies to disk to limit loss. Cloud storage is secondary storage on a remote server. Full answer: On the secondary storage device (hard disk, SSD, cloud storage).",
   "d": "e"
  },
  {
@@ -158,10 +158,10 @@
   "topic": "Investment – why",
   "t": "The two reasons the presentation gives for the importance of investment to an insurer are:",
   "o": [
-   "Marketing and branding",
+   "Marketing and branding of the insurer",
    "Profitability/returns and regulatory compliance",
-   "Tax and audit",
-   "Liquidity and leverage"
+   "Tax planning and audit compliance",
+   "Liquidity and leverage of the balance sheet"
   ],
   "a": 1,
   "e": "Premiums are pooled and deployed – returns drive profitability; and investments are strictly governed to maintain solvency and protect policyholders.",
@@ -186,10 +186,10 @@
   "topic": "Premium Recognition and UPR",
   "t": "Premium shall be recognised as income:",
   "o": [
-   "At the end of the policy period",
-   "On the date the proposal is accepted",
-   "On receipt of cash",
-   "Over the contract period or the period of risk, whichever is appropriate"
+   "At the end of the policy period in full",
+   "On the date the proposal is accepted by the insurer",
+   "On receipt of the cash from the proposer",
+   "Over the contract period or the period of risk"
   ],
   "a": 3,
   "e": "Premium is recognised as income over the contract period or period of risk, whichever is appropriate. Concept: under IRDAI's accounting regulations premium is recognised as income over the contract period or the period of risk, whichever is appropriate; premium received before the risk commences (or where underwriting is incomplete) is not income yet – it is 'unallocated premium' or 'premium received in advance' and sits in current liabilities until the policy attaches. This is the practical application of the accrual principle to insurance.",
@@ -201,12 +201,12 @@
   "t": "Every insurer must have a board-approved stewardship policy, under which it:",
   "o": [
    "Avoids all contact with investee companies",
-   "Monitors and engages with investee companies, votes at their general meetings and seeks to improve their corporate governance, to enhance policyholder value",
+   "Monitors and engages with investee companies",
    "Lends to investee companies",
    "Appoints the auditors of investee companies"
   ],
   "a": 1,
-  "e": "As large institutional investors, insurers can influence corporate behaviour. The stewardship code requires them to define their responsibilities, monitor investee companies, manage conflicts of interest, intervene where needed, vote and disclose their voting – rather than being passive holders.",
+  "e": "As large institutional investors, insurers can influence corporate behaviour. The stewardship code requires them to define their responsibilities, monitor investee companies, manage conflicts of interest, intervene where needed, vote and disclose their voting – rather than being passive holders. Full answer: Monitors and engages with investee companies, votes at their general meetings and seeks to improve their corporate governance, to enhance policyholder value.",
   "d": "m"
  },
  {
@@ -214,9 +214,9 @@
   "topic": "Solvency Margin",
   "t": "Which receivable has the longest permitted period (365 days) before being placed at zero for solvency?",
   "o": [
-   "GST unutilised credit",
-   "Agents' balances in India",
-   "Co-insurers' balances",
+   "GST input credit lying unutilised",
+   "Balances due from agents in India",
+   "Balances due from co-insurers in India",
    "Premiums receivable under government-sponsored schemes"
   ],
   "a": 3,
@@ -257,8 +257,8 @@
   "t": "A small unlisted insurer contends that segment reporting under AS 17 does not apply because its turnover is below the threshold. The correct position is:",
   "o": [
    "AS 17 is not applicable to insurers at all",
-   "AS 17 applies only if turnover exceeds ₹500 crore",
-   "AS 17 applies only to listed insurers",
+   "AS 17 applies only if the turnover exceeds ₹500 crore",
+   "AS 17 applies only to the listed insurers",
    "AS 17 applies to all insurers irrespective of listing and turnover requirements"
   ],
   "a": 3,
@@ -284,10 +284,10 @@
   "topic": "Final Accounts and Segments",
   "t": "Crop insurance business of a general insurer is:",
   "o": [
-   "Merged with Miscellaneous",
-   "Shown only if above ₹100 crore",
+   "Merged with the Miscellaneous segment",
+   "Shown only if the premium is above ₹100 crore",
    "Shown as a separate segment schedule",
-   "Shown under Fire"
+   "Shown under the Fire segment of the business"
   ],
   "a": 2,
   "e": "Crop is one of the specified segments requiring a separate schedule. Concept: IRDAI prescribes the format of a general insurer's accounts: Form B-RA (Revenue Account, one for each of fire, marine and miscellaneous, showing policyholders' results), Form B-PL (Profit and Loss Account, the shareholders' account) and Form B-BS (Balance Sheet), with schedules for premium, claims, commission, expenses and investments, and segment-wise reporting (motor OD and TP, health, PA and travel, crop, workmen's compensation and so on). Comparative figures for the previous year and rounding to the nearest lakh are required by the general instructions.",
@@ -298,13 +298,13 @@
   "topic": "Hard disk size and speed",
   "t": "\"A computer with a 160 GB hard disk is twice as fast as one with an 80 GB hard disk, other configuration being the same.\" This statement is:",
   "o": [
-   "Correct",
-   "Wrong – disk capacity determines how much can be stored, not processing speed",
-   "Correct only for large files",
-   "Correct only for games"
+   "Correct – a bigger disk processes data faster",
+   "Wrong – disk capacity determines how much can be stored",
+   "Correct only for large files on the disk",
+   "Correct only for games and graphics"
   ],
   "a": 1,
-  "e": "Speed depends on the processor, RAM and the type of storage (an SSD is faster than a spinning disk), not on capacity. Confusing size with speed is a common error; the exam uses it to test whether candidates understand what each specification means.",
+  "e": "Speed depends on the processor, RAM and the type of storage (an SSD is faster than a spinning disk), not on capacity. Confusing size with speed is a common error; the exam uses it to test whether candidates understand what each specification means. Full answer: Wrong – disk capacity determines how much can be stored, not processing speed.",
   "d": "m"
  },
  {
@@ -340,10 +340,10 @@
   "topic": "Net worth",
   "t": "For the growth-of-net-worth ratio, net worth is:",
   "o": [
-   "Share capital only",
-   "Share capital + reserves and surplus − (miscellaneous expenditure + debit balance of P&L)",
-   "Total assets − current liabilities",
-   "Investment assets"
+   "Share capital only, excluding reserves",
+   "Share capital + reserves and surplus −",
+   "Total assets − current liabilities of the company",
+   "Investment assets of the insurer at book value"
   ],
   "a": 1,
   "e": "Correct answer: Share capital + reserves and surplus − (miscellaneous expenditure + debit balance of P&L). As defined in the presentation's ratio table.",
@@ -352,14 +352,14 @@
  {
   "n": 26,
   "topic": "Investee band",
-  "t": "Assertion (A): A large insurer with investment assets above Rs 2,50,000 crore may hold up to 15% of an investee's paid-up equity.\nReason (R): The investee limit rises with the size of the insurer's investment assets – 10%, 12% or 15%.",
+  "t": "Consider the following statements:\n(I) A large insurer with investment assets above Rs 2,50,000 crore may hold up to 15% of an investee's paid-up equity.\n(II) The investee limit rises with the size of the insurer's investment assets – 10%, 12% or 15%.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains the banding, subject always to the 10%-of-investment-assets cap. In short: \"A large insurer with investment assets above Rs 2,50,000 crore may hold up to 15% of an investee's paid-up equity.\" – true; \"The investee limit rises with the size of the insurer's investment assets – 10%, 12% or 15%.\" – true.",
   "d": "m"
  },
@@ -411,12 +411,12 @@
   "t": "Oracle, MySQL and SQL Server are examples of:",
   "o": [
    "Operating systems",
-   "Database management systems (DBMS) that store, organise and retrieve structured data",
+   "Database management systems",
    "Word processors",
    "Antivirus programs"
   ],
   "a": 1,
-  "e": "A DBMS stores data in tables with defined relationships and allows many users and applications to read and update it consistently. Insurance core systems keep policies, claims and customer data in such databases. An advantage of a DBMS is controlled redundancy – data is stored once and shared.",
+  "e": "A DBMS stores data in tables with defined relationships and allows many users and applications to read and update it consistently. Insurance core systems keep policies, claims and customer data in such databases. An advantage of a DBMS is controlled redundancy – data is stored once and shared. Full answer: Database management systems (DBMS) that store, organise and retrieve structured data.",
   "d": "e"
  },
  {
@@ -438,13 +438,13 @@
   "topic": "Cyber security – access control",
   "t": "The \"principle of least privilege\" in access control states that:",
   "o": [
-   "Every employee should have administrator rights",
-   "Users should be given only the access rights necessary for their job – a claims clerk should not be able to approve high-value claims or change rates",
-   "Access should be granted by seniority",
-   "All data should be public within the office"
+   "Every employee should have administrator rights on the system",
+   "Users should be given only the access rights necessary for their job",
+   "Access should be granted according to the seniority of the employee",
+   "All data should be public within the office network"
   ],
   "a": 1,
-  "e": "Limiting rights limits damage from error, fraud or a compromised account. In insurers it underpins maker–checker controls, authority limits for underwriting and claims, and segregation of duties between front, mid and back office in investments.",
+  "e": "Limiting rights limits damage from error, fraud or a compromised account. In insurers it underpins maker–checker controls, authority limits for underwriting and claims, and segregation of duties between front, mid and back office in investments. Full answer: Users should be given only the access rights necessary for their job – a claims clerk should not be able to approve high-value claims or change rates.",
   "d": "t"
  },
  {
@@ -453,12 +453,12 @@
   "t": "Under the percentage method, UPR for Marine Cargo is created at:",
   "o": [
    "75% of net written premium",
-   "50% of net written premium, like other segments",
+   "50% of net written premium",
    "100% of net written premium, like Marine Hull",
    "25% of net written premium"
   ],
   "a": 1,
-  "e": "Only Marine Hull carries 100%; Marine Cargo falls under 'other segments' at 50%. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
+  "e": "Only Marine Hull carries 100%; Marine Cargo falls under 'other segments' at 50%. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit. Full answer: 50% of net written premium, like other segments.",
   "d": "m"
  },
  {
@@ -467,12 +467,12 @@
   "t": "Combined ratio is:",
   "o": [
    "Net incurred claims ÷ net earned premium",
-   "(Net incurred claims ÷ net earned premium) + (expenses of management incl. net commission ÷ net written premium)",
+   "(Net incurred claims ÷ net earned premium) +",
    "Underwriting profit ÷ net premium",
    "Claims + expenses ÷ gross premium"
   ],
   "a": 1,
-  "e": "Combined ratio = claims ratio + expense ratio, with different denominators (NEP and NWP) under the IRDAI formula.",
+  "e": "Combined ratio = claims ratio + expense ratio, with different denominators (NEP and NWP) under the IRDAI formula. Full answer: (Net incurred claims ÷ net earned premium) + (expenses of management incl. net commission ÷ net written premium).",
   "d": "m"
  },
  {
@@ -508,10 +508,10 @@
   "topic": "Software licensing",
   "t": "Using software without a valid licence in an office is:",
   "o": [
-   "Acceptable if the software is old",
+   "Acceptable if the software is old and no longer sold by the vendor in the market",
    "A violation of copyright law and of the organisation's IT policy, exposing it to legal and security risk",
-   "Encouraged to save cost",
-   "Legal for government bodies"
+   "Encouraged to save cost provided the software is used only for official work of the office",
+   "Legal for government bodies and public sector undertakings under the Copyright Act"
   ],
   "a": 1,
   "e": "Unlicensed (\"pirated\") software is illegal under the Copyright Act, carries no updates or support, and is a common carrier of malware. IT policies require installation only by the IT department from licensed sources, and periodic software audits.",
@@ -523,9 +523,9 @@
   "t": "Section 64VB of the Insurance Act 1938 requires that:",
   "o": [
    "Premium is received in advance before the risk is assumed",
-   "Every policy carries a free-look clause",
-   "Claims are settled within 30 days",
-   "Agents hold a valid licence"
+   "Every policy carries a free-look period of 15 days",
+   "Claims are settled within 30 days of the survey report",
+   "Agents hold a valid licence before soliciting business"
   ],
   "a": 0,
   "e": "★ Core fact (asked across III papers). No risk may be assumed unless the premium has been received in advance or is guaranteed in the manner prescribed.",
@@ -551,9 +551,9 @@
   "t": "In Excel, Ctrl+Shift+$ and Ctrl+Shift+% apply respectively:",
   "o": [
    "Currency format and percentage format",
-   "Bold and italic",
-   "Date and time",
-   "Borders and fill"
+   "Bold format and italic format",
+   "Date format and time format",
+   "Borders format and fill colour"
   ],
   "a": 0,
   "e": "Format shortcuts: Ctrl+Shift+$ currency with two decimals, Ctrl+Shift+% percentage, Ctrl+Shift+# date, Ctrl+Shift+& outline border, Ctrl+Shift+_ remove border. Formatting changes display, not the stored value.",
@@ -578,13 +578,13 @@
   "topic": "Investment Committee – composition",
   "t": "The Investment Committee constituted by the board of an insurer must include:",
   "o": [
-   "Only the CEO",
-   "At least two non-executive directors, the CEO, the CFO, the Chief Investment Officer, the Chief Risk Officer and the Appointed Actuary",
-   "The statutory auditor",
-   "Representatives of IRDAI"
+   "Only the CEO and the CFO of the insurer",
+   "At least two non-executive directors",
+   "The statutory auditor of the insurer",
+   "Representatives of IRDAI as observers"
   ],
   "a": 1,
-  "e": "Seven designated members bring independence (non-executive directors), accountability (CEO), finance and risk expertise (CFO, CRO), investment skill (CIO) and liability insight (Appointed Actuary). Any change in membership needs board approval, and the committee must meet at least once a quarter.",
+  "e": "Seven designated members bring independence (non-executive directors), accountability (CEO), finance and risk expertise (CFO, CRO), investment skill (CIO) and liability insight (Appointed Actuary). Any change in membership needs board approval, and the committee must meet at least once a quarter. Full answer: At least two non-executive directors, the CEO, the CFO, the Chief Investment Officer, the Chief Risk Officer and the Appointed Actuary.",
   "d": "m"
  },
  {
@@ -607,7 +607,7 @@
   "t": "Property held as an investment by an insurer must be used:",
   "o": [
    "As its own offices",
-   "Exclusively for rental income, not for captive purposes",
+   "Exclusively for rental income",
    "For employee housing",
    "For any purpose"
   ],
@@ -662,13 +662,13 @@
   "topic": "Investment income – accounting",
   "t": "Investment income of a general insurer is apportioned between the policyholders' funds and the shareholders' funds:",
   "o": [
-   "Equally",
-   "In the ratio of the respective funds, with the policyholders' share further allocated among fire, marine and miscellaneous revenue accounts on the basis of the funds (reserves) of each",
-   "Entirely to shareholders",
-   "Entirely to policyholders"
+   "Equally between the two funds",
+   "In the ratio of the respective funds",
+   "Entirely to the shareholders of the insurer",
+   "Entirely to the policyholders of the insurer"
   ],
   "a": 1,
-  "e": "Because investment income flows from both premium reserves and shareholders' capital, the regulations require a fair apportionment: the policyholders' share goes to the revenue accounts in proportion to each class's funds, and the shareholders' share to the profit and loss account. This apportionment affects each department's reported result.",
+  "e": "Because investment income flows from both premium reserves and shareholders' capital, the regulations require a fair apportionment: the policyholders' share goes to the revenue accounts in proportion to each class's funds, and the shareholders' share to the profit and loss account. This apportionment affects each department's reported result. Full answer: In the ratio of the respective funds, with the policyholders' share further allocated among fire, marine and miscellaneous revenue accounts on the basis of the funds (reserves) of each.",
   "d": "t"
  },
  {
@@ -676,10 +676,10 @@
   "topic": "Solvency Margin",
   "t": "Available Solvency Margin considers admissible assets available in:",
   "o": [
-   "The catastrophe reserve only",
+   "The catastrophe reserve only of the insurer",
    "Both policyholders' and shareholders' funds",
-   "Shareholders' funds only",
-   "Policyholders' funds only"
+   "Shareholders' funds only of the insurer",
+   "Policyholders' funds only of the insurer"
   ],
   "a": 1,
   "e": "ASM is the excess of admissible assets in policyholders' and shareholders' funds over their liabilities. Concept: the solvency margin is the cushion of admissible assets over liabilities that protects policyholders if claims turn out worse than expected. Required Solvency Margin (RSM) is the higher of a premium-based figure (RSM 1, 20% of the higher of gross premium × Factor A and net premium) and a claims-based figure (RSM 2, 30% of the higher of gross incurred claims × Factor B and net incurred claims), computed line by line; Available Solvency Margin (ASM) is what the insurer actually has after excluding inadmissible assets; the ratio ASM/RSM must stay at or above the 150% control level or the insurer must file a financial plan with IRDAI.",

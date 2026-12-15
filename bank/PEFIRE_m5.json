@@ -77,10 +77,10 @@
    "₹5,000 per claim",
    "5% of the claim with a minimum of ₹10,000",
    "20% of the claim with a cap of ₹3 crore",
-   "10% of the claim amount subject to a minimum of the testing period excess, with an upper limit of ₹5 crore"
+   "10% of the claim amount"
   ],
   "a": 3,
-  "e": "Major perils/AOG (EQ, STFI, landslide, subsidence, lightning): 10% of claim, minimum testing period excess, upper limit ₹5 crore.",
+  "e": "Major perils/AOG (EQ, STFI, landslide, subsidence, lightning): 10% of claim, minimum testing period excess, upper limit ₹5 crore. Full answer: 10% of the claim amount subject to a minimum of the testing period excess, with an upper limit of ₹5 crore.",
   "d": "e"
  },
  {
@@ -102,10 +102,10 @@
   "topic": "Conditions",
   "t": "Under Condition 6 of the SFSP policy, which of the following must the insured furnish at his own expense?",
   "o": [
-   "A certificate from the fire brigade only",
+   "A certificate from the fire brigade only, as proof of the fire",
    "Plans, specifications, books, vouchers, invoices, investigation reports and a declaration on oath of the truth of the claim",
    "A valuation report from a government valuer only",
-   "A surveyor's report"
+   "A report of a surveyor appointed by the insured"
   ],
   "a": 1,
   "e": "Condition 6: the insured must deliver a claim within 15 days, particulars of other insurances, and all documents and proofs reasonably required, with a declaration on oath.",
@@ -118,11 +118,11 @@
   "o": [
    "10% of the claim amount",
    "1% of the sum insured subject to a minimum of ₹2,500",
-   "5% of the claim amount subject to a minimum of ₹10,000",
+   "5% of the claim amount",
    "₹5,000 flat"
   ],
   "a": 2,
-  "e": "Boiler insurance: 5% of claim, minimum ₹10,000; MBD: 1% of SI per machine, minimum ₹2,500; EEI: as per TAC tariff.",
+  "e": "Boiler insurance: 5% of claim, minimum ₹10,000; MBD: 1% of SI per machine, minimum ₹2,500; EEI: as per TAC tariff. Full answer: 5% of the claim amount subject to a minimum of ₹10,000.",
   "d": "e"
  },
  {
@@ -186,10 +186,10 @@
   "topic": "Electronic equipment",
   "t": "Which of the following statements about EEI is correct?",
   "o": [
-   "It covers neither breakdown nor voltage fluctuation",
-   "It covers breakdown but not voltage fluctuation",
+   "It covers neither breakdown nor damage by voltage fluctuation",
+   "It covers breakdown but not damage by voltage fluctuation",
    "It covers electrical or mechanical breakdown of the insured item and damage caused by voltage fluctuation",
-   "It covers voltage fluctuation but not breakdown"
+   "It covers damage by voltage fluctuation but not breakdown"
   ],
   "a": 2,
   "e": "EEI Section I is an all-risks cover including breakdown, short circuit and over-voltage along with fire, EQ, flood, theft and impact.",
@@ -256,10 +256,10 @@
   "topic": "MBD",
   "t": "A contractor asks for an MBD policy on his excavators working at a road project. The underwriter should:",
   "o": [
-   "Issue MBD at group 3 rate",
-   "Decline – construction-site/mobile equipment is covered under CPM, which excludes breakdown; MBD is not available for it",
-   "Issue MBD with 50% loading",
-   "Issue EEI"
+   "Issue the MBD policy at the group 3 rate applicable to excavators",
+   "Decline – construction-site/mobile equipment is covered under CPM",
+   "Issue the MBD policy with a 50% loading for site risks",
+   "Issue an EEI policy, since excavators have electronic controls"
   ],
   "a": 1,
   "e": "Correct answer: Decline – construction-site/mobile equipment is covered under CPM, which excludes breakdown; MBD is not available for it. MBD is for machinery permanently installed in enclosed premises; CPM covers external damage only.",
@@ -282,15 +282,15 @@
  {
   "n": 21,
   "topic": "FLOP",
-  "t": "Assertion (A): Increased cost of working is payable in full under the FLOP policy.\nReason (R): ICOW is paid only up to the amount of gross profit it saves (the economic limit).",
+  "t": "Consider the following statements:\n(I) Increased cost of working is payable in full under the FLOP policy.\n(II) ICOW is paid only up to the amount of gross profit it saves (the economic limit).\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false – ICOW is limited to the GP loss avoided; R is true. In short: \"Increased cost of working is payable in full under the FLOP policy.\" – false; \"ICOW is paid only up to the amount of gross profit it saves (the economic limit).\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false – ICOW is limited to the GP loss avoided; statement II is true. In short: \"Increased cost of working is payable in full under the FLOP policy.\" – false; \"ICOW is paid only up to the amount of gross profit it saves (the economic limit).\" – true.",
   "d": "m"
  },
  {
@@ -315,10 +315,10 @@
    "Covered only for uninsured property",
    "Excluded and cannot be covered",
    "An inbuilt cover up to 1% of the claim",
-   "An additional cover available for extra premium, limited to debris of insured property"
+   "An additional cover available for extra premium"
   ],
   "a": 3,
-  "e": "Clearance and removal of debris is an extension; debris of uninsured property is not an add-on available under the project policy.",
+  "e": "Clearance and removal of debris is an extension; debris of uninsured property is not an add-on available under the project policy. Full answer: An additional cover available for extra premium, limited to debris of insured property.",
   "d": "e"
  },
  {
@@ -340,10 +340,10 @@
   "topic": "Design defect",
   "t": "DE2/95 wording differs from DE3/95 in that DE2 additionally excludes",
   "o": [
-   "All design-related loss",
-   "Access costs",
+   "All loss or damage related to defective design",
+   "The costs of gaining access to the defective part",
    "Property that relies on the defective property for its support",
-   "Property damaged by the defective part"
+   "Property damaged by the defective part itself"
   ],
   "a": 2,
   "e": "DE2 excludes the defective property, property relying on it for support, and access costs; DE3 excludes only the defective property and access costs.",
@@ -354,9 +354,9 @@
   "topic": "Industrial all risks",
   "t": "Which of the following is 'excluded property' under an IAR policy unless specifically covered?",
   "o": [
-   "Furniture and fixtures",
-   "Stocks of raw material",
-   "Plant and machinery in the factory",
+   "Furniture, fixtures and fittings in the office block",
+   "Stocks of raw material in the factory godown",
+   "Plant and machinery installed in the factory",
    "Vehicles licensed for road use and property in transit outside the premises"
   ],
   "a": 3,
@@ -411,12 +411,12 @@
   "t": "A proposal for CAR cover is received on 1 January, but the first consignment of materials arrived at site in the previous November. The correct position is:",
   "o": [
    "Cover starts 1 November with full retrospective protection",
-   "Premium is charged from November, the policy starts from the date of issue and losses that occurred before issue are excluded",
+   "Premium is charged from November",
    "Cover starts 1 January and premium from 1 January",
    "The proposal must be declined"
   ],
   "a": 1,
-  "e": "Premium is charged for the whole project period, but there is no retroactive cover for losses already occurred.",
+  "e": "Premium is charged for the whole project period, but there is no retroactive cover for losses already occurred. Full answer: Premium is charged from November, the policy starts from the date of issue and losses that occurred before issue are excluded.",
   "d": "m"
  },
  {
@@ -495,7 +495,7 @@
   "t": "An insured deliberately inflates a fire claim by including stocks that were already sold before the fire. Under the SFSP conditions:",
   "o": [
    "Only the inflated portion is disallowed",
-   "All benefits under the policy are forfeited (fraud condition)",
+   "All benefits under the policy are forfeited",
    "The insurer must pay the genuine portion with a penalty",
    "The insured gets a warning"
   ],
@@ -536,10 +536,10 @@
   "topic": "Add-on covers",
   "t": "The minimum rate chargeable for the Forest Fire add-on under AIFT is",
   "o": [
-   "25% of the policy rate",
-   "5% of the policy rate",
+   "25% of the policy rate on the specified sum insured",
+   "5% of the policy rate on the specified sum insured",
    "₹5 per mille on the specified sum insured",
-   "₹1 per mille on the policy sum insured"
+   "₹1 per mille on the total policy sum insured"
   ],
   "a": 2,
   "e": "Section VIII: Forest Fire is rated at a minimum of ₹5‰ on the specified SI; a 50% discount may be considered where 5-year loss experience is below 30%, with a maximum rate of ₹15‰ for adverse experience.",
@@ -564,9 +564,9 @@
   "topic": "ALOP",
   "t": "The sum insured under an Advance Loss of Profit policy represents",
   "o": [
-   "The loan amount sanctioned by the financier",
-   "The project cost",
-   "Anticipated turnover for the first year",
+   "The loan amount sanctioned by the financier for the project",
+   "The total project cost including escalation",
+   "Anticipated turnover for the first year of operation",
    "Anticipated gross profit for the indemnity period selected"
   ],
   "a": 3,
@@ -576,15 +576,15 @@
  {
   "n": 42,
   "topic": "Rating",
-  "t": "Assertion (A): Deleting a highly rated communicating godown from the fire policy reduces the premium rate on the remaining factory blocks.\nReason (R): Under the IIB deletion rule, the rate of the remaining blocks continues to reflect the communicating hazardous block.",
+  "t": "Consider the following statements:\n(I) Deleting a highly rated communicating godown from the fire policy reduces the premium rate on the remaining factory blocks.\n(II) Under the IIB deletion rule, the rate of the remaining blocks continues to reflect the communicating hazardous block.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true – deletion of a communicating hazardous block does not reduce the rate on the other blocks. In short: \"Deleting a highly rated communicating godown from the fire policy reduces the premium rate on the remaining factory blocks.\" – false; \"Under the IIB deletion rule, the rate of the remaining blocks continues to reflect the communicating hazardous block.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true – deletion of a communicating hazardous block does not reduce the rate on the other blocks. In short: \"Deleting a highly rated communicating godown from the fire policy reduces the premium rate on the remaining factory blocks.\" – false; \"Under the IIB deletion rule, the rate of the remaining blocks continues to reflect the communicating hazardous block.\" – true.",
   "d": "m"
  },
  {
@@ -607,9 +607,9 @@
   "t": "Bharat Laghu Udyam Suraksha is meant for risks where the total value at risk at one location is",
   "o": [
    "More than ₹5 crore but not exceeding ₹50 crore",
-   "Any sum insured, for dwellings only",
-   "More than ₹50 crore",
-   "Not exceeding ₹5 crore"
+   "Any sum insured, provided the risk is a dwelling",
+   "More than ₹50 crore at all locations taken together",
+   "Not exceeding ₹5 crore at all locations taken together"
   ],
   "a": 0,
   "e": "IRDAI products effective 1 April 2021: Bharat Griha Raksha for dwellings; Bharat Sookshma Udyam Suraksha up to ₹5 crore; Bharat Laghu Udyam Suraksha above ₹5 crore up to ₹50 crore per location.",
@@ -620,10 +620,10 @@
   "topic": "Add-ons",
   "t": "The 'owner's surrounding property' endorsement is needed when:",
   "o": [
-   "The project is in a remote area",
+   "The project is located in a remote area without fire protection",
    "Construction or erection is done inside an existing operating plant of the principal",
-   "The contractor owns the land",
-   "Testing is done abroad"
+   "The contractor owns the land on which the project is executed",
+   "Testing of the plant is carried out abroad by the supplier"
   ],
   "a": 1,
   "e": "It covers damage to the principal's existing property caused by the project works; details are placed under the third-party section.",
@@ -634,10 +634,10 @@
   "topic": "Contractor's plant & machinery",
   "t": "Under a CPM policy, loss of or damage to batteries, tyres and ropes is",
   "o": [
-   "Covered with 50% depreciation",
-   "Covered in full",
+   "Covered subject to a deduction of 50% depreciation",
+   "Covered in full without any depreciation",
    "Excluded as consumables and regularly replaced parts",
-   "Covered only for AOG perils"
+   "Covered only when destroyed by AOG perils"
   ],
   "a": 2,
   "e": "CPM excludes consumables and replaceable parts such as bits, drills, blades, dies, ropes, belts, chains, batteries, tyres, cables and flexible pipes.",
@@ -649,7 +649,7 @@
   "t": "A loss caused by tsunami is payable under an SFSP policy only when",
   "o": [
    "The policy is issued on reinstatement value basis",
-   "The earthquake add-on alone has been taken",
+   "The earthquake add-on alone has been taken under the policy",
    "The STFI group of perils has not been deleted and the earthquake add-on has been taken",
    "The STFI group of perils is in force, irrespective of earthquake cover"
   ],

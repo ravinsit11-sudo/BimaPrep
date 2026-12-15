@@ -5,12 +5,12 @@
   "t": "A contractor's excavators and cranes move between several project sites during the year. Under a CPM policy they can be covered",
   "o": [
    "Automatically at all sites including transit, at no extra cost",
-   "On floater basis at an additional premium, excluding transit between locations",
+   "On floater basis at an additional premium",
    "Only at one named site; other sites need separate policies",
    "Only if each item is below ₹25 lakh in value"
   ],
   "a": 1,
-  "e": "CPM at different locations may be covered on floater basis for extra premium; transit from one location to another is excluded under CPM (dismantling and shifting is an add-on).",
+  "e": "CPM at different locations may be covered on floater basis for extra premium; transit from one location to another is excluded under CPM (dismantling and shifting is an add-on). Full answer: On floater basis at an additional premium, excluding transit between locations.",
   "d": "m"
  },
  {
@@ -46,13 +46,13 @@
   "topic": "Conditions",
   "t": "Condition 15 (reinstatement of sum insured after a loss) provides that:",
   "o": [
-   "The sum insured is permanently reduced",
-   "The sum insured is restored on payment of pro-rata premium for the loss amount from the date of loss to expiry, unless the insured opts out",
-   "Reinstatement is free of premium",
-   "Reinstatement is possible only on renewal"
+   "The sum insured is permanently reduced by the amount of every claim paid",
+   "The sum insured is restored on payment of pro-rata premium for the loss amount from the date of loss to expiry",
+   "Reinstatement of the sum insured is automatic and free of premium",
+   "Reinstatement of the sum insured is possible only at the next renewal"
   ],
   "a": 1,
-  "e": "On settlement the SI stands reduced by the claim unless reinstated with pro-rata additional premium for the unexpired period.",
+  "e": "On settlement the SI stands reduced by the claim unless reinstated with pro-rata additional premium for the unexpired period. Full answer: The sum insured is restored on payment of pro-rata premium for the loss amount from the date of loss to expiry, unless the insured opts out.",
   "d": "e"
  },
  {
@@ -75,12 +75,12 @@
   "t": "A hairline crack in a turbine casing that has been slowly developing and does not require immediate stoppage of the machine is",
   "o": [
    "Covered under MBD as physical damage",
-   "Excluded under MBD as a gradually developing defect",
+   "Excluded under MBD",
    "Covered under MBD after 20% depreciation",
    "Covered under the BPP policy"
   ],
   "a": 1,
-  "e": "MBD excludes gradually developing flaws, defects, cracks or partial fractures not necessitating immediate stoppage, even if repair may become necessary later.",
+  "e": "MBD excludes gradually developing flaws, defects, cracks or partial fractures not necessitating immediate stoppage, even if repair may become necessary later. Full answer: Excluded under MBD as a gradually developing defect.",
   "d": "e"
  },
  {
@@ -88,9 +88,9 @@
   "topic": "Machinery breakdown",
   "t": "The reinstatement premium after an MBD claim is calculated on pro-rata basis from",
   "o": [
-   "The date of claim settlement for a full year",
-   "The date of loss until expiry of the policy",
-   "The date of inception until expiry of the policy",
+   "The date of settlement of the claim for a full year of twelve months",
+   "The date of loss until the expiry of the policy period",
+   "The date of inception of the policy until its expiry",
    "The date the repaired item is again put to work until expiry of the policy"
   ],
   "a": 3,
@@ -144,13 +144,13 @@
   "topic": "Testing",
   "t": "Steam was introduced into a turbine on 10 June and the TG set was synchronised with the grid on 12 June. The testing period commences on",
   "o": [
-   "12 June, the date of synchronisation, as it is within 72 hours of introduction of steam",
+   "12 June",
    "The policy expiry date",
    "10 June, the date of introduction of steam",
    "The date of the first full-load run"
   ],
   "a": 0,
-  "e": "Testing starts on the date of synchronisation provided it is within 72 hours of introduction of steam; otherwise on the date of introduction of steam.",
+  "e": "Testing starts on the date of synchronisation provided it is within 72 hours of introduction of steam; otherwise on the date of introduction of steam. Full answer: 12 June, the date of synchronisation, as it is within 72 hours of introduction of steam.",
   "d": "m"
  },
  {
@@ -158,10 +158,10 @@
   "topic": "Project insurance",
   "t": "Which of the following parties can be insured under a CAR policy?",
   "o": [
-   "Contractor and sub-contractors only",
+   "Contractor and sub-contractors only, since they execute the works",
    "Principal, contractor, sub-contractor, engineering consultant, manufacturer and financier",
-   "Principal and financier only",
-   "Contractor only"
+   "Principal and financier only, since they have the insurable interest",
+   "Contractor only, since the policy is in his name"
   ],
   "a": 1,
   "e": "All parties with an interest in the project – principal, consultant, contractor, sub-contractors, manufacturer and financier – may be named as insured under CAR/EAR.",
@@ -187,12 +187,12 @@
   "t": "The ALOP time excess for a specialised risk such as a hydro-power or tunnel project is",
   "o": [
    "30 days for the first year plus 1 day per erection month beyond 12, not exceeding 60 days",
-   "45 days for the first year plus 1 day for each erection month beyond 12 months, not exceeding 75 days",
-   "7 days of gross profit",
-   "14 days of standard gross profit"
+   "45 days for the first year plus 1 day for each erection month beyond 12 months",
+   "7 days of gross profit for the whole indemnity period",
+   "14 days of standard gross profit for the whole project"
   ],
   "a": 1,
-  "e": "ALOP time excess: ordinary projects 30 days + 1 day per erection month beyond 12 (max 60 days); specialised risks and combined-cycle/gas power plants 45 days + 1 day (max 75 days).",
+  "e": "ALOP time excess: ordinary projects 30 days + 1 day per erection month beyond 12 (max 60 days); specialised risks and combined-cycle/gas power plants 45 days + 1 day (max 75 days). Full answer: 45 days for the first year plus 1 day for each erection month beyond 12 months, not exceeding 75 days.",
   "d": "m"
  },
  {
@@ -200,10 +200,10 @@
   "topic": "Conditions",
   "t": "If the insurer is unable to reinstate property because of municipal regulations affecting street alignment, under Condition 9 it is liable",
   "o": [
-   "To pay the sum insured in full",
-   "To pay nothing",
+   "To pay the sum insured in full as a constructive total loss",
+   "To pay nothing, since reinstatement has become impossible",
    "Only to pay the sum required to reinstate the property to its former condition had it been lawful to do so",
-   "To pay the full cost of a new compliant building"
+   "To pay the full cost of a new building compliant with the regulations"
   ],
   "a": 2,
   "e": "Condition 9: the insurer may reinstate in a reasonably sufficient manner; where regulations prevent reinstatement, liability is limited to the cost of reinstating to the former condition.",
@@ -228,13 +228,13 @@
   "topic": "Electronic equipment",
   "t": "Under EEI, the excess for computers differs",
   "o": [
-   "It is a uniform 5% of the claim",
-   "Between office use and industrial use",
-   "Between desktops and laptops only",
-   "Between equipment valued up to ₹1 lakh and above ₹1 lakh, and for the hard disk compared to other parts"
+   "It is a uniform 5% of the claim amount for all computers",
+   "Between computers used in offices and those used in industry",
+   "Between desktop computers and laptops only",
+   "Between equipment valued up to ₹1 lakh and above ₹1 lakh"
   ],
   "a": 3,
-  "e": "EEI excess is different for equipment valued up to ₹1 lakh and above ₹1 lakh, and a separate excess applies to the hard disk.",
+  "e": "EEI excess is different for equipment valued up to ₹1 lakh and above ₹1 lakh, and a separate excess applies to the hard disk. Full answer: Between equipment valued up to ₹1 lakh and above ₹1 lakh, and for the hard disk compared to other parts.",
   "d": "e"
  },
  {
@@ -256,10 +256,10 @@
   "topic": "Sum insured",
   "t": "Under an EAR policy with the escalation extension, under-insurance would apply only if",
   "o": [
-   "The escalation premium is paid in instalments",
+   "The escalation premium is paid in instalments during the project",
    "The cost of replacement of the affected item exceeds its original value plus the escalation amount",
-   "The project is delayed beyond the policy period",
-   "Any increase in replacement cost occurs"
+   "The project is delayed beyond the policy period without extension",
+   "Any increase in the replacement cost of the item occurs"
   ],
   "a": 1,
   "e": "With escalation opted, settlement is on the original site value plus increase in replacement cost up to the escalation percentage; average applies only beyond that.",
@@ -268,15 +268,15 @@
  {
   "n": 20,
   "topic": "DOS",
-  "t": "Assertion (A): DOS insurance can be issued independently of a machinery breakdown policy.\nReason (R): It is a condition precedent that the claim is admitted under the machinery insurance policy.",
+  "t": "Consider the following statements:\n(I) DOS insurance can be issued independently of a machinery breakdown policy.\n(II) It is a condition precedent that the claim is admitted under the machinery insurance policy.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"DOS insurance can be issued independently of a machinery breakdown policy.\" – false; \"It is a condition precedent that the claim is admitted under the machinery insurance policy.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"DOS insurance can be issued independently of a machinery breakdown policy.\" – false; \"It is a condition precedent that the claim is admitted under the machinery insurance policy.\" – true.",
   "d": "m"
  },
  {
@@ -313,12 +313,12 @@
   "t": "A crane insured under CPM topples while lifting a load, damaging itself and a nearby building belonging to the insured's client. Under the standard CPM policy:",
   "o": [
    "Both losses are paid",
-   "The crane damage is paid; the client's building needs the third-party/surrounding-property extension",
+   "The crane damage is paid",
    "Only the building is paid",
    "Nothing is paid as overturning is excluded"
   ],
   "a": 1,
-  "e": "Overturning is an insured accident; TPL and surrounding property are add-ons with the excess equal to the highest excess among insured machines.",
+  "e": "Overturning is an insured accident; TPL and surrounding property are add-ons with the excess equal to the highest excess among insured machines. Full answer: The crane damage is paid; the client's building needs the third-party/surrounding-property extension.",
   "d": "m"
  },
  {
@@ -369,12 +369,12 @@
   "t": "The EAR sum insured is adjustable on completion on the basis of actual values of",
   "o": [
    "Prime cost of plant and machinery only",
-   "Construction cost, freight, customs duties and handling charges, but not prime cost of materials",
+   "Construction cost",
    "Nothing; the SI is fixed at inception",
    "All items including escalation premium"
   ],
   "a": 1,
-  "e": "SI adjustment on completion takes actuals for construction cost, freight, customs duty and handling charges; increase/decrease in prime cost of material is not taken into account.",
+  "e": "SI adjustment on completion takes actuals for construction cost, freight, customs duty and handling charges; increase/decrease in prime cost of material is not taken into account. Full answer: Construction cost, freight, customs duties and handling charges, but not prime cost of materials.",
   "d": "m"
  },
  {
@@ -441,10 +441,10 @@
    "The excess is doubled",
    "No excess applies to the second loss",
    "Two separate excesses apply",
-   "A single excess applies, as the perils were not separated by 7 consecutive clear days"
+   "A single excess applies"
   ],
   "a": 3,
-  "e": "Losses are separate incidents only if separated by 7 consecutive days of freedom from the peril; otherwise one excess applies.",
+  "e": "Losses are separate incidents only if separated by 7 consecutive days of freedom from the peril; otherwise one excess applies. Full answer: A single excess applies, as the perils were not separated by 7 consecutive clear days.",
   "d": "m"
  },
  {
@@ -452,10 +452,10 @@
   "topic": "MBD",
   "t": "Machinery breakdown insurance covers:",
   "o": [
-   "Fire damage to machinery",
-   "Unforeseen and sudden physical damage to machinery from any cause not excluded, such as defects in material, short circuit, vibration, maladjustment",
-   "Wear and tear",
-   "Loss of profit"
+   "Fire and lightning damage to machinery in the factory",
+   "Unforeseen and sudden physical damage to machinery from any cause not excluded",
+   "Wear and tear and gradual deterioration of machinery",
+   "Loss of profit following the breakdown of machinery"
   ],
   "a": 1,
   "e": "Correct answer: Unforeseen and sudden physical damage to machinery from any cause not excluded, such as defects in material, short circuit, vibration, maladjustment. FLEXA, STFI, theft and AOG perils are excluded (fire policy covers them).",
@@ -466,10 +466,10 @@
   "topic": "Add-ons",
   "t": "The '72-hours clause' in CAR/EAR provides that:",
   "o": [
-   "Claims must be notified within 72 hours",
+   "Claims must be notified to the insurer within 72 hours of the loss",
    "All losses from one natural peril event within 72 consecutive hours are treated as one occurrence for the deductible",
-   "Cover ceases 72 hours after completion",
-   "Testing is limited to 72 hours"
+   "Cover ceases 72 hours after completion of the works",
+   "Testing of the plant is limited to a period of 72 hours"
   ],
   "a": 1,
   "e": "Correct answer: All losses from one natural peril event within 72 consecutive hours are treated as one occurrence for the deductible. Carried at nil rate; it prevents multiple deductibles for one storm or earthquake sequence.",
@@ -494,10 +494,10 @@
   "topic": "Project insurance",
   "t": "Which of the following is NOT available as an add-on cover under a project policy?",
   "o": [
-   "Owner's surrounding property",
-   "Off-site storage and fabrication",
+   "Owner's surrounding property at the project site",
+   "Off-site storage and fabrication of project materials",
    "Removal of debris of uninsured property",
-   "Third party liability"
+   "Third party liability arising out of the project works"
   ],
   "a": 2,
   "e": "Clearance and removal of debris applies to the insured contract works; debris of uninsured property is not covered.",
@@ -509,12 +509,12 @@
   "t": "An MRI scanner insured under EEI is damaged because the chilled-water supply to its cooling system failed. The claim is",
   "o": [
    "Payable after deducting 25% for a limited-life part",
-   "Not payable, as failure of any gas, water or electricity supply is excluded under EEI",
+   "Not payable",
    "Payable as unforeseen physical damage",
    "Payable under Section III as increased cost of working"
   ],
   "a": 1,
-  "e": "EEI Section I excludes loss due to failure or interruption of any gas, water or electricity service or supply; the fluctuation-of-voltage peril is distinct and covered.",
+  "e": "EEI Section I excludes loss due to failure or interruption of any gas, water or electricity service or supply; the fluctuation-of-voltage peril is distinct and covered. Full answer: Not payable, as failure of any gas, water or electricity supply is excluded under EEI.",
   "d": "m"
  },
  {
@@ -536,13 +536,13 @@
   "topic": "Deterioration of stocks",
   "t": "Under a DOS policy for potatoes, the sum insured is",
   "o": [
-   "The selling price at the end of the season",
-   "The book value of stock on the date of inception",
-   "Maximum storage capacity multiplied by the average price of potatoes at loading (including storage charges for the season), agreed with the insurer",
-   "The average monthly stock value"
+   "The selling price of the potatoes at the end of the season",
+   "The book value of the stock on the date of inception",
+   "Maximum storage capacity multiplied by the average price of potatoes at loading",
+   "The average monthly stock value during the storage season"
   ],
   "a": 2,
-  "e": "DOS SI = maximum value of stock in the cold storage: capacity × average price at loading as determined with the insurer's concurrence, including storage charges for the whole season.",
+  "e": "DOS SI = maximum value of stock in the cold storage: capacity × average price at loading as determined with the insurer's concurrence, including storage charges for the whole season. Full answer: Maximum storage capacity multiplied by the average price of potatoes at loading (including storage charges for the season), agreed with the insurer.",
   "d": "e"
  },
  {
@@ -676,10 +676,10 @@
   "topic": "Claims",
   "t": "For fire claims above the prescribed limit, the loss must be assessed by:",
   "o": [
-   "The agent",
+   "The agent who procured the policy for the insured",
    "A licensed surveyor and loss assessor",
-   "The insured's auditor",
-   "The fire brigade"
+   "The insured's own statutory auditor",
+   "The fire brigade officer who attended the fire"
   ],
   "a": 1,
   "e": "Licensed SLAs are mandatory above the IRDAI threshold; their duties are listed in Regulation 13(1) of the Surveyors Regulations.",

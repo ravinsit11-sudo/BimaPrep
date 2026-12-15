@@ -4,13 +4,13 @@
   "topic": "D&O",
   "t": "A Directors' and Officers' liability policy covers:",
   "o": [
-   "The company's liability for defective products",
-   "Personal liability of directors and officers for wrongful acts (breach of duty, negligent misstatement) in managing the company, and the company's indemnity to them, with defence costs",
-   "The directors' personal property",
-   "Dividends not declared"
+   "The liability of the company for its defective products",
+   "Personal liability of directors and officers for wrongful acts",
+   "The personal property of the directors of the company",
+   "Dividends not declared by the company to the shareholders"
   ],
   "a": 1,
-  "e": "Directors can be sued personally by shareholders, regulators, creditors or employees. D&O (Side A for the individuals, Side B for company reimbursement, Side C for securities claims against the entity) protects their personal assets and funds the defence. Fraud, personal profit and prior known claims are excluded.",
+  "e": "Directors can be sued personally by shareholders, regulators, creditors or employees. D&O (Side A for the individuals, Side B for company reimbursement, Side C for securities claims against the entity) protects their personal assets and funds the defence. Fraud, personal profit and prior known claims are excluded. Full answer: Personal liability of directors and officers for wrongful acts (breach of duty, negligent misstatement) in managing the company, and the company's indemnity to them, with defence costs.",
   "d": "e"
  },
  {
@@ -46,13 +46,13 @@
   "topic": "Employees' Compensation Act 1923",
   "t": "Under Section 3 of the Employees' Compensation Act, the employer is NOT liable for an injury (not resulting in death or permanent total disablement) caused by:",
   "o": [
-   "Lack of skill of the worker",
-   "The worker being under the influence of drink or drugs, or wilful disobedience of safety rules, or wilful removal of safety guards",
-   "Fault of a co-worker",
-   "Defective machinery"
+   "Lack of skill of the worker in operating the machine",
+   "The worker being under the influence of drink or drugs",
+   "Fault of a co-worker in the course of the work",
+   "Defective machinery supplied by the employer"
   ],
   "a": 1,
-  "e": "The defences in the proviso to Section 3(1) are drink/drugs, wilful disobedience of express safety orders and wilful removal of safety guards; they do not apply where the injury results in death or permanent total disablement.",
+  "e": "The defences in the proviso to Section 3(1) are drink/drugs, wilful disobedience of express safety orders and wilful removal of safety guards; they do not apply where the injury results in death or permanent total disablement. Full answer: The worker being under the influence of drink or drugs, or wilful disobedience of safety rules, or wilful removal of safety guards.",
   "d": "t"
  },
  {
@@ -60,13 +60,13 @@
   "topic": "Public liability – products in custody",
   "t": "Under a public liability (industrial) policy, injury caused by a product is covered only while the product is:",
   "o": [
-   "Still in the custody and control of the insured (for example an explosion in the factory)",
-   "After it has left the insured's custody",
-   "In the hands of the consumer",
-   "Being transported by a carrier"
+   "Still in the custody and control of the insured",
+   "After it has left the custody of the insured on sale",
+   "In the hands of the consumer who bought it",
+   "Being transported by a carrier to the customer"
   ],
   "a": 0,
-  "e": "Public liability and product liability divide the risk at the factory gate. Harm caused by a product while it is still with the insured (a compressor exploding in the works and injuring a visitor) is a premises/operations risk under public liability; harm after the product is sold and delivered is product liability. The staff canteen food-poisoning case is excluded because employees are not third parties.",
+  "e": "Public liability and product liability divide the risk at the factory gate. Harm caused by a product while it is still with the insured (a compressor exploding in the works and injuring a visitor) is a premises/operations risk under public liability; harm after the product is sold and delivered is product liability. The staff canteen food-poisoning case is excluded because employees are not third parties. Full answer: Still in the custody and control of the insured (for example an explosion in the factory).",
   "d": "t"
  },
  {
@@ -89,12 +89,12 @@
   "t": "Under PM-JAY, in the \"trust\" or \"assurance\" model the financial risk of the scheme is borne by:",
   "o": [
    "An insurance company selected by tender",
-   "The State Health Agency / Government directly, without an insurer",
+   "The State Health Agency / Government directly",
    "The empanelled hospitals",
    "The beneficiaries through co-payment"
   ],
   "a": 1,
-  "e": "States may run PM-JAY in three ways. In the insurance model the State Health Agency pays a tendered premium to an insurer, which then carries the risk and settles claims. In the trust (assurance) model the SHA pays hospitals directly and the government carries the risk. The mixed model combines both, typically in States that already had their own schemes.",
+  "e": "States may run PM-JAY in three ways. In the insurance model the State Health Agency pays a tendered premium to an insurer, which then carries the risk and settles claims. In the trust (assurance) model the SHA pays hospitals directly and the government carries the risk. The mixed model combines both, typically in States that already had their own schemes. Full answer: The State Health Agency / Government directly, without an insurer.",
   "d": "t"
  },
  {
@@ -102,10 +102,10 @@
   "topic": "PA – risk classification",
   "t": "Personal accident risk groups are classified on the basis of:",
   "o": [
-   "Age of the insured",
-   "Income of the insured",
+   "Age of the insured at the time of the proposal",
+   "Income of the insured from the occupation",
    "Risk associated with the occupation of the insured",
-   "Sum insured chosen"
+   "Sum insured chosen by the insured under the policy"
   ],
   "a": 2,
   "e": "PA pricing depends on how likely an accident is at work. Occupations are grouped into three classes: Risk Group I (clerks, teachers, bankers – low risk), Group II (builders, contractors, engineers on site, motor drivers – moderate), and Group III (mine workers, electricians, explosives handlers, jockeys – high risk). Age matters for eligibility, income for the sum insured, not for the rate.",
@@ -114,15 +114,15 @@
  {
   "n": 9,
   "topic": "Health – contract",
-  "t": "Assertion (A): An insurer may decline to renew a health policy because the insured made a large claim.\nReason (R): Renewal can be refused only on grounds of fraud or misrepresentation.",
+  "t": "Consider the following statements:\n(I) An insurer may decline to renew a health policy because the insured made a large claim.\n(II) Renewal can be refused only on grounds of fraud or misrepresentation.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"An insurer may decline to renew a health policy because the insured made a large claim.\" – false; \"Renewal can be refused only on grounds of fraud or misrepresentation.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"An insurer may decline to renew a health policy because the insured made a large claim.\" – false; \"Renewal can be refused only on grounds of fraud or misrepresentation.\" – true.",
   "d": "m"
  },
  {
@@ -130,27 +130,27 @@
   "topic": "Janata-type PA",
   "t": "A low-premium group personal accident scheme sold to rural and low-income groups (such as the Janata PA scheme of earlier years) typically:",
   "o": [
-   "Covers illness",
-   "Covers accidental death and permanent disablement for a small fixed capital sum at a nominal premium, often with government or bank subsidy",
-   "Covers only employees of PSUs",
-   "Pays weekly benefits for life"
+   "Covers illness and hospitalisation of the members",
+   "Covers accidental death and permanent disablement for a small fixed capital sum at a nominal premium",
+   "Covers only the employees of the public sector undertakings",
+   "Pays weekly benefits for life to the members"
   ],
   "a": 1,
-  "e": "Mass PA schemes keep costs down by covering only death and permanent disablement, with no medical or weekly benefit, at premiums of a few rupees. They are often marketed through banks, cooperatives and government welfare schemes to meet social-sector obligations. Today the Pradhan Mantri Suraksha Bima Yojana is the best-known example.",
+  "e": "Mass PA schemes keep costs down by covering only death and permanent disablement, with no medical or weekly benefit, at premiums of a few rupees. They are often marketed through banks, cooperatives and government welfare schemes to meet social-sector obligations. Today the Pradhan Mantri Suraksha Bima Yojana is the best-known example. Full answer: Covers accidental death and permanent disablement for a small fixed capital sum at a nominal premium, often with government or bank subsidy.",
   "d": "e"
  },
  {
   "n": 11,
   "topic": "Money insurance",
-  "t": "Assertion (A): Shortage of cash due to an error of the cashier is payable under the money policy.\nReason (R): The money policy covers loss of money by robbery, theft or any fortuitous cause in transit and in safe.",
+  "t": "Consider the following statements:\n(I) Shortage of cash due to an error of the cashier is payable under the money policy.\n(II) The money policy covers loss of money by robbery, theft or any fortuitous cause in transit and in safe.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false – shortage due to error or omission is excluded; R is true. In short: \"Shortage of cash due to an error of the cashier is payable under the money policy.\" – false; \"The money policy covers loss of money by robbery, theft or any fortuitous cause in transit and in safe.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false – shortage due to error or omission is excluded; statement II is true. In short: \"Shortage of cash due to an error of the cashier is payable under the money policy.\" – false; \"The money policy covers loss of money by robbery, theft or any fortuitous cause in transit and in safe.\" – true.",
   "d": "m"
  },
  {
@@ -200,10 +200,10 @@
   "topic": "Package – larceny",
   "t": "Which policy covers \"larceny\" (theft without forcible entry) of contents?",
   "o": [
-   "Standard burglary policy",
+   "Standard burglary policy of the business premises",
    "Householders' package – contents section, which extends burglary to include larceny and theft",
-   "Money policy",
-   "Fire policy"
+   "Money policy covering cash in the premises",
+   "Fire policy with the burglary extension"
   ],
   "a": 1,
   "e": "The commercial burglary policy insists on forcible entry. Household contents are exposed to opportunistic theft, so the householders' package extends the burglary section to larceny and theft as well, subject to the exclusions of theft by family members or servants.",
@@ -242,13 +242,13 @@
   "topic": "Service requests",
   "t": "When a policyholder asks the insurer to change the address, contact details or nominee, the insurer must update the change within:",
   "o": [
-   "7 days, after acknowledging immediately",
+   "7 days",
    "15 days",
    "30 days",
    "The next renewal"
   ],
   "a": 0,
-  "e": "Service requests are acknowledged immediately and effected within 7 days. If the insurer does not attend to the request in time, the policyholder can register a grievance – which then runs on the complaint timelines (acknowledgement immediately, decision within 14 days).",
+  "e": "Service requests are acknowledged immediately and effected within 7 days. If the insurer does not attend to the request in time, the policyholder can register a grievance – which then runs on the complaint timelines (acknowledgement immediately, decision within 14 days). Full answer: 7 days, after acknowledging immediately.",
   "d": "m"
  },
  {
@@ -284,10 +284,10 @@
   "topic": "Health – products",
   "t": "Videsh Yatra Mitra (overseas mediclaim) cover expires:",
   "o": [
-   "On the date in the schedule only",
-   "On the last of the number of days specified or on return to India, whichever is earlier",
-   "After 180 days always",
-   "When the passport expires"
+   "On the date mentioned in the schedule only",
+   "On the last of the number of days specified or on return to India",
+   "After 180 days always from the date of departure",
+   "When the passport of the insured expires"
   ],
   "a": 1,
   "e": "Correct answer: On the last of the number of days specified or on return to India, whichever is earlier. Covers PA, medical expenses, loss/delay of checked baggage, passport loss and personal liability.",
@@ -313,12 +313,12 @@
   "t": "Under Arogya Sanjeevani, room rent is limited to:",
   "o": [
    "1% of sum insured per day with no cap",
-   "2% of sum insured per day subject to a maximum of ₹5,000; ICU/ICCU 5% of sum insured subject to a maximum of ₹10,000",
+   "2% of sum insured per day",
    "Actuals",
    "₹2,000 per day flat"
   ],
   "a": 1,
-  "e": "The standard product uses percentage-of-sum-insured sub-limits with rupee caps: 2%/₹5,000 for a normal room and 5%/₹10,000 for ICU. Cataract is limited to 25% of sum insured or ₹40,000 per eye, whichever is lower. A mandatory 5% co-payment applies on every claim, and there is no deductible.",
+  "e": "The standard product uses percentage-of-sum-insured sub-limits with rupee caps: 2%/₹5,000 for a normal room and 5%/₹10,000 for ICU. Cataract is limited to 25% of sum insured or ₹40,000 per eye, whichever is lower. A mandatory 5% co-payment applies on every claim, and there is no deductible. Full answer: 2% of sum insured per day subject to a maximum of ₹5,000; ICU/ICCU 5% of sum insured subject to a maximum of ₹10,000.",
   "d": "m"
  },
  {
@@ -340,13 +340,13 @@
   "topic": "Portability",
   "t": "A policyholder ports a policy. Which statement about commission is correct?",
   "o": [
-   "The acquiring insurer pays normal commission on the ported policy",
-   "The acquiring insurer shall not pay any commission or incentive to its employees or distribution channel for the port-in year, and no charges may be levied for porting",
-   "Commission is shared equally between the two insurers",
-   "The policyholder pays a porting fee equal to 5% of premium"
+   "The acquiring insurer pays the normal commission on the ported policy to its distribution channel",
+   "The acquiring insurer shall not pay any commission or incentive to its employees or distribution channel for the port-in year",
+   "The commission is shared equally between the two insurers for the port-in year of the policy",
+   "The policyholder pays a porting fee equal to 5% of the premium to the acquiring insurer"
   ],
   "a": 1,
-  "e": "The regulator did not want portability to become a tool for churning business for commission. Hence no commission or incentive is payable on a port-in policy during the port-in year, and neither insurer may charge the policyholder anything for porting out or in. Commission resumes from the following renewal.",
+  "e": "The regulator did not want portability to become a tool for churning business for commission. Hence no commission or incentive is payable on a port-in policy during the port-in year, and neither insurer may charge the policyholder anything for porting out or in. Commission resumes from the following renewal. Full answer: The acquiring insurer shall not pay any commission or incentive to its employees or distribution channel for the port-in year, and no charges may be levied for porting.",
   "d": "t"
  },
  {
@@ -368,13 +368,13 @@
   "topic": "Baggage",
   "t": "A baggage insurance policy covers:",
   "o": [
-   "Unaccompanied baggage sent by rail",
-   "Accompanied personal baggage of the insured while on tour, against accidental loss or damage, excluding cash and valuables unless specifically covered",
-   "Commercial consignments",
-   "Samples carried by salesmen only"
+   "Unaccompanied baggage sent by rail or road",
+   "Accompanied personal baggage of the insured while on tour",
+   "Commercial consignments carried by the insured",
+   "Samples carried by salesmen only on tour"
   ],
   "a": 1,
-  "e": "Baggage insurance is for the traveller's own luggage while travelling. Money, securities, tickets and jewellery are excluded (or limited) because they are better insured under money or all-risks covers; unaccompanied consignments belong to marine/transit insurance.",
+  "e": "Baggage insurance is for the traveller's own luggage while travelling. Money, securities, tickets and jewellery are excluded (or limited) because they are better insured under money or all-risks covers; unaccompanied consignments belong to marine/transit insurance. Full answer: Accompanied personal baggage of the insured while on tour, against accidental loss or damage, excluding cash and valuables unless specifically covered.",
   "d": "e"
  },
  {
@@ -482,8 +482,8 @@
   "o": [
    "Proportionate premium for the balance of the second year plus the full third year",
    "Premium attributable to the third policy year only, since its risk has not commenced",
-   "Nothing, because long-term policies are non-refundable",
-   "50% of the total premium paid"
+   "Nothing, because the long-term policies are non-refundable on cancellation",
+   "50% of the total premium paid for the three-year policy"
   ],
   "a": 1,
   "e": "For policies with a term of more than one year, the circular allows refund of premium for the unexpired policy period only where the risk coverage for such policy years has not commenced. The second year's cover has already begun, so its premium is earned; the third year has not started, so its premium is refunded.",
@@ -536,9 +536,9 @@
   "topic": "CPA 2019 – Product liability",
   "t": "A buyer modifies a mixer-grinder motor to run at higher speed and is injured when it bursts. In a product liability action against the retailer, the retailer's best defence under the 2019 Act is that:",
   "o": [
-   "The product was sold at a discount",
-   "The manufacturer is a foreign company",
-   "The retailer is only a platform",
+   "The product was sold at a discount by the retailer",
+   "The manufacturer of the product is a foreign company",
+   "The retailer is only a platform for the sale",
    "The product was altered or modified by the buyer"
   ],
   "a": 3,
@@ -592,10 +592,10 @@
   "topic": "Arogya Sanjeevani – basics",
   "t": "Arogya Sanjeevani Policy is:",
   "o": [
-   "A benefit-based critical illness product",
+   "A benefit-based critical illness product with a lump sum payment",
    "A mandatory standard indemnity health product with uniform wording across all insurers",
-   "A government scheme for BPL families",
-   "An optional product sold only by standalone health insurers"
+   "A government scheme for the families below the poverty line",
+   "An optional product sold only by the standalone health insurers"
   ],
   "a": 1,
   "e": "Arogya Sanjeevani was mandated by IRDAI so that a customer could buy a basic hospitalisation cover with identical terms from any insurer and compare only price and service. It is indemnity-based, available as individual and floater, sold through all channels including PoSP, and cannot be bundled with critical illness or benefit covers.",
@@ -618,15 +618,15 @@
  {
   "n": 45,
   "topic": "Employees' Compensation",
-  "t": "Assertion (A): Death compensation under the EC policy is paid directly to the family of the deceased.\nReason (R): The EC Act requires the compensation to be deposited with the Commissioner for distribution.",
+  "t": "Consider the following statements:\n(I) Death compensation under the EC policy is paid directly to the family of the deceased.\n(II) The EC Act requires the compensation to be deposited with the Commissioner for distribution.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"Death compensation under the EC policy is paid directly to the family of the deceased.\" – false; \"The EC Act requires the compensation to be deposited with the Commissioner for distribution.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"Death compensation under the EC policy is paid directly to the family of the deceased.\" – false; \"The EC Act requires the compensation to be deposited with the Commissioner for distribution.\" – true.",
   "d": "m"
  },
  {
@@ -635,9 +635,9 @@
   "t": "A consumer paid ₹1.5 crore for a flat and complains of deficiency. The complaint lies before the:",
   "o": [
    "State Commission under Section 47(1)(a)(i)",
-   "NCDRC under Section 58(1)(a)(i)",
-   "Civil court only",
-   "District Commission"
+   "NCDRC under Section 58(1)(a)(i) of the Act",
+   "Civil court only, as the value exceeds ₹1 crore",
+   "District Commission under Section 34(1) of the Act"
   ],
   "a": 0,
   "e": "Consideration above ₹50 lakh but not exceeding ₹2 crore falls within the State Commission's original jurisdiction under Section 47(1)(a)(i).",

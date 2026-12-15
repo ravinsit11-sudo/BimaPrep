@@ -4,10 +4,10 @@
   "topic": "Trade union – press",
   "t": "An office-bearer of a registered trade union issues a press statement on a pending wage dispute without the Company's sanction. Under Rule 12 this is:",
   "o": [
-   "A misconduct",
-   "Permitted, provided the statement concerns a trade dispute and does not disclose official documents or information (Rule 8)",
-   "Permitted only after 15 days' notice",
-   "Permitted only for officers' associations"
+   "A misconduct under Rule 8 of the CDA Rules in all cases",
+   "Permitted, provided the statement concerns a trade dispute and does not disclose official documents or information",
+   "Permitted only after 15 days' notice to the Competent Authority",
+   "Permitted only for the office-bearers of the officers' associations"
   ],
   "a": 1,
   "e": "The second proviso to Rule 12 protects union office-bearers' statements on trade disputes, subject to Rule 8 on secrecy. Rule 11 still bars strikes and abetment of strikes.",
@@ -18,10 +18,10 @@
   "topic": "Leave – VRS notice",
   "t": "During the notice period of voluntary retirement, earned leave may be availed:",
   "o": [
-   "Freely, up to 120 days",
+   "Freely, up to 120 days at the credit of the employee",
    "Only for the purpose of availing LTS",
-   "Not at all",
-   "Only on medical grounds"
+   "Not at all during the notice period of voluntary retirement",
+   "Only on medical grounds supported by a certificate"
   ],
   "a": 1,
   "e": "EL during the VRS notice period is restricted to availing leave travel subsidy – the balance EL is encashed at exit (up to 240 days). Note too that an officer under VRS notice cannot claim briefcase reimbursement.",
@@ -32,10 +32,10 @@
   "topic": "CDA – Rule 41",
   "t": "Rule 41 of the CDA Rules prohibits an employee from:",
   "o": [
-   "Joining a trade union",
+   "Joining a trade union or an association of the employees of the Company",
    "Bringing political or other outside influence to bear on any superior authority in matters pertaining to his service",
-   "Filing an appeal",
-   "Writing to the CMD"
+   "Filing an appeal against an order of the Disciplinary Authority",
+   "Writing to the CMD on any matter pertaining to his service"
   ],
   "a": 1,
   "e": "Canvassing non-official or outside influence is itself a breach; appeals, petitions and memorials must go only to the authorities prescribed in the Rules and never to Board members by name or outside bodies.",
@@ -44,14 +44,14 @@
  {
   "n": 4,
   "topic": "Conveyance – EV battery",
-  "t": "Assertion (A): Under Scheme 9A(V) 2025 the main battery of an electric vehicle is not replaced at the Company's cost. Reason (R): Only the auxiliary battery of an EV is covered, on the same lines as batteries of petrol/CNG vehicles (after 18 months).",
+  "t": "Consider the following statements:\n(I) Under Scheme 9A(V) 2025 the main battery of an electric vehicle is not replaced at the Company's cost.\n(II) Only the auxiliary battery of an EV is covered, on the same lines as batteries of petrol/CNG vehicles (after 18 months).\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R explains A",
-   "Both A and R are true but R does not explain A",
-   "A is true, R is false",
-   "A is false, R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "The traction battery is the costliest component of an EV and is excluded; the 12V auxiliary battery is treated like a conventional battery. The EV purchase limit is enhanced by Rs 2 lakh instead.",
   "d": "t"
  },
@@ -61,12 +61,12 @@
   "t": "An officer's gratuity works out to Rs 24 lakh under the Company scheme and Rs 20 lakh (capped) under the Payment of Gratuity Act. He is paid:",
   "o": [
    "Rs 20 lakh, the statutory maximum",
-   "Rs 24 lakh, since the higher of the Act and the scheme is payable and the scheme is not subject to the Act's ceiling",
+   "Rs 24 lakh",
    "Rs 22 lakh, the average",
    "Rs 20 lakh plus ex-gratia of Rs 4 lakh"
   ],
   "a": 1,
-  "e": "The Act sets a floor, not a ceiling, on better terms offered by an employer (s.4(5)). The Company pays whichever is higher; the Rs 20 lakh cap applies only to the Act calculation (and matters for income-tax exemption).",
+  "e": "The Act sets a floor, not a ceiling, on better terms offered by an employer (s.4(5)). The Company pays whichever is higher; the Rs 20 lakh cap applies only to the Act calculation (and matters for income-tax exemption). Full answer: Rs 24 lakh, since the higher of the Act and the scheme is payable and the scheme is not subject to the Act's ceiling.",
   "d": "t"
  },
  {
@@ -75,12 +75,12 @@
   "t": "On the death of an employee in service, the five-year continuous-service requirement for gratuity under the Act:",
   "o": [
    "Still applies",
-   "Does not apply – gratuity is payable to the nominee irrespective of length of service",
+   "Does not apply",
    "Is reduced to three years",
    "Is reduced to one year"
   ],
   "a": 1,
-  "e": "Section 4(1) of the Payment of Gratuity Act waives the five-year condition on death or disablement. The Company also pays DRS (Rs 15,000), GTIS/GIS (Rs 7,02,000 each), EL encashment with HRA and CCA, and family pension/NPS benefits.",
+  "e": "Section 4(1) of the Payment of Gratuity Act waives the five-year condition on death or disablement. The Company also pays DRS (Rs 15,000), GTIS/GIS (Rs 7,02,000 each), EL encashment with HRA and CCA, and family pension/NPS benefits. Full answer: Does not apply – gratuity is payable to the nominee irrespective of length of service.",
   "d": "t"
  },
  {
@@ -88,13 +88,13 @@
   "topic": "Inter-company transfer arrears",
   "t": "An officer worked in another PSU general insurer from August 2022 to March 2024 and was then transferred to the Company. Who releases his consolidated wage-revision arrears?",
   "o": [
-   "Each company pays for its own period separately",
-   "The present Company releases consolidated arrears for the entire period after obtaining the working from the previous company, and may claim that company's share through inter-company entries",
-   "The previous company pays the entire amount",
-   "The Government pays through DFS"
+   "Each company pays the arrears for its own period separately",
+   "The present Company releases consolidated arrears for the entire period after obtaining the working from the previous company",
+   "The previous company pays the entire amount of the arrears",
+   "The Government pays the arrears through the Department of Financial Services"
   ],
   "a": 1,
-  "e": "The administrative instructions make the present company responsible for releasing consolidated arrears from 01.08.2022 (or the opted date) to February 2026, including the overall income-tax impact, with the previous company's share claimed by inter-company accounting or direct payment. For retired/deceased officers the company from which they exited pays.",
+  "e": "The administrative instructions make the present company responsible for releasing consolidated arrears from 01.08.2022 (or the opted date) to February 2026, including the overall income-tax impact, with the previous company's share claimed by inter-company accounting or direct payment. For retired/deceased officers the company from which they exited pays. Full answer: The present Company releases consolidated arrears for the entire period after obtaining the working from the previous company, and may claim that company's share through inter-company entries.",
   "d": "t"
  },
  {
@@ -116,13 +116,13 @@
   "topic": "Vehicle loan – corrigendum",
   "t": "The corrigendum circular of 19.06.2025 clarified that the two-wheeler loan limit of Rs 1,25,000 applies to:",
   "o": [
-   "Scale I and II officers",
-   "All Class III and IV employees and Development Officers (Administration)",
-   "Scale III and IV officers",
-   "Retired employees"
+   "Scale I and Scale II officers of the Company",
+   "All Class III and IV employees and Development Officers",
+   "Scale III and Scale IV officers of the Company",
+   "Retired employees of the Company in all cadres"
   ],
   "a": 1,
-  "e": "The original circular had wrongly shown 'Scale I & II officers' against the Rs 1.25 lakh two-wheeler row; all officers on the administrative side get Rs 2 lakh, and the Rs 1.25 lakh limit is for Class III/IV and DOs (Admn.).",
+  "e": "The original circular had wrongly shown 'Scale I & II officers' against the Rs 1.25 lakh two-wheeler row; all officers on the administrative side get Rs 2 lakh, and the Rs 1.25 lakh limit is for Class III/IV and DOs (Admn.). Full answer: All Class III and IV employees and Development Officers (Administration).",
   "d": "t"
  },
  {
@@ -144,13 +144,13 @@
   "topic": "Indian Contract Act",
   "t": "Under Section 11 of the Indian Contract Act, a proposer is competent to contract if he:",
   "o": [
-   "Has attained 18 years, is of sound mind and is not disqualified by law",
+   "Has attained 18 years",
    "Is above 16 years of age",
    "Holds a valid PAN card",
    "Has paid the first premium"
   ],
   "a": 0,
-  "e": "Section 11 requires majority (18 years under the Majority Act), sound mind and absence of legal disqualification; a policy proposed by a minor is void.",
+  "e": "Section 11 requires majority (18 years under the Majority Act), sound mind and absence of legal disqualification; a policy proposed by a minor is void. Full answer: Has attained 18 years, is of sound mind and is not disqualified by law.",
   "d": "e"
  },
  {
@@ -158,10 +158,10 @@
   "topic": "Unity of command",
   "t": "Fayol's principle of \"unity of command\" states that:",
   "o": [
-   "All employees must report to the CEO",
+   "All employees must report directly to the CEO of the organisation",
    "Each employee should receive orders from one superior only, to avoid conflicting instructions",
-   "Commands must be in writing",
-   "The organisation must have one product"
+   "All commands must be issued in writing by the superior",
+   "The organisation must have only one product or service"
   ],
   "a": 1,
   "e": "Dual reporting breeds confusion and lets subordinates play one boss against another. Unity of command is why line authority is drawn as a single chain. It differs from \"unity of direction\", which says that activities with the same objective should have one plan and one head.",
@@ -172,13 +172,13 @@
   "topic": "CDA – suspension",
   "t": "An employee may be placed under suspension when:",
   "o": [
-   "He applies for leave",
-   "A disciplinary proceeding is contemplated or pending, or he is involved in a criminal offence under investigation or trial, and the competent authority considers it necessary",
-   "He is transferred",
-   "He refuses promotion"
+   "He applies for leave for more than 30 days",
+   "A disciplinary proceeding is contemplated or pending",
+   "He is transferred from one station to another",
+   "He refuses a promotion offered by the Company"
   ],
   "a": 1,
-  "e": "Suspension is not a penalty; it is a precautionary step to keep the employee away from the workplace while allegations are examined. An employee detained in custody for more than 48 hours is deemed to be under suspension. The order must be reviewed periodically, and a suspended employee receives subsistence allowance, not salary.",
+  "e": "Suspension is not a penalty; it is a precautionary step to keep the employee away from the workplace while allegations are examined. An employee detained in custody for more than 48 hours is deemed to be under suspension. The order must be reviewed periodically, and a suspended employee receives subsistence allowance, not salary. Full answer: A disciplinary proceeding is contemplated or pending, or he is involved in a criminal offence under investigation or trial, and the competent authority considers it necessary.",
   "d": "m"
  },
  {
@@ -214,13 +214,13 @@
   "topic": "MBO",
   "t": "Management by Objectives (MBO), popularised by Peter Drucker, involves:",
   "o": [
-   "Managers setting targets secretly",
-   "Superior and subordinate jointly setting specific, measurable objectives, periodically reviewing progress and appraising results against them",
-   "Objectives set by the union",
-   "Only financial objectives"
+   "Managers setting the targets secretly and informing the subordinates later",
+   "Superior and subordinate jointly setting specific",
+   "The objectives being set by the trade union in consultation with the management",
+   "Only financial objectives being set for the organisation by the Board"
   ],
   "a": 1,
-  "e": "MBO converts organisational goals into individual commitments through participation. Objectives should be SMART – specific, measurable, achievable, relevant and time-bound. Its weakness is over-emphasis on measurable outputs at the expense of qualitative work and teamwork, which later appraisal systems tried to correct.",
+  "e": "MBO converts organisational goals into individual commitments through participation. Objectives should be SMART – specific, measurable, achievable, relevant and time-bound. Its weakness is over-emphasis on measurable outputs at the expense of qualitative work and teamwork, which later appraisal systems tried to correct. Full answer: Superior and subordinate jointly setting specific, measurable objectives, periodically reviewing progress and appraising results against them.",
   "d": "m"
  },
  {
@@ -270,10 +270,10 @@
   "topic": "EL accumulation case",
   "t": "An officer has 270 days of EL at credit and continues to earn leave. In the following year he avails no leave. His EL balance at the next 1 January is:",
   "o": [
-   "303 days",
+   "303 days – the leave earned is added to the credit",
    "270 days – accumulation beyond 270 lapses",
-   "300 days",
-   "240 days"
+   "300 days – the maximum accumulation permitted",
+   "240 days – the accumulation is reduced on encashment"
   ],
   "a": 1,
   "e": "EL accrues at 1/11 of duty but cannot be accumulated beyond 270; anything over lapses. Since only 240 days can be encashed at retirement, an officer at the ceiling loses leave unless he uses it.",
@@ -326,10 +326,10 @@
   "topic": "CDA – not a penalty",
   "t": "Which of the following does NOT amount to a penalty under the explanation to Rule 23?",
   "o": [
-   "Withholding of increments permanently",
+   "Withholding of increments permanently with cumulative effect",
    "Reversion of an employee officiating in a higher post on being found unsuitable after trial",
-   "Reduction to a lower post",
-   "Compulsory retirement"
+   "Reduction to a lower post or grade for a period of three years",
+   "Compulsory retirement of the employee from the service of the Company"
   ],
   "a": 1,
   "e": "Not penalties: withholding increment for unsatisfactory work or failing a prescribed test; stoppage at the efficiency bar; non-promotion; reversion of an officiating employee or probationer; termination of probationers/temporary/contract employees per terms or on reduction of establishment.",
@@ -340,13 +340,13 @@
   "topic": "CDA – communication of orders",
   "t": "Under Rule 28, where an order cannot be served on the employee personally or by registered post:",
   "o": [
-   "It is deemed served after 30 days",
-   "A copy affixed on the notice board of the office where he is employed is deemed proper service",
-   "It is published in a newspaper",
-   "It cannot be enforced"
+   "It is deemed to have been served after 30 days of the posting",
+   "A copy affixed on the notice board of the office",
+   "It is published in a newspaper circulating in the area",
+   "It cannot be enforced against the employee till it is served"
   ],
   "a": 1,
-  "e": "Personal delivery if attending office; otherwise registered post to the address in the service record; failing both, affixing on the notice board completes service of communications under Rules 23 to 27.",
+  "e": "Personal delivery if attending office; otherwise registered post to the address in the service record; failing both, affixing on the notice board completes service of communications under Rules 23 to 27. Full answer: A copy affixed on the notice board of the office where he is employed is deemed proper service.",
   "d": "t"
  },
  {
@@ -368,10 +368,10 @@
   "topic": "Deputation allowance",
   "t": "Deputation allowance forms part of:",
   "o": [
-   "Basic pay for gratuity",
+   "Basic pay for the purpose of gratuity and pension",
    "Gross emoluments for subsistence allowance during suspension",
-   "HRA",
-   "DA"
+   "House rent allowance for the purpose of the lease limit",
+   "Dearness allowance for the purpose of the DA relief"
   ],
   "a": 1,
   "e": "Rule 21 lists deputation allowance among the emoluments on which subsistence allowance is calculated, together with basic, DA, CCA, HRA, HSA, qualification pay, personal pay and special pay.",
@@ -397,12 +397,12 @@
   "t": "DA is revised quarterly on the basis of the index for the quarters ending March, June, September and December. The revised DA becomes payable from:",
   "o": [
    "The month following the end of the quarter",
-   "The second succeeding month – i.e. February, May, August and November",
+   "The second succeeding month",
    "The first day of the next financial year",
    "January, April, July and October"
   ],
   "a": 1,
-  "e": "The schedule says the revision takes effect from the second succeeding month following the end of the quarter: index to December → DA from February; March → May; June → August; September → November. Downward revision is also made if the average falls by four points.",
+  "e": "The schedule says the revision takes effect from the second succeeding month following the end of the quarter: index to December → DA from February; March → May; June → August; September → November. Downward revision is also made if the average falls by four points. Full answer: The second succeeding month – i.e. February, May, August and November.",
   "d": "m"
  },
  {
@@ -410,13 +410,13 @@
   "topic": "Insurance Act 1938",
   "t": "A motor own-damage claim is estimated at ₹45,000. Under Section 64UM read with the regulations, the branch:",
   "o": [
-   "May settle without a licensed surveyor, since motor claims up to ₹50,000 do not require one",
-   "Must refer to IRDAI",
-   "Must obtain two survey reports",
-   "Must appoint a licensed surveyor"
+   "May settle without a licensed surveyor",
+   "Must refer the claim to IRDAI for its approval",
+   "Must obtain two survey reports from licensed surveyors",
+   "Must appoint a licensed surveyor to assess the loss"
   ],
   "a": 0,
-  "e": "The surveyor threshold is ₹50,000 for motor and ₹1 lakh for other classes; a ₹45,000 motor claim may be assessed in-house.",
+  "e": "The surveyor threshold is ₹50,000 for motor and ₹1 lakh for other classes; a ₹45,000 motor claim may be assessed in-house. Full answer: May settle without a licensed surveyor, since motor claims up to ₹50,000 do not require one.",
   "d": "e"
  },
  {
@@ -424,10 +424,10 @@
   "topic": "Tour – incidentals exclusion",
   "t": "Incidental expenses are NOT payable in which of these situations?",
   "o": [
-   "Tour of 3 days with hotel stay",
-   "Overnight train journey to the touring station",
+   "Tour of 3 days with a hotel stay at the touring station",
+   "Overnight train journey to the touring station and back",
    "Tour of 10 hours with same-day return to headquarters and no hotel stay",
-   "Tour involving two night halts in a guest house"
+   "Tour involving two night halts in the guest house of the Company"
   ],
   "a": 2,
   "e": "All four disqualifying conditions are present in option 3: under 12 hours, no night stay/journey, same-day return, no hotel or guest-house stay. The others involve a night journey or stay.",
@@ -467,12 +467,12 @@
   "t": "For retired employees and spouses of deceased employees, the staff GMC premium for the eligible sum insured is frozen at the rate applicable to the age bracket:",
   "o": [
    "46–55 years",
-   "56–65 years, even after crossing 65",
+   "56–65 years",
    "66–75 years",
    "Age at retirement"
   ],
   "a": 1,
-  "e": "Freezing protects retirees from steep age-based premiums. If a retiree opts for a higher SI, the difference between the premium for the eligible SI and the opted SI at his present age is charged additionally.",
+  "e": "Freezing protects retirees from steep age-based premiums. If a retiree opts for a higher SI, the difference between the premium for the eligible SI and the opted SI at his present age is charged additionally. Full answer: 56–65 years, even after crossing 65.",
   "d": "m"
  },
  {
@@ -481,12 +481,12 @@
   "t": "To reduce compliance burden, the Labour Codes provide for:",
   "o": [
    "More paper registers",
-   "A single electronic registration, single licence, single return and electronic maintenance of registers and wage slips",
+   "A single electronic registration",
    "Monthly physical inspections by three departments",
    "Separate registration under each Code"
   ],
   "a": 1,
-  "e": "Instead of multiple registrations and returns under 29 Acts, an establishment registers once, files one annual return and maintains records electronically. Combined with web-based randomised inspection, the aim is \"ease of doing business\" without diluting the substantive protections.",
+  "e": "Instead of multiple registrations and returns under 29 Acts, an establishment registers once, files one annual return and maintains records electronically. Combined with web-based randomised inspection, the aim is \"ease of doing business\" without diluting the substantive protections. Full answer: A single electronic registration, single licence, single return and electronic maintenance of registers and wage slips.",
   "d": "m"
  },
  {
@@ -509,12 +509,12 @@
   "t": "An officer completes two separate journeys on tour between midnight and midnight of the same calendar day. Incidental expenses payable are:",
   "o": [
    "Half-day DHA for each journey (two)",
-   "Half-day DHA once, since journeys completed on the same calendar day count as one",
+   "Half-day DHA once",
    "One full day's DHA",
    "Nil"
   ],
   "a": 1,
-  "e": "The rule treats all journeys completed in one calendar day as a single completed journey for incidentals, which are paid at half-day DHA of a C-class city.",
+  "e": "The rule treats all journeys completed in one calendar day as a single completed journey for incidentals, which are paid at half-day DHA of a C-class city. Full answer: Half-day DHA once, since journeys completed on the same calendar day count as one.",
   "d": "t"
  },
  {
@@ -522,10 +522,10 @@
   "topic": "Family pension – minimums",
   "t": "The 2026 pension amendment prescribes minimum family pensions for the categories in Appendix V paragraphs (a), (b) and (c) of Rs 375, Rs 720 and Rs 1,100 per month, and for others:",
   "o": [
-   "Rs 5,420",
-   "Rs 9,000",
-   "As determined by the Corporation or Company from time to time under paragraph (e)",
-   "Nil"
+   "Rs 5,420 per month for all the categories of employees",
+   "Rs 9,000 per month for all the categories of employees",
+   "As determined by the Corporation or Company from time to time under paragraph",
+   "Nil, as no minimum family pension is prescribed under the scheme"
   ],
   "a": 2,
   "e": "The historical minimums for the oldest categories are nominal; the operative minimum family pension for current employees is as fixed by the Company under paragraph (e) (Rs 5,420 per the training material).",
@@ -537,12 +537,12 @@
   "t": "The \"floor wage\" under the Code on Wages is:",
   "o": [
    "The minimum wage fixed by each State",
-   "A base rate fixed by the Central Government, below which no State may fix its minimum wage",
+   "A base rate fixed by the Central Government",
    "The wage of the lowest-paid employee",
    "The same as the national average wage"
   ],
   "a": 1,
-  "e": "The Code introduced a two-tier system: the Centre fixes a floor wage (which may vary by region) after consulting the Central Advisory Board; States then fix minimum wages for different skill levels and geographies, which cannot be lower than the floor. Minimum wages are revised at intervals not exceeding five years.",
+  "e": "The Code introduced a two-tier system: the Centre fixes a floor wage (which may vary by region) after consulting the Central Advisory Board; States then fix minimum wages for different skill levels and geographies, which cannot be lower than the floor. Minimum wages are revised at intervals not exceeding five years. Full answer: A base rate fixed by the Central Government, below which no State may fix its minimum wage.",
   "d": "m"
  },
  {
@@ -550,10 +550,10 @@
   "topic": "Policyholder protection – nomination",
   "t": "Under section 39 of the Insurance Act, a nominee who is a parent, spouse or child of the policyholder is a:",
   "o": [
-   "Collector nominee holding the money for legal heirs",
+   "Collector nominee holding the policy money for the legal heirs",
    "Beneficial nominee entitled to the policy money beneficially",
-   "Trustee for the insurer",
-   "Guarantor"
+   "Trustee for the insurer till the legal heirs are determined",
+   "Guarantor for the payment of the premium under the policy"
   ],
   "a": 1,
   "e": "The 2015 amendment ended the old position in which a nominee merely received the money on behalf of the heirs. A nominee who is a close family member (parent, spouse, child) now takes the proceeds beneficially. Nomination is distinct from assignment (section 38), which transfers the policy itself.",
@@ -564,10 +564,10 @@
   "topic": "Compassionate appointment – committee",
   "t": "The committee for appointment on compassionate grounds is chaired by:",
   "o": [
-   "GM(P)",
+   "GM(P), with DGM(P) and the Regional in-charge as members",
    "CMD, with GM(P), a GM decided by the CMD and DGM(P) as members",
-   "ED",
-   "Regional in-charge"
+   "ED, with GM(P) and DGM(P) as members",
+   "Regional in-charge, with the DGM(P) and the HR manager as members"
   ],
   "a": 1,
   "e": "Compare with the Pension Fund Trust (8 trustees chaired by GM(P)) and the promotion committees (chaired by CMD with ED, GM(P) etc.).",
@@ -578,10 +578,10 @@
   "topic": "9A(V) – exit on retirement",
   "t": "In the same example (Rs 1,00,000 car, 27 months), the officer retires on 01.12.2027. The amount recovered from him and the perquisite are respectively:",
   "o": [
-   "Rs 60,800 and nil",
+   "Rs 60,800 (written-down value) and nil as the difference",
    "Rs 55,000 (net value on straight-line 20%) and Rs 5,800 (difference between WDV and net value)",
-   "Rs 32,768 and Rs 28,032",
-   "Rs 1,00,000 and nil"
+   "Rs 32,768 (written-down value) and Rs 28,032 as the difference",
+   "Rs 1,00,000 (purchase price) and nil as the difference"
   ],
   "a": 1,
   "e": "On retirement, death or voluntary retirement before five years the Net Value on straight-line 20% for the actual usage is recovered (1,00,000 × 20% × 27/12 = 45,000 depreciation → 55,000); the difference from the reducing-balance WDV (60,800 − 55,000 = 5,800) is taxed as a perquisite.",
@@ -592,13 +592,13 @@
   "topic": "Newspaper – periodicity",
   "t": "Newspaper reimbursement to officers is made:",
   "o": [
-   "Monthly with salary",
-   "Quarterly",
-   "Half-yearly on 1 July and 1 January, on declaration",
-   "Annually in April"
+   "Monthly along with the salary of the officer",
+   "Quarterly on 1 April, 1 July, 1 October and 1 January",
+   "Half-yearly on 1 July and 1 January",
+   "Annually in April along with the other reimbursements"
   ],
   "a": 2,
-  "e": "It is a declaration-based reimbursement for the preceding half-year, processed through HRMS – no bills are needed, only the declaration.",
+  "e": "It is a declaration-based reimbursement for the preceding half-year, processed through HRMS – no bills are needed, only the declaration. Full answer: Half-yearly on 1 July and 1 January, on declaration.",
   "d": "t"
  },
  {
@@ -606,10 +606,10 @@
   "topic": "CDA – defence assistant TA",
   "t": "An employee who acts as Defence Assistant in breach of the restrictions in Rule 25(6) (outside his RO city or in more than two cases at a time):",
   "o": [
-   "Is debarred from promotion",
+   "Is debarred from promotion for a period of three years",
    "Is not entitled to any TA/DA in connection with the disciplinary proceeding",
-   "Is himself charge-sheeted",
-   "Loses seniority"
+   "Is himself charge-sheeted for the breach of the Rules",
+   "Loses his seniority in the cadre for the breach of the Rules"
   ],
   "a": 1,
   "e": "The sanction is financial – no travelling or daily allowance for that proceeding. Where more than one RO is in the same city, selection of a DA from another RO in that city is permitted.",
@@ -620,13 +620,13 @@
   "topic": "Grievance redressal – employees",
   "t": "An employee aggrieved by a service matter should first:",
   "o": [
-   "File a writ petition",
-   "Use the internal grievance redressal machinery – representation to the controlling authority, then the grievance committee or higher authority – before external remedies",
-   "Approach the CVC",
-   "Approach the Consumer Commission"
+   "File a writ petition in the High Court against the Company",
+   "Use the internal grievance redressal machinery",
+   "Approach the Central Vigilance Commission with a complaint",
+   "Approach the Consumer Commission with a complaint against the Company"
   ],
   "a": 1,
-  "e": "Service grievances (pay fixation, leave, transfer, appraisal) are resolved through the internal hierarchy and staff grievance committees. External forums – the Labour Court or Industrial Tribunal for workmen, the High Court under Article 226 for officers of PSUs – are reached only after exhausting internal remedies. The CVC deals with corruption, not service grievances.",
+  "e": "Service grievances (pay fixation, leave, transfer, appraisal) are resolved through the internal hierarchy and staff grievance committees. External forums – the Labour Court or Industrial Tribunal for workmen, the High Court under Article 226 for officers of PSUs – are reached only after exhausting internal remedies. The CVC deals with corruption, not service grievances. Full answer: Use the internal grievance redressal machinery – representation to the controlling authority, then the grievance committee or higher authority – before external remedies.",
   "d": "e"
  },
  {
@@ -648,10 +648,10 @@
   "topic": "PC Act – 2018 amendment",
   "t": "The Prevention of Corruption (Amendment) Act 2018 introduced section 17A, which requires:",
   "o": [
-   "Trial of all cases within one year",
+   "Trial of all cases under the Act within one year of the filing of the charge-sheet by the special judge",
    "Prior approval of the competent authority before a police officer inquires into or investigates an offence alleged to have been committed by a public servant in the discharge of official functions",
-   "Compulsory confession",
-   "Abolition of the CVC"
+   "Compulsory recording of the confession of a public servant before a magistrate within 24 hours of arrest",
+   "Abolition of the Central Vigilance Commission and transfer of its functions to the Lokpal"
   ],
   "a": 1,
   "e": "Section 17A protects honest decision-making from fishing inquiries – no inquiry or investigation into a public servant's official decisions without prior approval of the Government or appointing authority. The same amendment made bribe-giving a specific offence (section 8), tightened the definition of criminal misconduct (section 13) and set a target of completing trials within two years.",
@@ -662,10 +662,10 @@
   "topic": "Maternity leave – miscarriage",
   "t": "In case of miscarriage (expulsion of the contents of the uterus between 12 and 26 weeks of pregnancy, including authorised abortion), leave with pay is admissible for:",
   "o": [
-   "2 weeks",
+   "2 weeks immediately following the miscarriage",
    "6 weeks immediately following the miscarriage",
-   "3 months",
-   "180 days"
+   "3 months immediately following the miscarriage",
+   "180 days immediately following the miscarriage"
   ],
   "a": 1,
   "e": "Six weeks' paid leave follows the day of miscarriage, and it counts towards the 12-month lifetime ceiling on maternity leave. The definition of miscarriage – 12 to 26 weeks – and the inclusion of abortion by an authorised gynaecologist are both examinable.",
@@ -690,13 +690,13 @@
   "topic": "GMC – retiree higher SI",
   "t": "A retired employee aged 70 opts for a sum insured higher than his eligible SI under staff GMC. His premium is:",
   "o": [
-   "Frozen entirely at the 56–65 bracket",
-   "The frozen 56–65 premium for the eligible SI plus the difference, at his present age, between the premium for the eligible SI and the opted SI",
-   "At his present age for the whole SI",
-   "Waived"
+   "Frozen entirely at the 56–65 bracket for the whole sum insured",
+   "The frozen 56–65 premium for the eligible SI plus the difference",
+   "At his present age for the whole of the sum insured opted",
+   "Waived in view of his age being above 65 years"
   ],
   "a": 1,
-  "e": "Freezing at the 56–65 bracket applies only to the premium for the eligible SI; the additional cover is charged at the difference between the age-based premium for the eligible SI and for the opted SI at the retiree's present age. Freezing therefore softens, but does not remove, the cost of a higher sum insured in old age.",
+  "e": "Freezing at the 56–65 bracket applies only to the premium for the eligible SI; the additional cover is charged at the difference between the age-based premium for the eligible SI and for the opted SI at the retiree's present age. Freezing therefore softens, but does not remove, the cost of a higher sum insured in old age. Full answer: The frozen 56–65 premium for the eligible SI plus the difference, at his present age, between the premium for the eligible SI and the opted SI.",
   "d": "t"
  }
 ]

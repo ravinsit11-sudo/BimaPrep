@@ -4,10 +4,10 @@
   "topic": "Aviation claims",
   "t": "IUAI's 2001 best practice on disposal of aircraft scrap advises that:",
   "o": [
-   "Scrap be sold to the highest bidder",
+   "Scrap should be sold to the highest bidder in open auction",
    "Scrap and salvageable parts should not be returned to the stream of commerce",
-   "Scrap be given to the insured",
-   "Scrap be exported"
+   "Scrap should be handed over to the insured as salvage",
+   "Scrap should be exported to recover foreign exchange"
   ],
   "a": 1,
   "e": "Correct answer: Scrap and salvageable parts should not be returned to the stream of commerce. To prevent unairworthy parts re-entering service.",
@@ -22,7 +22,7 @@
    "It provides how to replace the contract of sale",
    "It ensures specification of goods sold",
    "It deals with consequences of breach of contract barring a few exceptions",
-   "It confirms that which party is responsible to bear which costs like transport, packaging, Insurance etc."
+   "It confirms that which party is responsible to bear which costs like transport"
   ],
   "a": 4,
   "e": "Correct answer: It confirms that which party is responsible to bear which costs like transport, packaging, Insurance etc..",
@@ -33,13 +33,13 @@
   "topic": "Aviation – third-party liability",
   "t": "Third-party liability under an aviation policy covers the operator's legal liability for:",
   "o": [
-   "Injury to passengers",
-   "Bodily injury or property damage to persons and property on the ground or in other aircraft (other than passengers and crew) caused by the aircraft or objects falling from it",
-   "Loss of the aircraft",
-   "Crew salaries"
+   "Injury to passengers carried in the insured aircraft",
+   "Bodily injury or property damage to persons and property on the ground or in other aircraft",
+   "Loss of or damage to the insured aircraft itself",
+   "Salaries of the crew during the period of grounding"
   ],
   "a": 1,
-  "e": "A crashing aircraft can destroy homes and lives beneath it; the Rome Convention and national laws make the operator liable to persons on the ground. Limits are per occurrence and are large (hundreds of millions of US dollars for airlines), with war and terrorism liability excluded by AVN 48B and bought back by AVN 52.",
+  "e": "A crashing aircraft can destroy homes and lives beneath it; the Rome Convention and national laws make the operator liable to persons on the ground. Limits are per occurrence and are large (hundreds of millions of US dollars for airlines), with war and terrorism liability excluded by AVN 48B and bought back by AVN 52. Full answer: Bodily injury or property damage to persons and property on the ground or in other aircraft (other than passengers and crew) caused by the aircraft or objects falling from it.",
   "d": "e"
  },
  {
@@ -47,10 +47,10 @@
   "topic": "Warranty",
   "t": "A policy carries the warranty 'warranted no overloading of cargo'. The vehicle is overloaded from the start. The cargo is damaged by rain despite tarpaulin cover. The claim is:",
   "o": [
-   "Payable – overloading did not cause the rain damage",
+   "Payable – the overloading did not cause the rain damage",
    "Not payable – a warranty must be exactly complied with whether material to the loss or not; the insurer is discharged from the date of breach",
-   "Payable at 75%",
-   "Payable after deducting the overload"
+   "Payable at 75% after a deduction for the breach",
+   "Payable after deducting the value of the overloaded goods"
   ],
   "a": 1,
   "e": "Correct answer: Not payable – a warranty must be exactly complied with whether material to the loss or not; the insurer is discharged from the date of breach. Section 33(3): breach discharges the insurer from the date of breach without prejudice to earlier liability.",
@@ -63,11 +63,11 @@
   "o": [
    "Rs 3.25 crore",
    "Rs 1.00 crore + Rs 1.50 crore = Rs 2.50 crore less one deductible overall",
-   "Rs 1.00 crore for damage and Rs 1.50 crore (3/4ths) for liability, one deductible of Rs 25 lakh applied to the aggregate of the accident = Rs 2.50 crore",
+   "Rs 1.00 crore for damage and Rs 1.50 crore",
    "Rs 2.75 crore"
   ],
   "a": 2,
-  "e": "Damage 1.25 cr + 3/4ths of 2 cr = 1.5 cr = 2.75 cr less one deductible per accident 0.25 cr = Rs 2.50 crore; the remaining 1/4th liability goes to P&I.",
+  "e": "Damage 1.25 cr + 3/4ths of 2 cr = 1.5 cr = 2.75 cr less one deductible per accident 0.25 cr = Rs 2.50 crore; the remaining 1/4th liability goes to P&I. Full answer: Rs 1.00 crore for damage and Rs 1.50 crore (3/4ths) for liability, one deductible of Rs 25 lakh applied to the aggregate of the accident = Rs 2.50 crore.",
   "d": "m"
  },
  {
@@ -148,13 +148,13 @@
   "topic": "Claims – notice and survey",
   "t": "On discovering damage to cargo at destination, the consignee should:",
   "o": [
-   "Wait for the insurer to visit",
-   "Give immediate notice to the insurer or its claims agent, lodge a monetary claim on the carrier within the time limit, call for a joint survey where possible, and preserve recovery rights against third parties",
-   "Sell the goods immediately",
-   "Repair without informing anyone"
+   "Wait for the insurer to visit and inspect the goods",
+   "Give immediate notice to the insurer or its claims agent",
+   "Sell the goods immediately to realise the salvage",
+   "Repair the goods without informing anyone"
   ],
   "a": 1,
-  "e": "The assured must minimise the loss (sue and labour) and protect subrogation rights (Clause 16). Missing the carrier's notice period – 3 days for sea carriers under Hague-Visby for non-apparent damage, 7 days for air, and the time limits under the Carriage by Road Act and Railways Act – may prejudice recovery and the claim.",
+  "e": "The assured must minimise the loss (sue and labour) and protect subrogation rights (Clause 16). Missing the carrier's notice period – 3 days for sea carriers under Hague-Visby for non-apparent damage, 7 days for air, and the time limits under the Carriage by Road Act and Railways Act – may prejudice recovery and the claim. Full answer: Give immediate notice to the insurer or its claims agent, lodge a monetary claim on the carrier within the time limit, call for a joint survey where possible, and preserve recovery rights against third parties.",
   "d": "m"
  },
  {
@@ -166,7 +166,7 @@
    "Moisture loss, shortage in weight, spillage, shortage from torn bags",
    "Mould, fungal infection, Paper shortage, Theft",
    "Fire, Taint damage, Sweating, Heating",
-   "Wet damage, condensation, loss of contents from cut/torn bags, Theft"
+   "Wet damage"
   ],
   "a": 4,
   "e": "Correct answer: Wet damage, condensation, loss of contents from cut/torn bags, Theft. Correct answer: Wet damage, condensation, loss of contents from cut/torn bags, Theft.",
@@ -193,12 +193,12 @@
   "t": "A buyer insured a machine from Japan to India under FOB on 10 August; the vessel had sailed on 5 August and the buyer did not disclose this. The machine was damaged on arrival when the trailer overturned. The insurer repudiated for non-disclosure. The better view is:",
   "o": [
    "Repudiation is justified in all cases",
-   "Non-disclosure of a material fact gives a right to avoid; but the insurer must show the fact was material and would have influenced a prudent underwriter – where the risk accepted was unchanged and the insurer would have covered a sailed vessel at the same terms, avoidance is questionable and the \"lost or not lost\" principle supports the assured",
+   "Non-disclosure of a material fact gives a right to avoid",
    "The claim is payable only by the carrier",
    "The claim is payable only if premium is refunded"
   ],
   "a": 1,
-  "e": "The fact that a vessel had sailed is material if the underwriter would have wanted to know whether a casualty had already occurred. Where no loss had occurred at inception and the assured was unaware of any, the equities favour the assured, and policies commonly cover \"lost or not lost\". The example shows that repudiation for non-disclosure must rest on materiality and inducement, not on a technical omission.",
+  "e": "The fact that a vessel had sailed is material if the underwriter would have wanted to know whether a casualty had already occurred. Where no loss had occurred at inception and the assured was unaware of any, the equities favour the assured, and policies commonly cover \"lost or not lost\". The example shows that repudiation for non-disclosure must rest on materiality and inducement, not on a technical omission. Full answer: Non-disclosure of a material fact gives a right to avoid; but the insurer must show the fact was material and would have influenced a prudent underwriter – where the risk accepted was unchanged and the insurer would have covered a sailed vessel at the same terms, avoidance is questionable and the \"lost or not lost\" principle supports the assured.",
   "d": "m"
  },
  {
@@ -220,10 +220,10 @@
   "topic": "Bill of lading & carriers' liability",
   "t": "A 'clean' bill of lading is one that",
   "o": [
-   "Has been endorsed in blank",
+   "Has been endorsed in blank by the shipper",
    "Bears no adverse remark about the apparent condition or packing of the goods",
    "Covers goods shipped under a charter party",
-   "Is issued before the goods are loaded"
+   "Is issued before the goods are loaded on the vessel"
   ],
   "a": 1,
   "e": "A clean (unclaused) bill of lading evidences receipt of goods in apparent good order and condition; a claused BL noting damage weakens the cargo claim and recovery.",
@@ -265,12 +265,12 @@
   "t": "An insured's open policy is about to be exhausted mid-year as declarations have consumed the sum insured. The correct course is",
   "o": [
    "Continue declaring, as an open policy has no overall limit",
-   "Obtain reinstatement of the sum insured by paying additional premium; declarations beyond the sum insured are otherwise uncovered",
+   "Obtain reinstatement of the sum insured by paying additional premium",
    "Issue certificates without premium until renewal",
    "Transfer the balance to the next year's policy"
   ],
   "a": 1,
-  "e": "An open policy is issued for a fixed sum insured (usually 12 months) against which declarations are made; when exhausted it must be reinstated on payment of further premium.",
+  "e": "An open policy is issued for a fixed sum insured (usually 12 months) against which declarations are made; when exhausted it must be reinstated on payment of further premium. Full answer: Obtain reinstatement of the sum insured by paying additional premium; declarations beyond the sum insured are otherwise uncovered.",
   "d": "m"
  },
  {
@@ -322,10 +322,10 @@
   "topic": "ICC exclusions",
   "t": "Which general exclusion of the Institute Cargo Clauses can be bought back at extra premium under ICC (B) and (C)?",
   "o": [
-   "Inherent vice",
-   "Ordinary leakage",
-   "Deliberate damage by the wrongful act of any person (malicious damage)",
-   "Ordinary loss in weight or volume"
+   "Inherent vice or nature of the subject-matter insured",
+   "Ordinary leakage of the goods during transit",
+   "Deliberate damage by the wrongful act of any person",
+   "Ordinary loss in weight or volume of the goods"
   ],
   "a": 2,
   "e": "The Institute Malicious Damage Clause deletes exclusion 4.7 of ICC (B)/(C) for an additional premium; inherent vice, ordinary leakage and ordinary loss in weight remain excluded.",
@@ -350,13 +350,13 @@
   "topic": "Aviation – agreed value",
   "t": "Aircraft hulls are insured on an \"agreed value\" basis, which means:",
   "o": [
-   "The insurer pays market value at the time of loss",
-   "On total loss the insurer pays the agreed value stated in the policy without deduction for depreciation, and partial losses are paid up to the agreed value less the deductible",
-   "The insurer pays the purchase price",
-   "Nothing is paid for total loss"
+   "The insurer pays the market value of the aircraft at the time of loss",
+   "On total loss the insurer pays the agreed value stated in the policy without deduction for depreciation",
+   "The insurer pays the original purchase price of the aircraft",
+   "Nothing is paid for a total loss of the aircraft"
   ],
   "a": 1,
-  "e": "Like marine valued policies, agreed value avoids disputes over the value of a unique asset and assures financiers (whose interest is noted under a breach-of-warranty endorsement) of a known recovery. Over-valuation is controlled by underwriting and periodic review against market data.",
+  "e": "Like marine valued policies, agreed value avoids disputes over the value of a unique asset and assures financiers (whose interest is noted under a breach-of-warranty endorsement) of a known recovery. Over-valuation is controlled by underwriting and periodic review against market data. Full answer: On total loss the insurer pays the agreed value stated in the policy without deduction for depreciation, and partial losses are paid up to the agreed value less the deductible.",
   "d": "m"
  },
  {
@@ -364,10 +364,10 @@
   "topic": "Subrogation – section 79",
   "t": "Where an insurer pays for a total loss of cargo, it is entitled to:",
   "o": [
-   "Nothing more",
+   "Nothing more than the discharge of its liability",
    "Take over the assured's interest in whatever remains of the subject matter (abandonment) and all the assured's rights and remedies from the time of the loss (subrogation)",
-   "Only the salvage",
-   "Only the premium"
+   "Only the salvage value of the damaged cargo",
+   "Only the return of the premium paid for the voyage"
   ],
   "a": 1,
   "e": "On a total loss the insurer gets both the remains (salvage) and the rights against third parties; on a partial loss it acquires no title to the goods but is subrogated to rights to the extent it has indemnified. Subrogation prevents double recovery and funds the insurer's recovery action against carriers – which is why the assured must protect those rights (Clause 16).",
@@ -391,15 +391,15 @@
  {
   "n": 28,
   "topic": "ITC clauses",
-  "t": "Assertion (A): Under ITC-Hulls 1.10.83 a partial loss claim is not reduced for under-insurance.\nReason (R): The measure of indemnity for partial loss is the reasonable cost of repairs subject only to the sum insured.",
+  "t": "Consider the following statements:\n(I) Under ITC-Hulls 1.10.83 a partial loss claim is not reduced for under-insurance.\n(II) The measure of indemnity for partial loss is the reasonable cost of repairs subject only to the sum insured.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A; but GA, salvage and sue and labour are reduced for under-insurance under the 1983 clauses. In short: \"Under ITC-Hulls 1.10.83 a partial loss claim is not reduced for under-insurance.\" – true; \"The measure of indemnity for partial loss is the reasonable cost of repairs subject only to the sum insured.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I; but GA, salvage and sue and labour are reduced for under-insurance under the 1983 clauses. In short: \"Under ITC-Hulls 1.10.83 a partial loss claim is not reduced for under-insurance.\" – true; \"The measure of indemnity for partial loss is the reasonable cost of repairs subject only to the sum insured.\" – true.",
   "d": "m"
  },
  {
@@ -422,13 +422,13 @@
   "topic": "Institute Cargo Clauses – perils",
   "t": "ICC (C) is best described as",
   "o": [
-   "An all-risks cover",
-   "A cover for extraneous risks only",
-   "A restricted named-perils cover for major casualties such as fire, stranding, sinking, collision, jettison and GA sacrifice",
-   "A war and strikes cover"
+   "An all-risks cover subject to the standard exclusions",
+   "A cover for extraneous risks such as theft and pilferage only",
+   "A restricted named-perils cover for major casualties such as fire",
+   "A war and strikes cover for the sea voyage"
   ],
   "a": 2,
-  "e": "ICC (C) is the minimum cover (used for CIF minimum obligations and bulk/low-value cargo); it excludes earthquake, washing overboard, water entry and sling loss, which ICC (B) adds.",
+  "e": "ICC (C) is the minimum cover (used for CIF minimum obligations and bulk/low-value cargo); it excludes earthquake, washing overboard, water entry and sling loss, which ICC (B) adds. Full answer: A restricted named-perils cover for major casualties such as fire, stranding, sinking, collision, jettison and GA sacrifice.",
   "d": "e"
  },
  {
@@ -496,13 +496,13 @@
   "topic": "Aviation – types of cover",
   "t": "The main sections of an aircraft hull and liability policy are:",
   "o": [
-   "Fire and burglary",
-   "Hull (physical loss or damage to the aircraft), third-party legal liability, and passenger legal liability (with baggage, cargo and mail liability), plus hull war risks and spares under separate covers",
-   "Motor and marine",
-   "Health of pilots only"
+   "Fire and burglary of the aircraft while hangared",
+   "Hull (physical loss or damage to the aircraft)",
+   "Motor and marine risks of the ground equipment",
+   "Health and medical fitness of the pilots only"
   ],
   "a": 1,
-  "e": "The standard AVN 1C form has Section I hull, Section II third-party liability and Section III passenger liability; airline programmes add hull war and allied perils, spares all risks, hull deductible cover and excess third-party liability (AVN 52) for war and terrorism liability. Crew PA and loss of licence are personal covers.",
+  "e": "The standard AVN 1C form has Section I hull, Section II third-party liability and Section III passenger liability; airline programmes add hull war and allied perils, spares all risks, hull deductible cover and excess third-party liability (AVN 52) for war and terrorism liability. Crew PA and loss of licence are personal covers. Full answer: Hull (physical loss or damage to the aircraft), third-party legal liability, and passenger legal liability (with baggage, cargo and mail liability), plus hull war risks and spares under separate covers.",
   "d": "e"
  },
  {
@@ -522,15 +522,15 @@
  {
   "n": 37,
   "topic": "Aviation finance",
-  "t": "Assertion (A): Under a wet lease the lessee must arrange the aircraft insurance.\nReason (R): Under a wet (ACMI) lease the lessor provides aircraft, crew, maintenance and insurance and retains operational control.",
+  "t": "Consider the following statements:\n(I) Under a wet lease the lessee must arrange the aircraft insurance.\n(II) Under a wet (ACMI) lease the lessor provides aircraft, crew, maintenance and insurance and retains operational control.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"Under a wet lease the lessee must arrange the aircraft insurance.\" – false; \"Under a wet (ACMI) lease the lessor provides aircraft, crew, maintenance and insurance and retains operational control.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"Under a wet lease the lessee must arrange the aircraft insurance.\" – false; \"Under a wet (ACMI) lease the lessor provides aircraft, crew, maintenance and insurance and retains operational control.\" – true.",
   "d": "m"
  },
  {
@@ -553,13 +553,13 @@
   "topic": "Bill of lading & carriers' liability",
   "t": "Under COGSA 1925 (Hague Rules), a suit against the sea carrier for loss or damage must be brought within",
   "o": [
-   "One year from delivery of the goods or the date when they should have been delivered",
-   "Three years from delivery",
-   "Six months from delivery",
-   "Nine months from delivery"
+   "One year from delivery of the goods or the date",
+   "Three years from the date of delivery of the goods",
+   "Six months from the date of delivery of the goods",
+   "Nine months from the date of delivery of the goods"
   ],
   "a": 0,
-  "e": "Article III rule 6 bars suits after one year; this short period makes prompt notice to the carrier and timely subrogation action essential in marine recoveries.",
+  "e": "Article III rule 6 bars suits after one year; this short period makes prompt notice to the carrier and timely subrogation action essential in marine recoveries. Full answer: One year from delivery of the goods or the date when they should have been delivered.",
   "d": "m"
  },
  {
@@ -567,10 +567,10 @@
   "topic": "Insurable interest",
   "t": "A 'defeasible interest' in marine insurance is one that:",
   "o": [
-   "Attaches on the happening of a contingency",
+   "Attaches on the happening of a contingency during the voyage",
    "Can be brought to an end during the insurance by an event other than maritime perils",
-   "Cannot be insured",
-   "Belongs only to the carrier"
+   "Cannot be insured under a marine policy",
+   "Belongs only to the carrier of the goods"
   ],
   "a": 1,
   "e": "A contingent interest attaches on a contingency during the voyage (e.g. a seller's interest on refusal of goods).",
@@ -582,8 +582,8 @@
   "t": "The Cargo ISM Endorsement attached to cargo policies deals with",
   "o": [
    "Compliance of the carrying vessel with the International Safety Management Code",
-   "Forwarding charges after termination of transit",
-   "Salvage charges payable to third parties",
+   "Forwarding charges after termination of the transit",
+   "Salvage charges payable to third-party salvors",
    "Sue and labour charges incurred by the assured"
   ],
   "a": 0,
@@ -596,7 +596,7 @@
   "t": "Institute War Clauses (Cargo) cover attaches:",
   "o": [
    "Warehouse to warehouse",
-   "Only while the goods are waterborne, ending 15 days after discharge",
+   "Only while the goods are waterborne",
    "Only in port",
    "For the whole transit including inland legs"
   ],
@@ -697,10 +697,10 @@
   "topic": "History & Act",
   "t": "A contract of marine insurance may be extended by express terms or usage of trade to cover losses on inland waters or any land risk incidental to a sea voyage under:",
   "o": [
-   "Section 1",
+   "Section 1 (definition of marine insurance)",
    "Section 2 (mixed sea and land risks)",
-   "Section 5",
-   "Section 55"
+   "Section 5 (definition of insurable interest)",
+   "Section 55 (proximate cause of loss)"
   ],
   "a": 1,
   "e": "Correct answer: Section 2 (mixed sea and land risks). Section 2 is the basis of warehouse-to-warehouse cover under ICC clause 8.",
@@ -709,15 +709,15 @@
  {
   "n": 50,
   "topic": "ICC perils",
-  "t": "Assertion (A): Under ICC (C) theft of cargo during transit is covered.\nReason (R): ICC (C) is a named-peril cover for major casualties only.",
+  "t": "Consider the following statements:\n(I) Under ICC (C) theft of cargo during transit is covered.\n(II) ICC (C) is a named-peril cover for major casualties only.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true – theft is covered only under (A). In short: \"Under ICC (C) theft of cargo during transit is covered.\" – false; \"ICC (C) is a named-peril cover for major casualties only.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true – theft is covered only under (A). In short: \"Under ICC (C) theft of cargo during transit is covered.\" – false; \"ICC (C) is a named-peril cover for major casualties only.\" – true.",
   "d": "m"
  }
 ]

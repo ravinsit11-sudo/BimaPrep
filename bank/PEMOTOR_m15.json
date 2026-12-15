@@ -4,10 +4,10 @@
   "topic": "Theft claims",
   "t": "A stolen vehicle is recovered by the police in a damaged condition before the claim is paid. The insured should be advised to",
   "o": [
-   "sell the vehicle as salvage",
-   "take delivery immediately and repair the vehicle",
+   "sell the vehicle as salvage through the police auction",
+   "take delivery immediately and get the vehicle repaired before survey",
    "obtain a recovery memo from the police and have the vehicle surveyed at the police station before taking delivery",
-   "refuse to take delivery until the claim is settled"
+   "refuse to take delivery until the claim is settled by the insurer"
   ],
   "a": 2,
   "e": "If the recovered vehicle is damaged, the insured is indemnified for damage while it was out of his custody; he should obtain a police recovery memo and get the vehicle surveyed at the police station before taking delivery.",
@@ -60,10 +60,10 @@
   "topic": "Compulsory PA cover",
   "t": "Compulsory PA cover for owner-driver is available",
   "o": [
-   "Under package policies only",
-   "Under liability only policies only",
+   "Under package policies only and not liability only policies",
+   "Under liability only policies only and not package policies",
    "Under both liability only and package policies",
-   "Only for two wheelers"
+   "Only for two wheelers and private cars owned by individuals"
   ],
   "a": 2,
   "e": "GR-36 CPA cover applies under both Liability Only and Package policies for the registered owner holding an effective licence.",
@@ -105,7 +105,7 @@
    "Nothing until the other insurer pays",
    "The full claim and recovers from the other insurer",
    "Only the OD portion",
-   "Its ratable proportion of compensation, costs and expenses"
+   "Its ratable proportion of compensation"
   ],
   "a": 3,
   "e": "Contribution is a corollary of indemnity: where two policies cover the same liability, each insurer pays its ratable proportion of the compensation, costs and expenses, so the insured does not recover twice. GR-24 on double insurance goes further for OD – the later policy is cancelled and premium refunded.",
@@ -116,13 +116,13 @@
   "topic": "IMT endorsements",
   "t": "Under IMT 58 a dealer who lends courtesy cars to customers whose vehicles are under repair must",
   "o": [
-   "restrict loans to 7 days per customer",
-   "record each loan in a register and submit a statement of the days each vehicle was in use within one month of expiry, premium being adjustable",
-   "insure each courtesy car under a separate private car policy",
-   "obtain a cover note for each loan"
+   "restrict loans to seven days per customer and record them in a register",
+   "record each loan in a register and submit a statement of the days each vehicle was in use within one month of expiry",
+   "insure each courtesy car under a separate private car package policy",
+   "obtain a cover note from the insurer for each loan of a vehicle"
   ],
   "a": 1,
-  "e": "IMT 58 allows loan or hire of vehicles to customers whose vehicles are under repair, subject to a register of loans (date, make, registered/chassis number, duration) and a statement within one month of expiry, with premium adjustment at expiry.",
+  "e": "IMT 58 allows loan or hire of vehicles to customers whose vehicles are under repair, subject to a register of loans (date, make, registered/chassis number, duration) and a statement within one month of expiry, with premium adjustment at expiry. Full answer: record each loan in a register and submit a statement of the days each vehicle was in use within one month of expiry, premium being adjustable.",
   "d": "m"
  },
  {
@@ -130,13 +130,13 @@
   "topic": "IMT 64/65",
   "t": "IMT 64 (open-air car parks) and IMT 65 (work away from premises) are endorsements under:",
   "o": [
-   "Private car package policies",
-   "Motor trade internal-risks policies (Section 4G)",
-   "Class D policies",
-   "Two-wheeler policies"
+   "Private car package policies with motor trade extension",
+   "Motor trade internal-risks policies",
+   "Class D miscellaneous vehicle policies of dealers",
+   "Two-wheeler policies issued to dealers for stock vehicles"
   ],
   "a": 1,
-  "e": "Internal-risks policies cover customers' vehicles in the garage premises; IMT 64 extends to open-air parking areas and IMT 65 to work on vehicles away from the insured's premises.",
+  "e": "Internal-risks policies cover customers' vehicles in the garage premises; IMT 64 extends to open-air parking areas and IMT 65 to work on vehicles away from the insured's premises. Full answer: Motor trade internal-risks policies (Section 4G).",
   "d": "t"
  },
  {
@@ -172,10 +172,10 @@
   "topic": "s.128 case",
   "t": "A father rides a scooter at 55 km/h with his three-year-old child on the pillion wearing a harness and helmet. Under section 128 this is:",
   "o": [
-   "Fully compliant",
+   "Fully compliant, as there is no speed limit for carrying a child",
    "Non-compliant – with a child aged 9 months to 4 years the speed must not exceed 40 km/h",
-   "Non-compliant – children cannot be carried",
-   "Compliant if the child is above 2"
+   "Non-compliant – children below four years cannot be carried on a two wheeler",
+   "Compliant, provided the child is above two years of age"
   ],
   "a": 1,
   "e": "Harness, crash helmet and a 40 km/h limit are all required. Section 128(3) was inserted in 2019 with the child-safety rules; s.129 separately requires helmets for everyone above four years, Sikhs with turbans excepted.",
@@ -200,10 +200,10 @@
   "topic": "Defences – s.150(2)",
   "t": "A truck's insurance was obtained by misdeclaring it as a private carrier when it was a public carrier. In a TP claim, the insurer:",
   "o": [
-   "Has no defence because the vehicle was insured",
+   "Has no defence because the vehicle was insured on the date of the accident",
    "May plead that the policy is void for misrepresentation of a material fact under Section 150(2)(b)",
-   "Can only plead non-receipt of premium",
-   "Must pay and has no recovery right"
+   "Can only plead non-receipt of premium under Section 64VB",
+   "Must pay the compensation and has no right of recovery from the insured"
   ],
   "a": 1,
   "e": "Section 150(2)(b) permits the insurer to avoid liability where the policy was obtained by non-disclosure or false representation of a material particular.",
@@ -226,14 +226,14 @@
  {
   "n": 17,
   "topic": "Engine protect",
-  "t": "Assertion (A): Hydrostatic lock caused by trying to start a car standing in flood water is payable under the standard package policy.\nReason (R): Attempting to start a flooded vehicle is treated as aggravation of loss and is covered only by the engine protect add-on.",
+  "t": "Consider the following statements:\n(I) Hydrostatic lock caused by trying to start a car standing in flood water is payable under the standard package policy.\n(II) Attempting to start a flooded vehicle is treated as aggravation of loss and is covered only by the engine protect add-on.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. A false, R true. In short: \"Hydrostatic lock caused by trying to start a car standing in flood water is payable under the standard package policy.\" – false; \"Attempting to start a flooded vehicle is treated as aggravation of loss and is covered only by the engine protect add-on.\" – true.",
   "d": "m"
  },
@@ -256,10 +256,10 @@
   "topic": "s.170 case",
   "t": "In an MACT case the owner and driver remain absent and the claimant appears to be colluding with them. The insurer should:",
   "o": [
-   "Pay the award",
+   "Pay the award as passed, since the owner and driver are absent",
    "Apply under section 170 to be impleaded with the right to contest on all grounds available to the insured",
-   "Withdraw",
-   "File a criminal complaint only"
+   "Withdraw from the proceedings and let the owner contest the claim",
+   "File a criminal complaint against the claimant for collusion"
   ],
   "a": 1,
   "e": "Correct answer: Apply under section 170 to be impleaded with the right to contest on all grounds available to the insured. Section 170 – collusion or failure to contest; otherwise the insurer is confined to s.150(2) defences.",
@@ -273,10 +273,10 @@
    "Tyres at 50% and body in full, paintwork excluded",
    "Nothing, as fire while detached is not covered",
    "Body only; tyres and paintwork are excluded by IMT 21",
-   "Total loss on IDV basis less salvage and deductible, with no IMT 21 exclusion since the loss is total"
+   "Total loss on IDV basis less salvage and deductible"
   ],
   "a": 3,
-  "e": "IMT 21(a) exclusions apply 'except in the case of Total Loss'. A trailer destroyed by fire is a total loss, so the claim is settled on IDV basis less salvage and the compulsory deductible.",
+  "e": "IMT 21(a) exclusions apply 'except in the case of Total Loss'. A trailer destroyed by fire is a total loss, so the claim is settled on IDV basis less salvage and the compulsory deductible. Full answer: Total loss on IDV basis less salvage and deductible, with no IMT 21 exclusion since the loss is total.",
   "d": "t"
  },
  {
@@ -284,10 +284,10 @@
   "topic": "General Regulations",
   "t": "In addition to the 25% OD discount, a certified vintage car is allowed a discount on TP premium of",
   "o": [
-   "25%",
-   "10%",
+   "25%, the same as the OD discount, as directed by IRDA from 1.4.2018",
+   "10%, the general tariff concession for vintage vehicles on liability premium",
    "50%, as directed by IRDA with effect from 1.4.2018",
-   "nil - TP premium is never discounted"
+   "nil – the liability premium is a statutory tariff and cannot be discounted"
   ],
   "a": 2,
   "e": "★ Key fact (repeated across the mocks of this paper). GR 29 gives 25% discount on OD premium to vintage cars certified by the Vintage and Classic Car Club of India; a 50% discount on TP premium was additionally allowed from 1.4.2018.",
@@ -369,12 +369,12 @@
   "t": "An insurer's designated officer wishes to settle a death claim directly with the family outside the Tribunal and obtain a discharge. Under Section 149 the offer:",
   "o": [
    "May be made privately and is binding without Tribunal involvement",
-   "Should be made to the claimant before the Claims Tribunal, which records the settlement as a consent settlement",
+   "Should be made to the claimant before the Claims Tribunal",
    "Can be made only after the Tribunal passes an award",
    "Must be routed through the Insurance Ombudsman"
   ],
   "a": 1,
-  "e": "Section 149(2)–(3) contemplates the offer being made before the Claims Tribunal; on acceptance the Tribunal records the settlement and the claim is deemed settled by consent.",
+  "e": "Section 149(2)–(3) contemplates the offer being made before the Claims Tribunal; on acceptance the Tribunal records the settlement and the claim is deemed settled by consent. Full answer: Should be made to the claimant before the Claims Tribunal, which records the settlement as a consent settlement.",
   "d": "m"
  },
  {
@@ -438,13 +438,13 @@
   "topic": "Master Circular case",
   "t": "An insured intimates an accident 12 days late; the surveyor finds the delay did not increase the loss. The insurer:",
   "o": [
-   "May repudiate for late intimation",
-   "Cannot repudiate on account of the delay, since it did not increase the assessed loss",
-   "May pay 50%",
-   "Must refer to the Ombudsman"
+   "May repudiate the claim for late intimation under the policy conditions",
+   "Cannot repudiate on account of the delay",
+   "May pay 50% of the claim as a non-standard settlement",
+   "Must refer the claim to the Ombudsman before deciding"
   ],
   "a": 1,
-  "e": "Master Circular: no repudiation for a delay that has not increased the assessed loss, nor for breaches irrelevant to the loss.",
+  "e": "Master Circular: no repudiation for a delay that has not increased the assessed loss, nor for breaches irrelevant to the loss. Full answer: Cannot repudiate on account of the delay, since it did not increase the assessed loss.",
   "d": "t"
  },
  {
@@ -468,8 +468,8 @@
   "o": [
    "The right of parents to compensation on the accidental death of their child",
    "The right of a spouse to compensation on the death of the partner",
-   "Compensation for loss of estate",
-   "The right of children on the premature death of a parent"
+   "Compensation payable to the heirs for loss of the estate of the deceased",
+   "The right of children to compensation on the premature death of a parent"
   ],
   "a": 0,
   "e": "Spousal consortium – spouse; parental consortium – children on the death of a parent; filial consortium – parents on the death of a child (Magma v. Nanu Ram, 2018).",
@@ -508,10 +508,10 @@
   "topic": "IMT endorsements",
   "t": "IMT 38 (legal liability to fare paying passengers) cannot be granted in respect of",
   "o": [
-   "taxis under Class C-1",
-   "stage carriages under Class C-2",
-   "motor trade policies rateable under Classes E, F and G",
-   "auto rickshaws under Class C-3"
+   "taxis rateable under Class C-1 of the tariff",
+   "stage carriages rateable under Class C-2 of the tariff",
+   "motor trade policies rateable under Classes E",
+   "auto rickshaws rateable under Class C-3 of the tariff"
   ],
   "a": 2,
   "e": "Although IMT 38 is captioned for commercial and motor trade vehicles, the extension is not permitted for motor trade policies rateable under sub-sections E, F and G of the Commercial Vehicles Tariff.",
@@ -522,9 +522,9 @@
   "topic": "MV Act s.147 – Explanation",
   "t": "A car reverses out of a private driveway onto a public road and injures a pedestrian on the footpath. The act causing the accident is the reversing from the driveway. Under the Explanation to Section 147, cover depends on whether:",
   "o": [
-   "The driveway was gated",
-   "The car was insured for own damage",
-   "The pedestrian was a third party",
+   "The driveway was gated and not open to the public",
+   "The car was insured for own damage under a package policy",
+   "The pedestrian was a third party and not a passenger",
    "The act or omission that led to the accident occurred in a public place"
   ],
   "a": 3,
@@ -536,26 +536,26 @@
   "topic": "Section 134 – duty of driver",
   "t": "Under section 134 of the Motor Vehicles Act, a driver involved in an accident causing injury must:",
   "o": [
-   "Leave the scene immediately",
-   "Take reasonable steps to secure medical attention for the injured and convey them to the nearest hospital (unless prevented by mob fury), report to the police within 24 hours, and give the insurer the information required for claims",
-   "Only inform the insurer",
-   "Only inform the RTO"
+   "Leave the scene immediately to avoid mob violence and report to the police later",
+   "Take reasonable steps to secure medical attention for the injured and convey them to the nearest hospital",
+   "Only inform the insurer of the accident within seven days",
+   "Only inform the registering authority within 24 hours"
   ],
   "a": 1,
-  "e": "The section creates duties towards the victim first – medical help and hospitalisation – then towards the police and the insurer. The 2019 amendment added the obligation to furnish accident information to the insurer. Good Samaritans who help the victim are protected from harassment under section 134A.",
+  "e": "The section creates duties towards the victim first – medical help and hospitalisation – then towards the police and the insurer. The 2019 amendment added the obligation to furnish accident information to the insurer. Good Samaritans who help the victim are protected from harassment under section 134A. Full answer: Take reasonable steps to secure medical attention for the injured and convey them to the nearest hospital (unless prevented by mob fury), report to the police within 24 hours, and give the insurer the information required for claims.",
   "d": "m"
  },
  {
   "n": 40,
   "topic": "IDV",
-  "t": "Assertion (A): IDV does not change during the policy period for total-loss settlement.\nReason (R): IDV is fixed at the commencement of each policy period on the manufacturer's listed selling price adjusted for depreciation and is deemed the sum insured.",
+  "t": "Consider the following statements:\n(I) IDV does not change during the policy period for total-loss settlement.\n(II) IDV is fixed at the commencement of each policy period on the manufacturer's listed selling price adjusted for depreciation and is deemed the sum insured.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "GR 8 fixes IDV at inception as the sum insured for TL/CTL claims and expressly says it will not change during the policy period.",
   "d": "m"
  },
@@ -609,10 +609,10 @@
    "The father only, as the eldest claimant",
    "The wife and the children only",
    "The wife only, as spousal consortium",
-   "All four claimants – spousal, parental (to each child) and filial (to the father)"
+   "All four claimants"
   ],
   "a": 3,
-  "e": "Magma v. Nanu Ram extended Pranay Sethi's consortium to parental consortium for children and filial consortium for parents, each at the Pranay Sethi amount.",
+  "e": "Magma v. Nanu Ram extended Pranay Sethi's consortium to parental consortium for children and filial consortium for parents, each at the Pranay Sethi amount. Full answer: All four claimants – spousal, parental (to each child) and filial (to the father).",
   "d": "m"
  },
  {
@@ -649,12 +649,12 @@
   "t": "Which of the following IS a third party under an Act policy issued on a goods carriage?",
   "o": [
    "A person who borrowed the vehicle and was driving it",
-   "The driver of the goods carriage injured in the accident (post-2019 amendment)",
+   "The driver of the goods carriage injured in the accident",
    "The registered owner travelling in the cabin",
    "A gratuitous passenger sitting on the goods"
   ],
   "a": 1,
-  "e": "The amended s.145 brings the driver and co-workers on a transport vehicle within 'third party'; gratuitous passengers of a goods vehicle, the owner and the borrower are not third parties.",
+  "e": "The amended s.145 brings the driver and co-workers on a transport vehicle within 'third party'; gratuitous passengers of a goods vehicle, the owner and the borrower are not third parties. Full answer: The driver of the goods carriage injured in the accident (post-2019 amendment).",
   "d": "m"
  },
  {
@@ -662,13 +662,13 @@
   "topic": "MV Act s.147 – Requirements of policy",
   "t": "The bodily-injury cover in Section 147(1)(b)(i) extends to 'any person'. This expression has been read to include:",
   "o": [
-   "Only the driver",
-   "Only persons outside the vehicle",
-   "Persons outside the vehicle as well as the owner of goods or his authorised representative carried in the vehicle",
-   "Only fare-paying passengers"
+   "Only the driver of the insured vehicle",
+   "Only persons outside the vehicle and not occupants",
+   "Persons outside the vehicle as well",
+   "Only fare-paying passengers of the insured vehicle"
   ],
   "a": 2,
-  "e": "The clause covers death or bodily injury to any person, and the 1994 amendment expressly added the owner of goods or his authorised representative carried in the vehicle.",
+  "e": "The clause covers death or bodily injury to any person, and the 1994 amendment expressly added the owner of goods or his authorised representative carried in the vehicle. Full answer: Persons outside the vehicle as well as the owner of goods or his authorised representative carried in the vehicle.",
   "d": "m"
  },
  {
@@ -690,10 +690,10 @@
   "topic": "Good Samaritan – s.134A",
   "t": "A passer-by takes an injured accident victim to hospital. The hospital insists on his personal details and the police want to summon him repeatedly. Under Section 134A:",
   "o": [
-   "He is deemed a witness to negligence and must be impleaded",
+   "He is deemed a witness to the negligence and must be impleaded in the claim",
    "He is protected from civil or criminal liability and may give evidence by affidavit or video conferencing at his convenience",
-   "He becomes liable for the victim's treatment cost",
-   "He must appear personally before the Tribunal in every hearing"
+   "He becomes liable for the cost of the victim's treatment at the hospital",
+   "He must appear personally before the Tribunal at every hearing of the claim"
   ],
   "a": 1,
   "e": "Section 134A protects Good Samaritans who voluntarily and without expectation of reward help a victim; rules provide for examination at their convenience and evidence through affidavit/video conferencing.",

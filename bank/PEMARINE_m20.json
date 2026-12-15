@@ -19,10 +19,10 @@
   "topic": "Bill of lading & carriers' liability",
   "t": "Under the Carriage by Road Act, 2007 and Rules 2011, the common carrier's liability for loss of a consignment, where no higher value is declared, is limited to",
   "o": [
-   "The invoice value of the goods",
+   "The invoice value of the goods as declared by the consignor",
    "Ten times the freight paid or payable",
-   "₹10 per kg",
-   "Twice the freight paid"
+   "₹10 per kg of the gross weight of the goods",
+   "Twice the freight paid or payable for the goods"
   ],
   "a": 1,
   "e": "The 2007 Act (replacing the Carriers Act, 1865) fixes liability at ten times the freight unless the consignor declares a higher value and pays the higher risk rate.",
@@ -35,11 +35,11 @@
   "o": [
    "₹40 lakh in full",
    "₹20 lakh",
-   "₹30 lakh, the balance ₹10 lakh falling on the P&I Club",
+   "₹30 lakh",
    "₹10 lakh, the balance on the P&I Club"
   ],
   "a": 2,
-  "e": "The Running Down Clause pays 3/4ths of the legal liability to the other vessel: 3/4 × ₹40 lakh = ₹30 lakh; the remaining 1/4th is a P&I risk.",
+  "e": "The Running Down Clause pays 3/4ths of the legal liability to the other vessel: 3/4 × ₹40 lakh = ₹30 lakh; the remaining 1/4th is a P&I risk. Full answer: ₹30 lakh, the balance ₹10 lakh falling on the P&I Club.",
   "d": "m"
  },
  {
@@ -47,10 +47,10 @@
   "topic": "Duration",
   "t": "A 350-tonne diesel engine insured ITC-B with loading/unloading waits 7 days outside the college gate while the road is reinforced, then overturns in rain near the installation bed. The surveyor recommends settlement because:",
   "o": [
-   "Rain is an insured peril",
+   "Rain is an insured peril under ITC-B",
    "The delays were beyond the assured's control, cover continued in the ordinary course of transit, and overturning of the land conveyance is an insured peril",
-   "The machine was supervised",
-   "The policy had no exclusions"
+   "The machine was under supervision throughout the transit",
+   "The policy did not contain any exclusions"
   ],
   "a": 1,
   "e": "Correct answer: The delays were beyond the assured's control, cover continued in the ordinary course of transit, and overturning of the land conveyance is an insured peril. ITC-B covers overturning/derailment of the land conveyance; the stoppages did not end the transit.",
@@ -76,10 +76,10 @@
   "topic": "Recoveries",
   "t": "Under the Major Port Trusts Act the port's liability for goods in its custody ceases after:",
   "o": [
-   "3 days",
+   "3 days of taking charge of the goods",
    "7 clear working days of taking charge",
-   "15 days",
-   "30 days"
+   "15 days of taking charge of the goods",
+   "30 days of taking charge of the goods"
   ],
   "a": 1,
   "e": "Notice of loss within 7 days; uncleared goods after 7 days at the owner's risk; auction after 10 days' notice.",
@@ -92,8 +92,8 @@
   "o": [
    "The 60-day period after discharge was reduced to 30 days",
    "The word 'servants' was replaced by 'employees' and the term 'goods' by 'subject-matter insured'",
-   "ICC (C) was widened to include earthquake",
-   "War risks were included in ICC (A)"
+   "ICC (C) was widened to include earthquake and volcanic eruption",
+   "War risks were included within the scope of ICC (A)"
   ],
   "a": 1,
   "e": "The 2009 revision modernised the wording (employees, subject-matter insured), advanced the attachment of transit to first movement for loading, narrowed the unseaworthiness and insolvency exclusions and added the terrorism motive clause.",
@@ -102,15 +102,15 @@
  {
   "n": 8,
   "topic": "Recoveries",
-  "t": "Assertion (A): An ocean carrier is liable for cargo damage caused by the negligent navigation of the ship.\nReason (R): COGSA 1925 (Hague Rules) grants the carrier immunity for negligent navigation and management of the ship.",
+  "t": "Consider the following statements:\n(I) An ocean carrier is liable for cargo damage caused by the negligent navigation of the ship.\n(II) COGSA 1925 (Hague Rules) grants the carrier immunity for negligent navigation and management of the ship.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true. In short: \"An ocean carrier is liable for cargo damage caused by the negligent navigation of the ship.\" – false; \"COGSA 1925 (Hague Rules) grants the carrier immunity for negligent navigation and management of the ship.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"An ocean carrier is liable for cargo damage caused by the negligent navigation of the ship.\" – false; \"COGSA 1925 (Hague Rules) grants the carrier immunity for negligent navigation and management of the ship.\" – true.",
   "d": "m"
  },
  {
@@ -148,12 +148,12 @@
   "t": "An open policy covered goods during intermediate storage. The insurer's reinsurers withdrew storage cover before inception; the insurer issued an endorsement deleting it but could not prove the assured ever received it. Fire destroyed goods in storage. The insurer:",
   "o": [
    "May repudiate, since the endorsement was issued",
-   "Cannot rely on the deletion – utmost good faith binds the insurer too, and a restriction not communicated to the assured before the loss does not bind the assured",
+   "Cannot rely on the deletion",
    "Pays 50%",
    "Is liable only if the agent is liable"
   ],
   "a": 1,
-  "e": "Good faith is a two-way street. An insurer cannot induce a proposer into a contract it knows to be defective, nor silently cut down cover. Delivery of an endorsement to the agent is not proof of notice to the assured; the burden of proving communication is on the insurer. The storage cover stood and the fire claim was payable.",
+  "e": "Good faith is a two-way street. An insurer cannot induce a proposer into a contract it knows to be defective, nor silently cut down cover. Delivery of an endorsement to the agent is not proof of notice to the assured; the burden of proving communication is on the insurer. The storage cover stood and the fire claim was payable. Full answer: Cannot rely on the deletion – utmost good faith binds the insurer too, and a restriction not communicated to the assured before the loss does not bind the assured.",
   "d": "t"
  },
  {
@@ -234,13 +234,13 @@
   "topic": "Aviation – pilot warranty",
   "t": "An aircraft policy with a \"pilot warranty\" naming qualified pilots is breached if:",
   "o": [
-   "The named pilot takes leave",
-   "The aircraft is flown by a pilot not named or not meeting the stated qualifications – a loss while so flown is not covered, because the warranty is a condition precedent to liability",
-   "The aircraft is flown at night",
-   "The co-pilot is ill"
+   "The named pilot takes leave and the aircraft is grounded",
+   "The aircraft is flown by a pilot not named or not meeting the stated qualifications",
+   "The aircraft is flown at night by the named pilot",
+   "The co-pilot is ill and the named pilot flies alone"
   ],
   "a": 1,
-  "e": "As in marine warranties, strict compliance is required; underwriters priced the risk on the named pilots' competence. Operators must obtain endorsement before adding pilots. Similar warranties cover airworthiness, use limitations and geographical limits.",
+  "e": "As in marine warranties, strict compliance is required; underwriters priced the risk on the named pilots' competence. Operators must obtain endorsement before adding pilots. Similar warranties cover airworthiness, use limitations and geographical limits. Full answer: The aircraft is flown by a pilot not named or not meeting the stated qualifications – a loss while so flown is not covered, because the warranty is a condition precedent to liability.",
   "d": "t"
  },
  {
@@ -291,15 +291,15 @@
  {
   "n": 21,
   "topic": "Aviation law",
-  "t": "Assertion (A): The Warsaw Convention limited air carrier liability.\nReason (R): The 1929 drafters wanted airlines to survive and grow by capping exposure from accidents.",
+  "t": "Consider the following statements:\n(I) The Warsaw Convention limited air carrier liability.\n(II) The 1929 drafters wanted airlines to survive and grow by capping exposure from accidents.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"The Warsaw Convention limited air carrier liability.\" – true; \"The 1929 drafters wanted airlines to survive and grow by capping exposure from accidents.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"The Warsaw Convention limited air carrier liability.\" – true; \"The 1929 drafters wanted airlines to survive and grow by capping exposure from accidents.\" – true.",
   "d": "m"
  },
  {
@@ -322,7 +322,7 @@
   "t": "An Indian importer buys under FCA. The goods are damaged at the port of loading after export customs clearance but before loading on the vessel. The insurer says risk had not passed to the buyer. This is:",
   "o": [
    "Correct – risk passes on loading",
-   "Wrong – under FCA risk passed when the goods were delivered to the buyer's nominated carrier after export clearance; the buyer's policy responds",
+   "Wrong – under FCA risk passed",
    "Correct – FCA is like FOB",
    "Wrong – risk never passes under FCA"
   ],
@@ -393,13 +393,13 @@
   "topic": "Aviation – hull all risks",
   "t": "Aircraft hull \"all risks\" cover pays for:",
   "o": [
-   "Only crashes",
-   "Accidental physical loss of or damage to the aircraft while flying, taxiing or on the ground, including disappearance, subject to exclusions for wear and tear, mechanical breakdown (unless resulting in accident), war risks and unairworthy use",
-   "Loss of revenue",
-   "Pilot's salary"
+   "Only crashes of the aircraft during flight",
+   "Accidental physical loss of or damage to the aircraft while flying",
+   "Loss of revenue while the aircraft is grounded",
+   "Salary of the pilot during the period of repair"
   ],
   "a": 1,
-  "e": "Hull cover is written on an agreed value basis for the airframe, engines and installed equipment. Ground risks, taxiing and flight risks are rated separately because exposure differs. Engine breakdown itself is excluded, but if it causes a crash the resulting damage is covered. Deductibles are high and vary by aircraft type.",
+  "e": "Hull cover is written on an agreed value basis for the airframe, engines and installed equipment. Ground risks, taxiing and flight risks are rated separately because exposure differs. Engine breakdown itself is excluded, but if it causes a crash the resulting damage is covered. Deductibles are high and vary by aircraft type. Full answer: Accidental physical loss of or damage to the aircraft while flying, taxiing or on the ground, including disappearance, subject to exclusions for wear and tear, mechanical breakdown (unless resulting in accident), war risks and unairworthy use.",
   "d": "e"
  },
  {
@@ -407,13 +407,13 @@
   "topic": "Stock throughput policy",
   "t": "A stock throughput policy (STP) covers:",
   "o": [
-   "Only ocean transits",
-   "Goods from the raw-material stage through transit, processing and storage to final delivery, combining marine transit and storage (stock) covers under one policy to avoid gaps and disputes about where transit ended",
-   "Only finished goods in a warehouse",
-   "The vessel"
+   "Only ocean transits of the finished goods",
+   "Goods from the raw-material stage through transit",
+   "Only finished goods stored in a warehouse",
+   "The vessel carrying the goods of the insured"
   ],
   "a": 1,
-  "e": "Disputes about whether a loss occurred \"in transit\" or \"in storage\" are eliminated when one policy covers the whole flow. STPs are placed for large corporates with distributed inventory, often on all-risks terms with agreed location limits, and are a marine market product even though much of the exposure is static stock.",
+  "e": "Disputes about whether a loss occurred \"in transit\" or \"in storage\" are eliminated when one policy covers the whole flow. STPs are placed for large corporates with distributed inventory, often on all-risks terms with agreed location limits, and are a marine market product even though much of the exposure is static stock. Full answer: Goods from the raw-material stage through transit, processing and storage to final delivery, combining marine transit and storage (stock) covers under one policy to avoid gaps and disputes about where transit ended.",
   "d": "m"
  },
  {
@@ -481,12 +481,12 @@
   "t": "A \"franchise\" in a marine policy differs from an \"excess\" in that:",
   "o": [
    "They are the same",
-   "With a franchise, once the loss exceeds the stated percentage the whole loss is paid; with an excess, the stated amount is always deducted from every claim",
+   "With a franchise",
    "An excess is paid by the insurer",
    "A franchise applies only to total loss"
   ],
   "a": 1,
-  "e": "A 3% franchise means a 2% loss is not paid but a 4% loss is paid in full; a 3% excess means a 4% loss is paid at 1%. Franchises discourage small claims without penalising larger ones; excesses reduce every claim. The old SG form used franchises for particular average; modern policies mostly use excesses.",
+  "e": "A 3% franchise means a 2% loss is not paid but a 4% loss is paid in full; a 3% excess means a 4% loss is paid at 1%. Franchises discourage small claims without penalising larger ones; excesses reduce every claim. The old SG form used franchises for particular average; modern policies mostly use excesses. Full answer: With a franchise, once the loss exceeds the stated percentage the whole loss is paid; with an excess, the stated amount is always deducted from every claim.",
   "d": "e"
  },
  {
@@ -527,10 +527,10 @@
    "Refuse, since duty must be insured together with the basic policy before sailing",
    "Issue it only with a 10% loading",
    "Refuse, since duty is payable only after arrival",
-   "Issue the duty policy, since duty insurance may be arranged any time before the goods arrive at the destination port"
+   "Issue the duty policy"
   ],
   "a": 3,
-  "e": "Duty insurance may be effected up to arrival of the vessel at the port of discharge (not after), on the same conditions as the basic policy; the duty amount is taken from the bill of entry.",
+  "e": "Duty insurance may be effected up to arrival of the vessel at the port of discharge (not after), on the same conditions as the basic policy; the duty amount is taken from the bill of entry. Full answer: Issue the duty policy, since duty insurance may be arranged any time before the goods arrive at the destination port.",
   "d": "m"
  },
  {
@@ -582,9 +582,9 @@
   "t": "Under a Sales Turnover Policy (STOP), the premium is charged on",
   "o": [
    "The insured's annual sales turnover, covering all incoming and outgoing transits including inter-depot movements",
-   "The maximum value at risk at any one time",
-   "The value of each consignment declared monthly",
-   "The sum insured per bottom"
+   "The maximum value at risk at any one time during the year",
+   "The value of each consignment declared monthly to the insurer",
+   "The sum insured per bottom declared at inception"
   ],
   "a": 0,
   "e": "STOP is a seamless cover for manufacturers: a single rate is applied to the annual sales turnover, dispensing with declarations of individual transits.",
@@ -625,13 +625,13 @@
   "topic": "Aviation – grounding liability",
   "t": "\"Grounding\" cover under an aviation products liability policy protects the manufacturer against:",
   "o": [
-   "Weather delays",
-   "Claims by operators for loss of use when a type of aircraft or component is grounded by the regulator because of a suspected defect in the insured's product",
-   "Airport parking charges",
-   "Pilot strikes"
+   "Delays caused by adverse weather at airports",
+   "Claims by operators for loss of use",
+   "Parking charges levied by airports on grounded aircraft",
+   "Strikes by pilots of the operating airlines"
   ],
   "a": 1,
-  "e": "When a regulator grounds a fleet after an accident, operators suffer heavy loss of use and may claim against the manufacturer. Grounding cover, with its own aggregate limit, responds to such claims. It is a reminder that aviation liabilities can arise without any physical loss to the claimant's aircraft.",
+  "e": "When a regulator grounds a fleet after an accident, operators suffer heavy loss of use and may claim against the manufacturer. Grounding cover, with its own aggregate limit, responds to such claims. It is a reminder that aviation liabilities can arise without any physical loss to the claimant's aircraft. Full answer: Claims by operators for loss of use when a type of aircraft or component is grounded by the regulator because of a suspected defect in the insured's product.",
   "d": "t"
  },
  {
@@ -640,12 +640,12 @@
   "t": "A draft survey of a vessel is carried out to determine",
   "o": [
    "The gross tonnage of the ship",
-   "The weight of bulk cargo loaded or discharged, from the change in the vessel's draught",
+   "The weight of bulk cargo loaded or discharged",
    "The empty space available in the holds",
    "The suitability of the ship for the cargo"
   ],
   "a": 1,
-  "e": "By reading the vessel's draught marks before and after loading and applying the displacement tables, the weight of bulk cargo is computed; it is used in shortage claims for bulk cargo.",
+  "e": "By reading the vessel's draught marks before and after loading and applying the displacement tables, the weight of bulk cargo is computed; it is used in shortage claims for bulk cargo. Full answer: The weight of bulk cargo loaded or discharged, from the change in the vessel's draught.",
   "d": "e"
  },
  {
@@ -653,10 +653,10 @@
   "topic": "Hull basics",
   "t": "'Disbursements' in hull insurance refers to:",
   "o": [
-   "Cargo freight",
+   "Cargo freight payable to the shipowner on delivery",
    "Shipowner's expenses for bunkers, provisions, port dues etc. not included in the hull valuation",
-   "Crew wages only",
-   "Insurance premium"
+   "Crew wages only for the period of the voyage",
+   "Insurance premium paid on the hull policy"
   ],
   "a": 1,
   "e": "Correct answer: Shipowner's expenses for bunkers, provisions, port dues etc. not included in the hull valuation. The disbursements warranty limits such ancillary insurance to 25% of the H&M value.",
@@ -682,9 +682,9 @@
   "t": "A lorry carrying goods insured under Inland Transit Clause (B) overturned on a highway and the goods were damaged. The claim is",
   "o": [
    "Not payable, since ITC (B) covers fire and lightning only",
-   "Payable only if the driver was not negligent",
-   "Payable only under ITC (A)",
-   "Payable, since overturning of the carrying vehicle is a named peril under ITC (B)"
+   "Payable only if the driver of the lorry was not negligent",
+   "Payable only under ITC (A) and not under ITC (B)",
+   "Payable, since overturning of the carrying vehicle is a named peril under ITC"
   ],
   "a": 3,
   "e": "ITC (B) is the basic named-perils cover: fire, lightning, breakage of bridges, collision with or by the carrying vehicle, overturning of the vehicle, derailment or accidents of like nature. ITC (C) is restricted to fire and lightning.",

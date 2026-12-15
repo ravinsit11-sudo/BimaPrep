@@ -16,15 +16,15 @@
  {
   "n": 2,
   "topic": "Perils",
-  "t": "Assertion (A): Loss of stocks by theft during the confusion after a fire is payable under SFSP.\nReason (R): The SFSP policy excludes loss by theft during or after an insured peril.",
+  "t": "Consider the following statements:\n(I) Loss of stocks by theft during the confusion after a fire is payable under SFSP.\n(II) The SFSP policy excludes loss by theft during or after an insured peril.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
-  "e": "The assertion is wrong; the reason states the correct legal position. A is false; R is true (Laghu/Sookshma give theft cover within 7 days). In short: \"Loss of stocks by theft during the confusion after a fire is payable under SFSP.\" – false; \"The SFSP policy excludes loss by theft during or after an insured peril.\" – true.",
+  "a": 1,
+  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true (Laghu/Sookshma give theft cover within 7 days). In short: \"Loss of stocks by theft during the confusion after a fire is payable under SFSP.\" – false; \"The SFSP policy excludes loss by theft during or after an insured peril.\" – true.",
   "d": "m"
  },
  {
@@ -47,9 +47,9 @@
   "t": "Under a declaration policy, the reinstatement premium collected after a claim is",
   "o": [
    "Distinct from and not taken into account in the final adjustment of premium",
-   "Adjusted against the next monthly declaration",
-   "Added to the declarations for refund calculation",
-   "Refunded at the end of the year"
+   "Adjusted against the next monthly declaration of stocks",
+   "Added to the declarations for computing the refund",
+   "Refunded to the insured at the end of the policy year"
   ],
   "a": 0,
   "e": "Declaration Clause condition 5: extra premium on the loss amount pro-rata to expiry is not taken into account in the final adjustment; the notes also state RI premium is not considered for declaration refund.",
@@ -60,13 +60,13 @@
   "topic": "CAR vs EAR",
   "t": "An EAR policy ends on",
   "o": [
-   "The date of expiry or the date of commercial production, whichever is earlier",
-   "The end of the defects liability period",
-   "The date of final payment",
-   "The date of handing over to the principal"
+   "The date of expiry or the date of commercial production",
+   "The end of the defects liability period of the contract",
+   "The date of final payment to the erection contractor",
+   "The date of handing over of the plant to the principal"
   ],
   "a": 0,
-  "e": "An EAR policy's cover runs through erection and testing and ends at the earlier of the expiry date or the date of commercial production – the moment the plant starts normal operation, when operational covers (MB, fire) take over. A CAR policy ends at expiry or handing over of the works to the principal. The difference reflects what the two policies insure: machinery versus civil works.",
+  "e": "An EAR policy's cover runs through erection and testing and ends at the earlier of the expiry date or the date of commercial production – the moment the plant starts normal operation, when operational covers (MB, fire) take over. A CAR policy ends at expiry or handing over of the works to the principal. The difference reflects what the two policies insure: machinery versus civil works. Full answer: The date of expiry or the date of commercial production, whichever is earlier.",
   "d": "e"
  },
  {
@@ -102,10 +102,10 @@
   "topic": "Excess",
   "t": "Under EAR/SCE, the excess is applied on the net claim amount after adjusting",
   "o": [
-   "Under-insurance and third-party recovery",
+   "Under-insurance and third-party recovery only",
    "Depreciation, salvage and under-insurance",
-   "Depreciation only",
-   "Salvage only"
+   "Depreciation only, before any other adjustment",
+   "Salvage only, before any other adjustment"
   ],
   "a": 1,
   "e": "Excess is deducted last, after depreciation, salvage and under-insurance have been applied to the assessed loss.",
@@ -118,11 +118,11 @@
   "o": [
    "Payable in full",
    "Payable to the company on the director's request",
-   "Not payable, as the director has no insurable interest in the company's property",
+   "Not payable",
    "Payable in proportion to his shareholding"
   ],
   "a": 2,
-  "e": "A company is a separate legal entity; a director or shareholder has no insurable interest in its assets, so the policy is void for want of insurable interest.",
+  "e": "A company is a separate legal entity; a director or shareholder has no insurable interest in its assets, so the policy is void for want of insurable interest. Full answer: Not payable, as the director has no insurable interest in the company's property.",
   "d": "m"
  },
  {
@@ -187,9 +187,9 @@
   "t": "Leakage and Contamination cover under AIFT applies to",
   "o": [
    "Oils and chemicals in land tanks only",
-   "Any liquid stock in drums",
-   "Molten metal in furnaces",
-   "Foodgrains in silos"
+   "Any liquid stock stored in drums and barrels",
+   "Molten metal in furnaces and ladles",
+   "Foodgrains and sugar stored in silos"
   ],
   "a": 0,
   "e": "The extension applies to oils and chemicals only; each claim carries an excess of 1% per tank with a minimum of ₹60,000, and rates are ₹5‰/₹6‰ (leakage) or ₹10‰/₹12‰ (leakage and contamination).",
@@ -201,9 +201,9 @@
   "t": "The Loss of Rent clause limits the amount payable to",
   "o": [
    "The proportion of the sum insured on rent that the period necessary for reinstatement bears to the term of the rent insured",
-   "12 months' rent irrespective of the term",
-   "The market rent of similar premises",
-   "The full rent for the indemnity period"
+   "12 months' rent irrespective of the term of the rent insured",
+   "The market rent of similar premises for the period of reinstatement",
+   "The full rent for the whole indemnity period selected"
   ],
   "a": 0,
   "e": "Rent clause: payable only if the building is unfit for occupation due to an insured peril, limited to SI × (reinstatement period / term of rent insured).",
@@ -215,12 +215,12 @@
   "t": "For an EAR policy with SI ₹80 crore at an unprotected site, the excess for a fire claim during the storage/erection period is",
   "o": [
    "₹5,000 per claim",
-   "20% of the claim amount subject to a minimum of the testing period excess, with an upper limit of ₹3 crore",
+   "20% of the claim amount",
    "10% of the claim amount subject to a minimum of the testing period excess, with an upper limit of ₹2 crore",
    "10% of the claim amount with an upper limit of ₹5 crore"
   ],
   "a": 1,
-  "e": "Fire at unprotected sites: SI below ₹50 crore – 10% of claim (min testing excess, cap ₹2 crore); SI above ₹50 crore – 20% of claim (min testing excess, cap ₹3 crore).",
+  "e": "Fire at unprotected sites: SI below ₹50 crore – 10% of claim (min testing excess, cap ₹2 crore); SI above ₹50 crore – 20% of claim (min testing excess, cap ₹3 crore). Full answer: 20% of the claim amount subject to a minimum of the testing period excess, with an upper limit of ₹3 crore.",
   "d": "m"
  },
  {
@@ -368,13 +368,13 @@
   "topic": "Machinery loss of profit",
   "t": "Loss of Profit following a boiler explosion is covered under",
   "o": [
-   "Contractor's Plant and Machinery",
-   "Fire Loss of Profit",
-   "Advance Loss of Profit",
-   "Boiler/Pressure Plant Loss of Profit (BPPLOP), on the lines of MLOP"
+   "Contractor's Plant and Machinery loss of profit",
+   "Fire Loss of Profit as an extension of the fire policy",
+   "Advance Loss of Profit under the EAR policy",
+   "Boiler/Pressure Plant Loss of Profit"
   ],
   "a": 3,
-  "e": "MLOP and BPPLOP cover BI losses consequent on material damage under the respective MB/BPP policies: net profit, insured standing charges and ICW.",
+  "e": "MLOP and BPPLOP cover BI losses consequent on material damage under the respective MB/BPP policies: net profit, insured standing charges and ICW. Full answer: Boiler/Pressure Plant Loss of Profit (BPPLOP), on the lines of MLOP.",
   "d": "e"
  },
  {
@@ -383,9 +383,9 @@
   "t": "In the AIFT rate computation sequence, the tariff extra for kutcha construction is applied",
   "o": [
    "After the sprinkler reduction and the deletion of STFI/RSMTD",
-   "On the voluntary deductible discount",
-   "After the FEA discount",
-   "On the basic rate before any reduction"
+   "On the voluntary deductible discount allowed to the insured",
+   "After the FEA discount for fire extinguishing appliances",
+   "On the basic rate before any reduction or discount"
   ],
   "a": 0,
   "e": "Rule 21: (1) basic rate; (2) 5% sprinkler reduction; (3) reduction for deleted perils; (4) kutcha extra on 1-2-3; (5) claims experience; (6) FEA discount; (7) voluntary deductible discount on total premium.",
@@ -408,15 +408,15 @@
  {
   "n": 30,
   "topic": "Boiler",
-  "t": "Assertion (A): A boiler owner needs both a fire policy and a boiler explosion policy.\nReason (R): The fire policy covers explosion damage to surrounding property and explosion originating elsewhere, while the boiler policy covers the boiler's own explosion/collapse.",
+  "t": "Consider the following statements:\n(I) A boiler owner needs both a fire policy and a boiler explosion policy.\n(II) The fire policy covers explosion damage to surrounding property and explosion originating elsewhere, while the boiler policy covers the boiler's own explosion/collapse.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"A boiler owner needs both a fire policy and a boiler explosion policy.\" – true; \"The fire policy covers explosion damage to surrounding property and explosion originating elsewhere, while the boiler policy covers the boiler's own explosion/collapse.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"A boiler owner needs both a fire policy and a boiler explosion policy.\" – true; \"The fire policy covers explosion damage to surrounding property and explosion originating elsewhere, while the boiler policy covers the boiler's own explosion/collapse.\" – true.",
   "d": "m"
  },
  {
@@ -494,10 +494,10 @@
   "topic": "Machinery breakdown",
   "t": "Mid-term increase of sum insured under MBD/EEI/BPP/CPM policies is charged",
   "o": [
-   "At the full annual premium",
+   "At the full annual premium on the increased amount",
    "On the short-period scale for the unexpired period",
-   "Free, if the increase is below 10%",
-   "Pro-rata for the unexpired period"
+   "Free of premium, if the increase is below 10% of the sum insured",
+   "Pro-rata for the unexpired period of the policy"
   ],
   "a": 1,
   "e": "Operational engineering policies: increase/decrease of SI is on short-period scale; if the policy is renewed with the same insurer at the enhanced SI, the difference between short-period and pro-rata premium is refunded.",
@@ -522,13 +522,13 @@
   "topic": "Clauses",
   "t": "The Local Authorities clause extending an RIV policy is granted",
   "o": [
-   "Without any additional premium, with reinstatement to be completed within 12 months",
+   "Without any additional premium",
    "Only for stocks and machinery",
    "At 10% of the policy rate",
    "Only where notice has already been served by the authority"
   ],
   "a": 0,
-  "e": "The clause covers additional cost of reinstatement to comply with building regulations; no additional premium is charged; costs for regulations notified before the loss or for undamaged property are excluded.",
+  "e": "The clause covers additional cost of reinstatement to comply with building regulations; no additional premium is charged; costs for regulations notified before the loss or for undamaged property are excluded. Full answer: Without any additional premium, with reinstatement to be completed within 12 months.",
   "d": "m"
  },
  {
@@ -564,10 +564,10 @@
   "topic": "Comprehensive project",
   "t": "In a Comprehensive Project insurance contract, Section 3 covers:",
   "o": [
-   "Marine cargo",
+   "Marine cargo in transit to the project site",
    "Delay in commissioning / financial loss from delay",
-   "Third-party liability",
-   "Contractor's plant"
+   "Third-party liability arising from the project works",
+   "Contractor's plant and machinery used at the site"
   ],
   "a": 1,
   "e": "Section 1A project works, 1B marine cargo, Section 2 TPL, Section 3 delay; extended defects liability is standard.",
@@ -592,10 +592,10 @@
   "topic": "Contract works",
   "t": "In the European market, 'Contract Works insurance' means:",
   "o": [
-   "An annual floater for small contractors",
-   "A combined CAR + EAR cover for projects with substantial civil and erection content, eliminating gaps and overlaps",
-   "Marine cargo cover",
-   "Professional indemnity for contractors"
+   "An annual floater for small contractors on declaration basis",
+   "A combined CAR + EAR cover for projects with substantial civil and erection content",
+   "Marine cargo cover for materials in transit to site",
+   "Professional indemnity cover for consulting contractors"
   ],
   "a": 1,
   "e": "Correct answer: A combined CAR + EAR cover for projects with substantial civil and erection content, eliminating gaps and overlaps. In Britain the term is used for annual floaters on declaration/turnover basis.",
@@ -662,10 +662,10 @@
   "topic": "CAR vs EAR",
   "t": "A CAR policy period ends on",
   "o": [
-   "The date of commercial production",
-   "The end of the maintenance period",
-   "The date of expiry or the date of handing over the works to the principal, whichever is earlier",
-   "The date of final payment to the contractor"
+   "The date of commencement of commercial production",
+   "The end of the maintenance period under the contract",
+   "The date of expiry or the date of handing over the works to the principal",
+   "The date of final payment to the contractor by the principal"
   ],
   "a": 2,
   "e": "Project policies end when the risk passes out of the contractor's hands. A CAR policy ends on the date of expiry or the date the completed works are handed over to the principal, whichever is earlier; an EAR policy ends on expiry or the date of commercial production (after testing), whichever is earlier. Cover for the maintenance (defects liability) period is a separate extension.",
@@ -676,10 +676,10 @@
   "topic": "Warranties",
   "t": "A paint factory rated at ₹2.00‰ as 'water based' will carry the warranty that",
   "o": [
-   "The factory works single shift only",
-   "Hazardous goods do not exceed 25% of stock",
+   "The factory works in a single shift only",
+   "Hazardous goods do not exceed 25% of the stock at any time",
    "Other than water-based paint manufacturing is not carried out",
-   "Nitrocellulose paints are stored in sealed drums"
+   "Nitrocellulose paints are stored in sealed drums in a separate block"
   ],
   "a": 2,
   "e": "Rates differ by process (water based 2.00‰, other than water based 3.25‰, nitrocellulose based 4.50‰), so a warranty restricts the process to the one rated.",

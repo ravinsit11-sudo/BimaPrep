@@ -4,10 +4,10 @@
   "topic": "RI commission",
   "t": "Commission on reinsurance ceded is:",
   "o": [
-   "An expense in the Revenue Account",
+   "An expense debited to the Revenue Account",
    "An income – credited to the Revenue Account and deducted from commission paid",
-   "Shown in the P&L account",
-   "Deducted from premium"
+   "Shown in the Profit and Loss Account as income",
+   "Deducted from the premium ceded to reinsurers"
   ],
   "a": 1,
   "e": "Ceding commission is received from the reinsurer; commission on RI accepted is an expense added to commission paid.",
@@ -19,7 +19,7 @@
   "t": "A premium receivable under PMFBY from the State Government has been outstanding for 300 days. For solvency purposes it is:",
   "o": [
    "Admissible, as the limit for government-sponsored schemes is 365 days",
-   "Admissible at 50 percent",
+   "Admissible at 50 percent of the outstanding amount",
    "Valued at zero, as the limit is 180 days",
    "Valued at zero, as the limit is 30 days"
   ],
@@ -47,12 +47,12 @@
   "t": "The IRDAI Corporate Governance Regulations 2024 require the board of an insurer to constitute, among others:",
   "o": [
    "Only an audit committee",
-   "An Audit Committee, an Investment Committee, a Risk Management Committee, a Policyholder Protection and Grievance Redressal Committee and a Nomination and Remuneration Committee",
+   "An Audit Committee",
    "A marketing committee only",
    "No committees"
   ],
   "a": 1,
-  "e": "Board committees give structured oversight of the key risk areas. For investment, the Investment Committee works with the Risk Management Committee (which approves the risk appetite and asset–liability management policy) and the Audit Committee (which reviews controls over investment operations and the quarterly returns).",
+  "e": "Board committees give structured oversight of the key risk areas. For investment, the Investment Committee works with the Risk Management Committee (which approves the risk appetite and asset–liability management policy) and the Audit Committee (which reviews controls over investment operations and the quarterly returns). Full answer: An Audit Committee, an Investment Committee, a Risk Management Committee, a Policyholder Protection and Grievance Redressal Committee and a Nomination and Remuneration Committee.",
   "d": "m"
  },
  {
@@ -74,10 +74,10 @@
   "topic": "Debt-equity",
   "t": "The debt-to-equity ratio relates:",
   "o": [
-   "Long-term debt to current assets",
+   "Long-term debt to current assets of the company",
    "Long-term debt (external equities) to shareholders' equity (internal equities)",
-   "Current liabilities to equity",
-   "Total assets to equity"
+   "Current liabilities to the equity of the shareholders",
+   "Total assets to the equity of the shareholders"
   ],
   "a": 1,
   "e": "Correct answer: Long-term debt (external equities) to shareholders' equity (internal equities). Long-term debts ÷ shareholders' funds.",
@@ -116,10 +116,10 @@
   "topic": "PDR",
   "t": "Premium deficiency is recognised when:",
   "o": [
-   "Claims paid exceed premium",
+   "Claims paid exceed the premium received during the year",
    "Expected claim costs + expenses + maintenance costs exceed the related UPR",
-   "Net worth falls",
-   "Combined ratio exceeds 100%"
+   "Net worth of the insurer falls below the prescribed level",
+   "Combined ratio of the insurer exceeds 100% for the year"
   ],
   "a": 1,
   "e": "Correct answer: Expected claim costs + expenses + maintenance costs exceed the related UPR. PDR tops up UPR where UPR is insufficient to meet expected future costs; URR = UPR + PDR.",
@@ -145,9 +145,9 @@
   "t": "Bits per second (bps), kbps and Mbps are units of:",
   "o": [
    "Bandwidth – data transfer rate of a network connection",
-   "Monitor resolution",
-   "Typing speed",
-   "Printer speed"
+   "Monitor resolution – the number of pixels on the screen",
+   "Typing speed – the number of characters per second",
+   "Printer speed – the number of pages printed per minute"
   ],
   "a": 0,
   "e": "Bandwidth is how much data a link can carry per second; a 100 Mbps leased line moves 100 million bits each second. Resolution is measured in pixels, printer speed in pages per minute, and storage in bytes – note bits (b) versus bytes (B), a factor of eight.",
@@ -200,10 +200,10 @@
   "topic": "Business intelligence",
   "t": "Business intelligence software is software that:",
   "o": [
-   "Makes employees intelligent",
+   "Makes the employees intelligent through online training and knowledge modules",
    "Uses statistical and analytical techniques on data to reveal useful patterns and support decision-making",
-   "Speeds up transactions",
-   "Integrates payroll with accounts"
+   "Speeds up the processing of transactions on the core insurance system",
+   "Integrates the payroll with the accounts and the HR systems of the organisation"
   ],
   "a": 1,
   "e": "BI combines data warehousing, reporting, dashboards and analytics. For an insurer it reveals which branches have rising loss ratios, which agents bring profitable business, and which customers are likely to lapse. It describes and explains; data mining and predictive models go a step further.",
@@ -299,9 +299,9 @@
   "t": "Under Section 64VB of the Insurance Act, 1938, an insurer may assume a risk only when:",
   "o": [
    "The premium is received in advance or guaranteed to be paid in the prescribed manner",
-   "The proposal form is signed by the proposer",
-   "The policy document has been issued",
-   "The agent has collected the premium cheque"
+   "The proposal form is signed by the proposer and the agent",
+   "The policy document has been issued to the proposer",
+   "The agent has collected the premium cheque from the proposer"
   ],
   "a": 0,
   "e": "Section 64VB prohibits assumption of risk unless the premium is received in advance or is guaranteed/deposited as prescribed.",
@@ -312,13 +312,13 @@
   "topic": "Phishing",
   "t": "Phishing is:",
   "o": [
-   "A method of backing up data",
-   "Fraudulent messages that appear to come from a legitimate organisation, designed to trick recipients into revealing passwords, OTPs or card details",
-   "A network cable",
-   "A type of firewall"
+   "A method of backing up data to a remote server",
+   "Fraudulent messages that appear to come from a legitimate organisation",
+   "A type of network cable used in local area networks",
+   "A type of firewall that filters the incoming e-mails"
   ],
   "a": 1,
-  "e": "Phishing attacks people rather than machines. Insurers warn customers that they never ask for OTPs or passwords by mail or phone. Variants include spear-phishing (targeted), vishing (voice) and smishing (SMS). Verifying the sender and never clicking unknown links are the defences.",
+  "e": "Phishing attacks people rather than machines. Insurers warn customers that they never ask for OTPs or passwords by mail or phone. Variants include spear-phishing (targeted), vishing (voice) and smishing (SMS). Verifying the sender and never clicking unknown links are the defences. Full answer: Fraudulent messages that appear to come from a legitimate organisation, designed to trick recipients into revealing passwords, OTPs or card details.",
   "d": "e"
  },
  {
@@ -368,13 +368,13 @@
   "topic": "MS PowerPoint – purpose",
   "t": "MS PowerPoint is used for:",
   "o": [
-   "Preparing slide presentations with text, pictures, charts and animation",
-   "Managing databases",
-   "Writing letters",
-   "Browsing the internet"
+   "Preparing slide presentations with text",
+   "Managing databases and generating reports",
+   "Writing letters and other office documents",
+   "Browsing the internet and sending e-mails"
   ],
   "a": 0,
-  "e": "Presentations communicate to groups – training sessions, business reviews, product launches. Good slides use few words, one idea per slide, readable fonts and consistent design. F5 starts the slide show from the beginning and Shift+F5 from the current slide.",
+  "e": "Presentations communicate to groups – training sessions, business reviews, product launches. Good slides use few words, one idea per slide, readable fonts and consistent design. F5 starts the slide show from the beginning and Shift+F5 from the current slide. Full answer: Preparing slide presentations with text, pictures, charts and animation.",
   "d": "e"
  },
  {
@@ -410,10 +410,10 @@
   "topic": "Investment Valuation",
   "t": "Unrealised gains on actively traded equity shares are:",
   "o": [
-   "Credited to the Profit and Loss Account",
+   "Credited to the Profit and Loss Account as income",
    "Not recognised in the Profit and Loss Account",
-   "Credited to the Revenue Account",
-   "Distributed as dividend"
+   "Credited to the Revenue Account as investment income",
+   "Distributed as dividend to the shareholders"
   ],
   "a": 1,
   "e": "Such gains go to the Fair Value Change Account under equity and are not available for distribution. Concept: IRDAI's valuation rules depend on the type of investment: listed and actively traded equity and derivatives are carried at fair value, with unrealised gains and losses parked in the Fair Value Change Account under equity (not in profit, so they cannot be distributed); debt securities including government securities are held to maturity at amortised historical cost; unlisted or thinly traded equity, derivatives and loans are at historical cost subject to impairment; and revaluation of real estate goes to the Revaluation Reserve. The aim is prudence – profits are recognised only when realised.",
@@ -425,12 +425,12 @@
   "t": "Office Wi-Fi networks should be:",
   "o": [
    "Open, without password, for convenience",
-   "Secured with strong encryption (WPA2/WPA3) and passwords, with guest networks separated from the internal network",
+   "Secured with strong encryption",
    "Shared with neighbouring offices",
    "Named after the branch manager"
   ],
   "a": 1,
-  "e": "An open wireless network lets anyone outside the office onto the LAN. Encryption, strong keys, hidden or managed SSIDs and a separate guest network protect internal systems. Employees should also avoid using public Wi-Fi for official work without a VPN.",
+  "e": "An open wireless network lets anyone outside the office onto the LAN. Encryption, strong keys, hidden or managed SSIDs and a separate guest network protect internal systems. Employees should also avoid using public Wi-Fi for official work without a VPN. Full answer: Secured with strong encryption (WPA2/WPA3) and passwords, with guest networks separated from the internal network.",
   "d": "e"
  },
  {
@@ -522,10 +522,10 @@
   "topic": "Supplement: Insurance Act and IRDAI Rules",
   "t": "Under Ind AS 117, the Contractual Service Margin (CSM) represents:",
   "o": [
-   "The reserve for unexpired risk",
-   "Commission payable to intermediaries",
+   "The reserve for unexpired risk on the contracts in force",
+   "The commission payable to the intermediaries on the contracts",
    "The unearned profit on a group of insurance contracts recognised over the coverage period",
-   "The reinsurance recoverable on outstanding claims"
+   "The reinsurance recoverable on the outstanding claims"
   ],
   "a": 2,
   "e": "CSM is the unearned profit in a group of contracts that is released to profit as services are provided. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts.",
@@ -536,10 +536,10 @@
   "topic": "Investment – equity exposure",
   "t": "An insurer with investment assets of ₹60,000 crore wants to buy equity in a company with paid-up equity of ₹1,000 crore. The maximum it may hold is:",
   "o": [
-   "₹100 crore (10% of paid-up equity)",
+   "₹100 crore (10% of paid-up equity, the slab for investment assets up to ₹50,000 crore), subject also to 5% of its own investment assets",
    "₹120 crore (12% of paid-up equity, the slab for investment assets between ₹50,000 crore and ₹2,50,000 crore), subject also to 10% of its own investment assets",
-   "₹150 crore",
-   "₹6,000 crore"
+   "₹150 crore (15% of paid-up equity, the slab for investment assets above ₹50,000 crore), subject also to 10% of its own investment assets",
+   "₹6,000 crore (10% of its own investment assets), with no limit by reference to the paid-up equity of the investee company"
   ],
   "a": 1,
   "e": "Apply the slab: investment assets of ₹60,000 crore fall in the ₹50,000–2,50,000 crore band, so the investee limit is 12% of paid-up equity = ₹120 crore. The second test – 10% of the insurer's investment assets (₹6,000 crore) – is far higher, so the lower of the two, ₹120 crore, governs.",
@@ -581,10 +581,10 @@
    "Revenue recognition",
    "Construction contracts",
    "Cash flow statements",
-   "Valuation of inventories (stock)"
+   "Valuation of inventories"
   ],
   "a": 3,
-  "e": "AS 2 is Valuation of Inventories; AS 7 construction contracts, AS 9 revenue recognition. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts.",
+  "e": "AS 2 is Valuation of Inventories; AS 7 construction contracts, AS 9 revenue recognition. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts. Full answer: Valuation of inventories (stock).",
   "d": "e"
  },
  {
@@ -676,26 +676,26 @@
   "topic": "Operating system",
   "t": "An operating system (such as Windows, Linux or Android) is:",
   "o": [
-   "An application for writing letters",
-   "System software that manages the hardware, runs applications, and provides the user interface and file system",
-   "A type of printer",
-   "A programming language"
+   "An application software for writing letters",
+   "System software that manages the hardware",
+   "A type of printer used with a computer",
+   "A programming language for writing applications"
   ],
   "a": 1,
-  "e": "The OS sits between hardware and applications: it allocates memory and processor time, handles input/output, manages files and users, and enforces security. Application software (Word, Excel, the core insurance system) runs on top of it. Oracle is a database system, not an operating system.",
+  "e": "The OS sits between hardware and applications: it allocates memory and processor time, handles input/output, manages files and users, and enforces security. Application software (Word, Excel, the core insurance system) runs on top of it. Oracle is a database system, not an operating system. Full answer: System software that manages the hardware, runs applications, and provides the user interface and file system.",
   "d": "e"
  },
  {
   "n": 50,
   "topic": "Committee quarterly",
-  "t": "Assertion (A): The Investment Committee must meet at least once every quarter.\nReason (R): It must report to the Board on the performance, safety and soundness of the portfolio.",
+  "t": "Consider the following statements:\n(I) The Investment Committee must meet at least once every quarter.\n(II) It must report to the Board on the performance, safety and soundness of the portfolio.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 1,
+  "a": 2,
   "e": "Both statements are correct on their own, but the reason does not explain why the assertion holds. Both true; the reporting duty is a separate requirement, not the reason for the quarterly frequency. In short: \"The Investment Committee must meet at least once every quarter.\" – true; \"It must report to the Board on the performance, safety and soundness of the portfolio.\" – true.",
   "d": "e"
  }

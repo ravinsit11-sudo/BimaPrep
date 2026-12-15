@@ -5,12 +5,12 @@
   "t": "A proposer pays ₹75,000 of premium in cash for a shopkeeper's policy. Under IRDAI AML guidelines the branch must obtain:",
   "o": [
    "Nothing beyond the proposal form",
-   "PAN or Form 60 of the proposer, as cash premium exceeds ₹50,000",
+   "PAN or Form 60 of the proposer",
    "A police verification report",
    "An affidavit from the agent"
   ],
   "a": 1,
-  "e": "AML guidelines require PAN or Form 60 where cash premium exceeds ₹50,000 (and the aggregate cash is below the ₹2 lakh ceiling under Section 269ST of the Income-tax Act).",
+  "e": "AML guidelines require PAN or Form 60 where cash premium exceeds ₹50,000 (and the aggregate cash is below the ₹2 lakh ceiling under Section 269ST of the Income-tax Act). Full answer: PAN or Form 60 of the proposer, as cash premium exceeds ₹50,000.",
   "d": "m"
  },
  {
@@ -46,10 +46,10 @@
   "topic": "GMC – dependent daughter",
   "t": "An employee's unmarried daughter aged 28 earns Rs 12,000 a month (below the dependency limit of Rs 14,670). Under staff GMC she is:",
   "o": [
-   "Independent, being over 25",
+   "Independent, being over the age of 25 years, irrespective of her income and marital status under the scheme",
    "Dependent – a daughter has no age criterion and remains dependent till marriage or till she earns more than the income limit",
-   "Dependent only till 21",
-   "Not eligible for cover"
+   "Dependent only till the age of 21 years, after which she is treated as independent irrespective of her income",
+   "Not eligible for cover under the scheme, as unmarried daughters above 25 are excluded from the definition of family"
   ],
   "a": 1,
   "e": "The age tests (21/25) apply to sons. Daughters stay dependent till marriage or crossing the income limit; widowed/divorced daughters if dependent and residing with the employee.",
@@ -74,13 +74,13 @@
   "topic": "CCA – classification",
   "t": "For City Compensatory Allowance, 'B class' cities are those with a population of:",
   "o": [
-   "Above 12 lakh",
-   "5 lakh and above but not exceeding 12 lakh, plus State capitals up to 12 lakh, Chandigarh, Mohali, Panchkula, Pondicherry and Port Blair",
-   "Below 5 lakh",
-   "Above 25 lakh"
+   "Above 12 lakh but not exceeding 25 lakh",
+   "5 lakh and above but not exceeding 12 lakh",
+   "Below 5 lakh but not less than 1 lakh",
+   "Above 25 lakh as per the latest census"
   ],
   "a": 1,
-  "e": "Metro = the 13 named cities (3%); A class = population above 12 lakh and all Goa cities (2.5%); B class = 5–12 lakh plus the listed places (2%); C class = all others (nil). The same Metro/A/B/C classification is used for daily halting allowance and for fuel limits of marketing officers.",
+  "e": "Metro = the 13 named cities (3%); A class = population above 12 lakh and all Goa cities (2.5%); B class = 5–12 lakh plus the listed places (2%); C class = all others (nil). The same Metro/A/B/C classification is used for daily halting allowance and for fuel limits of marketing officers. Full answer: 5 lakh and above but not exceeding 12 lakh, plus State capitals up to 12 lakh, Chandigarh, Mohali, Panchkula, Pondicherry and Port Blair.",
   "d": "m"
  },
  {
@@ -116,10 +116,10 @@
   "topic": "CDA – IA and PO seniority",
   "t": "The relationship in rank between the Inquiring Authority and the Presenting Officer should be:",
   "o": [
-   "Equal rank",
+   "The IA and the PO should be of equal rank",
    "The IA should always be one step higher than the PO",
-   "The PO should be senior",
-   "No rule"
+   "The PO should be senior in rank to the IA",
+   "There is no rule on the relative rank of the IA and the PO"
   ],
   "a": 1,
   "e": "Rule 25(5): IA one step above PO, and neither may be an officer against whom disciplinary proceedings are pending. This maintains the IA's authority over the proceedings.",
@@ -159,12 +159,12 @@
   "t": "An employee marries on 10 January and applies on 15 May to include his wife under staff GMC. Cover for the wife:",
   "o": [
    "Starts from 15 May",
-   "Starts from the next renewal (1 April following), since the request came after 90 days from marriage – unless condoned by GM(HR)",
+   "Starts from the next renewal",
    "Starts from 10 January",
    "Is refused permanently"
   ],
   "a": 1,
-  "e": "The 90-day window from marriage covers spouse and parents-in-law; late requests take effect from the next renewal. GM(HR) may condone delay up to the next renewal, with premium for the break period collected and no claims for that period.",
+  "e": "The 90-day window from marriage covers spouse and parents-in-law; late requests take effect from the next renewal. GM(HR) may condone delay up to the next renewal, with premium for the break period collected and no claims for that period. Full answer: Starts from the next renewal (1 April following), since the request came after 90 days from marriage – unless condoned by GM(HR).",
   "d": "m"
  },
  {
@@ -173,25 +173,25 @@
   "t": "Section 64VB of the Insurance Act requires that:",
   "o": [
    "Claims be paid within 30 days",
-   "No risk is assumed unless the premium is received in advance (or guaranteed in the manner prescribed)",
+   "No risk is assumed",
    "Agents be licensed",
    "Policies be in Hindi"
   ],
   "a": 1,
-  "e": "\"No premium, no risk\" is the rule of section 64VB. The insurer may go on risk only after premium is paid or a bank guarantee or deposit is in place, with limited exceptions for government business and instalments. It is why cover notes and policies are issued only after premium realisation and why a cheque that bounces leaves no cover.",
+  "e": "\"No premium, no risk\" is the rule of section 64VB. The insurer may go on risk only after premium is paid or a bank guarantee or deposit is in place, with limited exceptions for government business and instalments. It is why cover notes and policies are issued only after premium realisation and why a cheque that bounces leaves no cover. Full answer: No risk is assumed unless the premium is received in advance (or guaranteed in the manner prescribed).",
   "d": "e"
  },
  {
   "n": 14,
   "topic": "Officer accommodation – HRA",
-  "t": "Assertion (A): An officer allotted a staff quarter draws no HRA. Reason (R): Company accommodation and HRA are alternative benefits, and the officer instead pays a licence fee linked to the minimum of his scale.",
+  "t": "Consider the following statements:\n(I) An officer allotted a staff quarter draws no HRA.\n(II) Company accommodation and HRA are alternative benefits, and the officer instead pays a licence fee linked to the minimum of his scale.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R explains A",
-   "Both A and R are true but R does not explain A",
-   "A is true, R is false",
-   "A is false, R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Item IV(2) of the Eighteenth Schedule and para 8.3 of the administrative instructions: no HRA with Company accommodation (quarters or lease), and licence fee at 0.38% of the revised scale minimum from 01.03.2026.",
   "d": "m"
  },
@@ -215,12 +215,12 @@
   "t": "Eligibility for the Company's housing loan requires completed service of:",
   "o": [
    "5 years",
-   "3 years for all employees, 2 years for ex-servicemen",
+   "3 years for all employees",
    "1 year",
    "Confirmation only"
   ],
   "a": 1,
-  "e": "Three years of service (two for ex-servicemen re-appointed in the Company). Compare the vehicle loan, which needs five years for Class I officers and three for SCSS – the two eligibility periods are easy to confuse in the exam.",
+  "e": "Three years of service (two for ex-servicemen re-appointed in the Company). Compare the vehicle loan, which needs five years for Class I officers and three for SCSS – the two eligibility periods are easy to confuse in the exam. Full answer: 3 years for all employees, 2 years for ex-servicemen.",
   "d": "m"
  },
  {
@@ -228,10 +228,10 @@
   "topic": "Compassionate allowance",
   "t": "Compassionate allowance (pension) to an employee dismissed, removed or compulsorily retired on or after 01.11.1993 is:",
   "o": [
-   "Full pension",
+   "Full pension as admissible on superannuation",
    "Not exceeding 2/3rd of the basic pension and not less than the minimum pension under the scheme",
-   "Half the family pension",
-   "Not admissible"
+   "Half the family pension admissible under the scheme",
+   "Not admissible in any case of dismissal or removal"
   ],
   "a": 1,
   "e": "Dismissal normally forfeits pension, but the authority may sanction a compassionate allowance of up to two-thirds of the basic pension, subject to the scheme's minimum pension.",
@@ -242,10 +242,10 @@
   "topic": "Property returns",
   "t": "Under the conduct rules, an employee must submit a return of assets and liabilities (immovable and specified movable property):",
   "o": [
-   "Every month",
+   "Every month along with the salary statement to the controlling officer",
    "Annually, as on 1 January, within the prescribed time, and intimate transactions above the threshold value",
-   "Only at retirement",
-   "Never, as it violates privacy"
+   "Only at the time of retirement from the service of the Company",
+   "Never, as it violates the right to privacy of the employee"
   ],
   "a": 1,
   "e": "Annual property returns and prior intimation (or sanction) of significant transactions let the organisation detect assets disproportionate to known sources of income – the classic indicator of corruption. Failure to file is itself misconduct, and vigilance clearance is withheld until returns are up to date.",
@@ -256,10 +256,10 @@
   "topic": "Leave – notice period",
   "t": "During the notice period of resignation, the only leave that may be granted is:",
   "o": [
-   "Earned leave up to 30 days",
+   "Earned leave up to 30 days at the credit of the employee",
    "Quarantine leave and proportionate casual leave",
-   "Sick leave on medical certificate",
-   "Any leave to the employee's credit"
+   "Sick leave on production of a medical certificate",
+   "Any leave at the credit of the employee"
   ],
   "a": 1,
   "e": "The employee is expected to serve out the notice; only quarantine leave (a public-health necessity) and CL proportionate to the period served are allowed. Separately, during the VRS notice period EL may be availed only for the purpose of availing LTS.",
@@ -270,10 +270,10 @@
   "topic": "Code on Wages – time of payment",
   "t": "Under the Code on Wages, wages for a monthly-paid employee must be paid:",
   "o": [
-   "Within 30 days of the month end",
+   "Within 30 days of the end of the wage period",
    "Before the expiry of the seventh day of the succeeding month",
-   "On the last working day of the month",
-   "Any time in the next quarter"
+   "On the last working day of the wage period",
+   "Any time in the quarter following the wage period"
   ],
   "a": 1,
   "e": "The Code fixes wage periods (daily, weekly, fortnightly or monthly) and outer limits for payment – for a monthly wage period, by the seventh day of the following month. On termination, wages are payable within two working days. Payment may be in cash, cheque, bank credit or electronic mode.",
@@ -284,10 +284,10 @@
   "topic": "Situational leadership",
   "t": "Hersey and Blanchard's situational leadership model says leaders should adapt their style – telling, selling, participating, delegating – according to:",
   "o": [
-   "The leader's personality",
+   "The personality and the preferred style of the leader",
    "The readiness (competence and commitment) of the followers",
-   "The size of the organisation",
-   "The budget"
+   "The size and the structure of the organisation",
+   "The budget available to the leader for rewards"
   ],
   "a": 1,
   "e": "A new recruit needs clear direction (telling); a willing but inexperienced officer needs coaching (selling); a capable but hesitant officer needs support (participating); an experienced, motivated officer can be left to deliver (delegating). The model asks the leader to diagnose the follower, not to apply one favourite style.",
@@ -326,10 +326,10 @@
   "topic": "Tour – air travel Scale III",
   "t": "A Deputy Manager (Scale III) at Jaipur is deputed to Bengaluru, a surface distance of about 2,000 km. He may:",
   "o": [
-   "Travel only by rail",
+   "Travel only by rail, as air travel is restricted to Scale IV and above",
    "Travel by air, since air travel is allowed to Scale II and III officers when the surface distance exceeds 1,000 km",
-   "Travel by air only with CMD's permission",
-   "Travel by air and be reimbursed 125% of rail fare only"
+   "Travel by air only with the prior permission of the CMD",
+   "Travel by air and be reimbursed 125% of the rail fare only"
   ],
   "a": 1,
   "e": "The 1,000-km rule lets Scale II and III officers fly on long journeys. Below 1,000 km an officer in Scale I–III who flies is reimbursed 125% of the entitled rail fare, not the air fare.",
@@ -369,12 +369,12 @@
   "t": "Statutory welfare measures for employees in India include:",
   "o": [
    "Free housing for all",
-   "Provident fund, gratuity, maternity benefit, employees' compensation for injury, and facilities under the Occupational Safety, Health and Working Conditions Code",
+   "Provident fund",
    "Company cars",
    "Stock options"
   ],
   "a": 1,
-  "e": "Welfare has a statutory floor (now consolidated in the Labour Codes) and a voluntary layer – group mediclaim, housing loans, canteen subsidies, leave travel concession, staff welfare funds. Welfare improves retention and morale and is often negotiated in wage settlements in PSU insurers.",
+  "e": "Welfare has a statutory floor (now consolidated in the Labour Codes) and a voluntary layer – group mediclaim, housing loans, canteen subsidies, leave travel concession, staff welfare funds. Welfare improves retention and morale and is often negotiated in wage settlements in PSU insurers. Full answer: Provident fund, gratuity, maternity benefit, employees' compensation for injury, and facilities under the Occupational Safety, Health and Working Conditions Code.",
   "d": "e"
  },
  {
@@ -410,10 +410,10 @@
   "topic": "Maternity – leave for adoption",
   "t": "Under the maternity provisions in the Social Security Code, an adoptive mother of a child below three months, or a commissioning mother, is entitled to maternity benefit of:",
   "o": [
-   "26 weeks",
+   "26 weeks from the date the child is handed over",
    "12 weeks from the date the child is handed over",
-   "8 weeks",
-   "6 weeks"
+   "8 weeks from the date the child is handed over",
+   "6 weeks from the date the child is handed over"
   ],
   "a": 1,
   "e": "The 2017 amendment recognised adoption and surrogacy. The 12-week benefit runs from the date the child is handed over to the adopting or commissioning mother, compared with 26 weeks for a woman giving birth to her first two children. Employers must inform every woman of her maternity entitlements in writing at joining.",
@@ -425,9 +425,9 @@
   "t": "Fixed Personal Allowance (FPA) owes its origin to:",
   "o": [
    "The computer increment granted on 01.11.1993 and 22.06.2000 on account of computerisation",
-   "The 1987 wage settlement",
-   "Qualification increments for III examinations",
-   "The merger of DA with basic in 2005"
+   "The 1987 wage settlement between the management and the unions",
+   "The qualification increments granted for passing the III examinations",
+   "The merger of dearness allowance with basic pay in the 2005 wage revision"
   ],
   "a": 0,
   "e": "All employees on the rolls on 01.11.1993 got one computer increment; those who joined later and were on the rolls on 22.06.2000 got one on that date. Once the employee reaches the ceiling of his scale, one year later the increment is converted into FPA at the rate of the cadre in which the computer increment was received.",
@@ -439,12 +439,12 @@
   "t": "In PSU insurers, the annual performance appraisal report is used for:",
   "o": [
    "Nothing in particular",
-   "Promotion assessment, performance-linked incentives, identification of training needs and placement decisions; adverse remarks must be communicated so the employee can represent",
+   "Promotion assessment",
    "Only salary fixation",
    "Only transfer decisions"
   ],
   "a": 1,
-  "e": "The appraisal rates performance against targets and competencies. Because it feeds promotion, natural justice requires that below-benchmark or adverse entries be communicated with an opportunity to represent – a principle the Supreme Court extended to all gradings that affect promotion (Dev Dutt v Union of India).",
+  "e": "The appraisal rates performance against targets and competencies. Because it feeds promotion, natural justice requires that below-benchmark or adverse entries be communicated with an opportunity to represent – a principle the Supreme Court extended to all gradings that affect promotion (Dev Dutt v Union of India). Full answer: Promotion assessment, performance-linked incentives, identification of training needs and placement decisions; adverse remarks must be communicated so the employee can represent.",
   "d": "m"
  },
  {
@@ -452,10 +452,10 @@
   "topic": "Arbitration & Conciliation Act 1996",
   "t": "Under Section 29A of the Arbitration and Conciliation Act, 1996 (as amended), an arbitral award in a domestic arbitration must be made within:",
   "o": [
-   "6 months from appointment",
+   "6 months from the date of appointment of the arbitrator",
    "12 months from completion of pleadings",
-   "18 months from appointment",
-   "2 years from reference"
+   "18 months from the date of appointment of the arbitrator",
+   "2 years from the date of reference to arbitration"
   ],
   "a": 1,
   "e": "Section 29A requires the award within 12 months from the date of completion of pleadings (extendable by 6 months by consent); fast-track arbitration under Section 29B is 6 months.",
@@ -494,13 +494,13 @@
   "topic": "Grapevine",
   "t": "The \"grapevine\" in an organisation is:",
   "o": [
-   "The formal reporting hierarchy",
-   "The informal communication network that spreads information and rumours rapidly, which managers can monitor and use rather than suppress",
-   "The company newsletter",
-   "The intranet"
+   "The formal reporting hierarchy of the organisation through which orders flow",
+   "The informal communication network that spreads information and rumours rapidly",
+   "The newsletter of the company through which official news is circulated",
+   "The intranet of the organisation through which circulars are published"
   ],
   "a": 1,
-  "e": "Studies show the grapevine is fast and often accurate on facts, though it distorts motives. Wise managers feed it with timely official information to prevent rumour, and read it as a barometer of morale during change, transfers or wage negotiations.",
+  "e": "Studies show the grapevine is fast and often accurate on facts, though it distorts motives. Wise managers feed it with timely official information to prevent rumour, and read it as a barometer of morale during change, transfers or wage negotiations. Full answer: The informal communication network that spreads information and rumours rapidly, which managers can monitor and use rather than suppress.",
   "d": "m"
  },
  {
@@ -536,10 +536,10 @@
   "topic": "Insurance Ombudsman Rules",
   "t": "Which of the following complaints is outside the Insurance Ombudsman's jurisdiction?",
   "o": [
-   "Delay in settlement of a claim",
-   "Dispute on premium paid or payable",
+   "Delay in the settlement of a claim by the insurer",
+   "Dispute on the premium paid or payable under the policy",
    "A claim valued at ₹60 lakh including expenses",
-   "Mis-selling by an agent"
+   "Mis-selling of a policy by an agent of the insurer"
   ],
   "a": 2,
   "e": "The Ombudsman's pecuniary limit is ₹50 lakh including expenses; claims above it must go to Consumer Commissions or courts. Delay, premium disputes and mis-selling by intermediaries are within jurisdiction.",
@@ -550,13 +550,13 @@
   "topic": "Whistle-blower protection",
   "t": "The Whistle Blowers Protection Act 2014 aims to:",
   "o": [
-   "Punish whistle-blowers for leaking information",
-   "Provide a mechanism to receive complaints of corruption or wilful misuse of power by public servants, protect the identity of the complainant and safeguard against victimisation",
-   "Regulate trade unions",
-   "License private detectives"
+   "Punish the whistle-blowers for leaking the confidential information of the organisation",
+   "Provide a mechanism to receive complaints of corruption or wilful misuse of power by public servants",
+   "Regulate the trade unions and their office-bearers in the public sector",
+   "License the private detectives engaged by the organisations for inquiries"
   ],
   "a": 1,
-  "e": "The Act gives statutory backing to the PIDPI scheme: disclosures are made to a competent authority (the CVC for central PSUs), identity is kept confidential, and the complainant is protected from victimisation. Frivolous or malicious complaints are punishable, which balances protection with accountability.",
+  "e": "The Act gives statutory backing to the PIDPI scheme: disclosures are made to a competent authority (the CVC for central PSUs), identity is kept confidential, and the complainant is protected from victimisation. Frivolous or malicious complaints are punishable, which balances protection with accountability. Full answer: Provide a mechanism to receive complaints of corruption or wilful misuse of power by public servants, protect the identity of the complainant and safeguard against victimisation.",
   "d": "e"
  },
  {
@@ -579,12 +579,12 @@
   "t": "For policy year 2026-27, modification of the opted sum insured under staff GMC is allowed as follows:",
   "o": [
    "Increase or decrease to any slab once a year",
-   "Only enhancement to a higher slab (serving and retired); decrease only to the immediately lower slab on death or exit of an insured family member",
+   "Only enhancement to a higher slab",
    "Only decrease",
    "No change at all"
   ],
   "a": 1,
-  "e": "Because restoration of SI was introduced, the circular of 20.03.2026 stopped voluntary reductions. The option to modify had to be exercised by 10.04.2026. Earlier rules allowed increase on promotion, marriage, child-birth or once in a 3-year block and decrease once in a block.",
+  "e": "Because restoration of SI was introduced, the circular of 20.03.2026 stopped voluntary reductions. The option to modify had to be exercised by 10.04.2026. Earlier rules allowed increase on promotion, marriage, child-birth or once in a 3-year block and decrease once in a block. Full answer: Only enhancement to a higher slab (serving and retired); decrease only to the immediately lower slab on death or exit of an insured family member.",
   "d": "m"
  },
  {
@@ -592,13 +592,13 @@
   "topic": "Arrears – deceased officer",
   "t": "Wage-revision arrears of an officer who died in service after 01.08.2022 are paid to:",
   "o": [
-   "The legal heirs after probate",
-   "The person to whom his Provident Fund was paid or is payable; the gratuity difference goes to the gratuity nominee",
-   "The Regional Office welfare fund",
-   "The spouse only"
+   "The legal heirs after obtaining probate of the will",
+   "The person to whom his Provident Fund was paid or is payable",
+   "The welfare fund of the Regional Office of the Company",
+   "The spouse only, irrespective of the nomination"
   ],
   "a": 1,
-  "e": "Para 4(14)(b) of the Amendment Scheme: salary arrears follow the PF nominee, gratuity difference follows the gratuity nominee.",
+  "e": "Para 4(14)(b) of the Amendment Scheme: salary arrears follow the PF nominee, gratuity difference follows the gratuity nominee. Full answer: The person to whom his Provident Fund was paid or is payable; the gratuity difference goes to the gratuity nominee.",
   "d": "t"
  },
  {
@@ -606,10 +606,10 @@
   "topic": "Leave – emergency CL",
   "t": "In an unforeseen emergency an employee may avail, without prior sanction:",
   "o": [
-   "Up to 3 days' CL",
+   "Up to 3 days' CL, informing the Competent Authority later",
    "One day's CL, informing the Competent Authority promptly",
-   "Half a day's SL",
-   "One day's EL"
+   "Half a day's SL, informing the Competent Authority promptly",
+   "One day's EL, informing the Competent Authority promptly"
   ],
   "a": 1,
   "e": "Both the leave rules and CDA Rule 18 allow one day's casual leave without prior sanction in an emergency, provided the Competent Authority is promptly told why prior sanction could not be obtained. Anything beyond that is unauthorised absence unless regularised.",
@@ -649,12 +649,12 @@
   "t": "Under staff GMC, a 'deemed primary insured' is:",
   "o": [
    "A retired employee",
-   "A whole-time director (existing or retired) or the spouse of a deceased whole-time director",
+   "A whole-time director",
    "A dependent parent",
    "A family pensioner"
   ],
   "a": 1,
-  "e": "Whole-time directors are not 'employees' under the staff schemes, so the policy deems them primary insured; spouses of deceased/retired-and-deceased directors are included in the same way as employees' spouses.",
+  "e": "Whole-time directors are not 'employees' under the staff schemes, so the policy deems them primary insured; spouses of deceased/retired-and-deceased directors are included in the same way as employees' spouses. Full answer: A whole-time director (existing or retired) or the spouse of a deceased whole-time director.",
   "d": "t"
  },
  {

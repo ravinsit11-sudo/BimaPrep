@@ -16,15 +16,15 @@
  {
   "n": 2,
   "topic": "CAR",
-  "t": "Assertion (A): A CAR policy is also required to cover the defects-liability period if the contractor is to be protected for work done during maintenance.\nReason (R): The basic CAR cover ends on handing over; maintenance cover is an add-on (limited or extended).",
+  "t": "Consider the following statements:\n(I) A CAR policy is also required to cover the defects-liability period if the contractor is to be protected for work done during maintenance.\n(II) The basic CAR cover ends on handing over; maintenance cover is an add-on (limited or extended).\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"A CAR policy is also required to cover the defects-liability period if the contractor is to be protected for work done during maintenance.\" – true; \"The basic CAR cover ends on handing over; maintenance cover is an add-on (limited or extended).\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"A CAR policy is also required to cover the defects-liability period if the contractor is to be protected for work done during maintenance.\" – true; \"The basic CAR cover ends on handing over; maintenance cover is an add-on (limited or extended).\" – true.",
   "d": "m"
  },
  {
@@ -46,10 +46,10 @@
   "topic": "Design defect",
   "t": "For defective material or workmanship under the basic CAR policy, cover is equivalent to",
   "o": [
-   "DE1 – outright exclusion",
+   "DE1 – outright exclusion of all loss from defective material or workmanship",
    "DE4 – full cover except the defective part itself",
-   "DE2 – surrounding property only",
-   "DE5 – including the defective part"
+   "DE2 – cover for surrounding property only, excluding the whole machine",
+   "DE5 – full cover including the defective part itself"
   ],
   "a": 1,
   "e": "CAR exclusion (e) limits the study notes/workmanship exclusion to items immediately affected, equivalent to DE4; DE5 can be added. Faulty design under CAR is DE1.",
@@ -60,9 +60,9 @@
   "topic": "Bharat products",
   "t": "Under BGR, the requirement of a valuation certificate for valuable contents is waived if",
   "o": [
-   "The SI opted is up to ₹10 lakh",
-   "The items are jewellery only",
-   "The policy is for 10 years",
+   "The SI opted is up to ₹10 lakh and the items are listed in the schedule",
+   "The items are jewellery only and are kept in a bank locker",
+   "The policy is for 10 years and the premium is paid in advance",
    "The SI opted is up to ₹5 lakh and no individual item exceeds ₹1 lakh in value"
   ],
   "a": 3,
@@ -74,10 +74,10 @@
   "topic": "Machinery breakdown",
   "t": "Which of the following is excluded under an MBD policy?",
   "o": [
-   "Damage due to lubrication failure",
+   "Damage caused by lubrication failure of the bearings",
    "Loss or damage for which the manufacturer or supplier is responsible by law or contract",
-   "Insulation failure of a motor winding",
-   "Damage due to a design defect not known to the insured"
+   "Insulation failure of the winding of a motor",
+   "Damage due to a design defect not known to the insured at inception"
   ],
   "a": 1,
   "e": "MBD excludes losses recoverable from the manufacturer/supplier/repairer, belts/ropes/tools/operating media, wilful acts, known defects and consequential loss; design defects are covered.",
@@ -88,10 +88,10 @@
   "topic": "Special clauses",
   "t": "The 'local authorities clause' covers:",
   "o": [
-   "Municipal taxes",
+   "Municipal taxes payable on the reinstated building",
    "The additional cost of reinstatement necessary to comply with building regulations or bye-laws",
-   "Rent payable to the municipality",
-   "Fines imposed by the local authority"
+   "Rent payable to the municipality for temporary premises",
+   "Fines imposed by the local authority for violation of bye-laws"
   ],
   "a": 1,
   "e": "It covers additional reinstatement cost solely to comply with local building regulations, excluding costs for requirements notified before the loss and tax or rate increases.",
@@ -116,10 +116,10 @@
   "topic": "Rating",
   "t": "Under the EAR rating structure the basic rate covers:",
   "o": [
-   "12 months of erection",
+   "12 months of erection and the full testing period",
    "One month of erection plus one month of testing",
-   "6 months of erection",
-   "The whole project"
+   "6 months of erection without any testing period",
+   "The whole project period including extended maintenance"
   ],
   "a": 1,
   "e": "Basic rate for 2 months (erection + testing), then a monthly rate for the next 10 months and a lower monthly rate beyond 12 months, plus testing extension, STFI and EQ.",
@@ -145,12 +145,12 @@
   "t": "The CAR tariff rate depends on",
   "o": [
    "The contractor's turnover",
-   "The type of contract work (buildings, factories, bridges, dams) and the project period",
+   "The type of contract work",
    "The number of workers employed",
    "The age of the principal's existing plant"
   ],
   "a": 1,
-  "e": "CAR rates vary with the type of civil work and project duration; EAR rates vary with the type of plant erected and the erection and testing periods.",
+  "e": "CAR rates vary with the type of civil work and project duration; EAR rates vary with the type of plant erected and the erection and testing periods. Full answer: The type of contract work (buildings, factories, bridges, dams) and the project period.",
   "d": "e"
  },
  {
@@ -186,10 +186,10 @@
   "topic": "Cancellation",
   "t": "A dwelling long-term policy of 5 years is sought to be cancelled in the second year. Refund of premium is",
   "o": [
-   "Allowed pro-rata for the unexpired years",
+   "Allowed on a pro-rata basis for the unexpired years",
    "Not allowed for mid-term cancellation of long-term dwelling policies",
-   "Allowed on short-period scale",
-   "Allowed at 50% of the unexpired premium"
+   "Allowed with the premium retained on the short-period scale",
+   "Allowed with a refund of 50% of the unexpired premium"
   ],
   "a": 1,
   "e": "Section III Rule 7: no refund for mid-term cancellation of long-term dwelling policies; mid-term inclusion of perils is also not allowed; mid-term increase in SI is pro-rata.",
@@ -200,9 +200,9 @@
   "topic": "Machinery breakdown",
   "t": "Which of the following property is excluded under MBD?",
   "o": [
-   "Transformer windings",
-   "Gear boxes insured with the driven equipment",
-   "Switchgear",
+   "Transformer windings insured along with the transformer",
+   "Gear boxes insured together with the driven equipment",
+   "Switchgear forming part of the electrical installation",
    "Dies, moulds, blades, cutters and exchangeable tools"
   ],
   "a": 3,
@@ -214,10 +214,10 @@
   "topic": "FLOP",
   "t": "Under the FLOP policy, gross profit is defined as:",
   "o": [
-   "Turnover minus purchases",
+   "Turnover minus purchases of raw material and stock",
    "Net profit plus insured standing charges",
-   "Net profit only",
-   "Turnover plus closing stock"
+   "Net profit only, excluding all standing charges",
+   "Turnover plus closing stock less opening stock"
   ],
   "a": 1,
   "e": "GP = net profit + insured standing charges; on the difference basis GP = turnover − uninsured variable charges.",
@@ -242,10 +242,10 @@
   "topic": "MBD",
   "t": "A continuous-process chemical plant stops for 4 months because its main compressor (insured under MBD) broke down. The insured asks for a standstill refund on all other machines. The correct position is:",
   "o": [
-   "Refund on all machines for 4 months",
-   "No refund – stoppage caused by breakdown of one machine does not entitle refund for the others, nor for the repair period",
-   "Refund only for the compressor",
-   "50% refund"
+   "Refund of premium on all machines for the 4 months of stoppage",
+   "No refund – stoppage caused by breakdown of one machine does not entitle refund for the others",
+   "Refund of premium only for the compressor that broke down",
+   "50% refund of premium on all machines other than the compressor"
   ],
   "a": 1,
   "e": "Correct answer: No refund – stoppage caused by breakdown of one machine does not entitle refund for the others, nor for the repair period. Standstill refund applies to a plant idle for reasons such as raw material, power or water shortage.",
@@ -256,10 +256,10 @@
   "topic": "CPM vs MBD",
   "t": "The key difference between CPM and MBD cover is:",
   "o": [
-   "CPM covers external accidental damage to mobile construction equipment and excludes breakdown; MBD covers internal breakdown of fixed machinery",
-   "CPM is annual, MBD is one-time",
-   "CPM covers fire, MBD covers theft",
-   "There is no difference"
+   "CPM covers external accidental damage to mobile construction equipment and excludes breakdown",
+   "CPM is an annual policy whereas MBD is a one-time project policy",
+   "CPM covers fire and theft whereas MBD covers theft and burglary",
+   "There is no real difference – both cover the same perils for the same plant"
   ],
   "a": 0,
   "e": "Correct answer: CPM covers external accidental damage to mobile construction equipment and excludes breakdown; MBD covers internal breakdown of fixed machinery. No MBD cover can be given on CPM machinery.",
@@ -271,9 +271,9 @@
   "t": "For covering the marine portion under an MCE policy, the underwriter needs",
   "o": [
    "Sum insured for both overseas and inland transit",
-   "The customs duty figure only",
-   "Only the erection value",
-   "Sum insured for inland transit only"
+   "The customs duty figure for the imported machinery only",
+   "Only the erection value of the plant at the project site",
+   "The sum insured for the inland transit portion only"
   ],
   "a": 0,
   "e": "MCE needs marine values for overseas and inland transit in addition to project information such as nature, duration, testing period, TPL limit and additional customs duty.",
@@ -285,26 +285,26 @@
   "t": "A fire stops a factory for 4 months. The material damage claim was rejected because the fire resulted from an excluded peril. The FLOP claim:",
   "o": [
    "Is payable independently",
-   "Is not payable – the proviso clause requires a material-damage claim to be admitted",
+   "Is not payable",
    "Is payable at 50%",
    "Is payable if the insured proves loss of turnover"
   ],
   "a": 1,
-  "e": "The FLOP policy is subject to the proviso that a fire policy exists and the MD claim is paid or liability admitted.",
+  "e": "The FLOP policy is subject to the proviso that a fire policy exists and the MD claim is paid or liability admitted. Full answer: Is not payable – the proviso clause requires a material-damage claim to be admitted.",
   "d": "m"
  },
  {
   "n": 22,
   "topic": "Perils",
-  "t": "Assertion (A): Damage to stocks by water used by the fire brigade to extinguish a fire is payable under the fire peril.\nReason (R): Loss caused by measures to control or extinguish a fire is treated as loss by fire.",
+  "t": "Consider the following statements:\n(I) Damage to stocks by water used by the fire brigade to extinguish a fire is payable under the fire peril.\n(II) Loss caused by measures to control or extinguish a fire is treated as loss by fire.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Damage to stocks by water used by the fire brigade to extinguish a fire is payable under the fire peril.\" – true; \"Loss caused by measures to control or extinguish a fire is treated as loss by fire.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Damage to stocks by water used by the fire brigade to extinguish a fire is payable under the fire peril.\" – true; \"Loss caused by measures to control or extinguish a fire is treated as loss by fire.\" – true.",
   "d": "e"
  },
  {
@@ -354,13 +354,13 @@
   "topic": "DOS",
   "t": "A cold store loses its stock of apples after the municipal power supply fails for 36 hours; the refrigeration plant itself was in good order. The DOS claim is:",
   "o": [
-   "Payable in full",
-   "Not payable – no breakdown of the insured machinery; power failure at the supply end is not an MBD claim",
-   "Payable at 50%",
-   "Payable as an ex-gratia"
+   "Payable in full under the DOS policy as deterioration of stock",
+   "Not payable – no breakdown of the insured machinery",
+   "Payable at 50% as the plant was in good order",
+   "Payable as an ex-gratia settlement on commercial considerations"
   ],
   "a": 1,
-  "e": "DOS is conditional on an admitted MBD claim; power-failure deterioration is a fire add-on where the failure follows insured-peril damage at the power station.",
+  "e": "DOS is conditional on an admitted MBD claim; power-failure deterioration is a fire add-on where the failure follows insured-peril damage at the power station. Full answer: Not payable – no breakdown of the insured machinery; power failure at the supply end is not an MBD claim.",
   "d": "m"
  },
  {
@@ -396,10 +396,10 @@
   "topic": "Design defect",
   "t": "A defective part (1) damages the machine it is fitted in (2), a connected machine (3) and surrounding property (4). Under the standard EAR policy wording (DE3 equivalent), what is payable?",
   "o": [
-   "Items 2, 3 and 4 but not the defective part",
+   "Items 2, 3 and 4 but not the defective part itself",
    "Surrounding property (4) and the connected machine (3) only",
-   "Surrounding property (4) only",
-   "Nothing, as all damage flows from a design defect"
+   "Surrounding property (4) only and not the connected machine",
+   "Nothing, as all the damage flows from a design defect"
   ],
   "a": 1,
   "e": "DE3: excludes the defective property and access costs but covers other insured property free of defect; EAR includes DE3, while DE4 (adds the machine in which the part is fitted) and DE5 (adds the defective part) are add-ons.",
@@ -438,10 +438,10 @@
   "topic": "Conditions",
   "t": "Under the SFSP conditions, if a claim is rejected and no suit or proceeding is filed within 12 months from the date of rejection, then:",
   "o": [
-   "The claim is automatically paid",
+   "The claim is automatically paid by the insurer after that period",
    "All benefits under the policy in respect of that claim are forfeited",
-   "The matter must go to arbitration",
-   "The policy is cancelled"
+   "The matter must be referred to arbitration under the policy",
+   "The policy is cancelled from the date of rejection of the claim"
   ],
   "a": 1,
   "e": "Condition 12 (now reflecting a 12-month limit) – the claim is deemed abandoned; arbitration on quantum has been removed from retail policies by IRDAI in 2023.",
@@ -494,10 +494,10 @@
   "topic": "Rating",
   "t": "A factory rateable under Section IV stops all manufacturing and storage activity continuously for 45 days. The premium retention for the silent period is",
   "o": [
-   "The appropriate storage rate or the silent risk rate of ₹1.00‰, whichever is higher",
-   "Nil, as the risk is silent",
-   "50% of the manufacturing rate",
-   "The full manufacturing rate"
+   "The appropriate storage rate or the silent risk rate of ₹1.00‰",
+   "Nil, as the risk is silent and no premium is chargeable",
+   "50% of the manufacturing rate for the period of silence",
+   "The full manufacturing rate applicable before the stoppage"
   ],
   "a": 0,
   "e": "AIFT Rule 19: silent risk = no manufacturing/storage for 30 days or more; retention at storage rate or ₹1.00‰ whichever is higher; silent rates not allowed after a loss and no discounts apply.",
@@ -536,10 +536,10 @@
   "topic": "Machinery breakdown",
   "t": "Under MBD, when repairs are carried out in the insured's own workshop, the insurer pays",
   "o": [
-   "The quotation of an outside repairer",
-   "Nothing, as own-workshop repairs are not admissible",
+   "The quotation obtained from an outside repairer for the same work",
+   "Nothing, as repairs in the insured's own workshop are not admissible",
    "Cost of materials and wages incurred plus a reasonable percentage for overhead charges",
-   "Cost of materials only"
+   "The cost of materials only, excluding wages and overheads"
   ],
   "a": 2,
   "e": "MBD basis of indemnity for own-workshop repairs: materials, wages for the repair and a reasonable percentage to cover overheads.",
@@ -550,13 +550,13 @@
   "topic": "Deductibles",
   "t": "The minimum deductible for the boom section of a crane under a CPM policy is",
   "o": [
-   "20% of the claim amount subject to a minimum of ₹25,000",
+   "20% of the claim amount",
    "10% of the claim amount subject to a minimum of ₹5,000",
    "1% of the sum insured",
    "₹2,500 flat"
   ],
   "a": 0,
-  "e": "CPM circular: boom section 20% of claim, minimum ₹25,000; Group V machinery ₹2,500 flat; other groups per the value-band table.",
+  "e": "CPM circular: boom section 20% of claim, minimum ₹25,000; Group V machinery ₹2,500 flat; other groups per the value-band table. Full answer: 20% of the claim amount subject to a minimum of ₹25,000.",
   "d": "e"
  },
  {
@@ -564,10 +564,10 @@
   "topic": "Earthquake",
   "t": "Regarding earthquake cover under EAR/CAR, which statement is correct?",
   "o": [
-   "EQ cover is automatically included in the basic rate",
+   "EQ cover is automatically included in the basic rate for the project",
    "Earthquake cover cannot be added mid-term and the EQ rate is applied pro-rata to the policy period",
    "EQ rate is charged on an annual basis irrespective of the project period",
-   "EQ cover can be added mid-term with a 15-day waiting period"
+   "EQ cover can be added mid-term subject to a 15-day waiting period"
   ],
   "a": 1,
   "e": "EQ rates depend on zone; no mid-term cover; rates applied pro-rata for the policy period; higher-excess discounts and first-loss basis are available.",
@@ -593,9 +593,9 @@
   "t": "A 'blanket' sum insured under a fire policy means:",
   "o": [
    "A single sum insured for all assets at a location without item-wise split",
-   "Cover for blankets",
-   "Cover for all locations in India",
-   "The maximum liability of the reinsurer"
+   "A cover for blankets and other woollen stocks in a godown",
+   "A single policy covering all the locations of the insured in India",
+   "The maximum liability of the reinsurer under the treaty"
   ],
   "a": 0,
   "e": "Blanket cover gives one SI for building, machinery, FFF and stocks together; for RIV items a separate item is still preferred.",
@@ -648,13 +648,13 @@
   "topic": "Cancellation",
   "t": "A 24-month EAR policy (testing not yet started, claims ratio 30%) is sought to be cancelled with 4 months remaining. The cancellation request is",
   "o": [
-   "Admissible only with the principal's consent",
-   "Not admissible, since less than 25% of the period remains",
-   "Admissible, since 4 months is not less than 3 months or 25% of the period (6 months), whichever is less",
-   "Not admissible, since claims have occurred"
+   "Admissible only with the written consent of the principal",
+   "Not admissible, since less than 25% of the policy period remains",
+   "Admissible, since 4 months is not less than 3 months or 25% of the period",
+   "Not admissible, since claims have occurred during the policy"
   ],
   "a": 2,
-  "e": "Cancellation needs claims below 60% of reworked premium, unexpired period not less than 3 months or 25% of the policy period whichever is less, and testing not commenced.",
+  "e": "Cancellation needs claims below 60% of reworked premium, unexpired period not less than 3 months or 25% of the policy period whichever is less, and testing not commenced. Full answer: Admissible, since 4 months is not less than 3 months or 25% of the period (6 months), whichever is less.",
   "d": "t"
  },
  {

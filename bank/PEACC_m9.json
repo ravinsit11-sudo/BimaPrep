@@ -46,10 +46,10 @@
   "topic": "CIA triad",
   "t": "The three objectives of information security – the \"CIA triad\" – are:",
   "o": [
-   "Cost, Infrastructure, Applications",
+   "Cost, Infrastructure and Applications",
    "Confidentiality, Integrity and Availability",
-   "Central, Internal, Audit",
-   "Computer, Internet, Access"
+   "Central, Internal and Audit controls",
+   "Computer, Internet and Access controls"
   ],
   "a": 1,
   "e": "Confidentiality: only authorised persons can see the data; Integrity: the data is accurate and unaltered; Availability: systems and data are accessible when needed. Every control – passwords, encryption, backups, firewalls – serves one or more of the three.",
@@ -62,11 +62,11 @@
   "o": [
    "Can be sanctioned with Board approval only",
    "Can be sanctioned up to ₹2 crore",
-   "Cannot be sanctioned in full, as aggregate loans would exceed ₹1 crore",
+   "Cannot be sanctioned in full",
    "Can be sanctioned as housing loans are outside the cap"
   ],
   "a": 2,
-  "e": "Aggregate loans to an employee cannot exceed ₹1 crore; 95 + 10 = ₹1.05 crore breaches the limit. Concept: IRDAI restricts loans to full-time employees of insurers so that policyholders' funds are not diverted: the aggregate of loans to an employee is capped at ₹1 crore and linked to fixed remuneration, only specified purposes (housing, vehicle, festival advance and the like) are permitted, and such loans are inadmissible assets for solvency. Loans to directors and KMP need board and regulatory approval.",
+  "e": "Aggregate loans to an employee cannot exceed ₹1 crore; 95 + 10 = ₹1.05 crore breaches the limit. Concept: IRDAI restricts loans to full-time employees of insurers so that policyholders' funds are not diverted: the aggregate of loans to an employee is capped at ₹1 crore and linked to fixed remuneration, only specified purposes (housing, vehicle, festival advance and the like) are permitted, and such loans are inadmissible assets for solvency. Loans to directors and KMP need board and regulatory approval. Full answer: Cannot be sanctioned in full, as aggregate loans would exceed ₹1 crore.",
   "d": "m"
  },
  {
@@ -130,13 +130,13 @@
   "topic": "Social engineering",
   "t": "In information security, \"social engineering\" means:",
   "o": [
-   "Building social networks",
-   "Manipulating people into performing actions or divulging confidential information – a confidence trick rather than a technical attack",
-   "Engineering of social media sites",
-   "Designing office buildings"
+   "Building social networks for the organisation",
+   "Manipulating people into performing actions or divulging confidential information",
+   "Engineering of the social media sites of the company",
+   "Designing office buildings for social interaction"
   ],
   "a": 1,
-  "e": "A caller pretending to be from the IT help desk who asks for your password is social engineering. Technical controls cannot stop it; awareness and procedures (verify identity, never share credentials, report suspicious requests) can.",
+  "e": "A caller pretending to be from the IT help desk who asks for your password is social engineering. Technical controls cannot stop it; awareness and procedures (verify identity, never share credentials, report suspicious requests) can. Full answer: Manipulating people into performing actions or divulging confidential information – a confidence trick rather than a technical attack.",
   "d": "m"
  },
  {
@@ -144,13 +144,13 @@
   "topic": "Open source",
   "t": "\"Open-source software\" is software:",
   "o": [
-   "That has no licence",
-   "Whose source code is publicly available and can be used, modified and distributed under its licence terms (such as Linux, LibreOffice, MySQL)",
-   "That is always insecure",
-   "That cannot be used commercially"
+   "That has no licence and can be copied freely",
+   "Whose source code is publicly available and can be used",
+   "That is always insecure and should be avoided",
+   "That cannot be used for commercial purposes"
   ],
   "a": 1,
-  "e": "Open source does not mean unlicensed – licences such as GPL and Apache set conditions. Many enterprise systems run on open-source components. Governments encourage open source for cost and transparency, while organisations must still manage security updates.",
+  "e": "Open source does not mean unlicensed – licences such as GPL and Apache set conditions. Many enterprise systems run on open-source components. Governments encourage open source for cost and transparency, while organisations must still manage security updates. Full answer: Whose source code is publicly available and can be used, modified and distributed under its licence terms (such as Linux, LibreOffice, MySQL).",
   "d": "m"
  },
  {
@@ -158,10 +158,10 @@
   "topic": "Ind AS definition",
   "t": "Under the AFIFI (Amendment) Regulations 2026, 'Ind AS' means the Indian Accounting Standards notified under:",
   "o": [
-   "The Insurance Act 1938",
+   "The Insurance Act 1938 and the rules made under it",
    "The Companies (Indian Accounting Standards) Rules 2015",
-   "SEBI (LODR) Regulations",
-   "IRDA Act 1999"
+   "SEBI (LODR) Regulations 2015 for listed entities",
+   "IRDA Act 1999 and the regulations made under it"
   ],
   "a": 1,
   "e": "Ind AS are notified by the MCA under the Companies (Indian Accounting Standards) Rules 2015 as amended; they are IFRS-converged and numbered like the corresponding IFRS.",
@@ -242,10 +242,10 @@
   "topic": "Claims and Reserves",
   "t": "Reserve for Unexpired Risks (URR) is determined as the aggregate of:",
   "o": [
-   "Unearned Premium Reserve only",
+   "Unearned Premium Reserve only for the unexpired period",
    "Unearned Premium Reserve and Premium Deficiency Reserve",
-   "Unearned Premium Reserve and IBNR",
-   "Outstanding claims and IBNR"
+   "Unearned Premium Reserve and IBNR claims reserve",
+   "Outstanding claims reserve and IBNR claims reserve"
   ],
   "a": 1,
   "e": "URR = UPR + PDR as per the definitions in the IRDAI regulations. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
@@ -256,10 +256,10 @@
   "topic": "Internet – search",
   "t": "To find web pages that contain the exact phrase \"Standard Fire and Special Perils Policy\", you should:",
   "o": [
-   "Type the words without any punctuation",
+   "Type the words without any punctuation marks",
    "Enclose the phrase in double quotation marks in the search box",
-   "Use capital letters",
-   "Add the word \"exact\""
+   "Use capital letters for all the words in the phrase",
+   "Add the word \"exact\" before the phrase in the search box"
   ],
   "a": 1,
   "e": "Quotation marks force the search engine to match the phrase as a whole rather than the individual words. Other operators: a minus sign excludes a word, \"site:\" restricts results to a domain (site:irdai.gov.in), and \"filetype:pdf\" finds documents.",
@@ -284,10 +284,10 @@
   "topic": "Convergence",
   "t": "India's approach to IFRS has been:",
   "o": [
-   "Full adoption of IFRS",
+   "Full adoption of IFRS as issued by the IASB",
    "Convergence – Ind AS converged with IFRS",
-   "Rejection of IFRS",
-   "Adoption for insurers only"
+   "Rejection of IFRS in favour of the Indian GAAP",
+   "Adoption of IFRS for insurers only"
   ],
   "a": 1,
   "e": "India chose convergence (Ind AS) rather than adoption; Ind AS 117 corresponds to IFRS 17 for insurance contracts.",
@@ -298,10 +298,10 @@
   "topic": "Returns – periodicity",
   "t": "The investment returns (Forms 1 to 7 under Annexure INV-III) are filed:",
   "o": [
-   "Monthly within 7 days",
+   "Monthly within 7 days of the month end",
    "Quarterly within 45 days of the quarter end",
-   "Annually within six months",
-   "Only on demand"
+   "Annually within six months of the year end",
+   "Only on demand by the Authority"
   ],
   "a": 1,
   "e": "Quarterly filing within 45 days gives the regulator a near-real-time view of the portfolio: investments and income (Form 1), downgraded and rated instruments (Form 2), investment assets (Form 3A life / 3B general), risk-management status (Form 4), exposure-norm compliance (Form 4A), reconciliation (Form 5), certificate under the Act (Form 6) and NPAs (Form 7).",
@@ -312,10 +312,10 @@
   "topic": "Loans and Advances to Employees",
   "t": "Loans and advances granted by an insurer to its employees are:",
   "o": [
-   "Admissible if secured",
-   "Admissible at 50 percent for ASM",
+   "Admissible if secured by the employee",
+   "Admissible at 50 percent for the ASM",
    "Not admissible for the Available Solvency Margin",
-   "Admissible in full for ASM"
+   "Admissible in full for the ASM"
   ],
   "a": 2,
   "e": "All such employee loans and advances are inadmissible for ASM. Concept: the solvency margin is the cushion of admissible assets over liabilities that protects policyholders if claims turn out worse than expected. Required Solvency Margin (RSM) is the higher of a premium-based figure (RSM 1, 20% of the higher of gross premium × Factor A and net premium) and a claims-based figure (RSM 2, 30% of the higher of gross incurred claims × Factor B and net incurred claims), computed line by line; Available Solvency Margin (ASM) is what the insurer actually has after excluding inadmissible assets; the ratio ASM/RSM must stay at or above the 150% control level or the insurer must file a financial plan with IRDAI.",
@@ -326,10 +326,10 @@
   "topic": "Advance premium",
   "t": "On 31 March an insurer holds premium for policies incepting on 5 April. This amount is shown as:",
   "o": [
-   "Premium income",
+   "Premium income of the current year",
    "Premium received in advance under current liabilities",
-   "Unearned premium reserve",
-   "Deposit under provisions"
+   "Unearned premium reserve under provisions",
+   "Deposit under provisions and other liabilities"
   ],
   "a": 1,
   "e": "Risk incepts outside the accounting period → premium received in advance, a current liability; premium whose risk has not commenced or deposits = unallocated premium, also a current liability.",
@@ -466,10 +466,10 @@
   "topic": "Preparation of Financial Statements",
   "t": "a 'provision' is an amount written off or retained for a known liability or loss whose amount:",
   "o": [
-   "Is precisely known",
+   "Is precisely known at the balance sheet date",
    "Cannot be determined with substantial accuracy",
    "Relates to a future contingency only",
-   "Has already been paid"
+   "Has already been paid before the year end"
   ],
   "a": 1,
   "e": "A provision covers a known liability or loss whose amount cannot be determined with substantial accuracy. Concept: a provision is an amount set aside for a known liability or a diminution in asset value whose amount cannot be determined with substantial accuracy – outstanding claims, gratuity, doubtful debts – and is charged to the revenue or profit and loss account; a reserve, by contrast, is an appropriation of profit (general reserve, catastrophe reserve) and is part of shareholders' funds. Distinguishing the two is essential for computing policyholders' and shareholders' funds.",
@@ -478,14 +478,14 @@
  {
   "n": 35,
   "topic": "GSTR-3B",
-  "t": "Assertion (A): ITC can be availed in GSTR-3B only after matching with GSTR-2A.\nReason (R): GSTR-2A is auto-generated from suppliers' GSTR-1 filings.",
+  "t": "Consider the following statements:\n(I) ITC can be availed in GSTR-3B only after matching with GSTR-2A.\n(II) GSTR-2A is auto-generated from suppliers' GSTR-1 filings.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains why matching is possible and required. In short: \"ITC can be availed in GSTR-3B only after matching with GSTR-2A.\" – true; \"GSTR-2A is auto-generated from suppliers' GSTR-1 filings.\" – true.",
   "d": "m"
  },
@@ -496,8 +496,8 @@
   "o": [
    "20% of the higher of Gross Premium × Factor A and Net Premium",
    "30% of the higher of Gross Premium × Factor A and Net Premium",
-   "30% of Gross Premium only",
-   "20% of Net Premium only"
+   "30% of Gross Premium only, without any factor",
+   "20% of Net Premium only, without any factor"
   ],
   "a": 0,
   "e": "RSM 1 (premium basis) is 20% of the higher of gross premium multiplied by Factor A and net premium. Concept: the solvency margin is the cushion of admissible assets over liabilities that protects policyholders if claims turn out worse than expected. Required Solvency Margin (RSM) is the higher of a premium-based figure (RSM 1, 20% of the higher of gross premium × Factor A and net premium) and a claims-based figure (RSM 2, 30% of the higher of gross incurred claims × Factor B and net incurred claims), computed line by line; Available Solvency Margin (ASM) is what the insurer actually has after excluding inadmissible assets; the ratio ASM/RSM must stay at or above the 150% control level or the insurer must file a financial plan with IRDAI.",
@@ -536,13 +536,13 @@
   "topic": "Firewall",
   "t": "A firewall is:",
   "o": [
-   "An antivirus program",
-   "A network security device or software that controls incoming and outgoing traffic according to predetermined rules, separating a trusted internal network from an untrusted external one",
-   "An internet browser",
-   "A backup device"
+   "An antivirus program that scans the files on the computer for malicious code",
+   "A network security device or software that controls incoming and outgoing traffic according to predetermined rules",
+   "An internet browser that controls the websites a user can visit on the network",
+   "A backup device that stores copies of the data on the network at fixed intervals"
   ],
   "a": 1,
-  "e": "A firewall inspects packets and allows or blocks them by rule – it is a gatekeeper, not a virus scanner. Antivirus detects malicious code on the machine; the two are complementary layers. Neither replaces user vigilance.",
+  "e": "A firewall inspects packets and allows or blocks them by rule – it is a gatekeeper, not a virus scanner. Antivirus detects malicious code on the machine; the two are complementary layers. Neither replaces user vigilance. Full answer: A network security device or software that controls incoming and outgoing traffic according to predetermined rules, separating a trusted internal network from an untrusted external one.",
   "d": "m"
  },
  {
@@ -564,13 +564,13 @@
   "topic": "Investment – custody",
   "t": "Securities held by an insurer must be kept:",
   "o": [
-   "In the CEO's locker",
-   "In dematerialised form with a depository participant or custodian, free of encumbrance, in the insurer's own name, except as permitted",
-   "With a foreign bank",
-   "With the reinsurer"
+   "In the locker of the CEO at the head office",
+   "In dematerialised form with a depository participant or custodian",
+   "With a foreign bank outside India",
+   "With the reinsurer as security for balances"
   ],
   "a": 1,
-  "e": "Section 31 and the regulations require assets to be held in the insurer's name and not pledged or charged, so that they are available to policyholders. Dematerialisation and independent custody reduce the risk of misappropriation and support reconciliation (Form 5).",
+  "e": "Section 31 and the regulations require assets to be held in the insurer's name and not pledged or charged, so that they are available to policyholders. Dematerialisation and independent custody reduce the risk of misappropriation and support reconciliation (Form 5). Full answer: In dematerialised form with a depository participant or custodian, free of encumbrance, in the insurer's own name, except as permitted.",
   "d": "m"
  },
  {
@@ -578,13 +578,13 @@
   "topic": "Exposure – investee company",
   "t": "The exposure limit to a single investee company's equity for an insurer with investment assets below ₹50,000 crore is:",
   "o": [
-   "5% of the company's paid-up equity",
-   "10% of the paid-up equity share capital of the investee company, or 10% of the insurer's investment assets, whichever is lower",
-   "25% of the company's equity",
-   "No limit"
+   "5% of the paid-up equity of the investee company",
+   "10% of the paid-up equity share capital of the investee company",
+   "25% of the paid-up equity of the investee company",
+   "No limit by reference to the equity of the investee"
   ],
   "a": 1,
-  "e": "The limit scales with the insurer's size – 10% for investment assets below ₹50,000 crore, 12% between ₹50,000 and ₹2,50,000 crore, and 15% above that – always subject to 10% of the insurer's own investment assets. A parallel limit applies to debt (percentage of paid-up capital, free reserves and debentures of the investee).",
+  "e": "The limit scales with the insurer's size – 10% for investment assets below ₹50,000 crore, 12% between ₹50,000 and ₹2,50,000 crore, and 15% above that – always subject to 10% of the insurer's own investment assets. A parallel limit applies to debt (percentage of paid-up capital, free reserves and debentures of the investee). Full answer: 10% of the paid-up equity share capital of the investee company, or 10% of the insurer's investment assets, whichever is lower.",
   "d": "t"
  },
  {
@@ -606,10 +606,10 @@
   "topic": "Branch audit",
   "t": "Accounts of a branch office of a company are audited by:",
   "o": [
-   "Only the CAG",
+   "Only the Comptroller and Auditor General of India",
    "The company's auditor appointed under s.139 or a person qualified under s.141",
-   "The branch manager",
-   "An internal auditor"
+   "The branch manager of the branch office",
+   "An internal auditor appointed by the management"
   ],
   "a": 1,
   "e": "Correct answer: The company's auditor appointed under s.139 or a person qualified under s.141. IC-46 Unit 17 on statutory audit.",
@@ -634,13 +634,13 @@
   "topic": "Investment Committee – role",
   "t": "The Investment Committee of an insurer:",
   "o": [
-   "Writes insurance policies",
-   "Recommends the investment policy to the board, implements the board-approved policy, approves the standard operating procedures, and reports to the board on portfolio performance, safety and soundness",
-   "Audits the accounts",
-   "Sets premium rates"
+   "Writes the insurance policies of the insurer",
+   "Recommends the investment policy to the board",
+   "Audits the accounts of the insurer",
+   "Sets the premium rates for the products"
   ],
   "a": 1,
-  "e": "The board owns the policy; the committee runs it. Its reports let the board review the policy and its implementation at least half-yearly, with attention to policyholders' interests and the regulatory pattern of investment. The Chief Marketing Officer is not a member – a favourite distractor.",
+  "e": "The board owns the policy; the committee runs it. Its reports let the board review the policy and its implementation at least half-yearly, with attention to policyholders' interests and the regulatory pattern of investment. The Chief Marketing Officer is not a member – a favourite distractor. Full answer: Recommends the investment policy to the board, implements the board-approved policy, approves the standard operating procedures, and reports to the board on portfolio performance, safety and soundness.",
   "d": "e"
  },
  {

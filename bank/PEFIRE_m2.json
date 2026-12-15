@@ -2,15 +2,15 @@
  {
   "n": 1,
   "topic": "Period",
-  "t": "Assertion (A): Under an EAR policy, premium cannot be refunded pro-rata if the project finishes early.\nReason (R): Refund is available only subject to the conditions on policy period, notice, claims ratio and minimum unexpired period, after re-rating.",
+  "t": "Consider the following statements:\n(I) Under an EAR policy, premium cannot be refunded pro-rata if the project finishes early.\n(II) Refund is available only subject to the conditions on policy period, notice, claims ratio and minimum unexpired period, after re-rating.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A – the refund is not a simple pro-rata. In short: \"Under an EAR policy, premium cannot be refunded pro-rata if the project finishes early.\" – true; \"Refund is available only subject to the conditions on policy period, notice, claims ratio and minimum unexpired period, after re-rating.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I – the refund is not a simple pro-rata. In short: \"Under an EAR policy, premium cannot be refunded pro-rata if the project finishes early.\" – true; \"Refund is available only subject to the conditions on policy period, notice, claims ratio and minimum unexpired period, after re-rating.\" – true.",
   "d": "m"
  },
  {
@@ -18,13 +18,13 @@
   "topic": "Sum insured",
   "t": "The 'omission to insure additions, alterations or extensions' clause covers newly added property automatically up to:",
   "o": [
-   "5% of the sum insured (15% under Laghu/Sookshma), to be declared within 30 days",
+   "5% of the sum insured",
    "10% of the sum insured",
    "25% of the sum insured",
    "No limit if declared at renewal"
   ],
   "a": 0,
-  "e": "New additions are covered up to 5% of the SI of each item (15% under Bharat Laghu/Sookshma) provided they are declared and premium paid within 30 days of acquisition.",
+  "e": "New additions are covered up to 5% of the SI of each item (15% under Bharat Laghu/Sookshma) provided they are declared and premium paid within 30 days of acquisition. Full answer: 5% of the sum insured (15% under Laghu/Sookshma), to be declared within 30 days.",
   "d": "e"
  },
  {
@@ -145,8 +145,8 @@
   "t": "Under the BPP policy, failure of an individual boiler tube is",
   "o": [
    "Excluded unless it results in explosion or collapse of the boiler",
-   "Covered as an explosion",
-   "Covered as a collapse",
+   "Covered as an explosion of the boiler",
+   "Covered as a collapse of the pressure part",
    "Covered under the surrounding property extension"
   ],
   "a": 0,
@@ -158,10 +158,10 @@
   "topic": "Rating",
   "t": "For an insured risk that has remained silent (not working) for 30 days or more, IIB allows:",
   "o": [
-   "A loading of 25%",
+   "A loading of 25% on the rate for the period of silence",
    "A silent-risk concessional rate on prior notice",
-   "Cancellation of the policy",
-   "No change"
+   "Cancellation of the policy with pro-rata refund",
+   "No change in the rate or the premium"
   ],
   "a": 1,
   "e": "Silent risks – no manufacturing for 30 days or more – are rated at the silent-risk rate; the insured must inform the insurer.",
@@ -188,7 +188,7 @@
   "o": [
    "Any unfired closed container under steam, gas or fluid pressure",
    "Any apparatus subject to centrifugal force or internal pressure",
-   "Any vessel in which chemical reaction takes place under pressure",
+   "Any vessel in which a chemical reaction takes place under pressure",
    "Any fired closed vessel or combined container-piping system in which steam is generated under pressure"
   ],
   "a": 3,
@@ -200,10 +200,10 @@
   "topic": "Declaration policy",
   "t": "If the insured fails to submit a monthly declaration by the last day of the succeeding month, the value at risk for that month is deemed to be",
   "o": [
-   "The last declaration submitted",
-   "Nil",
+   "The last declaration submitted by the insured",
+   "Nil, since no declaration was received for the month",
    "The full sum insured under the policy",
-   "The average of the previous declarations"
+   "The average of the previous declarations submitted"
   ],
   "a": 2,
   "e": "AIFT Rule 14(b)/Declaration Clause: if a declaration is not received within the specified period, the full SI under the policy is deemed to have been declared.",
@@ -212,15 +212,15 @@
  {
   "n": 16,
   "topic": "MLOP",
-  "t": "Assertion (A): MLOP cover is normally granted only to a factory with at least one year of trouble-free commercial production.\nReason (R): The insurer needs satisfactory machinery-insurance claims experience before accepting consequential loss exposure.",
+  "t": "Consider the following statements:\n(I) MLOP cover is normally granted only to a factory with at least one year of trouble-free commercial production.\n(II) The insurer needs satisfactory machinery-insurance claims experience before accepting consequential loss exposure.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"MLOP cover is normally granted only to a factory with at least one year of trouble-free commercial production.\" – true; \"The insurer needs satisfactory machinery-insurance claims experience before accepting consequential loss exposure.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"MLOP cover is normally granted only to a factory with at least one year of trouble-free commercial production.\" – true; \"The insurer needs satisfactory machinery-insurance claims experience before accepting consequential loss exposure.\" – true.",
   "d": "m"
  },
  {
@@ -284,13 +284,13 @@
   "topic": "Cancellation",
   "t": "A 24-month EAR policy is sought to be cancelled with 5 months remaining; testing has not commenced and claims paid so far amount to 70% of the reworked premium. The insurer should",
   "o": [
-   "Decline the refund, since the claims experience is not below 60% of the reworked premium",
+   "Decline the refund",
    "Refund on short-period scale",
    "Refund pro-rata for 5 months, since the unexpired period exceeds 3 months",
    "Refund only if the principal certifies early completion"
   ],
   "a": 0,
-  "e": "Cancellation at the insured's request requires all three: claims experience below 60% of reworked premium, unexpired period not less than 3 months or 25% of the period (whichever is less), and testing not commenced. The claims condition fails.",
+  "e": "Cancellation at the insured's request requires all three: claims experience below 60% of reworked premium, unexpired period not less than 3 months or 25% of the period (whichever is less), and testing not commenced. The claims condition fails. Full answer: Decline the refund, since the claims experience is not below 60% of the reworked premium.",
   "d": "t"
  },
  {
@@ -298,9 +298,9 @@
   "topic": "Scope of cover",
   "t": "Which group of risks covered under EAR is classified as 'testing and commissioning risks'?",
   "o": [
-   "Carelessness, strike and riot",
-   "Fire, theft and burglary",
-   "Impact during handling",
+   "Carelessness, strike and riot at the project site",
+   "Fire, theft and burglary during storage at site",
+   "Impact during handling and shifting of equipment",
    "Leakage of electricity and explosion"
   ],
   "a": 3,
@@ -312,13 +312,13 @@
   "topic": "Rating",
   "t": "A compound has a textile block rated 1.00‰ and a storage godown for cotton rated 2.26‰ communicating with it. The insured wants the godown deleted from the policy. Under the deletion rule the premium on the remaining block:",
   "o": [
-   "Is charged at 1.00‰",
-   "Continues to be charged at the rate that would have applied with the godown (e.g. 0.41‰ vs 0.35‰ in the training example) – deletion does not reduce the rate of the communicating block",
-   "Is charged at 2.26‰",
-   "Is refunded"
+   "Is charged at 1.00‰, the rate for the textile block alone",
+   "Continues to be charged at the rate that would have applied with the godown",
+   "Is charged at 2.26‰, the rate for the cotton godown",
+   "Is refunded in proportion to the deleted sum insured"
   ],
   "a": 1,
-  "e": "Where a hazardous block communicating with others is deleted from cover, the rate applicable to the remaining blocks continues to reflect the communicating hazardous block.",
+  "e": "Where a hazardous block communicating with others is deleted from cover, the rate applicable to the remaining blocks continues to reflect the communicating hazardous block. Full answer: Continues to be charged at the rate that would have applied with the godown (e.g. 0.41‰ vs 0.35‰ in the training example) – deletion does not reduce the rate of the communicating block.",
   "d": "t"
  },
  {
@@ -354,13 +354,13 @@
   "topic": "Clauses",
   "t": "Which statement about the Escalation Clause is correct?",
   "o": [
-   "It applies to all fire policies on buildings and machinery, not only to reinstatement value policies",
-   "It applies to stocks as well",
-   "It applies only to reinstatement value policies",
-   "It operates only on the renewal date"
+   "It applies to all fire policies on buildings and machinery",
+   "It applies to stocks as well as to buildings and machinery",
+   "It applies only to policies issued on reinstatement value basis",
+   "It operates only on the renewal date of the policy"
   ],
   "a": 0,
-  "e": "AIFT Rule 12(e): escalation applies to all policies, not restricted to RIV; (d) it applies to building, machinery and accessories, not stock; the increase operates daily from inception to the date of loss.",
+  "e": "AIFT Rule 12(e): escalation applies to all policies, not restricted to RIV; (d) it applies to building, machinery and accessories, not stock; the increase operates daily from inception to the date of loss. Full answer: It applies to all fire policies on buildings and machinery, not only to reinstatement value policies.",
   "d": "m"
  },
  {
@@ -396,9 +396,9 @@
   "topic": "Design defect",
   "t": "Under a basic CAR policy (no design-defect add-on), a column cast with defective concrete fails and brings down the floor slab and roof it supported. The insurer is liable for",
   "o": [
-   "The entire loss including the defective concrete",
-   "Nothing, since the whole loss flows from a defect",
-   "The floor slab and roof only",
+   "The entire loss including the cost of the defective concrete",
+   "Nothing, since the whole loss flows from a defect in material",
+   "The floor slab and roof only, excluding the column entirely",
    "The floor slab and roof, and the column except the cost of the defective concrete itself"
   ],
   "a": 3,
@@ -411,7 +411,7 @@
   "t": "Under the premium adjustment clause of an EAR policy, the sum insured is adjusted at expiry for:",
   "o": [
    "Changes in the prime cost of materials",
-   "Actual freight, handling charges, customs duty and construction/erection cost",
+   "Actual freight",
    "Exchange rate changes only",
    "Consultants' fees"
   ],
@@ -438,13 +438,13 @@
   "topic": "Perils",
   "t": "Under SFSP, loss or damage due to earthquake is",
   "o": [
-   "A general exclusion, insurable as an add-on cover",
+   "A general exclusion",
    "Covered under Subsidence",
    "Covered under STFI",
    "An insured peril"
   ],
   "a": 0,
-  "e": "EQ, volcanic eruption and other convulsions of nature are excluded; the Earthquake (Fire and Shock) add-on covers them, with a 72-hour single-event clause.",
+  "e": "EQ, volcanic eruption and other convulsions of nature are excluded; the Earthquake (Fire and Shock) add-on covers them, with a 72-hour single-event clause. Full answer: A general exclusion, insurable as an add-on cover.",
   "d": "e"
  },
  {
@@ -494,10 +494,10 @@
   "topic": "Add-ons",
   "t": "The 'continuity of cover' extension is required when:",
   "o": [
-   "The policy is renewed",
+   "The policy is renewed for a further project period",
    "Testing of completed sections is integrated with ongoing construction so cover should not cease for sections tested early",
-   "Two insurers share the risk",
-   "The contractor changes"
+   "Two insurers share the risk on a co-insurance basis",
+   "The contractor is changed during the currency of the policy"
   ],
   "a": 1,
   "e": "Correct answer: Testing of completed sections is integrated with ongoing construction so cover should not cease for sections tested early. Without it, parts taken over or put to use drop out of cover.",
@@ -579,12 +579,12 @@
   "t": "The adjustment clause in a FLOP policy:",
   "o": [
    "Adjusts the premium at expiry",
-   "Allows rate of GP, annual turnover and standard turnover to be adjusted for trends and circumstances affecting the business",
+   "Allows rate of GP",
    "Adjusts the sum insured after a loss",
    "Changes the indemnity period"
   ],
   "a": 1,
-  "e": "The 'other circumstances clause' adjusts the figures so that they represent as nearly as possible what would have been obtained had the damage not occurred.",
+  "e": "The 'other circumstances clause' adjusts the figures so that they represent as nearly as possible what would have been obtained had the damage not occurred. Full answer: Allows rate of GP, annual turnover and standard turnover to be adjusted for trends and circumstances affecting the business.",
   "d": "m"
  },
  {
@@ -622,8 +622,8 @@
   "o": [
    "5% of the claim amount subject to a minimum of ₹50,000",
    "5% of the claim amount subject to a minimum of ₹10,000",
-   "5% of the claim subject to a minimum of ₹25,000",
-   "₹5,000 flat"
+   "5% of the claim amount subject to a minimum of ₹25,000",
+   "₹5,000 flat for every claim under the policy"
   ],
   "a": 0,
   "e": "Circular on minimum deductibles: floater and floater declaration stock policies carry 5% of claim subject to a minimum of ₹50,000.",
@@ -664,11 +664,11 @@
   "o": [
    "Penalties for delayed delivery to customers",
    "Cost of repairing the broken-down machine",
-   "Loss of net profit, insured standing charges and increased cost of working",
+   "Loss of net profit",
    "Loss of turnover during the indemnity period"
   ],
   "a": 2,
-  "e": "MLOP follows the Fire LOP pattern — net profit, insured standing charges and ICOW — consequent upon a breakdown admissible under the MBD/BPP policy.",
+  "e": "MLOP follows the Fire LOP pattern — net profit, insured standing charges and ICOW — consequent upon a breakdown admissible under the MBD/BPP policy. Full answer: Loss of net profit, insured standing charges and increased cost of working.",
   "d": "e"
  },
  {
@@ -677,12 +677,12 @@
   "t": "Lightning strikes a factory; the transformer is damaged by the electrical surge and the adjoining store catches fire. The claims fall under:",
   "o": [
    "Both under the fire policy",
-   "Transformer under MBD; the store's fire damage under SFSP",
+   "Transformer under MBD",
    "Both under MBD",
    "Transformer under EEI"
   ],
   "a": 1,
-  "e": "The fire policy's electrical clause excludes the machine affected by lightning-caused electrical damage; resultant fire damage to other property is covered.",
+  "e": "The fire policy's electrical clause excludes the machine affected by lightning-caused electrical damage; resultant fire damage to other property is covered. Full answer: Transformer under MBD; the store's fire damage under SFSP.",
   "d": "m"
  },
  {
