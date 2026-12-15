@@ -369,7 +369,17 @@
    ],
    "mocks": 26,
    "updated": "2026-12-14",
-   "version": 4
+   "version": 4,
+   "notes": [
+    {
+     "title": "Motor notes (PDF)",
+     "file": "BimaPrep_Notes_Motor_Promotion_Exam.pdf"
+    },
+    {
+     "title": "CPA 2019 & MV Act s.147 notes",
+     "file": "BimaPrep_Notes_CPA2019_MVAct_s147.pdf"
+    }
+   ]
   },
   {
    "id": "PEFIRE",
@@ -382,7 +392,13 @@
    "mocks": 16,
    "also_in": "pe_all",
    "updated": "2026-12-15",
-   "version": 4
+   "version": 4,
+   "notes": [
+    {
+     "title": "Fire & Engineering notes (PDF)",
+     "file": "BimaPrep_Notes_FireEngg_Promotion_Exam.pdf"
+    }
+   ]
   },
   {
    "id": "PERI",
@@ -395,7 +411,13 @@
    "also_in": "pe_all",
    "mocks": 12,
    "updated": "2026-12-14",
-   "version": 4
+   "version": 4,
+   "notes": [
+    {
+     "title": "Reinsurance notes (PDF)",
+     "file": "BimaPrep_Notes_Reinsurance_Promotion_Exam.pdf"
+    }
+   ]
   },
   {
    "id": "PEMARINE",
@@ -408,7 +430,13 @@
    "mocks": 20,
    "also_in": "pe_all",
    "updated": "2026-12-15",
-   "version": 4
+   "version": 4,
+   "notes": [
+    {
+     "title": "Marine & Aviation notes (PDF)",
+     "file": "BimaPrep_Notes_Marine_Aviation_Promotion_Exam.pdf"
+    }
+   ]
   },
   {
    "id": "PEACC",
@@ -421,7 +449,13 @@
    "also_in": "pe_all",
    "updated": "2026-12-14",
    "version": 4,
-   "mocks": 12
+   "mocks": 12,
+   "notes": [
+    {
+     "title": "Finance notes (PDF)",
+     "file": "BimaPrep_Notes_Finance_Promotion_Exam.pdf"
+    }
+   ]
   },
   {
    "id": "PELEGAL",
@@ -434,7 +468,13 @@
    "also_in": "pe_all",
    "updated": "2026-12-14",
    "version": 4,
-   "mocks": 15
+   "mocks": 15,
+   "notes": [
+    {
+     "title": "HR notes (PDF)",
+     "file": "BimaPrep_Notes_HR_Promotion_Exam.pdf"
+    }
+   ]
   },
   {
    "id": "PEMISC",
@@ -445,9 +485,15 @@
    "price": 499,
    "ready": true,
    "also_in": "pe_all",
-   "mocks": 11,
+   "mocks": 12,
    "updated": "2026-12-15",
-   "version": 4
+   "version": 5,
+   "notes": [
+    {
+     "title": "Misc & Health notes (PDF)",
+     "file": "BimaPrep_Notes_Misc_Health_Promotion_Exam.pdf"
+    }
+   ]
   }
  ]
 }
