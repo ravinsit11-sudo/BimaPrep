@@ -1,454 +1,48 @@
 [
  {
   "n": 1,
-  "topic": "Special contingency",
-  "t": "A special contingency policy is issued when:",
+  "topic": "Match",
+  "t": "Match the PA feature with its figure: (A) TTD maximum (B) Education fund child age (C) Group discount minimum size (D) Risk groups — (1) 3 (2) 104 weeks (3) more than 100 persons (4) 25 years",
   "o": [
-   "The insured wants a policy at a special rate",
-   "The coverage required is not available under any standard product, so a tailor-made policy is drafted",
-   "Only for government bodies",
-   "Only for exhibitions"
+   "A-2, B-4, C-3, D-1",
+   "A-4, B-2, C-3, D-1",
+   "A-2, B-3, C-4, D-1",
+   "A-2, B-4, C-1, D-3"
   ],
-  "a": 1,
-  "e": "\"Tailor-made\" means designed for a particular need – an exhibition, a sporting event, cash prizes, a film shoot. The insurer drafts terms from the first principles of the nearest standard cover. Overloading or strain, and losses that the standard products would exclude, remain excluded unless specifically agreed.",
+  "a": 0,
+  "e": "Correct answer: A-2, B-4, C-3, D-1. PA standard features.",
   "d": "m"
  },
  {
   "n": 2,
-  "topic": "Types of health policy",
-  "t": "A critical illness policy that pays ₹10 lakh on diagnosis of cancer irrespective of the treatment cost is an example of:",
+  "topic": "Master Circular – framework",
+  "t": "The IRDAI Master Circular on Health Insurance Business (2024) is best described as:",
   "o": [
-   "Indemnity cover",
-   "Benefit cover",
-   "Top-up cover",
-   "Group floater cover"
+   "A new Act of Parliament governing health insurance",
+   "A single consolidated circular that repealed 55 earlier circulars and brings all key policyholder entitlements into one document",
+   "A tariff fixing health insurance premium rates",
+   "A circular applicable only to standalone health insurers"
   ],
   "a": 1,
-  "e": "The payment is a pre-agreed lump sum triggered by an event, not a reimbursement of bills – that is the hallmark of a benefit policy. Because nothing is being \"made good\", the principle of indemnity (and therefore contribution between insurers) does not apply, and a person can hold several benefit policies and claim under each.",
+  "e": "The Master Circular is a consolidation exercise by the regulator, not a law passed by Parliament. It repealed 55 earlier circulars so that insurers and policyholders can find every entitlement (free look, grace period, portability, moratorium, claim timelines) in one place. It applies to all insurers writing health business, and it does not fix premium rates – pricing stays with the insurer's actuary.",
   "d": "e"
  },
  {
   "n": 3,
-  "topic": "TPA – choice",
-  "t": "Where an insurer has engaged more than one TPA for a product, the policyholder:",
+  "topic": "Liability insurance",
+  "t": "A Product Recall Policy would not normally cover",
   "o": [
-   "Has no say in TPA selection",
-   "May choose a TPA at the point of sale from those engaged by the insurer, and may change it at renewal",
-   "May change the TPA at any time mid-term",
-   "Must use the TPA nearest to the hospital"
+   "Product performance Guarantee",
+   "Cost of bringing back the defective product by Manufacturer",
+   "Cost of advertisement to public – providing information about defective product",
+   "None of above"
   ],
-  "a": 1,
-  "e": "Choice of TPA is a policyholder right since the 2020 TPA Regulations. The insurer must list the TPAs at the point of sale; the policyholder chooses, and can switch only at renewal. If the policyholder does not choose, the insurer allots one; if only one TPA is engaged, no option need be offered; if a TPA's services are terminated mid-term, an alternative must be offered.",
+  "a": 0,
+  "e": "Correct answer: Product performance Guarantee. Product recall policies do not cover performance guarantee of the product.",
   "d": "m"
  },
  {
   "n": 4,
-  "topic": "Misc insurance – basics",
-  "t": "Arbitration Clause can be considered in which of the following circumstances",
-  "o": [
-   "Claim is not admissible",
-   "Claim is repudiated for breach of policy condition",
-   "Claim is admissible, but amount of claim is disputed by the Insured",
-   "In none of the above cases"
-  ],
-  "a": 2,
-  "e": "Arbitration applies only to disputes on the quantum where liability is admitted; a repudiation of liability goes to the courts/ombudsman, not arbitration.",
-  "d": "m"
- },
- {
-  "n": 5,
-  "topic": "PA – group discount",
-  "t": "Under a group PA policy, group discount is normally allowed when the group size is:",
-  "o": [
-   "More than 10 persons",
-   "More than 100 persons",
-   "More than 500 persons",
-   "More than 1,000 persons"
-  ],
-  "a": 1,
-  "e": "Group PA covers employees or members of an association under one policy. Economies in administration justify a group discount, conventionally once the group exceeds 100 persons, rising in slabs with size. An \"on-duty only\" cover can be issued at a reduced rate, and death may be excluded where a group life policy already exists.",
-  "d": "m"
- },
- {
-  "n": 6,
-  "topic": "CPA 2019 – Product liability",
-  "t": "A manufacturer gave an express warranty that its water purifier removes all bacteria. It fails to do so and a buyer falls ill. The manufacturer proves it was neither negligent nor fraudulent in making the warranty. Under the 2019 Act the manufacturer:",
-  "o": [
-   "Remains liable in the product liability action despite proving absence of negligence or fraud",
-   "Is liable only if the seller is also found negligent",
-   "Is liable only to refund the price",
-   "Escapes liability, having proved absence of negligence"
-  ],
-  "a": 0,
-  "e": "The Act makes manufacturers liable in a product liability action even where they prove they were not negligent or fraudulent in making the express warranty, placing a higher burden on manufacturers than on sellers or service providers.",
-  "d": "t"
- },
- {
-  "n": 7,
-  "topic": "Customisation",
-  "t": "Can an insurer allow a customer to customise a health product by choosing add-ons or riders according to their medical condition or needs?",
-  "o": [
-   "No – products must be sold as filed without any flexibility",
-   "Yes – the Master Circular encourages customisation and choice of products, add-ons and riders to suit the customer's needs",
-   "Only for group policies",
-   "Only with IRDAI's prior approval for each policy"
-  ],
-  "a": 1,
-  "e": "Flexibility is a stated objective of the Master Circular. Insurers are expected to offer a range of products, add-ons and riders so that a customer can build cover that fits their age, conditions and budget. Customisation does not defeat customer service; it is a form of it.",
-  "d": "m"
- },
- {
-  "n": 8,
-  "topic": "Public liability – risk groups",
-  "t": "Public liability (industrial and non-industrial) policies classify risks into:",
-  "o": [
-   "2 risk groups",
-   "3 risk groups",
-   "4 risk groups",
-   "6 risk groups"
-  ],
-  "a": 1,
-  "e": "Risk Group I covers low-hazard occupancies (offices, schools, hotels), Group II medium (manufacturing of non-hazardous goods), and Group III high hazard (chemicals, explosives, petroleum). Premium depends on the risk group, the limit of indemnity, the AOA:AOY ratio and turnover.",
-  "d": "e"
- },
- {
-  "n": 9,
-  "topic": "Match",
-  "t": "Match the statute: (A) Employees' Compensation Act (B) Public Liability Insurance Act (C) Fatal Accidents Act (D) Consumer Protection Act — (1) 1991 (2) 1923 (3) 2019 (4) 1855",
-  "o": [
-   "A-2, B-1, C-4, D-3",
-   "A-1, B-2, C-4, D-3",
-   "A-2, B-4, C-1, D-3",
-   "A-2, B-1, C-3, D-4"
-  ],
-  "a": 0,
-  "e": "Correct answer: A-2, B-1, C-4, D-3. Years of the Acts relevant to miscellaneous insurance.",
-  "d": "m"
- },
- {
-  "n": 10,
-  "topic": "Product liability – North America",
-  "t": "The North American jurisdiction extension in a liability policy:",
-  "o": [
-   "Prohibits any payment of awards made under US or Canadian law",
-   "Extends the policy to indemnify judgments or awards made in courts operating under the laws of the USA or Canada, at substantial extra premium",
-   "Covers products sold only in India",
-   "Is automatic and free"
-  ],
-  "a": 1,
-  "e": "Standard liability policies exclude claims brought in US or Canadian jurisdictions because of punitive damages and high defence costs. Exporters to those markets buy the extension, with higher premium and often a higher deductible. \"Worldwide excluding USA/Canada\" is the default territory wording.",
-  "d": "m"
- },
- {
-  "n": 11,
-  "topic": "CPA 2019 – Consumer definition",
-  "t": "Under Section 2(7)(i), a person who uses goods with the approval of the buyer, without having paid for them, is:",
-  "o": [
-   "A consumer only if the goods are under warranty",
-   "Excluded from the definition of consumer",
-   "Included as a consumer, being a user of the goods with the buyer's approval",
-   "A consumer only if a minor"
-  ],
-  "a": 2,
-  "e": "The definition includes any user of goods other than the buyer when such use is made with the approval of the buyer, so family members using a purchased appliance are consumers.",
-  "d": "m"
- },
- {
-  "n": 12,
-  "topic": "Personal accident",
-  "t": "For which of the following full capital sum insured is not payable under Personal accident Policy.",
-  "o": [
-   "Permanent Total Disablement",
-   "Permanent partial disablement",
-   "Loss of Two Limbs.",
-   "Loss of one limb & one Eye"
-  ],
-  "a": 1,
-  "e": "Permanent partial disablement pays a percentage of the capital sum insured; PTD, loss of two limbs or one limb and one eye pay 100%.",
-  "d": "m"
- },
- {
-  "n": 13,
-  "topic": "Money insurance",
-  "t": "Staging a Robbery on the way by the cash carrying employee or raising a false alarm of snatching the cash is covered under the :",
-  "o": [
-   "Money Policy without any add on covers",
-   "Cannot be covered under the money Insurance Policy",
-   "Can be covered under Money Insurance Policy under ‘Infidelity Extension” with extra premium",
-   "Can be covered without any extra premium"
-  ],
-  "a": 2,
-  "e": "Staging a robbery by the employee is infidelity; the standard policy covers infidelity only if discovered within 48 hours – the infidelity extension at extra premium widens it.",
-  "d": "m"
- },
- {
-  "n": 14,
-  "topic": "CPA 2019 – Consumer definition",
-  "t": "Under which provision of the Consumer Protection Act, 2019 is the term 'consumer' defined?",
-  "o": [
-   "Section 2(47)",
-   "Section 34",
-   "Section 2(1)",
-   "Section 2(7)"
-  ],
-  "a": 3,
-  "e": "Section 2(7) defines a consumer as a person who buys goods or hires/avails services for consideration, paid, promised or under deferred payment. Section 34 deals with District Commission jurisdiction.",
-  "d": "m"
- },
- {
-  "n": 15,
-  "topic": "Jewellers' block – angadia",
-  "t": "In the jewellers' trade, the person who carries accompanied jewellery from one place to another is known as:",
-  "o": [
-   "Jangad",
-   "Angadia",
-   "Aadhti",
-   "Bicholia"
-  ],
-  "a": 1,
-  "e": "Angadias are the trusted couriers who physically carry parcels of diamonds and jewellery between dealers and cities; Section II of the jewellers' block policy covers property in their custody. \"Jangad\" is the memo on which goods are sent on approval, and \"bicholia\" is a broker.",
-  "d": "t"
- },
- {
-  "n": 16,
-  "topic": "Portability",
-  "t": "In portability, the existing insurer must furnish the policyholder's underwriting and claims information to the acquiring insurer through the IIB portal within:",
-  "o": [
-   "24 hours",
-   "48 hours",
-   "72 hours",
-   "7 days"
-  ],
-  "a": 2,
-  "e": "Data flows through the Insurance Information Bureau portal, and the existing insurer has 72 hours to supply it. The acquiring insurer must then decide and communicate within 5 days of receiving the information. Remember the pair \"72 hours / 5 days\" – it is a frequent examination question.",
-  "d": "m"
- },
- {
-  "n": 17,
-  "topic": "Misc covers – mixed",
-  "t": "Which of the following rules is not applicable to air travel insurance",
-  "o": [
-   "Duration of coverage is limited to period from embarking to disembarking of the passenger",
-   "Flight coupons are normally purchased by the policy holder at the airport",
-   "Maximum limit of compensation in case of Death / PTD is Rs. 12 lacs if Individual is of 12 years of age and above",
-   "Maximum limit of compensation in case of Death / PTD is Rs. 7.50 lacs if Individual is of 12 years of age and above"
-  ],
-  "a": 2,
-  "e": "Air travel coupon insurance runs from embarking to disembarking and coupons are bought at the airport; the limit stated as Rs 12 lakh is not a rule of the scheme (the scheme limit for persons of 12 years and above is Rs 7.5 lakh).",
-  "d": "m"
- },
- {
-  "n": 18,
-  "topic": "Numeric",
-  "t": "The minimum total sum insured for issuing a first-loss burglary policy is:",
-  "o": [
-   "Rs 10 lakh",
-   "Rs 25 lakh",
-   "Rs 50 lakh",
-   "Rs 1 crore"
-  ],
-  "a": 1,
-  "e": "Correct answer: Rs 25 lakh. The insured selects a first-loss percentage of the total value.",
-  "d": "m"
- },
- {
-  "n": 19,
-  "topic": "Rural & social covers",
-  "t": "Rasta Apatti Kavach ( Road Satefy Insurance ) is a combination of",
-  "o": [
-   "JPA and Hospitalization due to road accident..",
-   "P.A. and Mediclaim",
-   "Public Liability and Personal Accident",
-   "None of the above"
-  ],
-  "a": 1,
-  "e": "Correct answer: P.A. and Mediclaim. Rasta Apatti Kavach combines PA and hospitalisation (mediclaim) for road accident victims.",
-  "d": "m"
- },
- {
-  "n": 20,
-  "topic": "Liability insurance",
-  "t": "Assertion (A): Under a claims-made liability policy an accident occurring before the retroactive date is not covered even if the claim is made during the policy period.\nReason (R): The retroactive date marks the start of the continuous period of insurance.",
-  "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
-  ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"Under a claims-made liability policy an accident occurring before the retroactive date is not covered even if the claim is made during the policy period.\" – true; \"The retroactive date marks the start of the continuous period of insurance.\" – true.",
-  "d": "m"
- },
- {
-  "n": 21,
-  "topic": "Misc covers – mixed",
-  "t": "The loss under the Banker’s Blanket Policy is admissible caused by:",
-  "o": [
-   "Employees of the Bank Only",
-   "By public only",
-   "Both by Employees of the bank & by Public",
-   "None of the above"
-  ],
-  "a": 2,
-  "e": "Correct answer: Both by Employees of the bank & by Public. Bankers' blanket covers losses by both employees (infidelity) and by the public (robbery, forgery).",
-  "d": "m"
- },
- {
-  "n": 22,
-  "topic": "Match",
-  "t": "Match the term: (A) Angadia (B) Retroactive date (C) Pair and set (D) Key clause — (1) burglary – duplicate key without force (2) all-risks – loss of one of a pair (3) jewellery carrier in transit (4) claims-made liability",
-  "o": [
-   "A-3, B-4, C-2, D-1",
-   "A-4, B-3, C-2, D-1",
-   "A-3, B-2, C-4, D-1",
-   "A-3, B-4, C-1, D-2"
-  ],
-  "a": 0,
-  "e": "Correct answer: A-3, B-4, C-2, D-1. Vocabulary of miscellaneous insurance.",
-  "d": "m"
- },
- {
-  "n": 23,
-  "topic": "Co-payment – numerical",
-  "t": "Sum insured ₹1 lakh. Bill ₹1.25 lakh. Non-payable items ₹25,000. Co-payment 10%. Payable amount:",
-  "o": [
-   "₹1,00,000",
-   "₹90,000",
-   "₹1,12,500",
-   "₹75,000"
-  ],
-  "a": 1,
-  "e": "₹1,25,000 – ₹25,000 = ₹1,00,000 admissible; 10% co-pay = ₹10,000; payable ₹90,000. Here the result is within the sum insured, so no capping is needed. Candidates sometimes apply co-pay before removing non-payables – always deduct non-payables first, because co-pay is a share of the admissible amount.",
-  "d": "m"
- },
- {
-  "n": 24,
-  "topic": "Public Liability Insurance Act 1991",
-  "t": "Under the Public Liability Insurance Act, 1991 the insurer's maximum liability for relief arising from a single accident is:",
-  "o": [
-   "₹5 crore",
-   "₹15 crore",
-   "₹50 crore",
-   "Unlimited"
-  ],
-  "a": 0,
-  "e": "The PLI Rules cap the insurer's liability at ₹5 crore per accident and ₹15 crore in aggregate for the policy year; relief beyond that comes from the Environmental Relief Fund.",
-  "d": "m"
- },
- {
-  "n": 25,
-  "topic": "Liability insurance",
-  "t": "Under Public Liability ( Indl./non-indl.) policy “PREMISES” include pipelines running outside the premises for discharge of treated effluents / wastes at a disposal point situated within a distance of :",
-  "o": [
-   "Half Kilometer",
-   "One Kilometre",
-   "Five Kilometre",
-   "None of the above"
-  ],
-  "a": 1,
-  "e": "Correct answer: One Kilometre. Premises include effluent pipelines up to a disposal point within 1 km of the premises.",
-  "d": "m"
- },
- {
-  "n": 26,
-  "topic": "CPA 2019 – Unfair trade practice",
-  "t": "Which of the following was newly brought within 'unfair trade practice' by the 2019 Act?",
-  "o": [
-   "Giving a warranty",
-   "Charging above MRP",
-   "Disclosure of a consumer's personal information given in confidence, unless permitted by law",
-   "Issuing a receipt"
-  ],
-  "a": 2,
-  "e": "The 2019 Act's broad definition of unfair trade practice specifically includes sharing personal information given by the consumer in confidence, unless such disclosure is made under any other law.",
-  "d": "m"
- },
- {
-  "n": 27,
-  "topic": "Fidelity guarantee",
-  "t": "Custom & Excise bonds are issued under Fidelity Guarantee to protect",
-  "o": [
-   "Interest of Importer",
-   "Interest of Manufacturer",
-   "Interest of Financer",
-   "Interest of Govt. Exchequer."
-  ],
-  "a": 3,
-  "e": "Correct answer: Interest of Govt. Exchequer. Customs and excise bonds guarantee payment of duty to the Government – protecting the exchequer.",
-  "d": "m"
- },
- {
-  "n": 28,
-  "topic": "Misc covers – mixed",
-  "t": "Neon Sign Policy does not cover which of the following risks",
-  "o": [
-   "Storm & Cyclone",
-   "Riot & Strike",
-   "Malicious damage",
-   "Damage to Tubes unless Glass is fractured"
-  ],
-  "a": 3,
-  "e": "Neon sign policy excludes damage to tubes unless the glass is fractured (and weathering, wear and tear); storm, RSMD are covered.",
-  "d": "m"
- },
- {
-  "n": 29,
-  "topic": "Statement",
-  "t": "Fidelity guarantee: (I) covers direct pecuniary loss from fraud or dishonesty of employees; (II) the sum insured reduces by the claim paid; (III) court bonds are a variant; (IV) personal bonds for private individuals are written. Which are correct?",
-  "o": [
-   "I, II and III",
-   "All four",
-   "I and II",
-   "II, III and IV"
-  ],
-  "a": 0,
-  "e": "Correct answer: I, II and III. Personal bonds are not covered.",
-  "d": "m"
- },
- {
-  "n": 30,
-  "topic": "CPA 2019 – jurisdiction basis",
-  "t": "Under the 2019 Act, a consumer complaint can be filed at the Commission within whose jurisdiction:",
-  "o": [
-   "Only the seller's registered office is located",
-   "The complainant resides or personally works for gain, besides where the opposite party carries on business or the cause of action arose",
-   "Only the place of purchase",
-   "The Supreme Court directs"
-  ],
-  "a": 1,
-  "e": "The 1986 Act forced consumers to the seller's place of business. The 2019 Act adds the complainant's own residence or workplace, and allows electronic filing and hearing by video conference – removing the geographical hurdle that discouraged small complaints.",
-  "d": "m"
- },
- {
-  "n": 31,
-  "topic": "Liability insurance",
-  "t": "After a claim the status of the Limit of Indemnity under Liability Policies will be",
-  "o": [
-   "Reduced the AOY limit to the extent of Claim paid & no reinstatement of SI is allowed",
-   "The AOY limit can be reinstated after deducting reinstatement premium",
-   "The AOY limit is fixed and cannot be reduced after a claim payment.",
-   "None of the above"
-  ],
-  "a": 0,
-  "e": "As per the answer key, the AOY limit stands reduced by the claim paid and no reinstatement of the limit is allowed during the policy period.",
-  "d": "m"
- },
- {
-  "n": 32,
-  "topic": "Public liability – claim series",
-  "t": "A \"claim series\" clause provides that:",
-  "o": [
-   "Claims are numbered in series",
-   "All claims arising from one originating cause or accident are treated as a single claim, falling under one AOA limit and one excess",
-   "Every claimant has a separate AOA limit",
-   "Claims are paid in order of receipt"
-  ],
-  "a": 1,
-  "e": "A gas leak may injure 200 people. The claim-series clause aggregates all claims flowing from the same cause into one \"accident\" for the AOA limit, which protects the insurer from paying the AOA limit 200 times, and applies a single deductible. The date of the first claim fixes the policy that responds.",
-  "d": "t"
- },
- {
-  "n": 33,
   "topic": "Public Liability Insurance Act 1991",
   "t": "The Public Liability Insurance Act, 1991 imposes on the owner handling a hazardous substance a liability that is:",
   "o": [
@@ -462,63 +56,147 @@
   "d": "m"
  },
  {
-  "n": 34,
-  "topic": "Misc covers – mixed",
-  "t": "Under which of the policy risk of Larceny is covered",
+  "n": 5,
+  "topic": "Proportionate deduction",
+  "t": "If an insured occupies a room costlier than the eligible category, the proportionate deduction applies to:",
   "o": [
-   "Burglary",
-   "Householders",
-   "Shopkeepers",
-   "Office Umbrella"
+   "All expenses including medicines and implants",
+   "Associated medical expenses only – it cannot be applied to pharmacy, consumables, implants and diagnostics",
+   "Room rent only",
+   "Nothing – proportionate deduction is prohibited"
   ],
   "a": 1,
-  "e": "Larceny (theft without forcible entry) is covered under the householders' package (contents section covers burglary including larceny); the business-premises burglary policy requires forcible entry.",
+  "e": "Proportionate deduction reduces \"associated medical expenses\" (surgeon fee, OT charges, nursing) in the ratio of eligible room rent to actual room rent. The standardisation rules exempt items whose price does not change with the room – medicines, consumables, implants and diagnostics. And it may be applied only where the hospital actually follows differential billing by room category.",
   "d": "m"
  },
  {
-  "n": 35,
-  "topic": "Convalescence benefit",
-  "t": "A convalescence benefit under a health policy is:",
+  "n": 6,
+  "topic": "Health – TPA",
+  "t": "Assertion (A): A TPA cannot repudiate a claim.\nReason (R): The insurer alone decides admissibility; the TPA only processes and recommends.",
   "o": [
-   "Reimbursement of physiotherapy bills",
-   "A lump-sum cash payment pre-defined in the schedule when the insured's hospital stay exceeds a stated number of days",
-   "An extension of the policy period",
-   "Payment for a recuperation holiday"
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
   ],
-  "a": 1,
-  "e": "Prolonged hospitalisation brings costs that bills do not capture – lost income, attendant expenses. The convalescence benefit meets this with a fixed lump sum once the stay crosses the threshold (for example 10 days). Being a fixed sum, it is a benefit, not an indemnity.",
+  "a": 0,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"A TPA cannot repudiate a claim.\" – true; \"The insurer alone decides admissibility; the TPA only processes and recommends.\" – true.",
   "d": "m"
  },
  {
-  "n": 36,
-  "topic": "Shopkeepers' – loss of profit",
-  "t": "The loss-of-profit section in a shopkeepers' package policy pays:",
+  "n": 7,
+  "topic": "Rural & social covers",
+  "t": "For duck Insurance ( age limit 6 months to 2 years) the Minimum No. of ducks required are",
   "o": [
-   "Any fall in sales",
-   "Loss of gross profit due to interruption of the business following damage by an insured peril, usually for a short indemnity period",
-   "Theft of profit by employees",
-   "Market losses"
+   "50",
+   "500",
+   "100",
+   "None of the above"
   ],
-  "a": 1,
-  "e": "Like fire consequential loss but in miniature, the section compensates the shopkeeper for lost gross profit while the shop is closed for repairs after a fire or burglary. Indemnity periods are short (for example three months) and the sum insured is a fixed amount rather than annual gross profit.",
+  "a": 0,
+  "e": "Correct answer: 50. Minimum 100 ducks (age 6 months to 2 years) for duck insurance.",
+  "d": "m"
+ },
+ {
+  "n": 8,
+  "topic": "Co-payment – numerical",
+  "t": "Sum insured ₹1 lakh. Bill ₹1.50 lakh. Non-payable items ₹20,000. Co-payment 10%. The amount payable is:",
+  "o": [
+   "₹1,17,000",
+   "₹1,30,000",
+   "₹1,00,000",
+   "₹90,000"
+  ],
+  "a": 2,
+  "e": "Work in order: bill ₹1,50,000 less non-payables ₹20,000 = ₹1,30,000 admissible; less 10% co-pay ₹13,000 = ₹1,17,000. But the policy can never pay more than the sum insured, so the payment is capped at ₹1,00,000. The rule of thumb: claimed amount – hospital discount – deductions (non-payables, proportionate deduction) – co-payment, then cap at sum insured.",
   "d": "t"
  },
  {
-  "n": 37,
-  "topic": "Employees' Compensation",
-  "t": "What is the maximum wages to be considered while calculating compensation under Employees’ Compensation Policy",
+  "n": 9,
+  "topic": "Misc covers – mixed",
+  "t": "The Following perils are excluded from the Plate Glass Policy except",
   "o": [
-   "Rs.5000 per month",
-   "Rs.8000 per month",
-   "Rs.15000 per month",
-   "Rs.24000 per month"
+   "Fire",
+   "Explosion",
+   "Earthquake",
+   "Accidental breakage of glass"
   ],
-  "a": 2,
-  "e": "Maximum monthly wages for computing compensation under the EC Act is Rs 15,000 (notified 2020; earlier Rs 8,000).",
+  "a": 3,
+  "e": "Plate glass policies cover accidental breakage and exclude fire, explosion, earthquake and other fire-policy perils.",
   "d": "m"
  },
  {
-  "n": 38,
+  "n": 10,
+  "topic": "Personal accident",
+  "t": "Which of the following risk is not covered under Standard PA policy",
+  "o": [
+   "Snake Bite",
+   "Suicide",
+   "Accidental death/ bodily injury",
+   "Accidental death/bodily injury by act of terrorism"
+  ],
+  "a": 1,
+  "e": "Suicide, attempted suicide and intentional self-injury are excluded; snake bite and terrorism injuries are covered as accidents.",
+  "d": "m"
+ },
+ {
+  "n": 11,
+  "topic": "Statement",
+  "t": "Product liability: (I) 7 risk groups; (II) excludes product recall and performance guarantee; (III) covers products after they leave the insured's custody; (IV) North American jurisdiction can be added. Which are correct?",
+  "o": [
+   "All four",
+   "I, II and III",
+   "I and III",
+   "II, III and IV"
+  ],
+  "a": 0,
+  "e": "Correct answer: All four. All four.",
+  "d": "m"
+ },
+ {
+  "n": 12,
+  "topic": "CPA 2019 – Jurisdiction & limitation",
+  "t": "An appeal from the State Commission's order in a consumer complaint lies to the NCDRC under Section 51(1) within:",
+  "o": [
+   "30 days",
+   "45 days",
+   "60 days",
+   "90 days"
+  ],
+  "a": 0,
+  "e": "Section 51(1) provides 30 days for appeal to the NCDRC, with power to condone delay; the 45-day period applies to appeals from the District to the State Commission.",
+  "d": "m"
+ },
+ {
+  "n": 13,
+  "topic": "Negative",
+  "t": "Which policy does NOT have a public liability section?",
+  "o": [
+   "Householders' package",
+   "Shopkeepers' package",
+   "Office umbrella",
+   "Fidelity guarantee"
+  ],
+  "a": 3,
+  "e": "Correct answer: Fidelity guarantee. Fidelity guarantee covers employee dishonesty only.",
+  "d": "m"
+ },
+ {
+  "n": 14,
+  "topic": "Rural – IC-78",
+  "t": "Agricultural pump set insurance is granted on:",
+  "o": [
+   "Any pump",
+   "Centrifugal pump sets (electrical and diesel) used for agricultural purposes only",
+   "Submersible pumps only",
+   "Industrial pumps"
+  ],
+  "a": 1,
+  "e": "Correct answer: Centrifugal pump sets (electrical and diesel) used for agricultural purposes only. Up to 25 HP; farmers' package up to 10 HP.",
+  "d": "m"
+ },
+ {
+  "n": 15,
   "topic": "Liability insurance",
   "t": "Public liability section is available under the following policies except -",
   "o": [
@@ -532,171 +210,493 @@
   "d": "m"
  },
  {
-  "n": 39,
-  "topic": "Burglary",
-  "t": "Which of the following risk is not covered under Burglary (Business Premises) Insurance?",
+  "n": 16,
+  "topic": "Burglary – covered peril",
+  "t": "A burglary (business premises) policy covers loss of property by:",
   "o": [
-   "Forceful and violent entry",
-   "Larceny",
-   "Damage to safe whilst burglary is carried on",
-   "None of above"
+   "Theft without any forcible entry",
+   "Shortage discovered at stock-taking",
+   "Theft following actual forcible and violent entry into or exit from the premises, and hold-up",
+   "Larceny by employees"
+  ],
+  "a": 2,
+  "e": "Burglary insurance requires evidence of force – broken locks, smashed doors or windows – or robbery by violence (hold-up). Simple theft without force (larceny), inventory shortage and employee dishonesty are excluded; the last is the province of fidelity guarantee. Damage to the premises caused by burglars is also covered.",
+  "d": "e"
+ },
+ {
+  "n": 17,
+  "topic": "Rural & social covers",
+  "t": "Under Hut Insurance the limit for Structure and Contents is",
+  "o": [
+   "5000 & 1000.",
+   "4000 & 2000",
+   "30000 & 20000",
+   "None of the above"
+  ],
+  "a": 0,
+  "e": "Correct answer: 5000 & 1000. Hut insurance: structure Rs 5,000 and contents Rs 1,000 (per the question key).",
+  "d": "m"
+ },
+ {
+  "n": 18,
+  "topic": "Liability insurance",
+  "t": "How many Risk Groups are there in Product Liability Policy",
+  "o": [
+   "2",
+   "4",
+   "7",
+   "10"
+  ],
+  "a": 2,
+  "e": "Correct answer: 7. Product liability rating has seven risk groups.",
+  "d": "m"
+ },
+ {
+  "n": 19,
+  "topic": "CPA 2019 – appeal",
+  "t": "An appeal against an order of the District Commission lies to the State Commission within:",
+  "o": [
+   "30 days",
+   "45 days",
+   "60 days",
+   "90 days"
   ],
   "a": 1,
-  "e": "The business-premises burglary policy covers forcible and violent entry/exit and damage to premises and safes; larceny (theft without force) is not covered.",
+  "e": "The first appeal window is 45 days (District to State). Subsequent appeals – State to National and National to Supreme Court – are 30 days. Appeals by the opposite party require pre-deposit of 50% of the amount ordered. Review of one's own order is within 30 days and revision within 90 days.",
+  "d": "t"
+ },
+ {
+  "n": 20,
+  "topic": "All risks",
+  "t": "An \"all risks\" policy on jewellery and valuables covers:",
+  "o": [
+   "Only fire and theft",
+   "Accidental loss or damage from any cause not specifically excluded, worldwide if so agreed",
+   "Only burglary with forcible entry",
+   "Only loss while in a bank locker"
+  ],
+  "a": 1,
+  "e": "\"All risks\" reverses the burden: the insured need show only an accidental loss, and the insurer must then bring it within an exclusion. Excluded are wear and tear, inherent defect, mechanical or electrical breakdown, moth and vermin, breakage of brittle articles unless caused by an accident, and consequential loss. Valuation is normally by jeweller's valuation certificate, and agreed value is possible for paintings and antiques.",
+  "d": "e"
+ },
+ {
+  "n": 21,
+  "topic": "Match",
+  "t": "Match the policy with the feature: (A) Money insurance (B) Fidelity guarantee (C) Burglary first loss (D) Bankers' indemnity — (1) retroactive date (2) 48-hour infidelity discovery (3) minimum total SI Rs 25 lakh (4) 12-month discovery period after employee leaves",
+  "o": [
+   "A-2, B-4, C-3, D-1",
+   "A-4, B-2, C-3, D-1",
+   "A-2, B-3, C-4, D-1",
+   "A-2, B-4, C-1, D-3"
+  ],
+  "a": 0,
+  "e": "Correct answer: A-2, B-4, C-3, D-1. Each policy's distinctive condition.",
   "d": "m"
  },
  {
-  "n": 40,
-  "topic": "Medically necessary treatment",
-  "t": "Which is NOT a requirement for a treatment to be \"medically necessary\"?",
+  "n": 22,
+  "topic": "CPA 2019 – Misleading advertisement",
+  "t": "The 2019 Act fixes liability on endorsers of advertisements primarily because:",
   "o": [
-   "Required for the medical management of the illness or injury",
-   "Prescribed by a medical practitioner",
-   "Conforms to accepted professional standards in India or international practice",
-   "Taken at the most expensive hospital available"
+   "Endorsers are treated as product manufacturers",
+   "Advertising agencies are not legal persons",
+   "Endorsers receive a share of sales revenue",
+   "Consumers have fallen prey to unfair trade practices under the influence of celebrities, so endorsers must exercise due diligence"
   ],
   "a": 3,
-  "e": "Medical necessity has four limbs: required for management of the condition, not exceeding the level of care needed in scope, duration or intensity, prescribed by a medical practitioner, and conforming to professional standards. Cost or choice of hospital is irrelevant to necessity, though it affects reasonable and customary charges.",
+  "e": "The Act expects endorsers to verify the veracity of claims they endorse; absent due diligence they share liability for misleading advertisements.",
+  "d": "e"
+ },
+ {
+  "n": 23,
+  "topic": "Health – tax benefit",
+  "t": "Under the direct-tax law, deduction for health insurance premium paid for self, spouse and dependent children is up to ₹25,000, and for senior-citizen parents an additional:",
+  "o": [
+   "₹25,000",
+   "₹50,000",
+   "₹75,000",
+   "₹1,00,000"
+  ],
+  "a": 1,
+  "e": "The structure is ₹25,000 for the family unit, rising to ₹50,000 where the proposer is a senior citizen, plus ₹50,000 for senior-citizen parents – so a maximum of ₹1,00,000 in a year. The section number changed with the Income-tax Act 2025 (it was section 80D under the 1961 Act), but the limits were retained.",
   "d": "m"
  },
  {
-  "n": 41,
-  "topic": "Personal accident",
-  "t": "Assertion (A): A group PA policy can be issued without the death benefit.\nReason (R): Death risk may be excluded where a group life policy exists for the same group.",
+  "n": 24,
+  "topic": "Free look period",
+  "t": "The free look period available on a health insurance policy with a term of one year or more is:",
+  "o": [
+   "15 days from the date of issue",
+   "30 days from the date of receipt of the policy document",
+   "45 days from the date of proposal",
+   "7 days from the date of receipt of the policy document"
+  ],
+  "a": 1,
+  "e": "Free look lets the policyholder read the terms and walk away if unhappy. The clock starts on receipt of the policy document, not on issue or proposal, because the policyholder can only review what has reached them. It applies to policies with a term of one year or more, and insurers must accept the request whatever the reason given.",
+  "d": "e"
+ },
+ {
+  "n": 25,
+  "topic": "Public Liability Insurance Act 1991",
+  "t": "A chemical unit pays ₹2 lakh premium for its Public Liability Insurance Act policy. Its mandatory contribution to the Environmental Relief Fund is:",
+  "o": [
+   "₹20,000",
+   "₹1 lakh",
+   "₹2 lakh",
+   "₹4 lakh"
+  ],
+  "a": 2,
+  "e": "Section 7A of the PLI Act requires the owner to contribute to the Environmental Relief Fund an amount equal to the premium paid, collected by the insurer along with the premium.",
+  "d": "m"
+ },
+ {
+  "n": 26,
+  "topic": "Rural & social covers",
+  "t": "Assertion (A): Cattle insurance requires a pedigree certificate for every animal.\nReason (R): Identification of insured cattle is by ear tag.",
   "o": [
    "Both A and R are true and R is the correct explanation of A",
    "Both A and R are true but R is not the correct explanation of A",
    "A is true but R is false",
    "A is false but R is true"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and R explains A. In short: \"A group PA policy can be issued without the death benefit.\" – true; \"Death risk may be excluded where a group life policy exists for the same group.\" – true.",
+  "a": 3,
+  "e": "The assertion is wrong; the reason states the correct legal position. A is false – pedigree is for dogs and bloodstock; R is true. In short: \"Cattle insurance requires a pedigree certificate for every animal.\" – false; \"Identification of insured cattle is by ear tag.\" – true.",
   "d": "m"
  },
  {
-  "n": 42,
-  "topic": "CPA 2019 – Jurisdiction & limitation",
-  "t": "A complaint alleging an unfair contract where the consideration paid is ₹12 crore lies before the:",
+  "n": 27,
+  "topic": "Case",
+  "t": "A chemical factory's PLI Act policy has AOA Rs 5 crore. A gas leak injures 300 villagers. Relief is paid on:",
   "o": [
-   "District Commission",
-   "State Commission",
-   "NCDRC under Section 58(1)(a)(ii)",
-   "Supreme Court"
+   "Proof of negligence",
+   "No-fault basis as per the schedule, awarded by the District Collector",
+   "Court award only",
+   "Insurer's discretion"
+  ],
+  "a": 1,
+  "e": "Correct answer: No-fault basis as per the schedule, awarded by the District Collector. The Act imposes strict (no-fault) liability on the owner.",
+  "d": "m"
+ },
+ {
+  "n": 28,
+  "topic": "Employees' Compensation Act 1923",
+  "t": "A 40-year-old employee (relevant factor 184.17) earning ₹12,000 per month suffers permanent total disablement. Compensation under the Employees' Compensation Act is:",
+  "o": [
+   "₹11,05,020",
+   "₹13,26,024",
+   "₹1,40,000",
+   "₹16,57,530"
+  ],
+  "a": 1,
+  "e": "Permanent total disablement = 60% of monthly wages × relevant factor, or ₹1,40,000, whichever is more. 60% × 12,000 × 184.17 = ₹13,26,024 (wages are below the ₹15,000 cap).",
+  "d": "m"
+ },
+ {
+  "n": 29,
+  "topic": "Case",
+  "t": "An employee insured under an 'on-duty' group PA is injured in a road accident while returning home after office hours. The claim is:",
+  "o": [
+   "Payable",
+   "Not payable – the accident did not arise in the course of employment",
+   "Payable at 50%",
+   "Payable under WC"
+  ],
+  "a": 1,
+  "e": "On-duty cover is restricted to accidents arising out of and in the course of employment; 24-hour cover would pay.",
+  "d": "m"
+ },
+ {
+  "n": 30,
+  "topic": "Burglary – damage to premises",
+  "t": "Damage to the building or safe caused by burglars while committing or attempting burglary is:",
+  "o": [
+   "Excluded",
+   "Covered under the burglary policy, within the sum insured",
+   "Covered only under the fire policy",
+   "Covered only if the building is also insured"
+  ],
+  "a": 1,
+  "e": "The policy pays for the damage done in breaking in – smashed windows, broken locks, damaged safes – provided the insured is responsible for the damage (owner or liable tenant). A broken window is paid including the glass and the frame repair.",
+  "d": "m"
+ },
+ {
+  "n": 31,
+  "topic": "PA – cumulative bonus",
+  "t": "Cumulative bonus under an individual PA policy:",
+  "o": [
+   "Increases the capital sum insured by a percentage for each claim-free renewal, up to a maximum",
+   "Reduces the premium at renewal",
+   "Is not available in PA at all",
+   "Is available only in group PA"
+  ],
+  "a": 0,
+  "e": "The individual PA policy rewards claim-free years by increasing the capital sum insured (commonly 5% per year up to 50%) without extra premium, applicable to death and PTD. Cumulative bonus, education fund and some free extensions are features of the individual policy and are not available in group PA.",
+  "d": "m"
+ },
+ {
+  "n": 32,
+  "topic": "Health – contract",
+  "t": "Where an insured holds two indemnity health policies, under current IRDAI rules:",
+  "o": [
+   "Only the older policy pays",
+   "The policyholder chooses the policy to claim from and the balance is claimed from the other",
+   "Each pays 50%",
+   "The newer policy pays"
+  ],
+  "a": 1,
+  "e": "Correct answer: The policyholder chooses the policy to claim from and the balance is claimed from the other. Fixed-benefit policies (hospital cash) pay independently.",
+  "d": "m"
+ },
+ {
+  "n": 33,
+  "topic": "CPA 2019 – Consumer definition",
+  "t": "Which element is NOT required for a person to be a 'consumer' under Section 2(7)?",
+  "o": [
+   "Consideration paid, promised or partly paid",
+   "Goods bought or services hired/availed",
+   "Use for resale or commercial purpose",
+   "Use with approval, in the case of a beneficiary"
   ],
   "a": 2,
-  "e": "Complaints against unfair contracts where consideration exceeds ₹10 crore are within the NCDRC's original jurisdiction under Section 58(1)(a)(ii).",
+  "e": "Use for resale or commercial purpose is an exclusion, not an ingredient; the definition requires consideration (paid, promised or deferred) for goods bought or services hired, and covers approved users and beneficiaries.",
+  "d": "m"
+ },
+ {
+  "n": 34,
+  "topic": "PL Act – ERF",
+  "t": "Along with the premium for a Public Liability Insurance (Act) policy, the owner must contribute to the Environment Relief Fund an amount:",
+  "o": [
+   "Of ₹25,000 fixed",
+   "Equal to the premium (exclusive of tax), collected by the insurer and remitted to the Fund",
+   "Of 10% of premium",
+   "Of ₹1 lakh"
+  ],
+  "a": 1,
+  "e": "The ERF supplements the insurer's liability. The owner pays an amount equal to the premium as contribution; the insurer collects it with the premium and remits it to the Fund administered by the Central Government. Relief beyond the insurer's limit is met from the Fund.",
+  "d": "m"
+ },
+ {
+  "n": 35,
+  "topic": "Packages – IC-78",
+  "t": "The shopkeepers' package policy in IC-78 is spread over how many sections?",
+  "o": [
+   "7",
+   "9",
+   "11",
+   "13"
+  ],
+  "a": 2,
+  "e": "Correct answer: 11. Including fire, burglary, money, plate glass, neon sign, PA, fidelity, liability and loss of profit.",
+  "d": "m"
+ },
+ {
+  "n": 36,
+  "topic": "Burglary – IC-78",
+  "t": "Under a burglary (private dwellings) policy, the limit on jewellery and valuables is usually:",
+  "o": [
+   "10% of SI",
+   "One-third of the total sum insured",
+   "50% of SI",
+   "No limit"
+  ],
+  "a": 1,
+  "e": "Correct answer: One-third of the total sum insured. Separate all-risks cover is needed for higher values.",
+  "d": "m"
+ },
+ {
+  "n": 37,
+  "topic": "Rural & social covers",
+  "t": "Under Farmer’s Package Policy the following agricultural pump is covered",
+  "o": [
+   "Upto 10 HP",
+   "Upto 50 HP",
+   "Upto 5 HP.",
+   "None of the above"
+  ],
+  "a": 2,
+  "e": "Correct answer: Upto 5 HP. Farmers' package policy covers agricultural pumps up to 10 HP.",
+  "d": "m"
+ },
+ {
+  "n": 38,
+  "topic": "Customer Information Sheet",
+  "t": "The document issued with every health policy that explains its basic features in simple words at one place is the:",
+  "o": [
+   "Prospectus",
+   "Policy wording",
+   "Customer Information Sheet (CIS)",
+   "Proposal form"
+  ],
+  "a": 2,
+  "e": "The CIS is a plain-language summary – sum insured, coverage, exclusions, sub-limits, deductibles, waiting periods, free look, renewal, migration, portability, moratorium, claims procedure and grievance contacts including the Ombudsman. It must be given to every individual policyholder and to every member of a group policy, with acknowledgement obtained, and in the local language on request.",
+  "d": "e"
+ },
+ {
+  "n": 39,
+  "topic": "Statement",
+  "t": "Burglary (business premises) policy: (I) covers loss by forcible and violent entry or exit; (II) covers damage to premises and safes by burglars; (III) covers larceny; (IV) a first-loss basis is available for stocks. Which are correct?",
+  "o": [
+   "I, II and IV",
+   "All four",
+   "I and II",
+   "II, III and IV"
+  ],
+  "a": 0,
+  "e": "Correct answer: I, II and IV. Larceny is not covered under the business-premises burglary policy.",
+  "d": "m"
+ },
+ {
+  "n": 40,
+  "topic": "Misc covers – mixed",
+  "t": "The Basis of Valuation under the Jewellers’ Block Policy is :",
+  "o": [
+   "Insured’s cost Plus 10%",
+   "Insured’s Cost only",
+   "Insured ‘s cost Plus 25%",
+   "None of the above"
+  ],
+  "a": 0,
+  "e": "Basis of valuation under jewellers' block is the insured's cost price (plus an agreed mark-up of 10% in practice).",
+  "d": "m"
+ },
+ {
+  "n": 41,
+  "topic": "PA – carriage of dead body",
+  "t": "The \"carriage of dead body\" benefit under a PA policy pays:",
+  "o": [
+   "Funeral rites",
+   "The cost of transporting the mortal remains from the place of accident to the residence or cremation ground, up to a stated limit, in the event of accidental death",
+   "Ambulance for the injured",
+   "Travel of relatives"
+  ],
+  "a": 1,
+  "e": "This is a free extension in many individual PA policies: a fixed amount (for example 2% of capital sum, up to a limit) towards carriage of the body after accidental death. It is a benefit payable with the death claim and is not available in most group PA policies.",
+  "d": "e"
+ },
+ {
+  "n": 42,
+  "topic": "CPA 2019 – Consumer definition",
+  "t": "The Explanation to Section 2(7) relating to 'commercial purpose' applies to:",
+  "o": [
+   "Goods bought and used exclusively for earning a livelihood by self-employment",
+   "Goods bought for resale",
+   "Corporate purchases",
+   "Services only"
+  ],
+  "a": 0,
+  "e": "The Explanation clarifies that for sub-clause (i) (goods), 'commercial purpose' does not include use by a consumer of goods bought and used exclusively for earning his livelihood by means of self-employment.",
   "d": "e"
  },
  {
   "n": 43,
-  "topic": "PA – exclusions",
-  "t": "Which of the following is excluded under a standard PA policy?",
+  "topic": "Rural & social covers",
+  "t": "Rasta Apatti Kavach ( Road Satefy Insurance ) is a combination of",
   "o": [
-   "Snake bite",
-   "Death by terrorism",
-   "Suicide or intentional self-injury",
-   "Drowning"
+   "JPA and Hospitalization due to road accident..",
+   "P.A. and Mediclaim",
+   "Public Liability and Personal Accident",
+   "None of the above"
   ],
-  "a": 2,
-  "e": "Suicide, attempted suicide and intentional self-injury are excluded, as are injuries under the influence of liquor or drugs, while engaged in aviation other than as a fare-paying passenger, breach of law with criminal intent, pregnancy-related conditions and war risks. Snake bite and drowning satisfy the \"outward, violent, visible\" test, and terrorism is normally covered.",
-  "d": "e"
+  "a": 1,
+  "e": "Correct answer: P.A. and Mediclaim. Rasta Apatti Kavach combines PA and hospitalisation (mediclaim) for road accident victims.",
+  "d": "m"
  },
  {
   "n": 44,
-  "topic": "Modern treatments",
-  "t": "Regarding modern or advanced treatments (robotic surgery, oral chemotherapy, stem-cell therapy and the like), the Master Circular says:",
+  "topic": "CPA 2019 – CCPA",
+  "t": "The Central Consumer Protection Authority (CCPA) established under the 2019 Act has power to:",
   "o": [
-   "Only the 12 listed modern treatments may be covered",
-   "The 12 listed treatments are a reference list; insurers may cover any other advanced treatment as per product design",
-   "Modern treatments are excluded from health insurance",
-   "Modern treatments are covered only under group policies"
+   "Decide individual consumer complaints",
+   "Take suo motu action, order recall of unsafe goods, order refunds, impose penalties for misleading advertisements and file class-action complaints",
+   "Fix prices of goods",
+   "License insurers"
   ],
   "a": 1,
-  "e": "The earlier standardisation circular listed 12 modern treatments that insurers had to cover (with permitted sub-limits). The Master Circular treats that list as a floor, not a ceiling – insurers are free to include further technological advancements in their products.",
+  "e": "The CCPA is a regulator, not a court. It investigates through a Director-General, protects consumers as a class, and can penalise a manufacturer or endorser up to ₹10 lakh (₹50 lakh for repeat offences) for misleading advertisements, and bar an endorser for one to three years. Individual disputes still go to the Consumer Commissions.",
   "d": "m"
  },
  {
   "n": 45,
-  "topic": "Misc covers – mixed",
-  "t": "Condition of average is applicable in",
+  "topic": "PA – IC-78",
+  "t": "Long-term PA policy discount for a 5-year term is:",
   "o": [
-   "Personal accident policy",
-   "Mediclaim policy",
-   "In case of total loss",
-   "Fire portion of householder’s policy"
+   "5%",
+   "10%",
+   "15%",
+   "20%"
   ],
   "a": 3,
-  "e": "Condition of average applies to the fire section (building/contents) of the householder's policy where under-insured.",
+  "e": "Correct answer: 20%. 2 years 5%, 3 years 10%, 4 years 15%, 5 years 20%.",
   "d": "m"
  },
  {
   "n": 46,
-  "topic": "Public Liability Insurance Act 1991",
-  "t": "Under the Public Liability Insurance Act, 1991 the owner handling hazardous substances must take a policy whose amount is not less than the paid-up capital of the undertaking, subject to a maximum of:",
+  "topic": "Health – break in policy",
+  "t": "A \"break in policy\" occurs when:",
   "o": [
-   "₹5 crore",
-   "₹15 crore",
-   "₹50 crore",
-   "₹100 crore"
+   "The policy is ported",
+   "Premium due for renewal or an instalment is not paid on or before the due date or within the grace period",
+   "A claim is made",
+   "The TPA is changed"
   ],
-  "a": 2,
-  "e": "The PLI Rules require insurance of not less than the paid-up capital of the undertaking and not more than ₹50 crore; the insurer's liability is capped at ₹5 crore per accident and ₹15 crore per year.",
-  "d": "t"
+  "a": 1,
+  "e": "A break is the gap that opens when premium is not paid within the due date plus grace period. Its consequence is loss of continuity – waiting periods restart and the moratorium clock resets – which is why the grace period and the right to condone delay within it are so valuable to policyholders.",
+  "d": "e"
  },
  {
   "n": 47,
-  "topic": "Burglary",
-  "t": "First Loss Policy for Burglary insurance is given when there is",
+  "topic": "Liability – law of tort",
+  "t": "Legal liability covered by a public liability policy arises mainly under:",
   "o": [
-   "Low probability of total loss",
-   "High probability of total loss",
-   "When the subject matter can be segregated on the basis of the risk exposure",
-   "None of above"
+   "The Companies Act",
+   "The common law of tort (negligence, nuisance) and statute",
+   "The Income-tax Act",
+   "The Contract Act only"
   ],
-  "a": 0,
-  "e": "Correct answer: Low probability of total loss. First-loss cover suits stocks where the probability of total loss is low (bulky goods, large godowns).",
-  "d": "m"
+  "a": 1,
+  "e": "A tort is a civil wrong independent of contract – chiefly negligence: a duty of care, its breach, and resulting damage. English common law, adopted in India, is the source. Statutes (such as the Public Liability Insurance Act 1991) add \"no-fault\" liabilities. Contractual liability – a promise to pay regardless of fault – is excluded unless specifically covered.",
+  "d": "e"
  },
  {
   "n": 48,
-  "topic": "TPA – registration",
-  "t": "The minimum paid-up equity capital and minimum net worth required of a TPA are respectively:",
+  "topic": "Liability insurance",
+  "t": "Which one of the following is correct under the Public liability Policy",
   "o": [
-   "₹1 crore and ₹50 lakh",
-   "₹4 crore and ₹1 crore",
-   "₹10 crore and ₹5 crore",
-   "₹100 crore and ₹50 crore"
+   "Policy period and period of insurance are always different.",
+   "Policy period and period of insurance are always the same.",
+   "Policy period and period of insurance may or may not be the same",
+   "There is no difference between Policy Period and Period of Insurance"
   ],
-  "a": 1,
-  "e": "A TPA must be a company under the Companies Act 2013 with \"Insurance TPA\" in its name, exclusively in the business of health services, with paid-up capital of at least ₹4 crore and net worth never falling below ₹1 crore. Fees: ₹1 lakh non-refundable processing fee, ₹2 lakh registration fee for three years, and ₹1.5 lakh renewal fee every three years.",
+  "a": 2,
+  "e": "Policy period (12 months) and period of insurance (from retroactive date to expiry) may or may not be the same under claims-made policies.",
   "d": "m"
  },
  {
   "n": 49,
-  "topic": "Misc insurance – basics",
-  "t": "Subject matter of Misc. Insurance policy is",
+  "topic": "Types of health policy",
+  "t": "A policy that pays the actual hospital bill up to the sum insured is called:",
   "o": [
-   "Property",
-   "Liability",
-   "Human , Animal & Bird Lives",
-   "All above"
+   "A benefit policy",
+   "An indemnity policy",
+   "A valued policy",
+   "A hospital cash policy"
   ],
-  "a": 3,
-  "e": "Miscellaneous insurance covers property (burglary, money), liabilities (public, product) and persons/animals (PA, cattle) – all three.",
-  "d": "m"
+  "a": 1,
+  "e": "Indemnity means \"make good the actual loss\". An indemnity health policy (mediclaim type) reimburses the expenses actually incurred, subject to the sum insured and policy terms. A benefit policy, by contrast, pays a fixed lump sum on the happening of an event (for example a critical illness diagnosis) regardless of the bill. Hospital cash is a benefit product because it pays a fixed amount per day.",
+  "d": "e"
  },
  {
   "n": 50,
-  "topic": "CPA 2019 – E-filing & place of complaint",
-  "t": "Under the 1986 Act a complaint was ordinarily filed at the place of purchase or the seller's registered office. The 2019 Act changed this by permitting filing:",
+  "topic": "Public Liability Insurance Act 1991",
+  "t": "Under the Schedule to the Public Liability Insurance Act, 1991 the relief for death of a person is:",
   "o": [
-   "Only at the place of the opposite party's branch",
-   "At any Commission in India",
-   "Only at the NCDRC",
-   "At the place where the consumer resides or works"
+   "₹10,000",
+   "₹25,000",
+   "₹1 lakh",
+   "₹5 lakh"
   ],
-  "a": 3,
-  "e": "The 2019 Act gives the consumer the flexibility to file at the jurisdictional Commission of his place of residence or work.",
-  "d": "m"
+  "a": 1,
+  "e": "The Schedule provides ₹25,000 for fatal accidents (in addition to reimbursement of medical expenses up to ₹12,500), with lower amounts for disability and up to ₹6,000 for property damage.",
+  "d": "e"
  }
 ]
