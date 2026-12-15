@@ -32,10 +32,10 @@
   "topic": "Motor trade policies",
   "t": "Under Rule 34 of CMVR, a dealer who handles both motorcycles and heavy goods vehicles must",
   "o": [
-   "register each vehicle temporarily instead",
+   "register each vehicle temporarily instead of obtaining trade certificates",
    "make separate applications for trade certificates for each class of vehicle",
-   "obtain a certificate only for the heavier class",
-   "obtain a single composite trade certificate"
+   "obtain a trade certificate only for the heavier class of vehicle",
+   "obtain a single composite trade certificate covering both classes"
   ],
   "a": 1,
   "e": "Rule 34 requires separate applications for trade certificates for each class - motorcycle, invalid carriage, LMV, MPM, MGV, HPM, HGV and any other vehicle.",
@@ -60,9 +60,9 @@
   "topic": "MV Act s.147 – 2019 amendment",
   "t": "Three persons travel free of charge in a goods carriage along with the consignment. After the 2019 amendment, the insurer's statutory liability for their injuries under Section 147(1)(b)(ii) is:",
   "o": [
-   "Limited to ₹6,000 each",
-   "Limited to the Compensation Act amount",
-   "Full, as passengers of a transport vehicle",
+   "Limited to ₹6,000 each as third party property damage",
+   "Limited to the amount payable under the Employees' Compensation Act",
+   "Full liability, as they are passengers of a transport vehicle",
    "Nil, since gratuitous passengers of a goods vehicle are excluded"
   ],
   "a": 3,
@@ -74,10 +74,10 @@
   "topic": "IDV",
   "t": "For a vehicle more than 5 years old or of an obsolete model, the IDV is to be fixed",
   "o": [
-   "At 50% of the current listed price",
+   "At 50% of the current listed price of the same model",
    "By mutual understanding between insurer and insured",
-   "By the surveyor at market value",
-   "At the previous year's IDV less 10%"
+   "By the surveyor at the current market value of the vehicle",
+   "At the previous year's IDV less a further 10% depreciation"
   ],
   "a": 1,
   "e": "GR-8 note: for vehicles beyond 5 years and obsolete models, IDV is determined by agreement between insurer and insured.",
@@ -89,12 +89,12 @@
   "t": "In a partial-loss motor claim under the 2024 Master Circular, the salvage of replaced parts:",
   "o": [
    "Is deducted from the claim and left with the insured",
-   "Is to be collected by the insurer, and the insured is paid the full claim amount without the burden of disposal",
+   "Is to be collected by the insurer",
    "Is auctioned by the surveyor",
    "Is retained by the repairer"
   ],
   "a": 1,
-  "e": "The circular shifts the responsibility for salvage in partial losses to the insurer. For total losses the insured may instead opt for a cash-loss settlement net of salvage and retain the wreck.",
+  "e": "The circular shifts the responsibility for salvage in partial losses to the insurer. For total losses the insured may instead opt for a cash-loss settlement net of salvage and retain the wreck. Full answer: Is to be collected by the insurer, and the insured is paid the full claim amount without the burden of disposal.",
   "d": "m"
  },
  {
@@ -118,11 +118,11 @@
   "o": [
    "allow 20%, the first slab",
    "allow 50% NCB on the taxi",
-   "not allow any NCB, since NCB can be used only for a substituted vehicle of the same class",
+   "not allow any NCB",
    "allow 50% on OD and nil on TP"
   ],
   "a": 2,
-  "e": "GR 27: NCB follows the insured and can be used for a substituted vehicle of the same class only; a private car and a taxi are different classes, so no NCB is transferable.",
+  "e": "GR 27: NCB follows the insured and can be used for a substituted vehicle of the same class only; a private car and a taxi are different classes, so no NCB is transferable. Full answer: not allow any NCB, since NCB can be used only for a substituted vehicle of the same class.",
   "d": "m"
  },
  {
@@ -158,10 +158,10 @@
   "topic": "Penalties – 2019 amendment",
   "t": "Under the amended Section 194E, not giving way to an ambulance or other emergency vehicle attracts:",
   "o": [
-   "Community service only",
+   "Community service for a specified period only",
    "Fine of ₹10,000 and/or imprisonment up to six months",
-   "Fine of ₹500",
-   "Fine of ₹1,000"
+   "Fine of ₹500 for a first offence",
+   "Fine of ₹1,000 and suspension of licence for three months"
   ],
   "a": 1,
   "e": "Section 194E (new): fine ₹10,000 or imprisonment up to six months or both; it supports the golden-hour objective of the amendment.",
@@ -200,10 +200,10 @@
   "topic": "IMT endorsements",
   "t": "For a vehicle imported without customs duty (IMT 19), where a replacement part is not available in India and no local catalogue exists, the insurer's liability for the part is limited to",
   "o": [
-   "the actual air-freighted landed cost of the part",
-   "nil, as imported parts are excluded",
+   "the actual landed cost of the part if air-freighted from abroad",
+   "nil, as replacement of imported parts is excluded under IMT 19",
    "the manufacturer's works price plus reasonable cost of transport (other than by air) and the relative import duty, less depreciation",
-   "the IDV of the vehicle proportionate to the part"
+   "the IDV of the vehicle in proportion to the value of the part"
   ],
   "a": 2,
   "e": "IMT 19 limits liability to the catalogue price in the country of repair less depreciation, or where no such list exists, the manufacturer's works price plus reasonable transport cost otherwise than by air plus import duty, less depreciation, together with reasonable fitting cost.",
@@ -256,9 +256,9 @@
   "topic": "Driver clause",
   "t": "A person holding a valid learner's licence drives the insured car and meets with an accident. The claim is admissible provided",
   "o": [
-   "He is above 25 years of age",
-   "The insured was also present in the car",
-   "The vehicle is a two wheeler",
+   "He is above 25 years of age and has a learner permit",
+   "The insured was also present in the car at the time of the accident",
+   "The vehicle is a two wheeler and not a car",
    "He satisfies the requirements of Rule 3 of CMVR 1989"
   ],
   "a": 3,
@@ -312,10 +312,10 @@
   "topic": "Exemptions from liability",
   "t": "A 7-seater maxi cab carries 11 passengers when it meets with an accident injuring all of them. The insurer's statutory liability under the Act policy extends to:",
   "o": [
-   "Only the passengers who had paid the fare",
+   "Only the passengers who had actually paid the fare",
    "Passengers up to the registered carrying capacity only; persons beyond the seating capacity are excluded",
-   "None of the passengers, as the vehicle was overloaded",
-   "All 11 passengers equally"
+   "None of the passengers, since the vehicle was overloaded",
+   "All 11 passengers equally, irrespective of the capacity"
   ],
   "a": 1,
   "e": "Passengers of a transport vehicle are third parties up to the registered carrying capacity; persons beyond the seating capacity are among the exemptions from liability.",
@@ -327,9 +327,9 @@
   "t": "A car bought on hire purchase is to be insured. Under GR 19 the policy and certificate are issued",
   "o": [
    "in the name of the hirer only, the owner's interest being protected by IMT 5",
-   "in the name of the owner (financier) only",
-   "in the name of the hirer with the owner as co-insured",
-   "in the joint names of hirer and owner"
+   "in the name of the owner (financier) only, with the hirer as driver",
+   "in the name of the hirer with the owner named as co-insured",
+   "in the joint names of the hirer and the owner"
   ],
   "a": 0,
   "e": "GR 19: policies and certificates under hire purchase are issued in the hirer's name only; issuance in joint names is prohibited and the owner's interest is protected by IMT 5 (lease: lessee only with IMT 6; hypothecation: registered owner with IMT 7).",
@@ -342,11 +342,11 @@
   "o": [
    "must reject the claim as accessories are never covered",
    "must wait for the final police investigation report",
-   "may appoint a surveyor or in-house surveyor since the claim exceeds Rs 5,000, and settle on bills subject to FIR/case diary",
+   "may appoint a surveyor or in-house surveyor",
    "may settle without any FIR as the amount is small"
   ],
   "a": 2,
-  "e": "Theft of accessories/parts may be settled on bills without waiting for the final police report subject to FIR/case diary; for claims exceeding Rs 5,000 a surveyor or in-house surveyor may be appointed, and a letter of indemnity and subrogation is taken before settlement.",
+  "e": "Theft of accessories/parts may be settled on bills without waiting for the final police report subject to FIR/case diary; for claims exceeding Rs 5,000 a surveyor or in-house surveyor may be appointed, and a letter of indemnity and subrogation is taken before settlement. Full answer: may appoint a surveyor or in-house surveyor since the claim exceeds Rs 5,000, and settle on bills subject to FIR/case diary.",
   "d": "t"
  },
  {
@@ -366,14 +366,14 @@
  {
   "n": 27,
   "topic": "Contribution",
-  "t": "Assertion (A): Where a car is insured by the owner and also under the financing bank's policy, the owner's insurer pays the claim in full without contribution.\nReason (R): The Master Circular 2024 provides that the contribution clause will not be applied where more than one policy involving a bank or financial entity covers the same risk.",
+  "t": "Consider the following statements:\n(I) Where a car is insured by the owner and also under the financing bank's policy, the owner's insurer pays the claim in full without contribution.\n(II) The Master Circular 2024 provides that the contribution clause will not be applied where more than one policy involving a bank or financial entity covers the same risk.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R is the reason. In short: \"Where a car is insured by the owner and also under the financing bank's policy, the owner's insurer pays the claim in full without contribution.\" – true; \"The Master Circular 2024 provides that the contribution clause will not be applied where more than one policy involving a bank or financial entity covers the same risk.\" – true.",
   "d": "m"
  },
@@ -396,10 +396,10 @@
   "topic": "Motor claims procedure",
   "t": "For which of the following claims is a driving licence NOT a material requirement?",
   "o": [
-   "Overturning on a bend",
-   "Collision with another vehicle",
+   "Overturning of the vehicle on a bend in the road",
+   "Collision of the vehicle with another vehicle on the road",
    "Theft of the vehicle from a parking lot",
-   "Vehicle hitting a road divider"
+   "The vehicle hitting a road divider while in motion"
   ],
   "a": 2,
   "e": "A driving licence is relevant where the vehicle was being driven; in a theft claim the vehicle was not in use, so the licence is not material.",
@@ -412,11 +412,11 @@
   "o": [
    "Appeal lies on deposit of ₹25,000",
    "Appeal lies without any deposit",
-   "No appeal lies, since the amount in dispute is less than ₹1,00,000",
+   "No appeal lies",
    "Appeal lies on deposit of ₹20,000"
   ],
   "a": 2,
-  "e": "Under s.173(2) as amended, no appeal lies where the amount in dispute is less than one lakh rupees; the deposit rule (₹25,000 or 50%, whichever is less) applies only where an appeal is maintainable.",
+  "e": "Under s.173(2) as amended, no appeal lies where the amount in dispute is less than one lakh rupees; the deposit rule (₹25,000 or 50%, whichever is less) applies only where an appeal is maintainable. Full answer: No appeal lies, since the amount in dispute is less than ₹1,00,000.",
   "d": "m"
  },
  {
@@ -495,7 +495,7 @@
   "t": "IMT 52 attached to a Class D vehicle policy",
   "o": [
    "Includes damage to the vehicle while in use as a tool of trade",
-   "Excludes damage to the vehicle while in use as a tool of trade",
+   "Excludes damage to the vehicle while in use",
    "Covers overturning during operation",
    "Covers specified attachments"
   ],
@@ -553,10 +553,10 @@
    "A permit, once issued, can never be transferred to another vehicle",
    "A permit is required for every vehicle including private cars",
    "A stage carriage can never be used as a contract carriage",
-   "A goods carriage permit allows the vehicle to draw a trailer or semi-trailer not owned by the permit holder, subject to conditions"
+   "A goods carriage permit allows the vehicle to draw a trailer or semi-trailer not owned by the permit holder"
   ],
   "a": 3,
-  "e": "Section 66: a goods carriage permit allows drawing trailers not owned by the holder; a stage carriage permit may conditionally allow use as a contract or goods carriage; s.83 permits replacement of vehicles.",
+  "e": "Section 66: a goods carriage permit allows drawing trailers not owned by the holder; a stage carriage permit may conditionally allow use as a contract or goods carriage; s.83 permits replacement of vehicles. Full answer: A goods carriage permit allows the vehicle to draw a trailer or semi-trailer not owned by the permit holder, subject to conditions.",
   "d": "m"
  },
  {
@@ -564,9 +564,9 @@
   "topic": "MV Act – Chapters X–XII",
   "t": "Compensation under Section 164 (no fault) and a claim under Section 166 (fault-based) for the same death:",
   "o": [
-   "Must both be filed within 30 days",
-   "Require a criminal conviction",
-   "Can both be recovered in full",
+   "Must both be filed within 30 days of the accident",
+   "Require a criminal conviction of the driver before any award",
+   "Can both be recovered in full without any adjustment",
    "Are alternatives; amounts paid under Section 164 are adjusted against any award under Section 166"
   ],
   "a": 3,
@@ -622,11 +622,11 @@
   "o": [
    "the FIR copy alone",
    "the insured's affidavit of non-recovery",
-   "the final police investigation report, letter of indemnity and subrogation, and a discharge voucher in full and final settlement",
+   "the final police investigation report",
    "a fresh surveyor's report"
   ],
   "a": 2,
-  "e": "After the on-account payment against a specially worded discharge, the balance is paid on receipt of the final police report after obtaining the indemnity and subrogation letter and a full and final discharge voucher.",
+  "e": "After the on-account payment against a specially worded discharge, the balance is paid on receipt of the final police report after obtaining the indemnity and subrogation letter and a full and final discharge voucher. Full answer: the final police investigation report, letter of indemnity and subrogation, and a discharge voucher in full and final settlement.",
   "d": "e"
  },
  {
@@ -688,14 +688,14 @@
  {
   "n": 50,
   "topic": "s.199A",
-  "t": "Assertion (A): A father whose 16-year-old son causes an accident with the family car can be punished under the MV Act.\nReason (R): Section 199A makes the guardian or owner liable for an offence committed by a juvenile unless he proves it was without his knowledge or that he exercised due care.",
+  "t": "Consider the following statements:\n(I) A father whose 16-year-old son causes an accident with the family car can be punished under the MV Act.\n(II) Section 199A makes the guardian or owner liable for an offence committed by a juvenile unless he proves it was without his knowledge or that he exercised due care.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"A father whose 16-year-old son causes an accident with the family car can be punished under the MV Act.\" – true; \"Section 199A makes the guardian or owner liable for an offence committed by a juvenile unless he proves it was without his knowledge or that he exercised due care.\" – true.",
   "d": "m"
  }

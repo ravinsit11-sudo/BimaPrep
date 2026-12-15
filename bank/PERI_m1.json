@@ -60,9 +60,9 @@
   "topic": "Aggregate excess of loss",
   "t": "Aggregate excess of loss differs from stop loss (excess of loss ratio) in that",
   "o": [
-   "it applies per risk rather than per year",
-   "it covers only catastrophe perils",
-   "it requires a bordereau",
+   "it applies to each risk rather than to the whole year",
+   "it covers only catastrophe perils such as earthquake and flood",
+   "it requires the submission of bordereaux to the reinsurer",
    "its parameters are expressed in amounts rather than percentages"
   ],
   "a": 3,
@@ -88,13 +88,13 @@
   "topic": "NPR features",
   "t": "Additional reinstatement premium may be charged on which bases?",
   "o": [
-   "Pro rata for the amount reinstated, pro rata for the remaining period, or a combination",
+   "Pro rata for the amount reinstated",
    "Fixed 5% of GNPI only",
    "On the burning cost only",
    "On the basis of the rate on line only"
   ],
   "a": 0,
-  "e": "Reinstatement premium can be pro rata to amount, pro rata to time, or both; risk XL gives the first two reinstatements free.",
+  "e": "Reinstatement premium can be pro rata to amount, pro rata to time, or both; risk XL gives the first two reinstatements free. Full answer: Pro rata for the amount reinstated, pro rata for the remaining period, or a combination.",
   "d": "t"
  },
  {
@@ -102,9 +102,9 @@
   "topic": "Quota share reinsurance",
   "t": "Quota share is considered more profitable to a reinsurer than surplus because",
   "o": [
-   "only large risks are ceded",
-   "the cedant bears all small claims",
-   "the reinsurer receives no ceding commission",
+   "only the large risks above the retention are ceded to the reinsurer",
+   "the cedant bears all the small claims within its retention",
+   "the reinsurer receives no ceding commission on the business",
    "both parties participate in every risk on the same basis"
   ],
   "a": 3,
@@ -132,11 +132,11 @@
   "o": [
    "the number of its branch offices",
    "the size of its brokerage payments",
-   "its ability to influence rates, terms and conditions, its underwriting capacity and its expertise",
+   "its ability to influence rates",
    "its willingness to accept all risks offered"
   ],
   "a": 2,
-  "e": "A reinsurer's standing is earned through underwriting substance: capacity to take large shares, expertise to assess complex risks and set terms, and the resulting ability to influence rates and conditions as lead reinsurer – which following markets rely on. Branch counts, brokerage levels and indiscriminate acceptance (which signals weak underwriting) do not build reputation.",
+  "e": "A reinsurer's standing is earned through underwriting substance: capacity to take large shares, expertise to assess complex risks and set terms, and the resulting ability to influence rates and conditions as lead reinsurer – which following markets rely on. Branch counts, brokerage levels and indiscriminate acceptance (which signals weak underwriting) do not build reputation. Full answer: its ability to influence rates, terms and conditions, its underwriting capacity and its expertise.",
   "d": "e"
  },
  {
@@ -188,11 +188,11 @@
   "o": [
    "Both are signed by the reinsurer only",
    "Both are signed by the ceding insurer only",
-   "Facultative is signed by the reinsurer; a treaty is signed by each party",
+   "Facultative is signed by the reinsurer",
    "Facultative is signed by each party; a treaty by the reinsurer only"
   ],
   "a": 2,
-  "e": "A facultative placement is an offer by the cedant that the reinsurer accepts by signing the slip or acceptance, so only the reinsurer signs. A treaty is a bilateral contract binding both parties to cede and accept business, so each party signs it. The distinction mirrors the nature of the two arrangements – offer-and-acceptance versus mutual obligation.",
+  "e": "A facultative placement is an offer by the cedant that the reinsurer accepts by signing the slip or acceptance, so only the reinsurer signs. A treaty is a bilateral contract binding both parties to cede and accept business, so each party signs it. The distinction mirrors the nature of the two arrangements – offer-and-acceptance versus mutual obligation. Full answer: Facultative is signed by the reinsurer; a treaty is signed by each party.",
   "d": "e"
  },
  {
@@ -242,9 +242,9 @@
   "topic": "Clauses",
   "t": "Where the PML estimate on a risk proves wrong, the PML excess clause limits the reinsurer's additional liability to",
   "o": [
-   "25% of the sum insured",
-   "100% of the shortfall",
-   "the original PML amount only",
+   "25% of the sum insured of the risk concerned",
+   "100% of the shortfall arising from the wrong estimate",
+   "the original PML amount only, without any excess",
    "50% of the amount that would have been payable had the PML not gone wrong"
   ],
   "a": 3,
@@ -259,10 +259,10 @@
    "signed in triplicate, one copy for the regulator",
    "signed only by the broker",
    "registered with the sub-registrar",
-   "signed in duplicate, one stamped copy being returned to the other party"
+   "signed in duplicate"
   ],
   "a": 3,
-  "e": "The agreement is scrutinised, stamped, signed in duplicate and the stamped counterpart is exchanged; addenda must also be stamped.",
+  "e": "The agreement is scrutinised, stamped, signed in duplicate and the stamped counterpart is exchanged; addenda must also be stamped. Full answer: signed in duplicate, one stamped copy being returned to the other party.",
   "d": "e"
  },
  {
@@ -299,9 +299,9 @@
   "t": "A working (risk) excess of loss cover is designed to protect",
   "o": [
    "losses arising from the reinsured's day-to-day operations",
-   "only earthquake and flood accumulations",
-   "the aggregate loss ratio of a class",
-   "gaps between other reinsurance arrangements"
+   "only accumulations of losses from earthquake and flood",
+   "the aggregate loss ratio of a whole class of business",
+   "gaps left between the other reinsurance arrangements"
   ],
   "a": 0,
   "e": "Working XL covers day-to-day losses, including single-event losses such as several PA claims from one accident, and is effective for third-party liability.",
@@ -340,9 +340,9 @@
   "topic": "Treaty review",
   "t": "Before granting a treaty the reinsurer reviews all of the following EXCEPT:",
   "o": [
-   "The cedant's underwriting philosophy",
-   "Past experience and practices",
-   "The cedant's attitude to claims management",
+   "The cedant's underwriting philosophy and its stability",
+   "The past experience and practices of the cedant",
+   "The cedant's attitude to claims management and reserving",
    "The cedant's share capital held by foreign investors"
   ],
   "a": 3,
@@ -410,9 +410,9 @@
   "topic": "Clauses",
   "t": "Where a treaty is terminated for a cause other than the 90 days' notice, the insurer may make termination effective retroactively from",
   "o": [
-   "the first day of the next financial year",
-   "the date of the last bordereau",
-   "the inception date of the treaty",
+   "the first day of the next financial year following the notice",
+   "the date of the last bordereau submitted by the cedant",
+   "the inception date of the treaty in the year of termination",
    "the last day of the previous quarter or 31st December of the current or previous year"
   ],
   "a": 3,
@@ -494,13 +494,13 @@
   "topic": "Ultimate net loss",
   "t": "'Ultimate net loss' for an XL recovery means:",
   "o": [
-   "Gross loss before any recovery",
-   "The sum actually paid by the cedant in settlement including litigation and adjustment expenses, after deducting all recoveries and other reinsurance",
-   "The loss to the layer only",
-   "The loss net of the priority"
+   "The gross loss before any recovery from other reinsurances",
+   "The sum actually paid by the cedant in settlement including litigation and adjustment expenses",
+   "The portion of the loss falling on the layer only",
+   "The loss net of the priority borne by the cedant"
   ],
   "a": 1,
-  "e": "Ground-up loss is the loss before reinsurance; the UNL clause follows the net retained lines clause and determines the amount eligible for XL recovery.",
+  "e": "Ground-up loss is the loss before reinsurance; the UNL clause follows the net retained lines clause and determines the amount eligible for XL recovery. Full answer: The sum actually paid by the cedant in settlement including litigation and adjustment expenses, after deducting all recoveries and other reinsurance.",
   "d": "m"
  },
  {
@@ -509,12 +509,12 @@
   "t": "The payback method of catastrophe rating recoups the catastrophe loss through premium collected over:",
   "o": [
    "5 / 10 years",
-   "100 / 250 years (1% and 0.4% probability PML)",
+   "100 / 250 years",
    "20 / 50 years",
    "1 year"
   ],
   "a": 1,
-  "e": "Based on stress scenarios and return periods; main factors in Cat rating are the amount of retention and exposure to natural perils.",
+  "e": "Based on stress scenarios and return periods; main factors in Cat rating are the amount of retention and exposure to natural perils. Full answer: 100 / 250 years (1% and 0.4% probability PML).",
   "d": "t"
  },
  {
@@ -536,9 +536,9 @@
   "topic": "Retentions",
   "t": "'Securing complete protection' per the study notes means combining",
   "o": [
-   "surplus with obligatory cession",
-   "facultative with fac-oblig",
-   "quota share with stop loss",
+   "a surplus treaty with the obligatory cession to GIC Re",
+   "facultative placements with a fac-oblig treaty",
+   "a quota share treaty with a stop loss cover",
    "working covers on a per event basis with a catastrophe cover"
   ],
   "a": 3,
@@ -562,14 +562,14 @@
  {
   "n": 41,
   "topic": "Marine portfolio",
-  "t": "Assertion (A): Portfolio entry and withdrawal premiums are not used in marine treaties.\nReason (R): Marine proportional reinsurance is accounted on the underwriting-year basis with premiums and losses booked retrospectively to the treaty year.",
+  "t": "Consider the following statements:\n(I) Portfolio entry and withdrawal premiums are not used in marine treaties.\n(II) Marine proportional reinsurance is accounted on the underwriting-year basis with premiums and losses booked retrospectively to the treaty year.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"Portfolio entry and withdrawal premiums are not used in marine treaties.\" – true; \"Marine proportional reinsurance is accounted on the underwriting-year basis with premiums and losses booked retrospectively to the treaty year.\" – true.",
   "d": "m"
  },
@@ -620,10 +620,10 @@
   "topic": "Underwriting retention clause",
   "t": "During a treaty year the cedant doubles its retention and starts writing a new hazardous class. Under the underwriting retention and limits clause it must:",
   "o": [
-   "Do nothing",
+   "Do nothing, as retention and classes are at the discretion of the cedant",
    "Obtain the reinsurers' consent to ensure continuance of the agreement",
-   "Cancel the treaty",
-   "Pay double premium"
+   "Cancel the treaty and place a fresh one for the new class",
+   "Pay double the premium to the reinsurers for the balance of the year"
   ],
   "a": 1,
   "e": "Correct answer: Obtain the reinsurers' consent to ensure continuance of the agreement. Any change in business approach during the contract requires the reinsurers' consent.",
@@ -662,10 +662,10 @@
   "topic": "Terminology - risk profile",
   "t": "A 'risk profile' supplied to reinsurers is",
   "o": [
-   "a list of claims above the priority",
-   "the cedant's balance sheet",
+   "a list of all the claims paid above the priority of the cover",
+   "the cedant's audited balance sheet and revenue account",
    "statistics of numbers of risks and/or premium split into bands of sums insured",
-   "the retention schedule"
+   "the retention schedule adopted by the cedant for each class"
   ],
   "a": 2,
   "e": "The risk profile shows the distribution of the portfolio by sum insured band and is used by XL underwriters for exposure rating.",

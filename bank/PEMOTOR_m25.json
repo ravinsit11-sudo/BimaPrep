@@ -32,10 +32,10 @@
   "topic": "IMT-29 – employees",
   "t": "With effect from the IRDAI circular of 18 October 2023, legal liability to employees of the insured travelling in or driving a private car (IMT-29) is:",
   "o": [
-   "Available only under the Own Damage section",
+   "Available only under the Own Damage section of the policy",
    "An inbuilt compulsory cover under the third party liability section of a private car policy without additional premium",
    "An optional endorsement at ₹50 additional premium per employee",
-   "Excluded from all private car policies"
+   "Excluded from all private car policies issued after that date"
   ],
   "a": 1,
   "e": "IMT-29 was earlier an optional add-on at ₹50 extra premium; from October 2023 it is inbuilt in the TP liability section of private car package, bundled and stand-alone liability policies.",
@@ -60,13 +60,13 @@
   "topic": "Miscellaneous vehicles (Class D)",
   "t": "IMT 49 attached to a mobile plant policy excludes",
   "o": [
-   "all Section I perils",
-   "liability to paid drivers",
-   "liability to the public arising out of operation of the vehicle or attached plant as a tool of trade, except as required by the MV Act",
-   "fire and theft while laid up"
+   "all the perils insured under Section I of the policy",
+   "liability to paid drivers and employees of the insured",
+   "liability to the public arising out of operation of the vehicle or attached plant",
+   "fire and theft risks while the plant is laid up"
   ],
   "a": 2,
-  "e": "IMT 49 (exclusion of liability to the public - working risk) and IMT 52 (exclusion while in use as a tool of trade) remove Section II liability arising from tool-of-trade operation except so far as necessary to meet MV Act requirements.",
+  "e": "IMT 49 (exclusion of liability to the public - working risk) and IMT 52 (exclusion while in use as a tool of trade) remove Section II liability arising from tool-of-trade operation except so far as necessary to meet MV Act requirements. Full answer: liability to the public arising out of operation of the vehicle or attached plant as a tool of trade, except as required by the MV Act.",
   "d": "e"
  },
  {
@@ -88,13 +88,13 @@
   "topic": "Lok Adalat and JRY",
   "t": "Jald Rahat Yojana covers",
   "o": [
-   "Fatal and hit-and-run cases",
-   "Only property damage claims",
-   "Only cases pending in High Court",
-   "Non-fatal injury cases excluding hit-and-run, for claimants above 18 years"
+   "Fatal cases and hit-and-run cases only",
+   "Only claims for damage to third party property",
+   "Only cases pending before the High Court",
+   "Non-fatal injury cases excluding hit-and-run"
   ],
   "a": 3,
-  "e": "JRY (14.03.1992) is a pre-litigation scheme for non-fatal injury cases, fault and no-fault, excluding hit and run, for claimants above 18.",
+  "e": "JRY (14.03.1992) is a pre-litigation scheme for non-fatal injury cases, fault and no-fault, excluding hit and run, for claimants above 18. Full answer: Non-fatal injury cases excluding hit-and-run, for claimants above 18 years.",
   "d": "e"
  },
  {
@@ -228,7 +228,7 @@
   "topic": "Miscellaneous vehicles (Class D)",
   "t": "A trailer drawn by an agricultural tractor rated under Class D is to be insured. The correct approach is",
   "o": [
-   "a separate Class B trailer policy is issued",
+   "a separate Class B trailer policy is issued for the trailer",
    "the trailer is insured under a non-motor policy only",
    "the trailer is covered free under the tractor policy without declaration",
    "the trailer cannot be insured separately and its cover must be identical to that of the hauling vehicle"
@@ -243,9 +243,9 @@
   "t": "NCB is to be computed on the OD premium",
   "o": [
    "After deducting the rebate for vehicle laid up",
-   "Before any discount",
-   "After adding loadings only",
-   "On the IDV"
+   "Before allowing any discount on the OD premium",
+   "After adding the loadings only, ignoring discounts",
+   "On the IDV of the vehicle rather than the premium"
   ],
   "a": 0,
   "e": "NCB is a percentage of the own-damage premium. GR-27 specifies the base: the OD premium after deducting the rebate for the vehicle being laid up (IMT-11), but before other discounts such as AA membership or anti-theft devices, which are applied after NCB. Order matters when several discounts apply.",
@@ -282,14 +282,14 @@
  {
   "n": 21,
   "topic": "NCB renewal",
-  "t": "Assertion (A): No NCB can be allowed if a policy is renewed 100 days after expiry.\nReason (R): NCB is lost unless the policy is renewed within 90 days of expiry.",
+  "t": "Consider the following statements:\n(I) No NCB can be allowed if a policy is renewed 100 days after expiry.\n(II) NCB is lost unless the policy is renewed within 90 days of expiry.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. GR 27 – the 90-day limit (365 days for forces personnel in forward areas with a declaration). In short: \"No NCB can be allowed if a policy is renewed 100 days after expiry.\" – true; \"NCB is lost unless the policy is renewed within 90 days of expiry.\" – true.",
   "d": "m"
  },
@@ -298,10 +298,10 @@
   "topic": "Liability only policy – scope",
   "t": "A \"Liability Only\" (Act) motor policy covers:",
   "o": [
-   "Damage to the insured vehicle",
+   "Damage to the insured vehicle by accidental external means",
    "The insured's legal liability for death or bodily injury to third parties (unlimited), damage to third-party property up to the statutory or policy limit, and the compulsory PA cover for the owner-driver",
-   "Theft of the vehicle",
-   "Fire damage to the vehicle"
+   "Theft of the insured vehicle and its accessories",
+   "Fire damage to the insured vehicle while laid up"
   ],
   "a": 1,
   "e": "Section 146 makes third-party cover compulsory; the Liability Only policy provides exactly that. Third-party death or injury liability is unlimited, property damage is limited to ₹7.5 lakh (or ₹6,000 for a reduced-premium option), and the owner-driver PA of ₹15 lakh is compulsory unless the owner has an equivalent standalone PA policy. Own damage needs the package policy or a standalone OD cover.",
@@ -326,13 +326,13 @@
   "topic": "Return to invoice",
   "t": "Return-to-invoice cover pays, on total loss of the insured vehicle:",
   "o": [
-   "IDV plus 10%",
-   "The current invoice price of the vehicle, provided the vehicle is registered in and owned by the original buyer",
-   "Market value",
-   "IDV less depreciation"
+   "IDV plus 10% as an agreed additional amount",
+   "The current invoice price of the vehicle",
+   "The current market value of a similar vehicle",
+   "IDV less depreciation for the expired period"
   ],
   "a": 1,
-  "e": "It is generally offered on new vehicles and bridges the gap between IDV (which is depreciated) and the on-road price; the condition that the vehicle remains with its original buyer prevents misuse on resold vehicles.",
+  "e": "It is generally offered on new vehicles and bridges the gap between IDV (which is depreciated) and the on-road price; the condition that the vehicle remains with its original buyer prevents misuse on resold vehicles. Full answer: The current invoice price of the vehicle, provided the vehicle is registered in and owned by the original buyer.",
   "d": "m"
  },
  {
@@ -340,9 +340,9 @@
   "topic": "Death of insured",
   "t": "Where the sole insured dies, an OD claim arising within three months of the death may be paid to",
   "o": [
-   "The financier only",
-   "Nobody, as the policy terminates on death",
-   "The nominee named in the proposal form",
+   "The financier only, as the hypothecation continues",
+   "Nobody, as the policy terminates on the death of the insured",
+   "The nominee named in the proposal form, if any",
    "The legal heir on production of the required papers"
   ],
   "a": 3,
@@ -357,10 +357,10 @@
    "may be allowed with IMT 20 from the date of request",
    "may be allowed with pro-rata refund of Rs 37",
    "may be allowed once during the policy under GR 32",
-   "must be declined, as the TPPD restriction can be opted only at inception and mid-term change is not permitted"
+   "must be declined"
   ],
   "a": 3,
-  "e": "GR 39 allows restriction of TPPD cover to the statutory Rs 6,000 only at inception (reduction Rs 200/150/100/50 for CV/taxi/car/two wheeler); mid-term change of TPPD limits is not permitted.",
+  "e": "GR 39 allows restriction of TPPD cover to the statutory Rs 6,000 only at inception (reduction Rs 200/150/100/50 for CV/taxi/car/two wheeler); mid-term change of TPPD limits is not permitted. Full answer: must be declined, as the TPPD restriction can be opted only at inception and mid-term change is not permitted.",
   "d": "m"
  },
  {
@@ -396,10 +396,10 @@
   "topic": "Classification of vehicles",
   "t": "Under the Commercial Vehicles Tariff, Class C-4 denotes",
   "o": [
-   "Three wheelers carrying 6 to 17 passengers",
+   "Three wheelers carrying 6 to 17 passengers for hire",
    "Four wheeled vehicles carrying up to 6 passengers for hire",
    "Two wheelers carrying passengers for hire or reward",
-   "Trailers"
+   "Trailers drawn by passenger carrying vehicles"
   ],
   "a": 2,
   "e": "Class C (passenger carrying for hire or reward): C-1 up to 6 passengers, C-2 more than 6 (4-wheelers) / more than 17 (3-wheelers), C-3 three wheelers 6–17, C-4 two wheelers for hire.",
@@ -497,7 +497,7 @@
    "'other than for the purpose of driving tuition' after 'hire or reward'",
    "'including driving tuition' after 'motor trade'",
    "'excluding learner drivers' after 'racing'",
-   "'for tuition only' at the beginning"
+   "'for tuition only' inserted at the beginning of the clause"
   ],
   "a": 0,
   "e": "The tariff directs insertion of 'other than for the purpose of driving tuition' after the words 'hire or reward' for tuition vehicles.",
@@ -509,9 +509,9 @@
   "t": "A ticket examiner of a bus is injured while checking tickets in the running bus. Under the proviso to Section 147(1) the Act policy covers him:",
   "o": [
    "Only to the extent of liability under the Workmen's/Employees' Compensation Act",
-   "Not at all",
-   "Only if he was a fare-paying passenger",
-   "As a third party without limit"
+   "Not at all, since he is an employee of the insured",
+   "Only if he was travelling as a fare-paying passenger",
+   "As a third party without any limit on the amount"
   ],
   "a": 0,
   "e": "Proviso (i)(b) covers persons engaged as conductor or in examining tickets on a public service vehicle only for Compensation Act liability.",
@@ -522,7 +522,7 @@
   "topic": "General Regulations",
   "t": "A stage carriage bus's permit is temporarily suspended by the State Government for three months and the bus is laid up. The lay-up concession under GR 31",
   "o": [
-   "is permissible only for the TP portion",
+   "is permissible only for the third party portion of the premium",
    "is permissible, as suspension of permit by the Government is the exception to the bar on hire-or-reward vehicles",
    "is not permissible for any vehicle used for hire or reward",
    "is permissible only if the bus is less than 5 years old"
@@ -551,12 +551,12 @@
   "t": "Compensation for death and for grievous hurt in a hit-and-run motor accident under section 161 (as amended in 2019) is respectively:",
   "o": [
    "Rs 25,000 and Rs 12,500",
-   "Rs 2,00,000 and Rs 50,000, or such higher amount as the Central Government prescribes",
+   "Rs 2,00,000 and Rs 50,000",
    "Rs 5,00,000 and Rs 2,50,000",
    "Rs 1,00,000 and Rs 25,000"
   ],
   "a": 1,
-  "e": "The 2019 amendment raised the fixed sums from Rs 25,000/12,500 to Rs 2 lakh/50,000. Section 164 (no-fault, insured vehicle) provides Rs 5 lakh / 2.5 lakh; amounts paid under s.161 are adjusted against any later award (s.163).",
+  "e": "The 2019 amendment raised the fixed sums from Rs 25,000/12,500 to Rs 2 lakh/50,000. Section 164 (no-fault, insured vehicle) provides Rs 5 lakh / 2.5 lakh; amounts paid under s.161 are adjusted against any later award (s.163). Full answer: Rs 2,00,000 and Rs 50,000, or such higher amount as the Central Government prescribes.",
   "d": "e"
  },
  {
@@ -564,10 +564,10 @@
   "topic": "Section 166 – lapse on s.164 acceptance",
   "t": "The legal representatives of a deceased accept Rs 5 lakh under section 164 through the section 149 procedure. Their petition under section 166 before the Tribunal:",
   "o": [
-   "Continues for the balance amount",
+   "Continues for the balance amount over and above Rs 5 lakh",
    "Lapses – acceptance of s.164 compensation under the s.149 procedure extinguishes the s.166 claim",
-   "Is converted to an appeal",
-   "Is stayed for one year"
+   "Is converted into an appeal before the High Court",
+   "Is stayed for one year from the date of acceptance"
   ],
   "a": 1,
   "e": "The second proviso to s.166(2) makes the s.164 payment final. Section 164 compensation (Rs 5 lakh death / 2.5 lakh grievous hurt) is payable without proving negligence, with other compensation received deducted but ex-gratia payments not deducted.",
@@ -580,11 +580,11 @@
   "o": [
    "The weight of the chassis alone",
    "The weight of the vehicle with full fuel and passengers",
-   "The weight of the vehicle including all equipment ordinarily used with it when working, excluding the weight of the driver or attendant",
+   "The weight of the vehicle including all equipment ordinarily used with it",
    "The weight of the vehicle plus the permissible load certified by the registering authority"
   ],
   "a": 2,
-  "e": "ULW excludes the driver/attendant and includes equipment ordinarily used; where alternative bodies are used, the heaviest body counts. GVW is vehicle plus permissible load.",
+  "e": "ULW excludes the driver/attendant and includes equipment ordinarily used; where alternative bodies are used, the heaviest body counts. GVW is vehicle plus permissible load. Full answer: The weight of the vehicle including all equipment ordinarily used with it when working, excluding the weight of the driver or attendant.",
   "d": "e"
  },
  {
@@ -649,7 +649,7 @@
   "t": "A cleaner employed on a goods truck dies when the truck overturns due to the driver's negligence. His dependants may claim compensation:",
   "o": [
    "Only under the Employees' Compensation Act, since he was a workman",
-   "Under both Acts cumulatively",
+   "Under both Acts cumulatively, as the causes of action differ",
    "Only under the MV Act, since the accident involved a motor vehicle",
    "Either under the Employees' Compensation Act, 1923 or under the MV Act, but not under both"
   ],
@@ -662,10 +662,10 @@
   "topic": "Motor Vehicle Accident Fund – s.164B",
   "t": "Compensation paid to a victim out of the Motor Vehicle Accident Fund is:",
   "o": [
-   "In addition to the Tribunal award without adjustment",
-   "Recoverable from the victim if the Tribunal awards more",
+   "In addition to the Tribunal award without any adjustment",
+   "Recoverable from the victim if the Tribunal awards a higher amount",
    "Deductible from any compensation the victim may later get from the Claims Tribunal",
-   "Payable only after the Tribunal award is passed"
+   "Payable only after the award of the Tribunal is passed"
   ],
   "a": 2,
   "e": "Under s.164B the compensation paid out of the Fund (interim relief, golden hour, hit and run) is deductible from the compensation the victim may receive from the Tribunal in future.",
@@ -688,15 +688,15 @@
  {
   "n": 50,
   "topic": "Drunken driving",
-  "t": "Assertion (A): Driving under the influence of alcohol is a statutory defence available to the insurer in a TP claim.\nReason (R): Section 150(2) as amended in 2019 includes driving under the influence of alcohol or drugs as laid down in section 185 among the breaches of specified conditions.",
+  "t": "Consider the following statements:\n(I) Driving under the influence of alcohol is a statutory defence available to the insurer in a TP claim.\n(II) Section 150(2) as amended in 2019 includes driving under the influence of alcohol or drugs as laid down in section 185 among the breaches of specified conditions.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains A. In short: \"Driving under the influence of alcohol is a statutory defence available to the insurer in a TP claim.\" – true; \"Section 150(2) as amended in 2019 includes driving under the influence of alcohol or drugs as laid down in section 185 among the breaches of specified conditions.\" – true.",
+  "a": 2,
+  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; statement II explains statement I. In short: \"Driving under the influence of alcohol is a statutory defence available to the insurer in a TP claim.\" – true; \"Section 150(2) as amended in 2019 includes driving under the influence of alcohol or drugs as laid down in section 185 among the breaches of specified conditions.\" – true.",
   "d": "m"
  }
 ]

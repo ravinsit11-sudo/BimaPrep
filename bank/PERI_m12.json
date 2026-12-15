@@ -60,10 +60,10 @@
   "topic": "Clauses",
   "t": "A cut through endorsement",
   "o": [
-   "allows the reinsurer to cancel on a downgrade",
-   "nets amounts due between the parties",
+   "allows the reinsurer to cancel the contract on a rating downgrade of the cedant",
+   "nets the amounts due between the parties before settlement",
    "gives the insured direct rights against the reinsurer in case of the insurer's insolvency, and is used in fronting",
-   "limits the PML error liability to 50%"
+   "limits the liability of the reinsurer for PML error to 50%"
   ],
   "a": 2,
   "e": "A cut through endorsement protects the insured against the insurer's insolvency and is also used in fronting arrangements.",
@@ -88,9 +88,9 @@
   "topic": "Burning cost",
   "t": "Burning cost is the ratio of",
   "o": [
-   "outstanding losses to paid losses",
-   "reinsurance premium to original premium",
-   "net retention to sum insured",
+   "outstanding losses to paid losses for the same period",
+   "reinsurance premium to the original premium of the cedant",
+   "net retention to the sum insured of each risk",
    "actual past losses to the corresponding premium for the same period"
   ],
   "a": 3,
@@ -285,9 +285,9 @@
   "t": "A ceding insurer may take credit in its financial statements for unearned premium and unpaid claims on risks reinsured when the reinsurance is placed with",
   "o": [
    "an admitted (licensed/recognised) reinsurer",
-   "any reinsurer",
-   "a broker",
-   "a captive"
+   "any reinsurer with whom the business is placed",
+   "a broker who has placed the reinsurance",
+   "a captive reinsurer of the ceding insurer"
   ],
   "a": 0,
   "e": "Only reinsurance with admitted reinsurers (or non-admitted reinsurance adequately collateralised) qualifies for reserve credit.",
@@ -324,14 +324,14 @@
  {
   "n": 24,
   "topic": "CBR cap",
-  "t": "Assertion (A): An insurer may cede 25% of its overseas reinsurance premium to a single CBR rated AA.\nReason (R): The maximum cession to a CBR rated above A+ is 20% of the total premium ceded outside India.",
+  "t": "Consider the following statements:\n(I) An insurer may cede 25% of its overseas reinsurance premium to a single CBR rated AA.\n(II) The maximum cession to a CBR rated above A+ is 20% of the total premium ceded outside India.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. A false, R true. In short: \"An insurer may cede 25% of its overseas reinsurance premium to a single CBR rated AA.\" – false; \"The maximum cession to a CBR rated above A+ is 20% of the total premium ceded outside India.\" – true.",
   "d": "m"
  },
@@ -340,10 +340,10 @@
   "topic": "Profit formula",
   "t": "Profit of a treaty for profit commission is computed as:",
   "o": [
-   "Premium − claims",
+   "Premium received less claims paid during the year",
    "Earned premium − incurred claims − ceding commission",
-   "Premium − commission",
-   "Written premium − paid claims"
+   "Premium received less commission allowed to the cedant",
+   "Written premium less paid claims for the treaty year"
   ],
   "a": 1,
   "e": "Correct answer: Earned premium − incurred claims − ceding commission. Management expenses and losses carried forward may also be deducted where agreed.",
@@ -410,10 +410,10 @@
   "topic": "Pool cession case",
   "t": "A terrorism risk written by an Indian insurer under the market pool arrangement is ceded:",
   "o": [
-   "4% to GIC Re and the balance to the pool",
+   "4% to GIC Re as obligatory cession and the balance to the pool",
    "100% to the terrorism pool with no obligatory cession",
-   "50% to the pool",
-   "Retained net"
+   "50% to the pool and 50% retained by the insurer",
+   "Retained net by the insurer without any cession"
   ],
   "a": 1,
   "e": "For terrorism, nuclear and Bharat Maritime pool business the entire risk goes to the pool and the obligatory cession does not apply.",
@@ -453,12 +453,12 @@
   "t": "A broker issues a cover note after completing a facultative placement. Legally the cover note is",
   "o": [
    "a non-binding memorandum pending the treaty wording",
-   "a preliminary but binding document stating the main terms agreed, pending the formal wording",
-   "the reinsurance policy itself",
-   "an invoice for premium"
+   "a preliminary but binding document stating the main terms agreed",
+   "the reinsurance policy itself in its final form",
+   "an invoice for the premium payable to the reinsurer"
   ],
   "a": 1,
-  "e": "The cover note evidences the placement and is binding on the reinsurers who have subscribed, even though the full wording follows later.",
+  "e": "The cover note evidences the placement and is binding on the reinsurers who have subscribed, even though the full wording follows later. Full answer: a preliminary but binding document stating the main terms agreed, pending the formal wording.",
   "d": "e"
  },
  {
@@ -467,12 +467,12 @@
   "t": "The reinsurer shares the ceding insurer's:",
   "o": [
    "Commercial fate",
-   "Insurance fate, not commercial fate",
+   "Insurance fate",
    "Both insurance and commercial fate",
    "Neither"
   ],
   "a": 1,
-  "e": "On the cedant's insolvency the reinsurer remains liable for its share of insured losses but is unaffected by the cedant's commercial failures.",
+  "e": "On the cedant's insolvency the reinsurer remains liable for its share of insured losses but is unaffected by the cedant's commercial failures. Full answer: Insurance fate, not commercial fate.",
   "d": "m"
  },
  {
@@ -592,13 +592,13 @@
   "topic": "Principles - insolvency of cedant",
   "t": "A ceding insurer goes into liquidation. Its surplus treaty reinsurers",
   "o": [
-   "continue to follow the insurance fortunes of the cedant on ceded risks as stipulated in the treaty, but not its commercial fate",
-   "are released from liability on all cessions",
+   "continue to follow the insurance fortunes of the cedant on ceded risks as stipulated in the treaty",
+   "are released from liability on all cessions made to them",
    "must pay the original policyholders directly in all cases",
-   "become liable for the cedant's debts"
+   "become liable for the debts of the cedant to its creditors"
   ],
   "a": 0,
-  "e": "Reinsurers remain liable to the estate for their share of ceded losses under the treaty terms; they do not take over the cedant's business losses, and direct payment arises only under a cut-through clause.",
+  "e": "Reinsurers remain liable to the estate for their share of ceded losses under the treaty terms; they do not take over the cedant's business losses, and direct payment arises only under a cut-through clause. Full answer: continue to follow the insurance fortunes of the cedant on ceded risks as stipulated in the treaty, but not its commercial fate.",
   "d": "e"
  },
  {
@@ -646,14 +646,14 @@
  {
   "n": 47,
   "topic": "Index clause",
-  "t": "Assertion (A): The index clause protects the reinsurer against inflation eroding the real value of the priority.\nReason (R): Long-tail liability claims are paid years after the treaty incepts, by which time wage inflation has raised claim amounts.",
+  "t": "Consider the following statements:\n(I) The index clause protects the reinsurer against inflation eroding the real value of the priority.\n(II) Long-tail liability claims are paid years after the treaty incepts, by which time wage inflation has raised claim amounts.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"The index clause protects the reinsurer against inflation eroding the real value of the priority.\" – true; \"Long-tail liability claims are paid years after the treaty incepts, by which time wage inflation has raised claim amounts.\" – true.",
   "d": "m"
  },

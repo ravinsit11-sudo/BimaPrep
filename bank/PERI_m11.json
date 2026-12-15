@@ -4,13 +4,13 @@
   "topic": "Loss occurrence",
   "t": "'Loss occurrence' in a Cat XL treaty means:",
   "o": [
-   "Each individual claim",
-   "All individual losses arising out of and directly occasioned by one catastrophe, limited by the hours clause",
-   "Losses in one calendar month",
-   "Losses on one policy"
+   "Each individual claim arising during the treaty period",
+   "All individual losses arising out of and directly occasioned by one catastrophe",
+   "All losses occurring in one calendar month",
+   "All losses arising on one policy during the year"
   ],
   "a": 1,
-  "e": "Perils arising from a listed peril are treated as the same catastrophe; the cedant may choose which period to claim under where perils of different periods are involved.",
+  "e": "Perils arising from a listed peril are treated as the same catastrophe; the cedant may choose which period to claim under where perils of different periods are involved. Full answer: All individual losses arising out of and directly occasioned by one catastrophe, limited by the hours clause.",
   "d": "m"
  },
  {
@@ -20,8 +20,8 @@
   "o": [
    "premium and loss portfolios are withdrawn from the outgoing reinsurer at year end and credited as entries to the incoming reinsurer",
    "the outgoing reinsurer continues to pay losses on policies it had accepted until they expire",
-   "the cedant retains all unexpired liability",
-   "the incoming reinsurer pays no portfolio premium"
+   "the cedant retains all the unexpired liability for its own account",
+   "the incoming reinsurer pays no portfolio premium for the unexpired risks"
   ],
   "a": 0,
   "e": "Clean-cut (portfolio transfer) terminates the outgoing reinsurer's liability by withdrawing premium and loss portfolios, which are simultaneously entered to the renewing reinsurers.",
@@ -74,13 +74,13 @@
   "topic": "Retroactive termination",
   "t": "A treaty is terminated in May for the reinsurer's insolvency (not by 90-day notice). The cedant may make the termination effective:",
   "o": [
-   "Only from the date of notice",
-   "Retroactively from the last day of the previous quarter or from 31 December of the current or previous year, as circumstances warrant",
-   "From 1 January next",
-   "Only with IRDAI approval"
+   "Only from the date of the notice of termination",
+   "Retroactively from the last day of the previous quarter or from 31 December of the current or previous year",
+   "From 1 January next following the notice",
+   "Only with the prior approval of IRDAI"
   ],
   "a": 1,
-  "e": "The clause gives the insurer this option when termination is for a cause other than the 90-day notice; during a notice period reinsurers continue to accept and renew cessions.",
+  "e": "The clause gives the insurer this option when termination is for a cause other than the 90-day notice; during a notice period reinsurers continue to accept and renew cessions. Full answer: Retroactively from the last day of the previous quarter or from 31 December of the current or previous year, as circumstances warrant.",
   "d": "t"
  },
  {
@@ -172,10 +172,10 @@
   "topic": "Whole account excess of loss",
   "t": "A whole account excess of loss cover is",
   "o": [
-   "a proportional cover of the whole account",
+   "a proportional cover of the whole account of the cedant",
    "a single composite cover protecting all classes of business",
-   "a per-risk cover for property only",
-   "a cover for the reinsurer's own retrocession"
+   "a per-risk cover for property business only",
+   "a cover for the reinsurer's own retrocession arrangements"
   ],
   "a": 1,
   "e": "A whole-account excess of loss protects the cedant's entire net retained portfolio across all classes under one cover, usually per event, with the priority set at the overall net retention. It is common for the miscellaneous classes and for smaller insurers, and avoids gaps between class-specific covers.",
@@ -242,10 +242,10 @@
   "topic": "Alterations",
   "t": "Alterations to a treaty are made:",
   "o": [
-   "By the reinsurer alone",
+   "By the reinsurer alone by endorsement of the treaty",
    "By mutual consent through addenda forming an integral part of the agreement",
-   "By the broker",
-   "By IRDAI"
+   "By the broker who placed the treaty with the reinsurers",
+   "By IRDAI through its reinsurance regulations"
   ],
   "a": 1,
   "e": "Correct answer: By mutual consent through addenda forming an integral part of the agreement. Addenda are binding on both parties.",
@@ -256,26 +256,26 @@
   "topic": "Catastrophe excess of loss",
   "t": "Cat XL is designed to protect against",
   "o": [
-   "gaps in other reinsurance arrangements",
-   "large individual losses on a single risk",
-   "accumulation of losses from events such as earthquake, flood, cyclone and riots",
-   "a deteriorating annual loss ratio"
+   "gaps in the other reinsurance arrangements of the cedant",
+   "large individual losses on a single risk above the retention",
+   "accumulation of losses from events such as earthquake",
+   "a deteriorating annual loss ratio of a class of business"
   ],
   "a": 2,
-  "e": "Catastrophe XL responds to accumulation of many losses from one event; it is essential in Indian cyclone belts and Himalayan EQ zones.",
+  "e": "Catastrophe XL responds to accumulation of many losses from one event; it is essential in Indian cyclone belts and Himalayan EQ zones. Full answer: accumulation of losses from events such as earthquake, flood, cyclone and riots.",
   "d": "e"
  },
  {
   "n": 20,
   "topic": "Risk attaching",
-  "t": "Assertion (A): Under a loss-occurring treaty, a loss in March 2027 on a policy incepting in November 2026 is covered by the 2027 treaty.\nReason (R): Loss occurring basis covers all claims occurring during the treaty period irrespective of policy inception.",
+  "t": "Consider the following statements:\n(I) Under a loss-occurring treaty, a loss in March 2027 on a policy incepting in November 2026 is covered by the 2027 treaty.\n(II) Loss occurring basis covers all claims occurring during the treaty period irrespective of policy inception.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"Under a loss-occurring treaty, a loss in March 2027 on a policy incepting in November 2026 is covered by the 2027 treaty.\" – true; \"Loss occurring basis covers all claims occurring during the treaty period irrespective of policy inception.\" – true.",
   "d": "m"
  },
@@ -300,11 +300,11 @@
   "o": [
    "statutory accounting is the only system they are subject to",
    "GAAP accounting is prohibited for reinsurers",
-   "statutory accounting is not the only system; publicly traded companies also report under GAAP",
+   "statutory accounting is not the only system",
    "reinsurers need not prepare statutory accounts"
   ],
   "a": 2,
-  "e": "Besides statutory accounting required by regulators, insurers and reinsurers also report under GAAP or IFRS where their capital is publicly traded.",
+  "e": "Besides statutory accounting required by regulators, insurers and reinsurers also report under GAAP or IFRS where their capital is publicly traded. Full answer: statutory accounting is not the only system; publicly traded companies also report under GAAP.",
   "d": "m"
  },
  {
@@ -338,14 +338,14 @@
  {
   "n": 25,
   "topic": "Cat XL depletion",
-  "t": "Assertion (A): A Cat XL cover needs reinstatement provisions.\nReason (R): Non-proportional cover depletes or ceases upon payment of a loss.",
+  "t": "Consider the following statements:\n(I) A Cat XL cover needs reinstatement provisions.\n(II) Non-proportional cover depletes or ceases upon payment of a loss.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains why reinstatements are bought. In short: \"A Cat XL cover needs reinstatement provisions.\" – true; \"Non-proportional cover depletes or ceases upon payment of a loss.\" – true.",
   "d": "m"
  },
@@ -369,7 +369,7 @@
   "t": "Under a burning-cost rated XL, the premium collected at the beginning of the year is a:",
   "o": [
    "Final premium",
-   "Deposit premium, adjusted later within the minimum–maximum range",
+   "Deposit premium",
    "Reinstatement premium",
    "Portfolio premium"
   ],
@@ -410,9 +410,9 @@
   "topic": "Facultative reinsurance",
   "t": "Facultative reinsurance may be arranged on which bases?",
   "o": [
-   "Stop loss only",
-   "Proportional only",
-   "Excess of loss only",
+   "Stop loss basis only, on the aggregate loss ratio",
+   "Proportional basis only, by quota or surplus",
+   "Excess of loss basis only, above a priority",
    "Proportional (quota or surplus) or excess of loss"
   ],
   "a": 3,
@@ -427,10 +427,10 @@
    "any loss, however small, is intimated",
    "the broker requests it",
    "only after the loss is paid",
-   "the loss reaches an agreed amount, with outstanding losses advised at anniversary dates"
+   "the loss reaches an agreed amount"
   ],
   "a": 3,
-  "e": "Losses are normally passed through the accounts; a separate advice is required when a loss reaches the agreed advice limit, and outstanding losses are reported at anniversary dates.",
+  "e": "Losses are normally passed through the accounts; a separate advice is required when a loss reaches the agreed advice limit, and outstanding losses are reported at anniversary dates. Full answer: the loss reaches an agreed amount, with outstanding losses advised at anniversary dates.",
   "d": "m"
  },
  {
@@ -480,9 +480,9 @@
   "topic": "Portfolio transfers",
   "t": "A portfolio loss withdrawal debits outgoing reinsurers with their proportion of",
   "o": [
-   "the ceding commission",
-   "the unexpired premium reserve",
-   "50% of paid losses",
+   "the ceding commission allowed for the treaty year",
+   "the unexpired premium reserve at the year end",
+   "50% of the losses paid during the treaty year",
    "90% or 100% of estimated outstanding losses"
   ],
   "a": 3,
@@ -495,9 +495,9 @@
   "t": "As a rule the leading reinsurer on a treaty",
   "o": [
    "has the largest share and sets the terms",
-   "takes the smallest share",
-   "is always a broker",
-   "takes no share but only sets terms"
+   "takes the smallest share and leaves the terms to the followers",
+   "is always a broker who places the treaty",
+   "takes no share of the treaty but only sets the terms"
   ],
   "a": 0,
   "e": "The lead reinsurer negotiates the terms (for example the XL rate), signs the slip first and usually carries the largest line; others follow its terms.",
@@ -508,10 +508,10 @@
   "topic": "Insolvency of other reinsurers",
   "t": "The 'insolvency of other reinsurers' clause states that:",
   "o": [
-   "All reinsurers share an insolvent reinsurer's share",
+   "All the reinsurers share an insolvent reinsurer's share rateably",
    "The loss to a reinsurer will not be increased by the cedant's inability to collect from another reinsurer",
-   "The cedant may cancel on any reinsurer's insolvency",
-   "IRDAI guarantees reinsurer balances"
+   "The cedant may cancel the treaty on any reinsurer's insolvency",
+   "IRDAI guarantees the balances due from reinsurers"
   ],
   "a": 1,
   "e": "Correct answer: The loss to a reinsurer will not be increased by the cedant's inability to collect from another reinsurer. Each reinsurer's liability is several, not joint.",
@@ -536,10 +536,10 @@
   "topic": "Clauses",
   "t": "Under the commencement and termination clause, during the period of notice of cancellation the reinsurers shall",
   "o": [
-   "accept renewals only",
+   "accept renewals only and not new cessions",
    "accept new cessions and renew existing cessions as if no notice had been given",
-   "withdraw the portfolio immediately",
-   "stop accepting new cessions"
+   "withdraw the portfolio immediately from the reinsurer",
+   "stop accepting new cessions under the treaty"
   ],
   "a": 1,
   "e": "During the notice period and until expiry the reinsurer must continue to accept new and renewal cessions in the same manner.",
@@ -606,10 +606,10 @@
   "topic": "Marine portfolio",
   "t": "A marine hull proportional treaty is terminated. The outgoing reinsurer:",
   "o": [
-   "Pays a portfolio withdrawal premium to cut off",
+   "Pays a portfolio withdrawal premium to cut off its liability",
    "Remains liable for the treaty year's policies until they run off – portfolio transfers do not apply to marine and aviation",
-   "Is released immediately",
-   "Must pay a portfolio entry premium"
+   "Is released immediately from all liability on the treaty",
+   "Must pay a portfolio entry premium to the incoming reinsurer"
   ],
   "a": 1,
   "e": "Marine and aviation are written on an underwriting-year basis with premiums and losses booked retrospectively to the treaty year.",
@@ -676,9 +676,9 @@
   "topic": "NPR features",
   "t": "Pure burning cost is calculated as",
   "o": [
-   "premium ÷ limit of cover",
-   "incurred losses ÷ earned premium × 100",
-   "paid losses ÷ sum insured",
+   "premium ÷ limit of cover × 100 for the treaty period",
+   "incurred losses ÷ earned premium × 100 for the treaty period",
+   "paid losses ÷ sum insured × 100 for the treaty period",
    "(paid + outstanding losses) × 100 ÷ GNPI for the treaty period"
   ],
   "a": 3,

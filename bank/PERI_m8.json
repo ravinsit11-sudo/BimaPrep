@@ -30,14 +30,14 @@
  {
   "n": 3,
   "topic": "Set-off",
-  "t": "Assertion (A): A set-off clause is valuable when a reinsurer becomes insolvent.\nReason (R): Netting of balances prevents the cedant from having to pay premium in full while recovering claims only as a dividend from the liquidator.",
+  "t": "Consider the following statements:\n(I) A set-off clause is valuable when a reinsurer becomes insolvent.\n(II) Netting of balances prevents the cedant from having to pay premium in full while recovering claims only as a dividend from the liquidator.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"A set-off clause is valuable when a reinsurer becomes insolvent.\" – true; \"Netting of balances prevents the cedant from having to pay premium in full while recovering claims only as a dividend from the liquidator.\" – true.",
   "d": "m"
  },
@@ -131,7 +131,7 @@
   "t": "A cedant obtains the best and lead terms from a cross-border reinsurer offering 5% capacity. Under the order of preference this CBR:",
   "o": [
    "Ranks at step (d) as lead",
-   "Does not qualify for step (d) – lead terms from an IIO/CBR need capacity of not less than 10%",
+   "Does not qualify for step",
    "Ranks first",
    "Must be ignored entirely"
   ],
@@ -158,10 +158,10 @@
   "topic": "Claims under proportional treaty",
   "t": "Salvage recovered on a loss ceded under a surplus treaty must be",
   "o": [
-   "credited wholly to the reinsurer",
-   "shared with the reinsurer in the same proportion as the sum insured",
-   "set off against profit commission",
-   "retained wholly by the ceding insurer"
+   "credited wholly to the reinsurer who paid the claim",
+   "shared with the reinsurer in the same proportion",
+   "set off against the profit commission due to the cedant",
+   "retained wholly by the ceding insurer for its own account"
   ],
   "a": 1,
   "e": "Recoveries by salvage, contribution and subrogation are shared in the same proportion as the sum insured, just as claims and claim costs are.",
@@ -256,10 +256,10 @@
   "topic": "Ceding commission",
   "t": "The level of ceding commission is decided by",
   "o": [
-   "IRDAI",
+   "IRDAI through the reinsurance regulations",
    "the ceding insurer and the reinsurer by agreement",
-   "the broker",
-   "GIC Re"
+   "the broker who places the treaty with the reinsurers",
+   "GIC Re as the national reinsurer of the market"
   ],
   "a": 1,
   "e": "Ceding commission is negotiated between cedant and reinsurer; only commission on obligatory cessions has regulatory minima.",
@@ -270,10 +270,10 @@
   "topic": "Principles",
   "t": "Non-disclosure of a material fact by the proposer makes the contract:",
   "o": [
-   "Void ab initio",
+   "Void ab initio without any option to the insurer",
    "Voidable at the option of the insurer",
-   "Illegal",
-   "Automatically continued on revised terms"
+   "Illegal and unenforceable by either party",
+   "Automatically continued on revised terms with loading"
   ],
   "a": 1,
   "e": "★ Core fact (asked across III papers). Breach of utmost good faith renders the contract voidable, not void; the insurer may elect to avoid it (subject to Section 45 for life).",
@@ -300,11 +300,11 @@
   "o": [
    "the 2022 treaty, when the act occurred",
    "both treaties equally",
-   "the 2025 treaty, when the claim was reported",
+   "the 2025 treaty",
    "neither, as the claim is time-barred"
   ],
   "a": 2,
-  "e": "Under claims-made the date of the claim report is deemed the loss date, which 'cuts off the tail' for the reinsurer; under an occurrence basis the 2022 treaty would respond.",
+  "e": "Under claims-made the date of the claim report is deemed the loss date, which 'cuts off the tail' for the reinsurer; under an occurrence basis the 2022 treaty would respond. Full answer: the 2025 treaty, when the claim was reported.",
   "d": "m"
  },
  {
@@ -341,7 +341,7 @@
   "t": "If, in the same case, inflation at the time of payment had been 9%, the index clause would:",
   "o": [
    "Apply proportionately",
-   "Not apply at all – the 10% threshold is not reached – so recovery is the full limit of Rs 100 crore",
+   "Not apply at all",
    "Apply at half",
    "Apply to the priority only"
   ],
@@ -354,9 +354,9 @@
   "topic": "Premium under proportional treaty",
   "t": "Under a proportional treaty, the percentage of premium paid to the reinsurer",
   "o": [
-   "is fixed at the rate on line",
+   "is fixed at the rate on line of the treaty",
    "is the same as the percentage of sum insured ceded",
-   "depends on the burning cost",
+   "depends on the burning cost of the past years",
    "is a percentage of GNPI agreed in advance"
   ],
   "a": 1,
@@ -369,9 +369,9 @@
   "t": "In a surplus treaty, the number of lines indicates",
   "o": [
    "the treaty's capacity as a multiple of the retention",
-   "the number of reinsurers on the slip",
-   "the percentage of premium ceded",
-   "the number of years of the treaty"
+   "the number of reinsurers participating on the slip",
+   "the percentage of the premium ceded to the treaty",
+   "the number of years for which the treaty runs"
   ],
   "a": 0,
   "e": "In a surplus treaty one line equals the cedant's retention, and the treaty's capacity is stated as a number of lines – a 10-line treaty with a ₹5 lakh retention can absorb ₹50 lakh above the retention. The number of lines has nothing to do with the number of reinsurers on the slip or the premium percentage.",
@@ -396,10 +396,10 @@
   "topic": "Ultimate net loss",
   "t": "Which of the following is specifically excluded from ultimate net loss?",
   "o": [
-   "legal costs of defending the claim",
-   "surveyor's fees",
+   "legal costs incurred in defending the claim",
+   "fees paid to the surveyor for assessing the loss",
    "salaries of the cedant's permanent employees",
-   "interest awarded by a court"
+   "interest awarded by a court on the claim amount"
   ],
   "a": 2,
   "e": "UNL includes the claim and loss adjustment expenses (legal, surveyor, investigation) but excludes the office expenses and salaries of the cedant's own permanent staff.",
@@ -411,12 +411,12 @@
   "t": "A liability XL treaty contains an index (stability) clause. During a period of high inflation the effect of this clause is to",
   "o": [
    "increase the XL premium rate automatically",
-   "adjust the priority and the cover limit so that their relative monetary values are maintained",
+   "adjust the priority and the cover limit",
    "cancel the treaty if inflation exceeds a stated rate",
    "reduce the cedant's retention"
   ],
   "a": 1,
-  "e": "The stability clause provides a formula for recalculating the priority and the reinsurer's liability so that inflation does not shift an increasing share of long-tail losses onto the reinsurer.",
+  "e": "The stability clause provides a formula for recalculating the priority and the reinsurer's liability so that inflation does not shift an increasing share of long-tail losses onto the reinsurer. Full answer: adjust the priority and the cover limit so that their relative monetary values are maintained.",
   "d": "m"
  },
  {
@@ -424,10 +424,10 @@
   "topic": "Portfolio transfers",
   "t": "Under the clean-cut method",
   "o": [
-   "outstanding losses remain with outgoing reinsurers",
+   "the outstanding losses remain with the outgoing reinsurers",
    "both portfolio premium and portfolio loss are withdrawn from outgoing reinsurers and credited to the renewing reinsurers",
-   "only portfolio premium is withdrawn",
-   "the cedant retains all outstanding losses"
+   "only the portfolio premium is withdrawn from the outgoing reinsurers",
+   "the cedant retains all the outstanding losses for its own account"
   ],
   "a": 1,
   "e": "Clean-cut withdraws both premium and loss portfolios from outgoing reinsurers with corresponding entries to the incoming reinsurers, saving administration in property proportional treaties.",
@@ -480,9 +480,9 @@
   "topic": "Letter of credit",
   "t": "A reinsurer may request a letter of credit on behalf of a reinsured to:",
   "o": [
-   "Assess a potential insured",
-   "Demonstrate security to a rating agency",
-   "Prove a claim is settled",
+   "Assess the standing of a potential insured",
+   "Demonstrate its security to a rating agency",
+   "Prove that a claim has been settled in full",
    "Satisfy the requirements of a loss reserve clause"
   ],
   "a": 3,
@@ -506,14 +506,14 @@
  {
   "n": 37,
   "topic": "Stop loss",
-  "t": "Assertion (A): Stop loss cover is expressed in percentage terms.\nReason (R): It responds when the net loss ratio of a class exceeds an agreed percentage, limiting the aggregate loss of the cedant on that class.",
+  "t": "Consider the following statements:\n(I) Stop loss cover is expressed in percentage terms.\n(II) It responds when the net loss ratio of a class exceeds an agreed percentage, limiting the aggregate loss of the cedant on that class.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"Stop loss cover is expressed in percentage terms.\" – true; \"It responds when the net loss ratio of a class exceeds an agreed percentage, limiting the aggregate loss of the cedant on that class.\" – true.",
   "d": "m"
  },
@@ -580,11 +580,11 @@
   "o": [
    "facultative market",
    "2nd surplus treaty",
-   "quota share treaty, with the balance going to the surplus treaty",
+   "quota share treaty",
    "surplus treaty, with the balance going to the quota share"
   ],
   "a": 2,
-  "e": "Protection is first provided by the quota share and then the surplus treaty; the cedant cannot keep two separate retentions.",
+  "e": "Protection is first provided by the quota share and then the surplus treaty; the cedant cannot keep two separate retentions. Full answer: quota share treaty, with the balance going to the surplus treaty.",
   "d": "m"
  },
  {
@@ -592,10 +592,10 @@
   "topic": "Cat rating factors",
   "t": "The two main factors in rating a catastrophe XL cover are:",
   "o": [
-   "Commission and brokerage",
+   "The commission and brokerage payable on the cover",
    "Amount of retention and degree of exposure to natural perils",
-   "GNPI and loss ratio",
-   "Number of policies and claims"
+   "The GNPI of the cedant and the loss ratio of the class",
+   "The number of policies in force and the claims reported"
   ],
   "a": 1,
   "e": "Correct answer: Amount of retention and degree of exposure to natural perils. Payback and exposure methods are used; burning cost is unsuitable for Cat XL.",
@@ -621,9 +621,9 @@
   "t": "On an underwriting year basis, the first profit commission statement is deferred until",
   "o": [
    "at least one year after the end of the underwriting year",
-   "three years after inception",
-   "the next treaty renewal",
-   "the end of the underwriting year"
+   "three years after the inception of the treaty",
+   "the next renewal date of the treaty",
+   "the end of the underwriting year itself"
   ],
   "a": 0,
   "e": "Underwriting year basis defers the first statement by at least one year after the end of the underwriting year; accounting year basis takes all transactions for the period without later adjustment.",

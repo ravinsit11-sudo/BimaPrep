@@ -7,7 +7,7 @@
    "several persons insured under separate PA policies travelling in the same aircraft",
    "a situation where a loss does not exhaust the full sum insured",
    "two policies on the same property with different insurers",
-   "a risk reinsured facultatively twice"
+   "a risk reinsured facultatively with two reinsurers"
   ],
   "a": 0,
   "e": "Accumulation is a concentration of risks that could produce many losses from one event, such as several insureds in one aircraft or many insured properties hit by one windstorm.",
@@ -18,10 +18,10 @@
   "topic": "NPR features",
   "t": "Which of the following is NOT one of the listed factors affecting the rate of an excess of loss cover?",
   "o": [
-   "Level of excess point",
-   "The past experience of the treaty",
+   "Level of the excess point chosen by the cedant",
+   "The past experience of the treaty over the years",
    "The ceding insurer's agency commission rates",
-   "The limit and exposure to the reinsurer"
+   "The limit of the cover and the exposure to the reinsurer"
   ],
   "a": 2,
   "e": "Rating factors are the excess point, limit and exposure, class of business, exclusions, underwriting limits of the reinsured and past experience.",
@@ -74,9 +74,9 @@
   "topic": "Profit commission",
   "t": "Profit commission under a surplus treaty is allowed by the reinsurer when",
   "o": [
-   "the cedant's company as a whole makes a profit",
-   "the loss ratio exceeds 100%",
-   "the ceding commission is nominal",
+   "the company of the cedant as a whole makes a profit",
+   "the loss ratio of the treaty exceeds 100%",
+   "the ceding commission allowed is nominal",
    "the treaty itself results in a profit for the reinsurer"
   ],
   "a": 3,
@@ -88,9 +88,9 @@
   "topic": "Excess of loss premium",
   "t": "The premium for an excess of loss treaty is usually expressed as a percentage of",
   "o": [
-   "the expected normal claims",
+   "the expected normal claims of the class protected",
    "the gross net premium income of the class of business protected",
-   "the cedant's retention",
+   "the retention of the cedant on the class",
    "the gross premium of all classes written by the company"
   ],
   "a": 1,
@@ -160,11 +160,11 @@
   "o": [
    "is not liable, as the treaty has ended",
    "is liable only if the cedant pays a reinstatement premium",
-   "remains liable, since on run-off its liability continues until each ceded policy expires",
+   "remains liable",
    "is liable for 50%"
   ],
   "a": 2,
-  "e": "Under run-off (natural expiry) cancellation the reinsurer stays on risk for policies ceded before termination until they expire; under clean-cut the liability would have been transferred.",
+  "e": "Under run-off (natural expiry) cancellation the reinsurer stays on risk for policies ceded before termination until they expire; under clean-cut the liability would have been transferred. Full answer: remains liable, since on run-off its liability continues until each ceded policy expires.",
   "d": "m"
  },
  {
@@ -173,12 +173,12 @@
   "t": "Under an XL treaty covering fidelity guarantee on a losses-discovered basis, 'one loss' is usually limited to",
   "o": [
    "losses discovered in one calendar month",
-   "the acts of one individual, or of more than one if acting in collusion",
+   "the acts of one individual",
    "all losses at one branch",
    "losses of one policyholder in one year"
   ],
   "a": 1,
-  "e": "Fidelity losses are aggregated per dishonest employee (or per group acting in collusion), which defines the unit tested against the priority.",
+  "e": "Fidelity losses are aggregated per dishonest employee (or per group acting in collusion), which defines the unit tested against the priority. Full answer: the acts of one individual, or of more than one if acting in collusion.",
   "d": "m"
  },
  {
@@ -202,11 +202,11 @@
   "o": [
    "offer tax exemption on all premiums",
    "have no regulation",
-   "provide good quality customers, easy raising of resources and easy access",
+   "provide good quality customers",
    "pay claims faster"
   ],
   "a": 2,
-  "e": "Mature markets combine quality cedants, capital availability and accessibility; factors like inflation, arbitration and infrastructure also influence entry decisions.",
+  "e": "Mature markets combine quality cedants, capital availability and accessibility; factors like inflation, arbitration and infrastructure also influence entry decisions. Full answer: provide good quality customers, easy raising of resources and easy access.",
   "d": "e"
  },
  {
@@ -287,10 +287,10 @@
    "Companies Act, 1956",
    "IRDA Act, 1999",
    "Insurance Act, 1938",
-   "General Insurance Business (Nationalisation) Act, 1972"
+   "General Insurance Business"
   ],
   "a": 3,
-  "e": "The General Insurance Business (Nationalisation) Act 1972 took over 107 insurers and vested the business in the General Insurance Corporation of India and its four subsidiaries from 1 January 1973. GIC was thus a creature of GIBNA, not of the Companies Act. After the 2002 amendment the four companies were delinked and GIC became the Indian reinsurer (\"GIC Re\"), which is why obligatory cessions go to it. The IRDA Act 1999 created the regulator, and the Insurance Act 1938 is the general statute – neither created GIC.",
+  "e": "The General Insurance Business (Nationalisation) Act 1972 took over 107 insurers and vested the business in the General Insurance Corporation of India and its four subsidiaries from 1 January 1973. GIC was thus a creature of GIBNA, not of the Companies Act. After the 2002 amendment the four companies were delinked and GIC became the Indian reinsurer (\"GIC Re\"), which is why obligatory cessions go to it. The IRDA Act 1999 created the regulator, and the Insurance Act 1938 is the general statute – neither created GIC. Full answer: General Insurance Business (Nationalisation) Act, 1972.",
   "d": "e"
  },
  {
@@ -326,10 +326,10 @@
   "topic": "Claims control",
   "t": "Under a claims control clause:",
   "o": [
-   "The cedant controls all claims",
-   "The reinsurers have complete control of the adjustment of claims and receive immediate notification, following the fortunes in legal proceedings",
-   "Claims are controlled by arbitrators",
-   "Only large claims are notified"
+   "The cedant controls all claims and informs the reinsurer later",
+   "The reinsurers have complete control of the adjustment of claims and receive immediate notification",
+   "Claims are controlled by the arbitrators named in the treaty",
+   "Only claims above the limit are notified to the reinsurer"
   ],
   "a": 1,
   "e": "Correct answer: The reinsurers have complete control of the adjustment of claims and receive immediate notification, following the fortunes in legal proceedings. Common where the reinsurer carries most of the risk (fronting).",
@@ -355,9 +355,9 @@
   "t": "Section 64VB of the Insurance Act 1938 requires that:",
   "o": [
    "Premium is received in advance before the risk is assumed",
-   "Every policy carries a free-look clause",
-   "Claims are settled within 30 days",
-   "Agents hold a valid licence"
+   "Every policy carries a free-look period of 15 days",
+   "Claims are settled within 30 days of the survey report",
+   "Agents hold a valid licence before soliciting business"
   ],
   "a": 0,
   "e": "★ Core fact (asked across III papers). No risk may be assumed unless the premium has been received in advance or is guaranteed in the manner prescribed.",
@@ -410,10 +410,10 @@
   "topic": "Cash loss purpose",
   "t": "The cash loss facility in outward reinsurance arrangements:",
   "o": [
-   "Lets the reinsurer settle in cash",
+   "Lets the reinsurer settle its share of claims in cash",
    "Lets the cedant call large claims from reinsurers immediately and keep its invested funds intact",
-   "Pays claims to the insured directly",
-   "Replaces the accounting clause"
+   "Pays the claims to the insured directly from the reinsurer",
+   "Replaces the accounting clause of the treaty"
   ],
   "a": 1,
   "e": "Correct answer: Lets the cedant call large claims from reinsurers immediately and keep its invested funds intact. IC-85 Chapter 6 – administered in all outward arrangements to avoid strain on invested funds.",
@@ -495,12 +495,12 @@
   "t": "The Pareto curve is useful to the XL underwriter because it shows that",
   "o": [
    "all claims are of equal size",
-   "there are many small claims and few large claims, with most loss cost in the lower SI range",
+   "there are many small claims and few large claims",
    "losses are evenly spread across layers",
    "80% of claims come from the largest risks"
   ],
   "a": 1,
-  "e": "The 80/20 rule: a large number of small claims and a small number of large ones; the curve helps price a layer such as ₹10 crore xs ₹43 crore.",
+  "e": "The 80/20 rule: a large number of small claims and a small number of large ones; the curve helps price a layer such as ₹10 crore xs ₹43 crore. Full answer: there are many small claims and few large claims, with most loss cost in the lower SI range.",
   "d": "m"
  },
  {
@@ -578,13 +578,13 @@
   "topic": "Bordereaux",
   "t": "A premium bordereau sent to the reinsurer under a proportional treaty would normally show",
   "o": [
-   "a detailed list of claims paid",
-   "a detailed list of policies ceded with particulars such as the insured's address, sum insured, period and reinsurance premium",
-   "only the total premium ceded",
-   "the reinsurer's share of outstanding claims"
+   "a detailed list of the claims paid during the period",
+   "a detailed list of policies ceded with particulars such",
+   "only the total premium ceded during the period",
+   "the reinsurer's share of the outstanding claims"
   ],
   "a": 1,
-  "e": "The premium bordereau lists each risk ceded (insured, location, sum insured, period, premium, amount and premium reinsured); the loss bordereau lists each loss affecting reinsured risks.",
+  "e": "The premium bordereau lists each risk ceded (insured, location, sum insured, period, premium, amount and premium reinsured); the loss bordereau lists each loss affecting reinsured risks. Full answer: a detailed list of policies ceded with particulars such as the insured's address, sum insured, period and reinsurance premium.",
   "d": "e"
  },
  {
@@ -604,14 +604,14 @@
  {
   "n": 44,
   "topic": "Rating guarantee",
-  "t": "Assertion (A): A reinsurer rated AAA cannot fail.\nReason (R): A rating is an opinion and not a guarantee of financial strength.",
+  "t": "Consider the following statements:\n(I) A reinsurer rated AAA cannot fail.\n(II) A rating is an opinion and not a guarantee of financial strength.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. A false, R true. In short: \"A reinsurer rated AAA cannot fail.\" – false; \"A rating is an opinion and not a guarantee of financial strength.\" – true.",
   "d": "m"
  },
@@ -676,13 +676,13 @@
   "topic": "Clauses",
   "t": "A downgrade clause allows the reinsured to",
   "o": [
-   "withhold bordereaux",
-   "cancel the reinsurance and seek a new reinsurer if the reinsurer is downgraded by rating agencies",
-   "extend the hours clause",
-   "reduce the ceding commission"
+   "withhold the bordereaux until the rating is restored",
+   "cancel the reinsurance and seek a new reinsurer",
+   "extend the hours clause for catastrophe losses",
+   "reduce the ceding commission payable by the reinsurer"
   ],
   "a": 1,
-  "e": "A downgrade clause lets the cedant cancel the reinsurer's participation (or require collateral) if the reinsurer's financial strength rating falls below a stated level, because reinsurance is only as good as the reinsurer's ability to pay years later. It protects security; the other options describe unrelated provisions.",
+  "e": "A downgrade clause lets the cedant cancel the reinsurer's participation (or require collateral) if the reinsurer's financial strength rating falls below a stated level, because reinsurance is only as good as the reinsurer's ability to pay years later. It protects security; the other options describe unrelated provisions. Full answer: cancel the reinsurance and seek a new reinsurer if the reinsurer is downgraded by rating agencies.",
   "d": "e"
  },
  {

@@ -32,10 +32,10 @@
   "topic": "Risk attaching",
   "t": "A treaty on a risk-attaching basis runs 1 Jan–31 Dec 2026. A policy incepting on 1 November 2026 suffers a loss on 15 March 2027. The treaty:",
   "o": [
-   "Does not respond – loss after expiry",
+   "Does not respond – the loss occurred after the treaty expired",
    "Responds – the policy incepted during the treaty period",
-   "Responds only 50%",
-   "Responds only if renewed"
+   "Responds only to the extent of 50% of the loss",
+   "Responds only if the treaty is renewed for the next year"
   ],
   "a": 1,
   "e": "Risk attaching covers policies incepting during the treaty period for their full term; loss occurring covers losses during the treaty period regardless of policy inception.",
@@ -46,10 +46,10 @@
   "topic": "Retention - factors",
   "t": "Which of the following does NOT influence an insurer's retention limit?",
   "o": [
-   "the company's assets",
+   "the assets of the company available for investment",
    "the number of employees in the claims department",
-   "availability of free reserves",
-   "the company's capital and net worth"
+   "the availability of free reserves with the company",
+   "the capital and net worth of the company"
   ],
   "a": 1,
   "e": "Retention depends on financial strength (assets, capital, free reserves), portfolio size and spread, and management attitude; staffing has no bearing.",
@@ -128,14 +128,14 @@
  {
   "n": 10,
   "topic": "Hours clause",
-  "t": "Assertion (A): A cyclone lasting five days may be split by the cedant into two loss occurrences.\nReason (R): The hours clause limits a windstorm occurrence to 72 consecutive hours and allows the cedant to divide a longer catastrophe into non-overlapping periods.",
+  "t": "Consider the following statements:\n(I) A cyclone lasting five days may be split by the cedant into two loss occurrences.\n(II) The hours clause limits a windstorm occurrence to 72 consecutive hours and allows the cedant to divide a longer catastrophe into non-overlapping periods.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"A cyclone lasting five days may be split by the cedant into two loss occurrences.\" – true; \"The hours clause limits a windstorm occurrence to 72 consecutive hours and allows the cedant to divide a longer catastrophe into non-overlapping periods.\" – true.",
   "d": "m"
  },
@@ -144,10 +144,10 @@
   "topic": "Inception and termination",
   "t": "A reinsurer wishes to cut off its liability completely on the termination date of a proportional treaty. It does so by",
   "o": [
-   "invoking the sudden death clause",
+   "invoking the sudden death clause of the treaty",
    "paying the ceding insurer a portfolio withdrawal premium",
-   "collecting a portfolio entry premium",
-   "serving an NCAD"
+   "collecting a portfolio entry premium from the cedant",
+   "serving a notice of cancellation and disagreement (NCAD)"
   ],
   "a": 1,
   "e": "A portfolio withdrawal premium paid by the reinsurer ends its liability for unexpired policies on termination.",
@@ -158,10 +158,10 @@
   "topic": "Clauses",
   "t": "The errors and omissions clause provides that",
   "o": [
-   "the cedant forfeits ceding commission on any error",
-   "the reinsurer may cancel on any error by the cedant",
+   "the cedant forfeits its ceding commission on any error",
+   "the reinsurer may cancel the treaty on any error by the cedant",
    "no error or inadvertent omission by the ceding insurer relieves the reinsurer of liability",
-   "disputes go to arbitration within 15 days"
+   "disputes on errors are referred to arbitration within 15 days"
   ],
   "a": 2,
   "e": "Reinsurance runs on utmost good faith and large volumes of data, so the errors and omissions clause provides that an inadvertent error or omission by the cedant (a risk left off a bordereau, a late advice) does not relieve the reinsurer of liability, provided it is corrected on discovery. It protects the cedant; it does not excuse deliberate non-disclosure.",
@@ -174,11 +174,11 @@
   "o": [
    "₹2 crore",
    "₹50 lakh",
-   "₹1 crore, the net retained amount",
+   "₹1 crore",
    "₹4 crore"
   ],
   "a": 2,
-  "e": "The net retained lines clause confines the XL to the cedant's net account after other reinsurances, so only ₹1 crore (the retained half) counts towards the priority.",
+  "e": "The net retained lines clause confines the XL to the cedant's net account after other reinsurances, so only ₹1 crore (the retained half) counts towards the priority. Full answer: ₹1 crore, the net retained amount.",
   "d": "t"
  },
  {
@@ -214,9 +214,9 @@
   "topic": "Terminology - line",
   "t": "In surplus reinsurance the term 'line' refers to",
   "o": [
-   "the premium paid to the reinsurer",
-   "the amount ceded to the reinsurer",
-   "the number of reinsurers on the slip",
+   "the premium paid to the reinsurer for each cession",
+   "the amount ceded to the reinsurer on each risk",
+   "the number of reinsurers participating on the slip",
    "the cedant's net retention, which forms the unit of the treaty"
   ],
   "a": 3,
@@ -242,8 +242,8 @@
   "topic": "Reserve deposits - interest",
   "t": "A ceding insurer withholds a premium reserve of 40% of ceded premium as a deposit. Under normal treaty terms the cedant",
   "o": [
-   "pays the deposit to the broker",
-   "keeps the deposit permanently as a fee",
+   "pays the deposit over to the broker for safe keeping",
+   "keeps the deposit permanently as a fee for the business",
    "charges the reinsurer interest for holding its money",
    "pays interest on the deposit to the reinsurer and releases it in the following year's account"
   ],
@@ -256,9 +256,9 @@
   "topic": "Non-proportional reinsurance",
   "t": "Under a working XL treaty of ₹20 lakh xs ₹5 lakh, the claims department settles a loss of ₹4.5 lakh. The reinsurers' liability on this loss is",
   "o": [
-   "₹4.5 lakh",
-   "a proportionate share",
-   "₹0.5 lakh",
+   "₹4.5 lakh, the loss less the priority",
+   "a proportionate share of the loss as per the treaty",
+   "₹0.5 lakh, the excess of the loss over the priority",
    "nil, as the loss is within the priority"
   ],
   "a": 3,
@@ -270,9 +270,9 @@
   "topic": "Inception and termination",
   "t": "Which clause allows losses in progress at expiry of an XL cover to be treated as within the period?",
   "o": [
-   "Reinstatement clause",
-   "PML excess clause",
-   "Cut through endorsement",
+   "Reinstatement clause of the excess of loss treaty",
+   "PML excess clause of the surplus treaty",
+   "Cut through endorsement in favour of the insured",
    "Extension of reinsurance cover clause"
   ],
   "a": 3,
@@ -298,9 +298,9 @@
   "topic": "IRDAI reinsurance regulations",
   "t": "The Board-approved final reinsurance programme (or CEO declaration of no change) must be filed with IRDAI within",
   "o": [
-   "90 days of the financial year end",
-   "45 days before the financial year",
-   "15 days of Board approval",
+   "90 days of the end of the financial year",
+   "45 days before the commencement of the financial year",
+   "15 days of the approval by the Board",
    "30 days of the commencement of the financial year"
   ],
   "a": 3,
@@ -312,13 +312,13 @@
   "topic": "Facultative reinsurance - duration",
   "t": "A cold storage was reinsured facultatively for the policy year ending 31 March. The branch renews the policy on 1 April without further reference to the reinsurance department. The facultative reinsurer",
   "o": [
-   "is not on risk, because facultative cover starts and expires with the original policy",
+   "is not on risk",
    "is automatically on risk for the renewed policy",
    "is on risk for 30 days of grace",
    "is on risk only if a renewal bordereau is sent"
   ],
   "a": 0,
-  "e": "Facultative cover is for a single policy and period; it starts and expires with the original policy, so renewal requires a fresh facultative placement.",
+  "e": "Facultative cover is for a single policy and period; it starts and expires with the original policy, so renewal requires a fresh facultative placement. Full answer: is not on risk, because facultative cover starts and expires with the original policy.",
   "d": "m"
  },
  {
@@ -340,10 +340,10 @@
   "topic": "Set-off",
   "t": "The set-off clause:",
   "o": [
-   "Fixes the retention",
-   "Permits each party to net amounts due against amounts payable before settlement – a protection on insolvency",
-   "Sets the ROL",
-   "Offsets reinstatement premium against claims only"
+   "Fixes the retention of the cedant for the treaty year",
+   "Permits each party to net amounts due against amounts payable before settlement",
+   "Sets the rate on line for the excess of loss cover",
+   "Offsets the reinstatement premium against claims only"
   ],
   "a": 1,
   "e": "Correct answer: Permits each party to net amounts due against amounts payable before settlement – a protection on insolvency. Netting protects the solvent party if the other becomes insolvent.",
@@ -426,8 +426,8 @@
   "o": [
    "multiplying it by the number of risks in the portfolio",
    "dividing it by the probable maximum number of individual risks involved in one event",
-   "adding the catastrophe loading",
-   "taking 10% of net worth"
+   "adding the catastrophe loading to the per-event figure",
+   "taking 10% of the net worth of the company"
   ],
   "a": 1,
   "e": "Retention per risk = retention per event ÷ PMN (probable maximum number of risks hit by one event), so that the accumulation from one event stays within the event retention.",
@@ -454,11 +454,11 @@
   "o": [
    "fire facultative risks",
    "marine cargo per voyage",
-   "motor OD, health and crop portfolios",
+   "motor OD",
    "aviation hull"
   ],
   "a": 2,
-  "e": "Stop loss caps the loss ratio of a whole class in a year rather than individual losses, so it suits portfolios of many small, correlated claims – motor own damage, health, crop (weather) – where no single claim is large but a bad year can be ruinous. Fire or aviation, with few large claims, are better protected by per-risk or catastrophe XL.",
+  "e": "Stop loss caps the loss ratio of a whole class in a year rather than individual losses, so it suits portfolios of many small, correlated claims – motor own damage, health, crop (weather) – where no single claim is large but a bad year can be ruinous. Fire or aviation, with few large claims, are better protected by per-risk or catastrophe XL. Full answer: motor OD, health and crop portfolios.",
   "d": "e"
  },
  {
@@ -522,9 +522,9 @@
   "topic": "Retentions",
   "t": "For motor, workmen's compensation and burglary, retention is protected through",
   "o": [
-   "facultative placements",
-   "surplus treaties",
-   "quota share treaties",
+   "facultative placements with individual reinsurers",
+   "surplus treaties with several lines of capacity",
+   "quota share treaties with a fixed percentage ceded",
    "excess of loss cover rated on burning cost"
   ],
   "a": 3,
@@ -550,10 +550,10 @@
   "topic": "Retentions",
   "t": "Engineering business is typically reinsured through",
   "o": [
-   "working XL per voyage",
-   "facultative placements only",
+   "a working excess of loss cover per voyage",
+   "facultative placements only for each project",
    "a combined quota share and surplus arrangement",
-   "stop loss cover"
+   "a stop loss cover on the aggregate loss ratio"
   ],
   "a": 2,
   "e": "The study notes lists engineering as combined quota share and surplus, aviation as facultative and miscellaneous as surplus.",
@@ -565,12 +565,12 @@
   "t": "A bordereau submitted to the reinsurer under a proportional treaty is",
   "o": [
    "a summary of the cedant's balance sheet",
-   "a list of risks ceded with insured name, class, SI, rate, retention, amount reinsured and period",
+   "a list of risks ceded with insured name",
    "a notice of cancellation of the treaty",
    "a statement of the reinsurer's security rating"
   ],
   "a": 1,
-  "e": "A bordereau (French: \"slip\") is the cedant's periodic listing of risks ceded to a proportional treaty – insured's name, class, sum insured, rate, retention, amount reinsured and period – so that the reinsurer knows what it is on risk for and can check accumulations. It is sent monthly or quarterly as the treaty provides; claims bordereaux list losses similarly. Under XL covers no bordereau is needed because the cover is on the whole account.",
+  "e": "A bordereau (French: \"slip\") is the cedant's periodic listing of risks ceded to a proportional treaty – insured's name, class, sum insured, rate, retention, amount reinsured and period – so that the reinsurer knows what it is on risk for and can check accumulations. It is sent monthly or quarterly as the treaty provides; claims bordereaux list losses similarly. Under XL covers no bordereau is needed because the cover is on the whole account. Full answer: a list of risks ceded with insured name, class, SI, rate, retention, amount reinsured and period.",
   "d": "e"
  },
  {
@@ -592,10 +592,10 @@
   "topic": "Securitisation",
   "t": "Securitisation of catastrophe risk:",
   "o": [
-   "Transfers risk to a reinsurer",
-   "Converts a catastrophe risk portfolio into securities (cat bonds / pass-through certificates) placed directly with investors to overcome capacity constraints",
-   "Is a form of quota share",
-   "Is prohibited in India"
+   "Transfers the catastrophe risk to a traditional reinsurer",
+   "Converts a catastrophe risk portfolio into securities",
+   "Is a form of quota share treaty with investors",
+   "Is prohibited in India under the reinsurance regulations"
   ],
   "a": 1,
   "e": "Correct answer: Converts a catastrophe risk portfolio into securities (cat bonds / pass-through certificates) placed directly with investors to overcome capacity constraints. Derivatives unbundle risks and pass them to parties more willing to bear them.",
@@ -690,10 +690,10 @@
   "topic": "Alternative risk transfer",
   "t": "In an option contract, the party who retains the right to opt out of the future trade is",
   "o": [
-   "always the seller",
-   "neither party",
+   "always the seller of the option contract",
+   "neither party to the option contract",
    "the buyer under a call and the seller under a put",
-   "always the buyer"
+   "always the buyer of the option contract"
   ],
   "a": 2,
   "e": "Options bind two parties to a future trade while one retains the right to opt out: call-buyer, put-seller; a swap is an exchange of risk on different terms.",

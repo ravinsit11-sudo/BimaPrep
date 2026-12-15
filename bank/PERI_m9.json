@@ -18,10 +18,10 @@
   "topic": "Intermediaries clause",
   "t": "A cedant pays premium to the broker named in the intermediaries clause; the broker fails before remitting to the reinsurer. Under the clause:",
   "o": [
-   "The cedant must pay again",
+   "The cedant must pay the premium again to the reinsurer",
    "The cedant's payment to the broker is deemed payment to the reinsurer, so the loss falls on the reinsurer",
-   "The loss is shared equally",
-   "The treaty is void"
+   "The loss is shared equally between the cedant and the reinsurer",
+   "The treaty becomes void for non-payment of premium"
   ],
   "a": 1,
   "e": "Conversely the reinsurer's payment to the broker is not payment to the cedant until actually received – all credit risk shifts to the reinsurer.",
@@ -46,10 +46,10 @@
   "topic": "FEMA",
   "t": "Foreign exchange in respect of reinsurance transactions overseas is governed by:",
   "o": [
-   "FERA",
+   "FERA, with the permission of the Reserve Bank of India",
    "FEMA, with RBI authorised-dealer permission for remittances",
-   "The Insurance Act only",
-   "SEBI regulations"
+   "The Insurance Act only, through IRDAI regulations",
+   "SEBI regulations on foreign portfolio investment"
   ],
   "a": 1,
   "e": "Correct answer: FEMA, with RBI authorised-dealer permission for remittances. IC-85 cites FEMA 2000 (the Act is of 1999, effective 2000); GIC Re's arrangements are reviewed annually.",
@@ -61,9 +61,9 @@
   "t": "A treaty lists its territorial scope as 'India and SAARC countries'. A risk located in Dubai would be",
   "o": [
    "outside the treaty and need facultative placement",
-   "covered under the Cat XL",
-   "covered under the obligatory cession",
-   "automatically within the treaty"
+   "covered under the catastrophe excess of loss cover",
+   "covered under the obligatory cession to GIC Re",
+   "automatically within the scope of the treaty"
   ],
   "a": 0,
   "e": "A treaty's territorial scope defines which risks it automatically covers. A risk in Dubai is outside \"India and SAARC countries\", so it cannot be ceded to the treaty and must be placed facultatively (or the treaty extended). Writing it and assuming treaty protection would leave the cedant with the full risk net.",
@@ -128,14 +128,14 @@
  {
   "n": 10,
   "topic": "Intermediaries",
-  "t": "Assertion (A): Under the intermediaries clause the reinsurer bears the credit risk of the broker.\nReason (R): Payment by the cedant to the broker is deemed payment to the reinsurer, while payment by the reinsurer to the broker is not payment to the cedant until received.",
+  "t": "Consider the following statements:\n(I) Under the intermediaries clause the reinsurer bears the credit risk of the broker.\n(II) Payment by the cedant to the broker is deemed payment to the reinsurer, while payment by the reinsurer to the broker is not payment to the cedant until received.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"Under the intermediaries clause the reinsurer bears the credit risk of the broker.\" – true; \"Payment by the cedant to the broker is deemed payment to the reinsurer, while payment by the reinsurer to the broker is not payment to the cedant until received.\" – true.",
   "d": "m"
  },
@@ -158,10 +158,10 @@
   "topic": "Sudden death",
   "t": "A 'sudden death clause' provides for:",
   "o": [
-   "Automatic increase in retention",
+   "Automatic increase in the retention of the cedant",
    "Termination without notice in stated extraordinary circumstances such as insolvency or breach of terms",
-   "Payment of claims on death of the insured",
-   "Cancellation of the slip"
+   "Payment of claims on the death of the original insured",
+   "Cancellation of the slip before the treaty is signed"
   ],
   "a": 1,
   "e": "Correct answer: Termination without notice in stated extraordinary circumstances such as insolvency or breach of terms. The circumstances are clearly stated in the agreement.",
@@ -172,7 +172,7 @@
   "topic": "Non-proportional reinsurance",
   "t": "A key feature of excess of loss reinsurance is that",
   "o": [
-   "there is no proportionate sharing of sum insured, premium and loss",
+   "there is no proportionate sharing of sum insured",
    "the reinsurer receives bordereaux of every risk",
    "claims are shared in the ratio of sum insured",
    "premium is a fixed percentage of each risk's premium"
@@ -215,12 +215,12 @@
   "t": "Where quota share and surplus treaties are combined to protect a class, the order of cession is",
   "o": [
    "surplus first, then quota share",
-   "quota share first, then surplus on the balance",
+   "quota share first",
    "both simultaneously in equal halves",
    "at the cedant's choice on each risk"
   ],
   "a": 1,
-  "e": "The quota share applies to the gross acceptance first; the retained portion after quota share is then protected by the surplus treaty.",
+  "e": "The quota share applies to the gross acceptance first; the retained portion after quota share is then protected by the surplus treaty. Full answer: quota share first, then surplus on the balance.",
   "d": "e"
  },
  {
@@ -228,13 +228,13 @@
   "topic": "Ex gratia payments",
   "t": "A cedant makes an ex gratia payment to a policyholder on a claim that is not covered by the policy. Its proportional reinsurer",
   "o": [
-   "is not bound to pay, since the payment is outside the policy terms, unless it agreed in advance",
+   "is not bound to pay",
    "must pay its share under follow the fortunes",
    "pays only 50%",
    "pays if the cedant's board has approved the payment"
   ],
   "a": 0,
-  "e": "Follow the fortunes applies to liability under the policy; a payment for which the cedant is not liable is not a loss under the treaty unless the reinsurer consents.",
+  "e": "Follow the fortunes applies to liability under the policy; a payment for which the cedant is not liable is not a loss under the treaty unless the reinsurer consents. Full answer: is not bound to pay, since the payment is outside the policy terms, unless it agreed in advance.",
   "d": "m"
  },
  {
@@ -270,9 +270,9 @@
   "topic": "Clauses",
   "t": "A material change in the ownership or control of the other party gives a treaty party the right to",
   "o": [
-   "claim a portfolio entry premium",
-   "double the ceding commission",
-   "suspend bordereaux",
+   "claim a portfolio entry premium from the other party",
+   "double the ceding commission payable under the treaty",
+   "suspend the submission of bordereaux to the other party",
    "terminate the agreement immediately by notice"
   ],
   "a": 3,
@@ -382,10 +382,10 @@
   "topic": "Excess of loss - liability of reinsurer",
   "t": "A claim of ₹90 lakh on a risk protected by an XL cover of ₹50 lakh xs ₹20 lakh is still under investigation and has not been admitted by the insurer. The XL reinsurer's liability",
   "o": [
-   "arises immediately on intimation of the claim",
-   "is limited to ₹20 lakh",
+   "arises immediately on intimation of the claim to the cedant",
+   "is limited to ₹20 lakh, the retention of the cedant",
    "arises only when the loss is admitted by the insurer and the ultimate net loss exceeds the retention",
-   "is to pay ₹90 lakh and recover from the cedant"
+   "is to pay the full ₹90 lakh and recover the excess from the cedant"
   ],
   "a": 2,
   "e": "Under XL the reinsurer is liable only after the cedant has admitted the loss and the UNL exceeds the priority; it then pays the excess up to the limit, the balance above the limit reverting to the cedant.",
@@ -439,9 +439,9 @@
   "t": "Under an underwriting year basis treaty, the reinsurer covers",
   "o": [
    "only policies issued or renewed on or after the treaty inception date",
-   "only policies renewed before inception",
-   "all policies in force on the inception date",
-   "all losses occurring after inception irrespective of policy date"
+   "only policies renewed before the inception of the treaty",
+   "all policies in force on the inception date of the treaty",
+   "all losses occurring after inception irrespective of the policy date"
   ],
   "a": 0,
   "e": "Underwriting year basis excludes policies already in force at inception unless a portfolio entry premium is paid.",
@@ -452,10 +452,10 @@
   "topic": "Risk excess of loss",
   "t": "A per-risk XL cover is one in which the limit and the reinsured's retention apply",
   "o": [
-   "per class of business",
-   "per calendar year in the aggregate",
+   "per class of business written by the cedant",
+   "per calendar year in the aggregate for all risks",
    "per risk rather than per event or in the aggregate",
-   "per event only"
+   "per event only, irrespective of the number of risks"
   ],
   "a": 2,
   "e": "\"Per risk\" excess of loss applies the deductible and limit to each individual risk (each policy or each location), so several risks damaged in one event each trigger a separate recovery – hence the usual event limit. \"Per event\" (catastrophe) XL applies them to the aggregate of all losses from one event, and \"aggregate\" or stop-loss XL to the total losses of a year.",
@@ -494,10 +494,10 @@
   "topic": "Clauses",
   "t": "The original insured has no rights under the reinsurance contract because",
   "o": [
-   "the policy is stamped in India",
-   "IRDAI prohibits it",
+   "the policy is stamped in India under the Stamp Act",
+   "IRDAI prohibits any contact between the insured and the reinsurer",
    "there is no privity of contract between the insured and the reinsurer",
-   "the reinsurance is signed only by the reinsurer"
+   "the reinsurance contract is signed only by the reinsurer"
   ],
   "a": 2,
   "e": "The insured is not a party to the reinsurance contract; the subject matter of reinsurance is the reinsured's liability under the original contract.",
@@ -510,11 +510,11 @@
   "o": [
    "only policies issued during the treaty period",
    "losses reported during the treaty period",
-   "all losses that occur within the treaty period, whenever the original policy was issued",
+   "all losses that occur within the treaty period",
    "losses on policies attaching in the previous year only"
   ],
   "a": 2,
-  "e": "Losses occurring (loss occurrence) basis attaches by date of loss; a risks attaching basis attaches by policy inception and covers losses even after the treaty year ends.",
+  "e": "Losses occurring (loss occurrence) basis attaches by date of loss; a risks attaching basis attaches by policy inception and covers losses even after the treaty year ends. Full answer: all losses that occur within the treaty period, whenever the original policy was issued.",
   "d": "e"
  },
  {
@@ -523,12 +523,12 @@
   "t": "Reinsurer X (45%) has already paid a cash loss of Rs 10 crore that is included in the quarter's claims of 65 crore. If the account balance due to X is 4.86 crore before this, X:",
   "o": [
    "Pays 5.14 crore",
-   "Receives 14.86 crore (4.86 plus the 10 crore cash loss credited back)",
+   "Receives 14.86 crore",
    "Receives 4.86 crore",
    "Pays 10 crore"
   ],
   "a": 1,
-  "e": "The cash loss was an advance against claims already debited in the account, so it is credited to X in the settlement.",
+  "e": "The cash loss was an advance against claims already debited in the account, so it is credited to X in the settlement. Full answer: Receives 14.86 crore (4.86 plus the 10 crore cash loss credited back).",
   "d": "m"
  },
  {
@@ -551,9 +551,9 @@
   "t": "A reinsurer sends a Provisional Notice of Cancellation (PNC). The ceding insurer should understand that",
   "o": [
    "the reinsurer is reserving its position and must follow up with a definite notice to actually cancel",
-   "the treaty stands cancelled immediately",
-   "cover continues automatically for three more years",
-   "the reinsurer has become insolvent"
+   "the treaty stands cancelled immediately from the date of the notice",
+   "cover continues automatically for three more years under the treaty",
+   "the reinsurer has become insolvent and cannot continue"
   ],
   "a": 0,
   "e": "A PNC is a notice of termination made provisional so the reinsurer can review and decide; it must be followed by a definite notice of cancellation.",
@@ -565,12 +565,12 @@
   "t": "Under an XL treaty where the ultimate net loss definition includes loss expenses, legal costs of ₹5 lakh on a claim of ₹60 lakh against a priority of ₹25 lakh are",
   "o": [
    "ignored for the purpose of the XL recovery",
-   "added to the loss, making the UNL ₹65 lakh and the recovery ₹40 lakh within the limit",
+   "added to the loss",
    "paid entirely by the reinsurer",
    "paid entirely by the cedant"
   ],
   "a": 1,
-  "e": "Where loss expenses form part of UNL, they are added to the indemnity before applying the priority, so the recovery becomes ₹65 − 25 = ₹40 lakh (subject to the limit).",
+  "e": "Where loss expenses form part of UNL, they are added to the indemnity before applying the priority, so the recovery becomes ₹65 − 25 = ₹40 lakh (subject to the limit). Full answer: added to the loss, making the UNL ₹65 lakh and the recovery ₹40 lakh within the limit.",
   "d": "m"
  },
  {
@@ -620,10 +620,10 @@
   "topic": "GIC Re rating",
   "t": "GIC Re's financial strength rating from AM Best is:",
   "o": [
-   "AAA (Superior)",
+   "AAA (Superior) with a stable outlook",
    "A- (Excellent) with outlook revised to positive",
-   "BBB (Good)",
-   "A+ (Superior)"
+   "BBB (Good) with a negative outlook",
+   "A+ (Superior) with a stable outlook"
   ],
   "a": 1,
   "e": "AM Best FSR A- (Excellent) with the outlook moved to positive from stable, long-term ICR A- (outlook positive from negative); CARE rates GIC Re AAA stable.",
@@ -649,9 +649,9 @@
   "t": "In computing the reinsurance premium under a proportional treaty, commission paid by the ceding insurer to agents and brokers is",
   "o": [
    "not deducted from the reinsurance premium",
-   "deducted at 15%",
-   "deducted only for marine business",
-   "deducted before cession"
+   "deducted at 15% from the reinsurance premium",
+   "deducted only in the case of marine business",
+   "deducted from the premium before the cession is made"
   ],
   "a": 0,
   "e": "The reinsurer receives the same percentage of the original gross premium as of the sum insured; agency commission is not deducted (except where original net rate applies).",
@@ -663,12 +663,12 @@
   "t": "During a period of sustained inflation, with the portfolio growing in value, the appropriate response for an insurer's monetary retention is to",
   "o": [
    "decrease it, as real values fall",
-   "increase it, as the portfolio and sums insured grow",
+   "increase it",
    "keep it unchanged for consistency",
    "abolish it in favour of 100% quota share"
   ],
   "a": 1,
-  "e": "Inflation increases sums insured, premiums and losses; an unchanged monetary retention would cede an ever larger share, so retention should rise with the portfolio.",
+  "e": "Inflation increases sums insured, premiums and losses; an unchanged monetary retention would cede an ever larger share, so retention should rise with the portfolio. Full answer: increase it, as the portfolio and sums insured grow.",
   "d": "m"
  },
  {

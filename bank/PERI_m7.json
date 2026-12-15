@@ -2,14 +2,14 @@
  {
   "n": 1,
   "topic": "ROL layers",
-  "t": "Assertion (A): The rate on line is lower for each successive higher layer.\nReason (R): Higher layers are hit less frequently, so the expected loss cost per unit of limit is lower.",
+  "t": "Consider the following statements:\n(I) The rate on line is lower for each successive higher layer.\n(II) Higher layers are hit less frequently, so the expected loss cost per unit of limit is lower.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains. In short: \"The rate on line is lower for each successive higher layer.\" – true; \"Higher layers are hit less frequently, so the expected loss cost per unit of limit is lower.\" – true.",
   "d": "m"
  },
@@ -18,10 +18,10 @@
   "topic": "Retentions",
   "t": "For marine business with wide variation in values per vessel, the preferred arrangement is",
   "o": [
-   "quota share",
+   "quota share, to share every risk in a fixed proportion",
    "surplus, to secure automatic facility per bottom up to the maximum foreseeable extent",
-   "fac-oblig",
-   "stop loss"
+   "fac-oblig, to give the cedant discretion on each vessel",
+   "stop loss, to protect the loss ratio of the account"
   ],
   "a": 1,
   "e": "Surplus suits marine when values per vessel vary widely; quota share is used when exposures cluster around one level.",
@@ -145,9 +145,9 @@
   "t": "In excess of loss reinsurance the 'attachment point' is",
   "o": [
    "the point where the reinsurer's coverage begins",
-   "the number of free reinstatements",
-   "the total premium amount",
-   "the maximum payout cap"
+   "the number of free reinstatements allowed under the cover",
+   "the total premium payable for the cover",
+   "the maximum amount payable by the reinsurer under the cover"
   ],
   "a": 0,
   "e": "The attachment point (also called priority, deductible, excess or underlying) is the amount of each loss – or of the year's aggregate loss under stop loss – that the cedant bears before the XL reinsurer's cover attaches. The limit above it defines the layer; reinstatements govern how many times the layer can be used.",
@@ -174,11 +174,11 @@
   "o": [
    "the Companies Act only",
    "the General Insurance Act, 1971",
-   "the Insurance Act, 1938 and the IRDA Act, 1999",
+   "the Insurance Act",
    "the Life Insurance Act, 1956"
   ],
   "a": 2,
-  "e": "Insurers and reinsurers prepare accounts in the formats prescribed by the regulator under the Insurance Act, 1938 read with the IRDA Act, 1999, in addition to company law requirements.",
+  "e": "Insurers and reinsurers prepare accounts in the formats prescribed by the regulator under the Insurance Act, 1938 read with the IRDA Act, 1999, in addition to company law requirements. Full answer: the Insurance Act, 1938 and the IRDA Act, 1999.",
   "d": "e"
  },
  {
@@ -186,13 +186,13 @@
   "topic": "Data analysis",
   "t": "Reinsurers collect and analyse large amounts of data from cedants in order to",
   "o": [
-   "obtain better terms, balance cessions and strengthen relationships",
+   "obtain better terms",
    "avoid paying claims",
    "replace the regulator's statistics",
    "fix the cedant's agency commission"
   ],
   "a": 0,
-  "e": "Statistics support renewal negotiations, cash-flow monitoring, portfolio balancing and the follow-up of reserve adequacy.",
+  "e": "Statistics support renewal negotiations, cash-flow monitoring, portfolio balancing and the follow-up of reserve adequacy. Full answer: obtain better terms, balance cessions and strengthen relationships.",
   "d": "e"
  },
  {
@@ -229,9 +229,9 @@
   "t": "The negative features of a risk attaching basis for XL contracts are",
   "o": [
    "long run-off and difficulty in assigning a claim to the correct contract year",
-   "no cover for losses after termination",
-   "the reinsurer can cancel mid-term leaving no cover",
-   "need for portfolio transfers"
+   "no cover for losses occurring after termination of the contract",
+   "the reinsurer can cancel mid-term leaving the cedant without cover",
+   "the need for portfolio transfers at each renewal"
   ],
   "a": 0,
   "e": "Risk attaching avoids the cedant being left without cover, but causes long run-off and allocation difficulties; marine and aviation XL use it.",
@@ -271,9 +271,9 @@
   "t": "Under an original net rate arrangement, used for classes like marine, the premium paid to the reinsurer is",
   "o": [
    "the original premium less the original commission",
-   "the gross premium plus brokerage",
-   "the burning cost premium",
-   "the minimum and deposit premium"
+   "the gross premium plus the brokerage payable",
+   "the premium computed on the burning cost basis",
+   "the minimum and deposit premium under the cover"
   ],
   "a": 0,
   "e": "ORC means premium is ceded net of original commission, and only a small percentage of commission (ORC) is then allowed by the reinsurer.",
@@ -298,9 +298,9 @@
   "topic": "Facultative reinsurance",
   "t": "The second reason given in the study notes for obtaining facultative cover before accepting a risk is",
   "o": [
-   "to earn higher ceding commission",
-   "to avoid the obligatory cession",
-   "to reduce bordereaux work",
+   "to earn a higher ceding commission on the risk",
+   "to avoid the obligatory cession to the national reinsurer",
+   "to reduce the work of preparing bordereaux",
    "to seek the reinsurer's help with its technical knowledge"
   ],
   "a": 3,
@@ -326,10 +326,10 @@
   "topic": "Retention schedule - property",
   "t": "A fire retention schedule normally grades risks by",
   "o": [
-   "the insured's turnover",
-   "the agent's commission rate",
+   "the turnover of the insured's business",
+   "the commission rate payable to the agent",
    "location/separation, class of construction and fire protection, and process carried on",
-   "the age of the policyholder"
+   "the age of the policyholder and the policy"
   ],
   "a": 2,
   "e": "Property retention schedules reflect physical hazard: construction, protection, separation and occupancy/process determine how much the insurer keeps.",
@@ -340,10 +340,10 @@
   "topic": "NPR features",
   "t": "The 'two risk warranty' in a per-event retention clause denotes",
   "o": [
-   "that two reinsurers must sign the slip",
+   "that two reinsurers must sign the slip for the cover to bind",
    "the minimum accumulation of two risks for an event loss",
-   "that retention applies to two classes",
-   "a limit of two reinstatements"
+   "that the retention applies to two classes of business together",
+   "a limit of two reinstatements of the cover during the year"
   ],
   "a": 1,
   "e": "Per-event retention protects against accumulation; a two-risk warranty requires at least two risks to be involved for an event claim.",
@@ -354,10 +354,10 @@
   "topic": "Retention - marine cargo",
   "t": "Which of the following is NOT relevant for fixing the retention of a marine cargo account?",
   "o": [
-   "whether cover is mostly on all-risk or restricted terms",
-   "exposures by type of cargo",
+   "whether the cover is mostly on all-risks or restricted terms",
+   "the exposures by type of cargo carried",
    "breakdown of premium by age and size of the carrying vessel",
-   "whether packing is standardised"
+   "whether the packing of the goods is standardised"
   ],
   "a": 2,
   "e": "Age and size of vessel are hull underwriting considerations; cargo retention depends on terms of cover, type of cargo, packing and the spread of exposures.",
@@ -369,9 +369,9 @@
   "t": "A cedant decides to start writing a new hazardous class under the fire treaty without informing the reinsurers. This conflicts with the",
   "o": [
    "change of underwriting policy clause",
-   "errors and omissions clause",
-   "arbitration clause",
-   "currency clause"
+   "errors and omissions clause of the treaty",
+   "arbitration clause of the treaty",
+   "currency clause of the treaty"
   ],
   "a": 0,
   "e": "The change of underwriting policy clause ensures that the reinsured does not alter its underwriting practice for the business covered by the treaty without the reinsurers' prior agreement.",
@@ -424,10 +424,10 @@
   "topic": "Reinsurance commission",
   "t": "Under a sliding scale commission, the rate of commission depends on",
   "o": [
-   "the reinsurer's rating",
+   "the rating of the reinsurer by the rating agencies",
    "the loss ratio of the treaty during the treaty year",
-   "the number of bordereaux submitted",
-   "the sum insured ceded"
+   "the number of bordereaux submitted during the year",
+   "the sum insured ceded to the treaty during the year"
   ],
   "a": 1,
   "e": "A sliding-scale commission links the ceding commission to the treaty's loss ratio (incurred losses ÷ earned premium): a provisional rate is paid, then adjusted upward for a low loss ratio and downward for a high one, within minimum and maximum limits. It aligns the cedant's reward with the quality of the business ceded.",
@@ -453,25 +453,25 @@
   "t": "A reinsurance underwriter is told to write as many inward risks as possible in the year. The correct underwriting stance is that",
   "o": [
    "only volume matters",
-   "quantity and quality both matter, but quality must take priority",
+   "quantity and quality both matter",
    "quantity should take priority over quality",
    "quality is irrelevant for inward treaty business"
   ],
   "a": 1,
-  "e": "A reinsurer prices on the expected quality of the business it accepts; inward treaties from poorly underwritten cedants produce losses that volume only magnifies. The correct stance is that both quantity and quality matter but quality takes priority – a smaller book of well-selected cessions outperforms a large book accepted indiscriminately. Reinsurance underwriting therefore assesses the cedant's underwriting, systems and results, not just the premium offered.",
+  "e": "A reinsurer prices on the expected quality of the business it accepts; inward treaties from poorly underwritten cedants produce losses that volume only magnifies. The correct stance is that both quantity and quality matter but quality takes priority – a smaller book of well-selected cessions outperforms a large book accepted indiscriminately. Reinsurance underwriting therefore assesses the cedant's underwriting, systems and results, not just the premium offered. Full answer: quantity and quality both matter, but quality must take priority.",
   "d": "e"
  },
  {
   "n": 34,
   "topic": "Claims control",
-  "t": "Assertion (A): A claims control clause is typical where the reinsurer carries a small share.\nReason (R): Under claims control the reinsurers have complete control of claim adjustment.",
+  "t": "Consider the following statements:\n(I) A claims control clause is typical where the reinsurer carries a small share.\n(II) Under claims control the reinsurers have complete control of claim adjustment.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. A false – claims control is used where the reinsurer carries most of the risk (e.g. fronting); R true. In short: \"A claims control clause is typical where the reinsurer carries a small share.\" – false; \"Under claims control the reinsurers have complete control of claim adjustment.\" – true.",
   "d": "m"
  },
@@ -551,12 +551,12 @@
   "t": "Marine and aviation treaties account premium and losses",
   "o": [
    "on a clean-cut basis",
-   "retrospectively to the treaty (underwriting) year",
+   "retrospectively to the treaty",
    "on a loss occurring basis only",
    "to the calendar year of payment"
   ],
   "a": 1,
-  "e": "Marine and aviation business is accounted on an underwriting-year basis: all premium and losses of policies incepting in a treaty year are credited to that year however long they take to develop, and the year is closed after two or three years. Fire and miscellaneous treaties use a clean-cut (calendar-year) basis with portfolio entry and withdrawal; underwriting-year treaties do not need portfolio transfers.",
+  "e": "Marine and aviation business is accounted on an underwriting-year basis: all premium and losses of policies incepting in a treaty year are credited to that year however long they take to develop, and the year is closed after two or three years. Fire and miscellaneous treaties use a clean-cut (calendar-year) basis with portfolio entry and withdrawal; underwriting-year treaties do not need portfolio transfers. Full answer: retrospectively to the treaty (underwriting) year.",
   "d": "e"
  },
  {
@@ -606,10 +606,10 @@
   "topic": "Captive",
   "t": "A captive insurance company is:",
   "o": [
-   "A reinsurer owned by brokers",
+   "A reinsurer owned by a group of reinsurance brokers",
    "An insurer owned by a non-insurance firm or group to insure the parent's own risks",
-   "A pool managed by GIC Re",
-   "A state-owned insurer"
+   "A pool of insurers managed by GIC Re for special risks",
+   "A state-owned insurer writing the business of the government"
   ],
   "a": 1,
   "e": "Risk retention groups are a US-based concept; underwriting agencies write niche programmes under delegated authority.",
@@ -620,10 +620,10 @@
   "topic": "Claims co-operation",
   "t": "Under a claims co-operation clause the cedant must:",
   "o": [
-   "Hand over complete control of claims to the reinsurer",
-   "Inform the lead reinsurer immediately of occurrences above the co-operation limit and allow it to co-operate in adjustment – a condition precedent to liability",
-   "Settle claims only through the broker",
-   "Obtain IRDAI approval"
+   "Hand over complete control of the claims to the reinsurer",
+   "Inform the lead reinsurer immediately of occurrences above the co-operation limit and allow it to co-operate in adjustment",
+   "Settle the claims only through the broker who placed the treaty",
+   "Obtain the approval of IRDAI before settling the claims"
   ],
   "a": 1,
   "e": "Correct answer: Inform the lead reinsurer immediately of occurrences above the co-operation limit and allow it to co-operate in adjustment – a condition precedent to liability. The claims control clause goes further – reinsurers have complete control of adjustment.",
@@ -677,9 +677,9 @@
   "t": "Regional reinsurance companies can retrocede their business by means of",
   "o": [
    "both proportional and non-proportional covers",
-   "non-proportional covers only",
-   "proportional covers only",
-   "facultative covers only"
+   "non-proportional covers only with the international market",
+   "proportional covers only with the international market",
+   "facultative covers only for each risk accepted"
   ],
   "a": 0,
   "e": "Retrocession uses the same techniques as reinsurance: quota share/surplus retrocession treaties as well as XL protections.",

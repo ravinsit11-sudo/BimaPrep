@@ -18,13 +18,13 @@
   "topic": "Umbrella excess of loss",
   "t": "An umbrella excess of loss cover is intended to",
   "o": [
-   "fill gaps in various reinsurance arrangements and respond when all others are exhausted in a catastrophe",
+   "fill gaps in various reinsurance arrangements and respond",
    "cover the whole account on a proportional basis",
-   "replace the obligatory cession",
-   "cover each marine voyage separately"
+   "replace the obligatory cession to the national reinsurer",
+   "cover each marine voyage separately on a per-voyage basis"
   ],
   "a": 0,
-  "e": "Umbrella XL gives additional protection over the gaps and exhaustion of other arrangements; whole account XL is a composite cover across classes.",
+  "e": "Umbrella XL gives additional protection over the gaps and exhaustion of other arrangements; whole account XL is a composite cover across classes. Full answer: fill gaps in various reinsurance arrangements and respond when all others are exhausted in a catastrophe.",
   "d": "e"
  },
  {
@@ -32,10 +32,10 @@
   "topic": "Programme role",
   "t": "The basic role of a reinsurance programme is to:",
   "o": [
-   "Maximise ceding commission",
+   "Maximise the ceding commission received from reinsurers",
    "Safeguard the insurer's solvency against random fluctuations in claims experience and accumulation of losses from one event",
-   "Reduce premium income",
-   "Eliminate underwriting"
+   "Reduce the premium income of the insurer for tax purposes",
+   "Eliminate the need for underwriting by the insurer"
   ],
   "a": 1,
   "e": "Correct answer: Safeguard the insurer's solvency against random fluctuations in claims experience and accumulation of losses from one event. The programme protects the gross account – direct and inward – and relies on simulation and modelling.",
@@ -156,14 +156,14 @@
  {
   "n": 12,
   "topic": "QS commission",
-  "t": "Assertion (A): Quota share treaties carry a higher ceding commission than surplus treaties.\nReason (R): Under quota share the reinsurer participates in every risk on the same basis as the cedant, so there is no selection against it.",
+  "t": "Consider the following statements:\n(I) Quota share treaties carry a higher ceding commission than surplus treaties.\n(II) Under quota share the reinsurer participates in every risk on the same basis as the cedant, so there is no selection against it.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; the balanced portfolio is why reinsurers pay more commission on quota share. In short: \"Quota share treaties carry a higher ceding commission than surplus treaties.\" – true; \"Under quota share the reinsurer participates in every risk on the same basis as the cedant, so there is no selection against it.\" – true.",
   "d": "m"
  },
@@ -184,14 +184,14 @@
  {
   "n": 14,
   "topic": "Fac-oblig security",
-  "t": "Assertion (A): A facultative obligatory treaty should not be relied upon as the primary reinsurance arrangement.\nReason (R): Under a fac-oblig the cedant may select which risks to offer, so reinsurers face anti-selection and offer limited capacity.",
+  "t": "Consider the following statements:\n(I) A facultative obligatory treaty should not be relied upon as the primary reinsurance arrangement.\n(II) Under a fac-oblig the cedant may select which risks to offer, so reinsurers face anti-selection and offer limited capacity.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 0,
+  "a": 2,
   "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; R explains the insecurity. In short: \"A facultative obligatory treaty should not be relied upon as the primary reinsurance arrangement.\" – true; \"Under a fac-oblig the cedant may select which risks to offer, so reinsurers face anti-selection and offer limited capacity.\" – true.",
   "d": "m"
  },
@@ -256,10 +256,10 @@
   "topic": "Pareto",
   "t": "The Pareto curve used by XL underwriters reflects that:",
   "o": [
-   "Large claims are more frequent than small ones",
-   "There are many small claims and few large claims – the 80/20 rule – with most loss cost in the lower sum-insured ranges",
-   "Claims are evenly distributed",
-   "Loss ratios are stable"
+   "Large claims are more frequent than small claims",
+   "There are many small claims and few large claims",
+   "Claims are evenly distributed across all sizes",
+   "Loss ratios are stable from one year to the next"
   ],
   "a": 1,
   "e": "Correct answer: There are many small claims and few large claims – the 80/20 rule – with most loss cost in the lower sum-insured ranges. Cover requirement for a layer = % of losses between the layer bounds × original gross premium.",
@@ -284,10 +284,10 @@
   "topic": "Overriding commission",
   "t": "Overriding commission is:",
   "o": [
-   "Commission paid by the cedant to the broker",
-   "Commission paid by the reinsurer to the ceding insurer over and above any share of the original commission – typical on inward retrocession",
-   "Profit commission",
-   "Commission on obligatory cession"
+   "Commission paid by the cedant to the broker placing the treaty",
+   "Commission paid by the reinsurer to the ceding insurer over and above any share of the original commission",
+   "Profit commission paid by the reinsurer on a profitable treaty",
+   "Commission on the obligatory cession to the national reinsurer"
   ],
   "a": 1,
   "e": "Correct answer: Commission paid by the reinsurer to the ceding insurer over and above any share of the original commission – typical on inward retrocession. IC-85 Chapter 9.",
@@ -494,10 +494,10 @@
   "topic": "Treaty administration",
   "t": "The statement that 'most present-day treaties are blind' means that",
   "o": [
-   "the reinsurer does not know the identity of the cedant",
+   "the reinsurer does not know the identity of the ceding company",
    "the ceding company supplies no details of individual cessions to the reinsurer",
-   "the treaty has no stated limit",
-   "reinsurers accept the treaty without a slip"
+   "the treaty has no stated limit of liability for the reinsurer",
+   "the reinsurers accept the treaty without seeing a slip"
   ],
   "a": 1,
   "e": "Blind treaties are administered on a bordereau-free basis; the reinsurer receives only periodical accounts, not particulars of each risk ceded.",
@@ -508,10 +508,10 @@
   "topic": "NPR features",
   "t": "The two main factors in rating a catastrophe cover are",
   "o": [
-   "the number of policies and agency strength",
-   "the ceding commission and profit commission",
+   "the number of policies in force and the agency strength",
+   "the ceding commission and the profit commission allowed",
    "the amount of retention and the degree of exposure to natural perils",
-   "the loss ratio and earned premium"
+   "the loss ratio and the earned premium of the treaty"
   ],
   "a": 2,
   "e": "Catastrophe covers respond to rare, severe events, so past losses (burning cost) are a poor guide – there may be none in the cedant's history. Rating therefore turns on exposure: how much the cedant retains per event and how exposed its portfolio is to natural perils (earthquake zones, flood plains, cyclone coasts), typically measured by catastrophe models.",
@@ -522,10 +522,10 @@
   "topic": "Terminology - cession",
   "t": "In reinsurance the term 'cession' means",
   "o": [
-   "the amount retained by the insurer",
+   "the amount retained by the insurer for its own account",
    "the amount of insurance the insurer transfers to the reinsurer",
-   "the maximum the insurer may write",
-   "the amount a reinsurer passes to a retrocessionaire"
+   "the maximum amount the insurer may write on one risk",
+   "the amount a reinsurer passes on to a retrocessionaire"
   ],
   "a": 1,
   "e": "A cession is the portion of a risk passed by the cedant to the reinsurer; a reinsurer's onward cession is a retrocession.",
@@ -550,10 +550,10 @@
   "topic": "PNC",
   "t": "A Provisional Notice of Cancellation:",
   "o": [
-   "Terminates the treaty immediately",
-   "Is a notice of termination made provisional so the reinsurer can review and decide on continuation; it must be followed by a definite notice",
-   "Cancels only the current year's cessions",
-   "Is issued by IRDAI"
+   "Terminates the treaty immediately without any further notice",
+   "Is a notice of termination made provisional so the reinsurer can review and decide on continuation",
+   "Cancels only the cessions of the current treaty year",
+   "Is a notice issued by IRDAI to the reinsurer"
   ],
   "a": 1,
   "e": "Correct answer: Is a notice of termination made provisional so the reinsurer can review and decide on continuation; it must be followed by a definite notice. PNC keeps the renewal negotiation open; without a definite notice the treaty continues.",
@@ -578,10 +578,10 @@
   "topic": "Stop loss",
   "t": "Stop loss reinsurance limits",
   "o": [
-   "the loss from a single catastrophe event",
+   "the loss from a single catastrophe event in a year",
    "the aggregate amount of loss the reinsured would suffer on a class of business",
-   "the premium ceded under proportional treaties",
-   "the loss on each individual risk"
+   "the premium ceded under the proportional treaties",
+   "the loss on each individual risk above the retention"
   ],
   "a": 1,
   "e": "Stop loss comes into force when accumulated losses exceed the deductible and pays when the net loss ratio exceeds a set percentage.",
@@ -607,8 +607,8 @@
   "t": "A reinsurance instrument executed outside India that is chargeable with duty",
   "o": [
    "must be stamped within three months after it is received in India",
-   "need not be stamped at all",
-   "must be stamped before execution",
+   "need not be stamped at all in India",
+   "must be stamped before its execution abroad",
    "is stamped only on the copy retained abroad"
   ],
   "a": 0,
@@ -676,10 +676,10 @@
   "topic": "Clauses",
   "t": "Under the access to records clause, the reinsurer's inspection of the cedant's books is",
   "o": [
-   "permitted only after a claim dispute",
+   "permitted only after a dispute on a claim arises",
    "at the reinsurer's own expense during office hours, and may be restricted to an appointed representative",
-   "at the cedant's expense at any time",
-   "prohibited without IRDAI permission"
+   "at the cedant's expense at any time without notice",
+   "prohibited without the permission of IRDAI"
   ],
   "a": 1,
   "e": "The reinsurer may inspect any records of the ceding insurer at its own cost during office hours, possibly through an appointed representative.",

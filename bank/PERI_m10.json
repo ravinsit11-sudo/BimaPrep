@@ -18,10 +18,10 @@
   "topic": "Slip",
   "t": "A reinsurance slip, once initialled by the participating underwriters:",
   "o": [
-   "Is merely a quotation",
+   "Is merely a quotation that either side may withdraw",
    "Constitutes a binding contract of reinsurance",
-   "Needs a policy before it binds",
-   "Is valid for 30 days only"
+   "Needs a formal policy wording before it binds the parties",
+   "Is valid for 30 days only unless renewed"
   ],
   "a": 1,
   "e": "The slip sets out reassured, period, business, exclusions, territory, retention, commission, profit commission and reinsurers.",
@@ -63,10 +63,10 @@
    "7 days of receipt, and balances are paid within 15 days",
    "90 days of receipt, and balances are paid at the year end",
    "30 days of receipt, and balances are paid within 30 days",
-   "15 days of receipt, and balances are paid within 15 days of confirmation"
+   "15 days of receipt"
   ],
   "a": 3,
-  "e": "The accounting clause requires confirmation within 15 days of receipt and settlement of balances on either side within 15 days of such confirmation.",
+  "e": "The accounting clause requires confirmation within 15 days of receipt and settlement of balances on either side within 15 days of such confirmation. Full answer: 15 days of receipt, and balances are paid within 15 days of confirmation.",
   "d": "m"
  },
  {
@@ -88,13 +88,13 @@
   "topic": "Net retained lines",
   "t": "The net retained lines clause of an XL treaty provides that:",
   "o": [
-   "The XL protects the cedant's gross account",
-   "The XL applies only to the business retained net by the cedant, with the insolvency clause forming part of it",
-   "All treaties are retained",
-   "The reinsurer retains its own share"
+   "The XL protects the cedant's gross account before other reinsurances",
+   "The XL applies only to the business retained net by the cedant",
+   "All treaties are retained by the cedant for its own account",
+   "The reinsurer retains its own share of each risk ceded"
   ],
   "a": 1,
-  "e": "XL on the net account responds after proportional recoveries; the reinsurer's liability is not increased by the cedant's inability to collect from other reinsurers (insolvency of other reinsurers clause).",
+  "e": "XL on the net account responds after proportional recoveries; the reinsurer's liability is not increased by the cedant's inability to collect from other reinsurers (insolvency of other reinsurers clause). Full answer: The XL applies only to the business retained net by the cedant, with the insolvency clause forming part of it.",
   "d": "t"
  },
  {
@@ -144,10 +144,10 @@
   "topic": "Quota share and surplus combined",
   "t": "In a combined QS and surplus arrangement, the 'net line' refers to",
   "o": [
-   "the facultative placement",
+   "the amount placed facultatively outside the treaties",
    "the ceding insurer's retention under the quota share treaty",
-   "the surplus treaty capacity",
-   "the whole quota share treaty"
+   "the capacity of the surplus treaty expressed in lines",
+   "the whole of the quota share treaty including the retention"
   ],
   "a": 1,
   "e": "Net line is the cedant's own retention within the quota share; the entire QS treaty is the gross line for the surplus.",
@@ -156,14 +156,14 @@
  {
   "n": 12,
   "topic": "Agents commission",
-  "t": "Assertion (A): Brokerage paid to the original broker is deducted before the premium is ceded under a surplus treaty.\nReason (R): The reinsurer compensates the cedant for acquisition costs through the ceding commission.",
+  "t": "Consider the following statements:\n(I) Brokerage paid to the original broker is deducted before the premium is ceded under a surplus treaty.\n(II) The reinsurer compensates the cedant for acquisition costs through the ceding commission.\nWhich of the above is/are correct?",
   "o": [
-   "Both A and R are true and R is the correct explanation of A",
-   "Both A and R are true but R is not the correct explanation of A",
-   "A is true but R is false",
-   "A is false but R is true"
+   "Only statement I is correct",
+   "Only statement II is correct",
+   "Both statements I and II are correct",
+   "Neither statement is correct"
   ],
-  "a": 3,
+  "a": 1,
   "e": "The assertion is wrong; the reason states the correct legal position. A false (not deducted – gross basis); R true. In short: \"Brokerage paid to the original broker is deducted before the premium is ceded under a surplus treaty.\" – false; \"The reinsurer compensates the cedant for acquisition costs through the ceding commission.\" – true.",
   "d": "m"
  },
@@ -200,9 +200,9 @@
   "topic": "Profit commission - three-year average",
   "t": "Profit commission is 20% on the three-year average system. Results: year 1 profit ₹10 lakh; year 2 profit ₹4 lakh; year 3 loss ₹20 lakh. Profit commission for year 3 is",
   "o": [
-   "₹2.8 lakh",
-   "₹0.4 lakh",
-   "₹0.93 lakh",
+   "₹2.8 lakh, being 20% of the profit of the third year alone",
+   "₹0.4 lakh, being 20% of the net result of the three years",
+   "₹0.93 lakh, being 20% of the average profit of the three years",
    "nil, as the three-year average is a loss of ₹2 lakh"
   ],
   "a": 3,
@@ -214,10 +214,10 @@
   "topic": "Bordereaux",
   "t": "Bordereaux under a proportional treaty are normally submitted",
   "o": [
-   "annually at treaty renewal",
+   "annually at the renewal of the treaty",
    "monthly or quarterly as agreed between the parties",
-   "daily",
-   "only when a claim occurs"
+   "daily, as each cession is made under the treaty",
+   "only when a claim occurs on a ceded risk"
   ],
   "a": 1,
   "e": "Bordereaux are periodic, not real-time: proportional treaties provide for monthly or quarterly submission of premium and claims bordereaux as agreed, together with the quarterly account. Many modern treaties dispense with risk bordereaux altogether and rely on accounts, with the right to inspect records.",
@@ -298,10 +298,10 @@
   "topic": "Insurance Act 1938 – key sections",
   "t": "Section 41 of the Insurance Act 1938 prohibits:",
   "o": [
-   "Assignment of a life policy",
+   "Assignment of a life policy without the consent of the insurer",
    "Payment of any rebate of premium or commission as an inducement to buy insurance",
-   "Nomination by a minor",
-   "Issue of a policy without a medical examination"
+   "Nomination by a minor in a motor or life policy",
+   "Issue of a policy without a prior medical examination of the proposer"
   ],
   "a": 1,
   "e": "★ Core fact (asked across III papers). Section 41 bars rebating; contravention attracts a penalty of up to ₹10 lakh.",
@@ -382,9 +382,9 @@
   "topic": "Quota share reinsurance",
   "t": "A disadvantage of quota share for the ceding insurer is that",
   "o": [
-   "the reinsurer cannot decline poor risks",
-   "each risk must be negotiated",
-   "it provides no ceding commission",
+   "the reinsurer cannot decline the poor risks offered",
+   "each risk has to be negotiated separately with the reinsurer",
+   "it provides no ceding commission to the cedant",
    "profitable and unprofitable risks are ceded alike"
   ],
   "a": 3,
@@ -424,13 +424,13 @@
   "topic": "PML clause purpose",
   "t": "The PML excess clause safeguards:",
   "o": [
-   "The cedant when PML is underestimated",
-   "The reinsurer when PML proves wrong – limiting its additional liability to 50% of the excess",
-   "The insured",
-   "The broker"
+   "The cedant when the PML is underestimated at the time of cession",
+   "The reinsurer when PML proves wrong",
+   "The original insured when the loss exceeds the PML",
+   "The broker who placed the risk with the reinsurer"
   ],
   "a": 1,
-  "e": "Surplus limits fixed on PML would otherwise expose reinsurers to the full sum insured when the PML assumption fails.",
+  "e": "Surplus limits fixed on PML would otherwise expose reinsurers to the full sum insured when the PML assumption fails. Full answer: The reinsurer when PML proves wrong – limiting its additional liability to 50% of the excess.",
   "d": "m"
  },
  {
@@ -439,12 +439,12 @@
   "t": "Under a typical arbitration clause in a reinsurance agreement, disputes are resolved by",
   "o": [
    "the regulator",
-   "each party appointing an arbiter, the two appointing an umpire, with a majority decision binding",
+   "each party appointing an arbiter",
    "a court of competent jurisdiction only",
    "the leading reinsurer acting as sole arbiter"
   ],
   "a": 1,
-  "e": "The arbitration clause provides a means of resolving differences without litigation: each side appoints an arbiter, the two choose a third (umpire) and the majority decision binds both parties.",
+  "e": "The arbitration clause provides a means of resolving differences without litigation: each side appoints an arbiter, the two choose a third (umpire) and the majority decision binds both parties. Full answer: each party appointing an arbiter, the two appointing an umpire, with a majority decision binding.",
   "d": "e"
  },
  {
@@ -509,12 +509,12 @@
   "t": "In the order of preference for obtaining terms, the first preference is",
   "o": [
    "other Indian insurers on facultative basis",
-   "Indian reinsurers transacting reinsurance (other than obligatory cession) for the past three continuous financial years",
+   "Indian reinsurers transacting reinsurance",
    "IIOs with 10% capacity",
    "CBRs with the best lead terms"
   ],
   "a": 1,
-  "e": "Order: Indian reinsurers with 3 years' business; other Indian reinsurers and FRBs; IIO with best lead terms and ≥10% capacity; such CBR; other IIOs; other Indian insurers (facultative) and CBRs.",
+  "e": "Order: Indian reinsurers with 3 years' business; other Indian reinsurers and FRBs; IIO with best lead terms and ≥10% capacity; such CBR; other IIOs; other Indian insurers (facultative) and CBRs. Full answer: Indian reinsurers transacting reinsurance (other than obligatory cession) for the past three continuous financial years.",
   "d": "m"
  },
  {
@@ -522,9 +522,9 @@
   "topic": "Development of reinsurance",
   "t": "GIC Re's SWIFT facility handles which kind of business?",
   "o": [
-   "Obligatory cessions from Indian insurers",
+   "Obligatory cessions received from the Indian insurers",
    "Non-reciprocal inward facultative and treaty business",
-   "Terrorism pool administration",
+   "Administration of the terrorism pool for the market",
    "Reciprocal outward treaty business only"
   ],
   "a": 1,
@@ -578,10 +578,10 @@
   "topic": "Fire reinsurance - excess of loss",
   "t": "A fire portfolio has no proportional treaty. To limit its commitment on any single risk the insurer may use a facultative excess of loss cover, and as an alternative to a proportional treaty it may use",
   "o": [
-   "a stop loss cover",
+   "a stop loss cover on the aggregate loss ratio of the portfolio",
    "a working (risk) excess of loss treaty",
-   "a pool",
-   "a facultative obligatory treaty"
+   "a pool arrangement with the other insurers in the market",
+   "a facultative obligatory treaty for the larger risks"
   ],
   "a": 1,
   "e": "Working risk XL protects the net retention against large individual losses and can replace a surplus treaty where the cedant wishes to keep more premium.",
@@ -620,9 +620,9 @@
   "topic": "Risk excess of loss",
   "t": "Risk XL is typically sought when",
   "o": [
-   "the cedant wants ceding commission",
-   "the loss ratio of a class exceeds 80%",
-   "a treaty is written on worldwide basis",
+   "the cedant wants a higher ceding commission on its treaties",
+   "the loss ratio of a class of business exceeds 80%",
+   "a treaty is written on a worldwide territorial basis",
    "retention is increased beyond capacity following adverse underwriting results"
   ],
   "a": 3,
@@ -634,10 +634,10 @@
   "topic": "Aviation reinsurance",
   "t": "The general exclusions under aviation reinsurance treaties include",
   "o": [
-   "passenger legal liability",
-   "hull risks of scheduled airlines",
+   "passenger legal liability of scheduled airlines",
+   "hull risks of scheduled airlines on agreed value",
    "tonners, inward treaties and binders",
-   "cargo on board"
+   "cargo carried on board the insured aircraft"
   ],
   "a": 2,
   "e": "Tonners (market-loss warranties), inward reinsurance treaties and binding authorities are standard exclusions in aviation reinsurance wordings.",
@@ -650,8 +650,8 @@
   "o": [
    "an accounts year basis with premiums at original gross rates",
    "an underwriting year basis net of acquisition cost",
-   "a clean-cut basis only",
-   "a loss occurring basis"
+   "a clean-cut basis only without any run-off",
+   "a loss occurring basis without portfolio transfers"
   ],
   "a": 0,
   "e": "Fire and accident proportional treaties use the accounts year basis; marine proportional uses underwriting year with premiums net of acquisition costs.",
@@ -662,10 +662,10 @@
   "topic": "Facultative obligatory treaty",
   "t": "Fac-oblig treaties are mainly useful for",
   "o": [
-   "large insurers with surplus capacity",
-   "retrocession of inward business",
+   "large insurers with surplus treaty capacity to spare",
+   "retrocession of inward business accepted by reinsurers",
    "small companies and markets with limited treaty capacity",
-   "catastrophe protection"
+   "catastrophe protection of the net retained account"
   ],
   "a": 2,
   "e": "Fac-oblig helps small companies and markets with limited capacity by automatically accepting facultative risks.",
