@@ -2920,8 +2920,12 @@ function owned(testId){
 }
 const QUICKPACK={ic01:'licentiate',life:'licentiate',reg:'licentiate',health:'IC27',motor:'IC72',crop:'IC71',property:'IC57'};
 function packFor(testId){return PLANS.find(p=>p.id===QUICKPACK[testId])}
-function mistakesIdx(sub){const out={};sub.mocks.forEach(m=>{const r=results.find(x=>x.mock_id===m.id&&Array.isArray(x.answers));const bank=bankCache[m.id];if(!r||!bank)return;const idx=[];r.answers.forEach((a,i)=>{if(bank[i]&&a!==bank[i].a)idx.push(i)});if(idx.length)out[m.id]=idx});return out}
-function mistakesFor(sub){let n=0;sub.mocks.forEach(m=>{const r=results.find(x=>x.mock_id===m.id&&Array.isArray(x.answers));if(r)n+=Math.max(0,r.total-r.correct)});return n?Array(n).fill(0):[]}
+// Mistake-revision drills are saved as attempts with mock_id '<subject>_mist'; each answer is encoded as
+// mockIndex*2000 + questionIndex*2 + (1 if answered correctly). A question answered correctly in a drill taken
+// AFTER the latest attempt of that mock is treated as resolved and drops out of "Revise my mistakes".
+function resolvedIdx(sub){const out={};const drills=results.filter(x=>x.mock_id===sub.id+'_mist'&&Array.isArray(x.answers));if(!drills.length)return out;sub.mocks.forEach((m,k)=>{const last=results.find(x=>x.mock_id===m.id&&Array.isArray(x.answers));if(!last)return;const set=new Set();drills.forEach(d=>{if(new Date(d.created_at)<new Date(last.created_at))return;d.answers.forEach(c=>{if(typeof c!=='number')return;if(Math.floor(c/2000)!==k)return;if(c%2===1)set.add(Math.floor(c/2)%1000)})});if(set.size)out[m.id]=set});return out}
+function mistakesIdx(sub){const out={};const res=resolvedIdx(sub);sub.mocks.forEach(m=>{const r=results.find(x=>x.mock_id===m.id&&Array.isArray(x.answers));const bank=bankCache[m.id];if(!r||!bank)return;const done=res[m.id]||new Set();const idx=[];r.answers.forEach((a,i)=>{if(bank[i]&&a!==bank[i].a&&!done.has(i))idx.push(i)});if(idx.length)out[m.id]=idx});return out}
+function mistakesFor(sub){let n=0;const res=resolvedIdx(sub);sub.mocks.forEach(m=>{const r=results.find(x=>x.mock_id===m.id&&Array.isArray(x.answers));if(r)n+=Math.max(0,r.total-r.correct-(res[m.id]?res[m.id].size:0))});return n?Array(n).fill(0):[]}
 function hasPack(sub){const al=Array.isArray(sub.also_in)?sub.also_in:(sub.also_in?[sub.also_in]:[]);return ents.some(e=>e.pack===sub.pack||al.includes(e.pack))}
 // ---- attempt persistence (queue locally, retry until the server confirms) ----
 function pendingAttempts(){try{return JSON.parse(localStorage.getItem('bp_pending_attempts')||'[]')}catch(e){return []}}
@@ -2957,7 +2961,7 @@ function show(tok){
   if(tok==='admin'&&!(user&&user.is_admin)) tok='account';
   VIEWS.forEach(v=>{document.getElementById('v-'+v).hidden=(v!==tok)});
   document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+tok));
-  if(tok==='tests'){renderTests();setTimeout(jumpToSubject,80)} if(tok==='pricing') renderPlans(); if(tok==='account') renderAccount(); if(tok==='admin') adminTab('users'); if(tok==='library') renderLibrary(); if(tok==='mypapers') renderMine(); if(tok==='home'){renderHomeFeedback();renderTicker()} if(tok==='promotion') renderPromotion();
+  if(tok==='tests'){renderTests();setTimeout(jumpToSubject,80)} if(tok==='pricing') renderPlans(); if(tok==='account') renderAccount(); if(tok==='admin') adminTab('users'); if(tok==='library') renderLibrary(); if(tok==='mypapers'){renderMine();if(sb&&session&&Date.now()-(window._resAt||0)>30000){window._resAt=Date.now();loadUser().then(()=>{if(!document.getElementById('v-mypapers').hidden)renderMine()}).catch(()=>{})}} if(tok==='home'){renderHomeFeedback();renderTicker()} if(tok==='promotion') renderPromotion();
   window.scrollTo({top:0});
 }
 window.addEventListener('hashchange',()=>show(location.hash.replace('#','').split('&')[0]));
@@ -3004,7 +3008,7 @@ function renderMine(){
   const pick=(arr,n)=>arr.slice().sort(()=>Math.random()-.5).slice(0,n);
   box.querySelectorAll('[data-random]').forEach(b=>b.addEventListener('click',async()=>{const sub=SUBJECTS.find(x=>x.id===b.dataset.random);b.textContent='Building your mock…';try{const qs=await allQ(sub);let sel;if(qs.some(q=>q.d)){sel=[...pick(qs.filter(q=>q.d==='e'),15),...pick(qs.filter(q=>q.d==='m'),25),...pick(qs.filter(q=>q.d==='t'),10)];if(sel.length<50)sel=sel.concat(pick(qs.filter(q=>!sel.includes(q)),50-sel.length))}else sel=pick(qs,50);sel=pick(sel,sel.length).map(shuffleQ);startTest(sub.id+'_rand',{id:sub.id+'_rand',paper:`${sub.code} · ${sub.name}`,title:`${sub.code} Random mock`,minutes:60,q:sel})}catch(e){b.textContent='Could not build, retry'}}));
   box.querySelectorAll('[data-tough]').forEach(b=>b.addEventListener('click',async()=>{const sub=SUBJECTS.find(x=>x.id===b.dataset.tough);b.textContent='Building…';try{const qs=await allQ(sub);let pool=qs.filter(q=>q.d==='t');if(pool.length<25)pool=pool.concat(pick(qs.filter(q=>q.d==='m'),25-pool.length));if(pool.length<25)pool=pool.concat(pick(qs.filter(q=>!pool.includes(q)),25-pool.length));startTest(sub.id+'_tough',{id:sub.id+'_tough',paper:`${sub.code} · ${sub.name}`,title:`${sub.code} Tough drill`,minutes:30,q:pick(pool,25).map(shuffleQ)})}catch(e){b.textContent='Could not build, retry'}}));
-  box.querySelectorAll('[data-mist]').forEach(b=>b.addEventListener('click',async()=>{const sub=SUBJECTS.find(x=>x.id===b.dataset.mist);b.textContent='Collecting…';try{for(const m of sub.mocks){if(results.some(x=>x.mock_id===m.id&&Array.isArray(x.answers)))await loadBank(m)}const qs=[];for(const [mid,idxs] of Object.entries(mistakesIdx(sub))){const bank=bankCache[mid];idxs.forEach(i=>qs.push(bank[i]))}if(!qs.length){b.textContent='No mistakes found';return}startTest(sub.id+'_mist',{id:sub.id+'_mist',paper:`${sub.code} · ${sub.name}`,title:`${sub.code} Mistake revision`,minutes:Math.max(10,qs.length*2),q:pick(qs,Math.min(qs.length,50)),study:true,noSave:true})}catch(e){b.textContent='Could not load, retry'}}));
+  box.querySelectorAll('[data-mist]').forEach(b=>b.addEventListener('click',async()=>{const sub=SUBJECTS.find(x=>x.id===b.dataset.mist);b.textContent='Collecting…';try{for(const m of sub.mocks){if(results.some(x=>x.mock_id===m.id&&Array.isArray(x.answers)))await loadBank(m)}const qs=[];for(const [mid,idxs] of Object.entries(mistakesIdx(sub))){const bank=bankCache[mid];const k=sub.mocks.findIndex(m=>m.id===mid);idxs.forEach(i=>qs.push(Object.assign({_k:k,_i:i},bank[i])))}if(!qs.length){b.textContent='No mistakes left – well done';b.disabled=true;return}startTest(sub.id+'_mist',{id:sub.id+'_mist',paper:`${sub.code} · ${sub.name}`,title:`${sub.code} Mistake revision`,minutes:Math.max(10,qs.length*2),q:pick(qs,Math.min(qs.length,50)),study:true,mist:true})}catch(e){b.textContent='Could not load, retry'}}));
   }catch(e){box.innerHTML='<div class="card" style="border-color:#c0392b">Something went wrong showing your papers ('+esc(e.message)+'). Please reload; if it persists email support@bimaprep.in.</div>'}
 }
 function renderNav(){
@@ -3301,10 +3305,11 @@ async function finish(){
   }
   const counted=T.q.map((q,i)=>!skips[i]);
   const total=counted.filter(Boolean).length,correct=T.q.filter((q,i)=>counted[i]&&ans[i]===q.a).length,pct=Math.round(correct/total*100),un=ans.filter((a,i)=>counted[i]&&a<0).length;
-  const rec={mock_id:T.id,title:T.title,correct,total,pct,created_at:new Date().toISOString(),answers:ans.slice()}; if(!T.noSave) results.unshift(rec);
-  if(sb&&user&&!T.noSave) saveAttempt({user_id:user.id,mock_id:T.id,title:T.title,correct,total,pct,seconds_used:T.minutes*60-left,answers:ans.slice(),created_at:rec.created_at});
+  const saved=T.mist?T.q.map((q,i)=>(q._k|0)*2000+(q._i|0)*2+(ans[i]===q.a?1:0)):ans.slice();
+  const rec={mock_id:T.id,title:T.title,correct,total,pct,created_at:new Date().toISOString(),answers:saved}; if(!T.noSave) results.unshift(rec);
+  if(sb&&user&&!T.noSave) saveAttempt({user_id:user.id,mock_id:T.id,title:T.title,correct,total,pct,seconds_used:T.minutes*60-left,answers:saved,created_at:rec.created_at});
   document.getElementById('testRun').hidden=true; document.getElementById('testResult').hidden=false;
-  document.getElementById('resTitle').textContent=`${T.title}: ${pct>=60?'Pass':'Below pass mark'}`;
+  document.getElementById('resTitle').textContent=T.mist?`${T.title}: ${correct} of ${total} cleared – they leave your mistake list`:`${T.title}: ${pct>=60?'Pass':'Below pass mark'}`;
   document.getElementById('scoreTiles').innerHTML=`<div class="card"><div class="big">${pct}%</div><div class="eyebrow">Score</div></div><div class="card"><div class="big">${correct}</div><div class="eyebrow">Correct of ${total}</div></div><div class="card"><div class="big">${total-correct-un}</div><div class="eyebrow">Wrong</div></div><div class="card"><div class="big">${un}</div><div class="eyebrow">Unanswered</div></div><div class="card"><div class="big">${Math.floor((T.minutes*60-left)/60)}m</div><div class="eyebrow">Time used</div></div>`+(T.noSave?'':`<div class="card" style="flex:1 1 100%;padding:.5rem .9rem"><span id="saveNote" class="note" style="display:inline">Saving your score…</span></div>`);
   // topic-wise analysis
   const topics={}; T.q.forEach((q,i)=>{if(!counted[i])return;const k=q.topic||'General';topics[k]=topics[k]||{c:0,n:0};topics[k].n++;if(ans[i]===q.a)topics[k].c++});
