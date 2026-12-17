@@ -1,702 +1,703 @@
 [
- {
-  "n": 1,
-  "topic": "MBD",
-  "t": "Match the item with its MBD treatment: (A) Stone crusher (B) Transformer in a substation (C) PVC-lined vessel (D) Lift in an office building — (1) covered (2) excluded machine (3) covered (4) excluded machine",
-  "o": [
-   "A-2, B-1, C-4, D-3",
-   "A-1, B-2, C-3, D-4",
-   "A-2, B-4, C-1, D-3",
-   "A-4, B-3, C-2, D-1"
-  ],
-  "a": 0,
-  "e": "Excluded machines include stone crushers, rolling-mill stands, PVC/rubber-lined vessels, cupolas, pumps with glass/graphite impellers, pipelines, portable/mobile equipment, electronic equipment, urea/ammonia scrubbers; transformers and lifts are standard MBD risks.",
-  "d": "m"
- },
- {
-  "n": 2,
-  "topic": "Floater policy",
-  "t": "A floater policy covers stocks in several godowns and a process block in the same compound; the process block rate (2.50‰) is higher than the storage rate (1.50‰). The rate chargeable is",
-  "o": [
-   "2.50‰ without floater extra",
-   "2.00‰",
-   "2.75‰",
-   "1.65‰"
-  ],
-  "a": 0,
-  "e": "N.B.1 and N.B.3 to AIFT Rule 13: where process rate exceeds storage rate, the process rate applies; but no floater extra is chargeable when stocks in godowns/process blocks within the same compound are covered. Full answer: 2.50‰ without floater extra, since all stocks are within the same compound.",
-  "d": "t"
- },
- {
-  "n": 3,
-  "topic": "Floater",
-  "t": "Under a floater policy covering stocks at several locations, the premium loading on the highest rate applicable to any location is:",
-  "o": [
-   "5%",
-   "10%",
-   "15%",
-   "25%"
-  ],
-  "a": 1,
-  "e": "Floater: one sum insured for stocks at all specified locations, rated at the highest rate among the locations plus 10% loading.",
-  "d": "e"
- },
- {
-  "n": 4,
-  "topic": "MLOP",
-  "t": "Under MLOP, premium is:",
-  "o": [
-   "Paid monthly on the basis of the actual gross profit",
-   "Full annual premium on the declared SI at inception",
-   "Paid only after a claim is admitted under the MBD policy",
-   "Waived for the first year of the policy"
-  ],
-  "a": 1,
-  "e": "Correct answer: Full annual premium on the declared SI at inception, adjusted at expiry. Indian practice as per IC-77.",
-  "d": "m"
- },
- {
-  "n": 5,
-  "topic": "Policy period",
-  "t": "An EAR proposal is received on 15 May, but the first consignment reached site on 1 May. The premium rate is charged",
-  "o": [
-   "From the date of beginning of erection work at the project site",
-   "From the date of payment of the premium by the principal",
-   "From the date the proposal was received by the insurer",
-   "For the total project period commencing from the date of arrival of the first consignment"
-  ],
-  "a": 3,
-  "e": "Rating is for the entire project period from arrival of the first consignment/commencement of work; the insurer is not liable for damage that occurred before the commencement of insurance.",
-  "d": "m"
- },
- {
-  "n": 6,
-  "topic": "FLOP",
-  "t": "Wages under FLOP may be insured on: (I) full indemnity-period basis; (II) annual basis; (III) period / pro-rata basis; (IV) dual basis. Which are recognised methods?",
-  "o": [
-   "All four",
-   "I, II and III",
-   "I and IV",
-   "II and III"
-  ],
-  "a": 0,
-  "e": "All four methods are recognised; lay-off and retrenchment compensation under the Industrial Disputes Act 1947 and auditor's fees can also be insured.",
-  "d": "m"
- },
- {
-  "n": 7,
-  "topic": "Machinery loss of profit",
-  "t": "Which of the following is NOT a factor in MLOP premium rating?",
-  "o": [
-   "Number of shifts worked",
-   "Availability of spares",
-   "Location of the factory",
-   "Indemnity period"
-  ],
-  "a": 2,
-  "e": "MLOP rating depends on type and age of machine, relative importance, spares availability, shifts, indemnity period, time excess and claims history – not on location.",
-  "d": "m"
- },
- {
-  "n": 8,
-  "topic": "Extensions",
-  "t": "Under the Air Freight extension of a project policy, an additional excess applies equal to",
-  "o": [
-   "₹25,000 per claim",
-   "5% of the air freight incurred",
-   "10% of the claim amount",
-   "1% of the sum insured"
-  ],
-  "a": 1,
-  "e": "Project policies can be extended to pay for air freight of replacement parts to avoid delay; because air freight is expensive, the extension carries its own sub-limit (reinstated after a loss on payment of premium) and an additional excess of 5% of the air freight actually incurred, so that the insured bears part of the premium cost of speed. Express freight and overtime are similar extensions.",
-  "d": "e"
- },
- {
-  "n": 9,
-  "topic": "Machinery breakdown",
-  "t": "Under MBD, foundations of machinery are",
-  "o": [
-   "Covered only under the CAR policy during construction",
-   "Covered if their value is declared separately in the sum insured",
-   "Always excluded from the scope of the MBD policy",
-   "Automatically covered without any extra premium"
-  ],
-  "a": 1,
-  "e": "Machinery Breakdown covers the machine; the foundation is normally a civil structure outside the cover. But a heavy machine's foundation can be damaged by a breakdown (a turbine rotor failure), so the policy allows foundations to be covered if their value is separately declared and included in the sum insured. Undeclared foundations are not paid for.",
-  "d": "e"
- },
- {
-  "n": 10,
-  "topic": "Deterioration of stocks",
-  "t": "Under a DOS policy, damage to stock is not payable if the temperature in the refrigeration chamber does not exceed",
-  "o": [
-   "60°F (15.5°C)",
-   "40°F (4.4°C)",
-   "50°F (10°C)",
-   "32°F (0°C)"
-  ],
-  "a": 1,
-  "e": "DOS exclusion: damage where the chamber temperature does not exceed 40°F (4.4°C); stoppages under 24 hours are also excluded.",
-  "d": "m"
- },
- {
-  "n": 11,
-  "topic": "Fire policy key points",
-  "t": "Long-term fire policies for a period exceeding 12 months may be issued only for",
-  "o": [
-   "Educational institutions",
-   "Shops and offices",
-   "Dwellings",
-   "Godowns storing non-hazardous goods"
-  ],
-  "a": 2,
-  "e": "AIFT General Rule 3: policies exceeding 12 months shall not be issued except for dwellings; refund is not allowed for reduction of SI under such long-term policies.",
-  "d": "e"
- },
- {
-  "n": 12,
-  "topic": "Claims",
-  "t": "When several persons are named as insured (e.g. owner and bank), the discharge voucher:",
-  "o": [
-   "Can be signed by any one of the persons named as insured",
-   "Must be signed by all persons named as insured and the cheque issued accordingly",
-   "Is signed by the surveyor on behalf of all the insured",
-   "Is not required when the claim is paid to the bank"
-  ],
-  "a": 1,
-  "e": "Correct answer: Must be signed by all persons named as insured and the cheque issued accordingly. Discharge must come from all insured parties; under the agreed bank clause payment goes to the bank.",
-  "d": "m"
- },
- {
-  "n": 13,
-  "topic": "Scope of cover",
-  "t": "A CAR policy issued for a road project has expired before completion. Extension of the period is",
-  "o": [
-   "Possible for the remaining value plus 50% of the completed portion",
-   "Not possible under any circumstances after expiry",
-   "Possible only for the full original sum insured",
-   "Possible for the balance sum insured excluding the completed portion not yet put into service"
-  ],
-  "a": 3,
-  "e": "Extensions of project policies are granted for the uncompleted portion; the completed and handed-over portion drops out of cover.",
-  "d": "e"
- },
- {
-  "n": 14,
-  "topic": "Bharat products",
-  "t": "Under Bharat Sookshma Udyam Suraksha, the excess applicable to each claim (other than terrorism) is",
-  "o": [
-   "5% of the claim subject to a minimum of ₹25,000",
-   "A flat ₹5,000",
-   "Nil",
-   "5% of the claim subject to a minimum of ₹10,000"
-  ],
-  "a": 1,
-  "e": "BSUS carries a flat excess of ₹5,000; Bharat Laghu Udyam Suraksha carries 5% of each claim subject to a minimum of ₹10,000 (other than terrorism).",
-  "d": "e"
- },
- {
-  "n": 15,
-  "topic": "Industrial all risks",
-  "t": "A dairy's cold storage is insured under an IAR policy. Electricity supply from the public grid fails and the milk in storage spoils. The loss is",
-  "o": [
-   "Payable under the business interruption section only",
-   "Payable, since all risks are covered unless specifically excluded",
-   "Not payable",
-   "Payable under the MBD section of the policy"
-  ],
-  "a": 2,
-  "e": "IAR exclusion 1(a)(ii): interruption of water, gas, electricity or fuel supply to the premises. Had the stoppage followed damage to the insured's own substation, the ensuing spoilage would be payable. Full answer: Not payable, as interruption of electricity supply to the premises is an excluded cause.",
-  "d": "m"
- },
- {
-  "n": 16,
-  "topic": "Conditions",
-  "t": "Under the SFSP policy, the insurer's right of subrogation (Condition 12) arises",
-  "o": [
-   "Only if the loss exceeds the sum insured",
-   "Only where a third party admits liability",
-   "Only after full payment of the claim",
-   "Even before the insurer has indemnified the insured"
-  ],
-  "a": 3,
-  "e": "Condition 12 requires the insured, at the insurer's expense, to do all acts necessary to enforce rights against third parties, whether before or after indemnification. Full answer: Even before the insurer has indemnified the insured, in respect of acts required to enforce rights.",
-  "d": "m"
- },
- {
-  "n": 17,
-  "topic": "Business interruption",
-  "t": "A business has departments A, B and C with turnovers 100, 100 and 50 before loss. After a fire in A, turnovers are 50, 125 and 75 (total unchanged). With the Departmental Clause, the loss of turnover for the claim is",
-  "o": [
-   "Nil, since the total turnover of the business is unchanged after the loss",
-   "100, the full turnover of department A for the period",
-   "50, since the results of each department affected are considered separately",
-   "25, the net of the increases and decreases across all departments"
-  ],
-  "a": 2,
-  "e": "Departmental clause: the reduction in turnover and ICW provisions apply separately to each affected department; without the clause the claim would be nil as total turnover was maintained.",
-  "d": "t"
- },
- {
-  "n": 18,
-  "topic": "Machinery breakdown",
-  "t": "Which of the following is on the declined list for MBD cover?",
-  "o": [
-   "Transformers",
-   "Electric motors",
-   "Pumps with glass",
-   "Centrifugal pumps with steel impellers"
-  ],
-  "a": 2,
-  "e": "Declined list: stone crushers, rolling mill stands, lined vessels, radios/TVs, non-repairable imported machinery, cupolas, pumps with glass/graphite/rubber impellers, pipelines, computers, portable equipment and certain fertiliser scrubbers. Full answer: Pumps with glass, graphite or rubber impellers.",
-  "d": "m"
- },
- {
-  "n": 19,
-  "topic": "SFSP perils",
-  "t": "Which of the following is covered as part of the basic SFSP perils and is therefore not an add-on cover?",
-  "o": [
-   "Spontaneous combustion",
-   "Earthquake",
-   "Forest fire",
-   "Rockslide"
-  ],
-  "a": 3,
-  "e": "Peril 10 of SFSP is Subsidence and Landslide including Rockslide; spontaneous combustion, forest fire and earthquake are add-on covers.",
-  "d": "e"
- },
- {
-  "n": 20,
-  "topic": "Instalments",
-  "t": "Where premium instalments are allowed under a project policy, the last instalment must be collected",
-  "o": [
-   "6 months before expiry of the policy",
-   "On the date of commencement of testing",
-   "At expiry of the policy",
-   "3 months before expiry"
-  ],
-  "a": 0,
-  "e": "Instalments are allowed if the period exceeds 12 months; minimum interval 3 months; last instalment 6 months before expiry; first instalment 5% more than the others.",
-  "d": "m"
- },
- {
-  "n": 21,
-  "topic": "Perils",
-  "t": "Leakage from automatic sprinkler installations excludes:",
-  "o": [
-   "Repairs or alterations to the building or premises",
-   "Accidental leakage during the normal operation of the system",
-   "Leakage from the sprinkler heads due to corrosion",
-   "Water damage to stocks stored below the sprinkler heads"
-  ],
-  "a": 0,
-  "e": "Damage from repairs/alterations to the building, repairs/removal/extension of the sprinkler installation and defects in construction known to the insured are excluded.",
-  "d": "e"
- },
- {
-  "n": 22,
-  "topic": "Terrorism cover",
-  "t": "An industrial risk with the terrorism add-on suffers a terrorism loss assessed at ₹60 lakh. The amount payable after the terrorism excess is",
-  "o": [
-   "₹57 lakh",
-   "₹59 lakh",
-   "₹35 lakh",
-   "₹54 lakh"
-  ],
-  "a": 0,
-  "e": "Terrorism excess for industrial risks: 5% of the claim amount subject to a minimum of ₹1 lakh and maximum of ₹25 lakh. 5% of 60 lakh = ₹3 lakh, which lies within the band, so ₹57 lakh is payable.",
-  "d": "t"
- },
- {
-  "n": 23,
-  "topic": "Sum insured",
-  "t": "A project's contract value is Rs 500 crore; the principal supplies cement and steel worth Rs 60 crore free of cost to the contractor. The EAR/CAR sum insured should be:",
-  "o": [
-   "Rs 500 crore",
-   "Rs 560 crore",
-   "Rs 440 crore",
-   "Rs 500 crore plus 10%"
-  ],
-  "a": 1,
-  "e": "Sum insured = completely erected value including free-supply items of the principal; otherwise under-insurance. Full answer: Rs 560 crore – free-supply items must be included.",
-  "d": "m"
- },
- {
-  "n": 24,
-  "topic": "AIFT general rules",
-  "t": "Buildings with walls or roofs of wooden planks, thatch, grass or hay are treated as kutcha construction and attract an additional rate of",
-  "o": [
-   "₹4.00‰",
-   "₹2.00‰",
-   "₹10.00‰",
-   "₹1.00‰"
-  ],
-  "a": 0,
-  "e": "Construction matters in fire insurance. AIFT GR 9 treats buildings with walls or roofs of wooden planks, thatch, grass, hay, bamboo, leaves or similar materials as \"kutcha\" construction, and loads the rate by ₹4.00 per mille on the building and its contents, because such structures burn fast and completely. Pucca construction (masonry, RCC) attracts no loading.",
-  "d": "e"
- },
- {
-  "n": 25,
-  "topic": "Policy conditions",
-  "t": "Under Condition 3 of the SFSP policy, insurance on a building ceases to attach if it remains unoccupied, without the insurer's consent, for more than",
-  "o": [
-   "15 days",
-   "7 days",
-   "60 days",
-   "30 days"
-  ],
-  "a": 3,
-  "e": "Condition 3: cover ceases if the building or containing building becomes unoccupied and so remains for a period of more than 30 days.",
-  "d": "e"
- },
- {
-  "n": 26,
-  "topic": "EEI",
-  "t": "Electronic equipment for EEI purposes is characterised by:",
-  "o": [
-   "High voltage operation above 440 volts",
-   "Microprocessor-based equipment working on low-voltage circuits",
-   "Equipment weighing more than one tonne",
-   "Computers and servers only, excluding medical equipment"
-  ],
-  "a": 1,
-  "e": "Mains power is converted by the power-supply unit; computers, medical, audio-visual and telecom equipment qualify, including system software (application software excluded). Full answer: Microprocessor-based equipment working on low-voltage circuits (about ±5 V to ±12 V).",
-  "d": "e"
- },
- {
-  "n": 27,
-  "topic": "FLOP",
-  "t": "Under IIB's methodology, the FLOP rate is:",
-  "o": [
-   "50% of the fire rate for a 12-month indemnity period",
-   "100% of the fire + NatCat rate irrespective of the indemnity period",
-   "Fixed at 1.00‰ irrespective of the fire rate",
-   "Equal to the EQ rate applicable to the risk"
-  ],
-  "a": 1,
-  "e": "Correct answer: 100% of the fire + NatCat rate irrespective of the indemnity period. FLOP at 100% of the fire and NatCat rate regardless of indemnity period; MLOP at 1.00‰.",
-  "d": "m"
- },
- {
-  "n": 28,
-  "topic": "Claims procedure",
-  "t": "Under EAR/CAR policies, a claim must be reported to the insurer within how many days of its detection?",
-  "o": [
-   "15 days",
-   "14 days",
-   "30 days",
-   "7 days"
-  ],
-  "a": 1,
-  "e": "Project policies require notification within 14 days of detection; the insured may carry out repairs of minor damage up to ₹7,500 on his own.",
-  "d": "e"
- },
- {
-  "n": 29,
-  "topic": "Extensions",
-  "t": "Third-party liability cover under EAR/CAR",
-  "o": [
-   "Covers accidents caused by road-licensed vehicles at the site",
-   "Is automatically reinstated after each claim without premium",
-   "Cannot be reinstated after a claim and cannot be granted during extended maintenance for projects below ₹100 crore",
-   "Covers injury to the contractor's own workmen at the site"
-  ],
-  "a": 2,
-  "e": "TPL cannot be reinstated; it is not granted during extended maintenance (project SI below ₹100 crore); it excludes injury to employees of principal/contractor and accidents by road vehicles, vessels or aircraft.",
-  "d": "e"
- },
- {
-  "n": 30,
-  "topic": "Industrial all risks",
-  "t": "A cement plant with assets of Rs 800 crore wants a single policy covering fire, breakdown and loss of profits with a Rs 25 lakh deductible. The product is:",
-  "o": [
-   "SFSP with add-ons",
-   "Industrial All Risks policy",
-   "Mega risk policy",
-   "Bharat Laghu Udyam Suraksha"
-  ],
-  "a": 1,
-  "e": "Correct answer: Industrial All Risks policy. IAR suits industrial risks from Rs 100 crore up; a Mega policy needs above Rs 2,500 crore at one location.",
-  "d": "m"
- },
- {
-  "n": 31,
-  "topic": "Short period scale",
-  "t": "A godown is insured under SFSP for a period of 5 months. The annual premium at full rate works out to ₹40,000. The short-period premium payable is",
-  "o": [
-   "₹24,000",
-   "₹20,000",
-   "₹28,000",
-   "₹16,667"
-  ],
-  "a": 0,
-  "e": "AIFT Rule 8 short-period scale: for a period not exceeding 5 months, 60% of the annual rate applies, so 60% × ₹40,000 = ₹24,000.",
-  "d": "m"
- },
- {
-  "n": 32,
-  "topic": "Conditions",
-  "t": "The condition of average (Condition 10) applies",
-  "o": [
-   "To the total sum insured as a whole",
-   "Separately to each item of the policy",
-   "Only to stocks",
-   "Only where under-insurance exceeds 15%"
-  ],
-  "a": 1,
-  "e": "Condition 10: if property is of greater value than the SI the insured bears a rateable proportion; every item, if more than one, is separately subject to the condition. Full answer: Separately to each item of the policy where there are several items.",
-  "d": "e"
- },
- {
-  "n": 33,
-  "topic": "IAR",
-  "t": "Consider the following statements:\n(I) An IAR policy cannot be issued for a petrochemical plant.\n(II) Risks rateable under the petrochemical tariff are outside the scope of IAR.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 2,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"An IAR policy cannot be issued for a petrochemical plant.\" – true; \"Risks rateable under the petrochemical tariff are outside the scope of IAR.\" – true.",
-  "d": "m"
- },
- {
-  "n": 34,
-  "topic": "Project insurance",
-  "t": "Under which policy is the sum insured fixed as the project cost including basic cost of imported and indigenous items, customs duty, incidental expenses and erection cost?",
-  "o": [
-   "Erection All Risks policy",
-   "Machinery Breakdown policy",
-   "Deterioration of Stocks policy",
-   "Electronic Equipment policy"
-  ],
-  "a": 0,
-  "e": "EAR/CAR SI = project cost (imported and indigenous items, customs duty, incidental expenses, erection cost, half escalation; pre-operative expenses for CAR only).",
-  "d": "t"
- },
- {
-  "n": 35,
-  "topic": "Match",
-  "t": "Match the policy with the minimum sum insured / refund limit: (A) Declaration policy (B) Floater declaration (C) IAR (D) Mega — (1) Rs 2 crore, 20% (2) Rs 2,500 crore (3) Rs 1 crore, 50% (4) Rs 100 crore",
-  "o": [
-   "A-3, B-1, C-4, D-2",
-   "A-1, B-3, C-4, D-2",
-   "A-3, B-4, C-1, D-2",
-   "A-3, B-1, C-2, D-4"
-  ],
-  "a": 0,
-  "e": "Correct answer: A-3, B-1, C-4, D-2. Declaration Rs 1 crore/50%; floater declaration Rs 2 crore/20%; IAR Rs 100 crore; Mega Rs 2,500 crore.",
-  "d": "m"
- },
- {
-  "n": 36,
-  "topic": "Perils",
-  "t": "Riot, strike and malicious damage peril: (I) burglary, housebreaking, theft and larceny are excluded; (II) temporary or permanent dispossession resulting from confiscation or requisition is excluded; (III) loss caused by total or partial cessation of work is excluded; (IV) damage by malicious act of any person is covered. Which are correct?",
-  "o": [
-   "I, II and III",
-   "All four",
-   "I and II only",
-   "II, III and IV"
-  ],
-  "a": 1,
-  "e": "All four are correct; the peril covers visible physical damage by external violent means while excluding theft, dispossession and cessation of work.",
-  "d": "m"
- },
- {
-  "n": 37,
-  "topic": "Extensions",
-  "t": "Which project policy extension cannot have its sum insured reinstated after a loss?",
-  "o": [
-   "Express freight",
-   "Air freight",
-   "Overtime and holiday rates of wages",
-   "Additional customs duty"
-  ],
-  "a": 3,
-  "e": "Express freight, overtime/holiday wages and air freight (with an additional excess of 5% of air freight incurred) allow reinstatement of SI; additional customs duty does not.",
-  "d": "e"
- },
- {
-  "n": 38,
-  "topic": "Mid-term revision",
-  "t": "Regarding mid-term revision of sum insured under a fire policy, which statement is correct?",
-  "o": [
-   "Increase is charged on pro-rata basis",
-   "Increase is charged on short-period scale; decrease is refunded pro-rata",
-   "Both increase and decrease are dealt with on short-period scale",
-   "Both increase and decrease are dealt with on pro-rata basis"
-  ],
-  "a": 0,
-  "e": "AIFT GR 11 treats the two directions differently: an increase in sum insured mid-term is charged pro rata for the balance period (the insurer simply carries more risk), while a decrease is refunded on the short-period scale (the insurer has already carried the higher risk, and refund at full pro rata would let insureds cut cover after the risky season). The asymmetry protects against selection. Full answer: Increase is charged on pro-rata basis; decrease is refunded on short-period scale.",
-  "d": "m"
- },
- {
-  "n": 39,
-  "topic": "Machinery loss of profit",
-  "t": "Unlike a Fire LOP policy, an MLOP policy permits",
-  "o": [
-   "Payment of the claim without any time excess",
-   "Cover without any underlying material damage policy",
-   "Indemnity for loss of market and goodwill after the breakdown",
-   "Selection of key items of plant and machinery for material damage plus loss of profit cover"
-  ],
-  "a": 3,
-  "e": "MLOP indemnifies net profit, insured standing charges and ICOW on the lines of Fire LOP, but the insured may select key machines; a claim must first be admitted under the MI/BPP policy and a 14-day time excess applies.",
-  "d": "e"
- },
- {
-  "n": 40,
-  "topic": "Electronic equipment",
-  "t": "Which of the following is NOT an exclusion under Section I of an Electronic Equipment Insurance policy?",
-  "o": [
-   "Pre-loaded licensed system software forming part of the computer system",
-   "Aesthetic defects such as scratches on painted or polished surfaces",
-   "Operating media such as lubricating oil and chemicals",
-   "Objects made of glass and ceramic sieves"
-  ],
-  "a": 0,
-  "e": "The computer system under EEI includes CPU, peripherals, stabilisers, UPS and system software; consumables, glass, ceramics and aesthetic defects are excluded.",
-  "d": "m"
- },
- {
-  "n": 41,
-  "topic": "Machinery breakdown",
-  "t": "In an MBD partial loss claim, depreciation is deducted",
-  "o": [
-   "On the entire machine according to its age at the date of loss",
-   "Only on parts with limited life specified by the manufacturer or subject to wear and tear",
-   "On all replaced parts at 10% per year of age",
-   "Never, under any circumstances in an MBD claim"
-  ],
-  "a": 1,
-  "e": "Partial loss: cost of restoring the machine to its former state with no depreciation, except for limited-life/wear-and-tear parts; total loss: actual value immediately before the loss.",
-  "d": "e"
- },
- {
-  "n": 42,
-  "topic": "Add-on covers",
-  "t": "The Insurance of Additional Expenses of Rent for Alternative Accommodation can be granted to",
-  "o": [
-   "Godowns for the full period of reconstruction",
-   "Dwellings only for a maximum period of 6 months",
-   "Non-manufacturing premises only, for a maximum indemnity period of 3 years",
-   "Any industrial risk for a maximum of 12 months"
-  ],
-  "a": 2,
-  "e": "Conditions: non-manufacturing risks; under the fire policy not CL policy; max indemnity 3 years; non-kutcha buildings; same city; tenant or owner-occupant; owner-occupant must insure building and contents.",
-  "d": "m"
- },
- {
-  "n": 43,
-  "topic": "Reinsurance",
-  "t": "The form of reinsurance regarded as the most effective way of handling catastrophe exposure is",
-  "o": [
-   "Surplus treaty",
-   "Excess of loss reinsurance",
-   "Quota share treaty",
-   "Facultative reinsurance"
-  ],
-  "a": 1,
-  "e": "Catastrophe (event) XoL protects the net retained account against accumulation from a single event, which proportional treaties and facultative placements do not address efficiently.",
-  "d": "e"
- },
- {
-  "n": 44,
-  "topic": "Claims procedure",
-  "t": "As per IRDAI regulations, a licensed surveyor must be appointed for assessing a fire claim when the claim amount is",
-  "o": [
-   "₹50,000 and above",
-   "₹5,00,000 and above",
-   "₹1,00,000 and above",
-   "₹20,000 and above"
-  ],
-  "a": 2,
-  "e": "Claims of ₹1 lakh and above (other than motor) must be surveyed by a licensed surveyor; the surveyor is to be appointed within 72 hours of intimation.",
-  "d": "m"
- },
- {
-  "n": 45,
-  "topic": "CPM",
-  "t": "Consider the following statements:\n(I) A CPM policy on a tower crane requires the sum insured to be its depreciated value.\n(II) Under CPM the sum insured must be the present-day replacement value including freight, duty and erection, otherwise average applies.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 1,
-  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"A CPM policy on a tower crane requires the sum insured to be its depreciated value.\" – false; \"Under CPM the sum insured must be the present-day replacement value including freight, duty and erection, otherwise average applies.\" – true.",
-  "d": "m"
- },
- {
-  "n": 46,
-  "topic": "Deductibles",
-  "t": "For an IAR or mega-risk policy with sum insured above ₹2,500 crore per location, the MLOP time excess is",
-  "o": [
-   "7 days of standard gross profit",
-   "30 days of standard gross profit",
-   "14 days of standard gross profit",
-   "21 days of standard gross profit"
-  ],
-  "a": 3,
-  "e": "Above ₹2,500 crore: FLOP 14 days and MLOP 21 days; up to ₹2,500 crore: FLOP 7 days (14 for petrochemical) and MLOP 14 days.",
-  "d": "m"
- },
- {
-  "n": 47,
-  "topic": "CAR",
-  "t": "The first CAR policy is said to have been issued in 1929 for the construction of:",
-  "o": [
-   "Howrah Bridge",
-   "Lambeth Bridge across the Thames",
-   "Hoover Dam",
-   "Sydney Harbour Bridge"
-  ],
-  "a": 1,
-  "e": "Correct answer: Lambeth Bridge across the Thames. Lambeth Bridge, London, 1929.",
-  "d": "m"
- },
- {
-  "n": 48,
-  "topic": "CAR vs EAR",
-  "t": "The minimum policy period for an Erection All Risks policy is",
-  "o": [
-   "1 month erection plus 1 month testing",
-   "3 months including the testing period",
-   "6 months of erection plus 1 month of testing",
-   "12 months of erection plus 3 months of testing"
-  ],
-  "a": 0,
-  "e": "EAR policies are written for the erection period plus a testing and commissioning period, with a minimum of one month erection plus one month testing (\"1E + 1T\"); testing is the riskiest phase, when machinery is first run under load. A CAR policy (civil works, no testing) has a minimum period of three months. Premiums are for the whole project period, not annual.",
-  "d": "e"
- },
- {
-  "n": 49,
-  "topic": "Machinery breakdown",
-  "t": "A spare rotor kept for a turbine is insured under MBD. The discount applicable to the spare is",
-  "o": [
-   "Nil",
-   "50%",
-   "25%",
-   "75%"
-  ],
-  "a": 1,
-  "e": "Discount for spares such as rotors of generators, compressors, turbines or windings of transformers is 50%; stand-by machines also get 50% (except DG sets).",
-  "d": "m"
- },
- {
-  "n": 50,
-  "topic": "MCE",
-  "t": "Marine-cum-Erection policy: (I) gives continuous cover from supplier's premises through transit, storage and erection; (II) relaxes the 60-day storage limitation of the Institute Cargo Clauses; (III) covers storage at intermediate warehouses / fabricators' workshops; (IV) eliminates separate customs-duty and inland-transit policies for imported items. Which are correct?",
-  "o": [
-   "All four",
-   "I, II and III",
-   "I and IV",
-   "II, III and IV"
-  ],
-  "a": 0,
-  "e": "Correct answer: All four. All four; MCE is rated on both marine and EAR factors.",
-  "d": "m"
- }
+{
+"n": 1,
+"topic": "MBD",
+"t": "Match the item with its MBD treatment: (A) Stone crusher (B) Transformer in a substation (C) PVC-lined vessel (D) Lift in an office building — (1) covered (2) excluded machine (3) covered (4) excluded machine",
+"o": [
+"A-2, B-1, C-4, D-3",
+"A-1, B-2, C-3, D-4",
+"A-2, B-4, C-1, D-3",
+"A-4, B-3, C-2, D-1"
+],
+"a": 0,
+"e": "Excluded machines include stone crushers, rolling-mill stands, PVC/rubber-lined vessels, cupolas, pumps with glass/graphite impellers, pipelines, portable/mobile equipment, electronic equipment, urea/ammonia scrubbers; transformers and lifts are standard MBD risks.",
+"d": "m"
+},
+{
+"n": 2,
+"topic": "Floater policy",
+"t": "A floater policy covers stocks in several godowns and a process block in the same compound; the process block rate (2.50‰) is higher than the storage rate (1.50‰). The rate chargeable is",
+"o": [
+"2.50‰ without floater extra",
+"2.00‰",
+"2.75‰",
+"1.65‰"
+],
+"a": 0,
+"e": "N.B.1 and N.B.3 to AIFT Rule 13: where process rate exceeds storage rate, the process rate applies; but no floater extra is chargeable when stocks in godowns/process blocks within the same compound are covered. Full answer: 2.50‰ without floater extra, since all stocks are within the same compound.",
+"d": "t"
+},
+{
+"n": 3,
+"topic": "Floater",
+"t": "Under a floater policy covering stocks at several locations, the premium loading on the highest rate applicable to any location is:",
+"o": [
+"5%",
+"10%",
+"15%",
+"25%"
+],
+"a": 1,
+"e": "Floater: one sum insured for stocks at all specified locations, rated at the highest rate among the locations plus 10% loading.",
+"d": "e"
+},
+{
+"n": 4,
+"topic": "MLOP",
+"t": "Under MLOP, premium is:",
+"o": [
+"Paid monthly on the basis of the actual gross profit",
+"Full annual premium on the declared SI at inception",
+"Paid only after a claim is admitted under the MBD policy",
+"Waived for the first year of the policy"
+],
+"a": 1,
+"e": "Correct answer: Full annual premium on the declared SI at inception, adjusted at expiry. Indian practice as per IC-77.",
+"d": "m"
+},
+{
+"n": 5,
+"topic": "Policy period",
+"t": "An EAR proposal is received on 15 May, but the first consignment reached site on 1 May. The premium rate is charged",
+"o": [
+"From the date of beginning of erection work at the project site",
+"From the date of payment of the premium by the principal",
+"From the date the proposal was received by the insurer",
+"For the total project period commencing from the date of arrival of the first consignment"
+],
+"a": 3,
+"e": "Rating is for the entire project period from arrival of the first consignment/commencement of work; the insurer is not liable for damage that occurred before the commencement of insurance.",
+"d": "m"
+},
+{
+"n": 6,
+"topic": "FLOP",
+"t": "Wages under FLOP may be insured on: (I) full indemnity-period basis; (II) annual basis; (III) period / pro-rata basis; (IV) dual basis. Which are recognised methods?",
+"o": [
+"All four",
+"I, II and III",
+"I and IV",
+"II and III"
+],
+"a": 0,
+"e": "All four methods are recognised; lay-off and retrenchment compensation under the Industrial Disputes Act 1947 and auditor's fees can also be insured.",
+"d": "m"
+},
+{
+"n": 7,
+"topic": "Machinery loss of profit",
+"t": "Which of the following is NOT a factor in MLOP premium rating?",
+"o": [
+"Number of shifts worked",
+"Availability of spares",
+"Location of the factory",
+"Indemnity period"
+],
+"a": 2,
+"e": "MLOP rating depends on type and age of machine, relative importance, spares availability, shifts, indemnity period, time excess and claims history – not on location.",
+"d": "m"
+},
+{
+"n": 8,
+"topic": "Extensions",
+"t": "Under the Air Freight extension of a project policy, an additional excess applies equal to",
+"o": [
+"₹25,000 per claim",
+"5% of the air freight incurred",
+"10% of the claim amount",
+"1% of the sum insured"
+],
+"a": 1,
+"e": "Project policies can be extended to pay for air freight of replacement parts to avoid delay; because air freight is expensive, the extension carries its own sub-limit (reinstated after a loss on payment of premium) and an additional excess of 5% of the air freight actually incurred, so that the insured bears part of the premium cost of speed. Express freight and overtime are similar extensions.",
+"d": "e"
+},
+{
+"n": 9,
+"topic": "Machinery breakdown",
+"t": "Under MBD, foundations of machinery are",
+"o": [
+"Covered only under the CAR policy during construction",
+"Covered if their value is declared separately in the sum insured",
+"Always excluded from the scope of the MBD policy",
+"Automatically covered without any extra premium"
+],
+"a": 1,
+"e": "Machinery Breakdown covers the machine; the foundation is normally a civil structure outside the cover. But a heavy machine's foundation can be damaged by a breakdown (a turbine rotor failure), so the policy allows foundations to be covered if their value is separately declared and included in the sum insured. Undeclared foundations are not paid for.",
+"d": "e"
+},
+{
+"n": 10,
+"topic": "Deterioration of stocks",
+"t": "Under a DOS policy, damage to stock is not payable if the temperature in the refrigeration chamber does not exceed",
+"o": [
+"60°F (15.5°C)",
+"40°F (4.4°C)",
+"50°F (10°C)",
+"32°F (0°C)"
+],
+"a": 1,
+"e": "DOS exclusion: damage where the chamber temperature does not exceed 40°F (4.4°C); stoppages under 24 hours are also excluded.",
+"d": "m"
+},
+{
+"n": 11,
+"topic": "Fire policy key points",
+"t": "Long-term fire policies for a period exceeding 12 months may be issued only for",
+"o": [
+"Educational institutions",
+"Shops and offices",
+"Dwellings",
+"Godowns storing non-hazardous goods"
+],
+"a": 2,
+"e": "AIFT General Rule 3: policies exceeding 12 months shall not be issued except for dwellings; refund is not allowed for reduction of SI under such long-term policies.",
+"d": "e"
+},
+{
+"n": 12,
+"topic": "Claims",
+"t": "When several persons are named as insured (e.g. owner and bank), the discharge voucher:",
+"o": [
+"Can be signed by any one of the persons named as insured",
+"Must be signed by all persons named as insured and the cheque issued accordingly",
+"Is signed by the surveyor on behalf of all the insured",
+"Is not required when the claim is paid to the bank"
+],
+"a": 1,
+"e": "Correct answer: Must be signed by all persons named as insured and the cheque issued accordingly. Discharge must come from all insured parties; under the agreed bank clause payment goes to the bank.",
+"d": "m"
+},
+{
+"n": 13,
+"topic": "Scope of cover",
+"t": "A CAR policy issued for a road project has expired before completion. Extension of the period is",
+"o": [
+"Possible for the remaining value plus 50% of the completed portion",
+"Not possible under any circumstances after expiry",
+"Possible only for the full original sum insured",
+"Possible for the balance sum insured excluding the completed portion not yet put into service"
+],
+"a": 3,
+"e": "Extensions of project policies are granted for the uncompleted portion; the completed and handed-over portion drops out of cover.",
+"d": "e"
+},
+{
+"n": 14,
+"topic": "Bharat products",
+"t": "Under Bharat Sookshma Udyam Suraksha, the excess applicable to each claim (other than terrorism) is",
+"o": [
+"5% of the claim subject to a minimum of ₹25,000",
+"A flat ₹5,000",
+"Nil",
+"5% of the claim subject to a minimum of ₹10,000"
+],
+"a": 1,
+"e": "BSUS carries a flat excess of ₹5,000; Bharat Laghu Udyam Suraksha carries 5% of each claim subject to a minimum of ₹10,000 (other than terrorism).",
+"d": "e"
+},
+{
+"n": 15,
+"topic": "Industrial all risks",
+"t": "A dairy's cold storage is insured under an IAR policy. Electricity supply from the public grid fails and the milk in storage spoils. The loss is",
+"o": [
+"Payable under the business interruption section only",
+"Payable, since all risks are covered unless specifically excluded",
+"Not payable",
+"Payable under the MBD section of the policy"
+],
+"a": 2,
+"e": "IAR exclusion 1(a)(ii): interruption of water, gas, electricity or fuel supply to the premises. Had the stoppage followed damage to the insured's own substation, the ensuing spoilage would be payable. Full answer: Not payable, as interruption of electricity supply to the premises is an excluded cause.",
+"d": "m"
+},
+{
+"n": 16,
+"topic": "Conditions",
+"t": "Under the SFSP policy, the insurer's right of subrogation (Condition 12) arises",
+"o": [
+"Only if the loss exceeds the sum insured",
+"Only where a third party admits liability",
+"Only after full payment of the claim",
+"Even before the insurer has indemnified the insured"
+],
+"a": 3,
+"e": "Condition 12 requires the insured, at the insurer's expense, to do all acts necessary to enforce rights against third parties, whether before or after indemnification. Full answer: Even before the insurer has indemnified the insured, in respect of acts required to enforce rights.",
+"d": "m"
+},
+{
+"n": 17,
+"topic": "Business interruption",
+"t": "A business has departments A, B and C with turnovers 100, 100 and 50 before loss. After a fire in A, turnovers are 50, 125 and 75 (total unchanged). With the Departmental Clause, the loss of turnover for the claim is",
+"o": [
+"Nil, since the total turnover of the business is unchanged after the loss",
+"100, the full turnover of department A for the period",
+"50, since the results of each department affected are considered separately",
+"25, the net of the increases and decreases across all departments"
+],
+"a": 2,
+"e": "Departmental clause: the reduction in turnover and ICW provisions apply separately to each affected department; without the clause the claim would be nil as total turnover was maintained.",
+"d": "t"
+},
+{
+"n": 18,
+"topic": "Machinery breakdown",
+"t": "Which of the following is on the declined list for MBD cover?",
+"o": [
+"Transformers",
+"Electric motors",
+"Pumps with glass",
+"Centrifugal pumps with steel impellers"
+],
+"a": 2,
+"e": "Declined list: stone crushers, rolling mill stands, lined vessels, radios/TVs, non-repairable imported machinery, cupolas, pumps with glass/graphite/rubber impellers, pipelines, computers, portable equipment and certain fertiliser scrubbers. Full answer: Pumps with glass, graphite or rubber impellers.",
+"d": "m"
+},
+{
+"n": 19,
+"topic": "SFSP perils",
+"t": "Which of the following is covered as part of the basic SFSP perils and is therefore not an add-on cover?",
+"o": [
+"Spontaneous combustion",
+"Earthquake",
+"Forest fire",
+"Rockslide"
+],
+"a": 3,
+"e": "Peril 10 of SFSP is Subsidence and Landslide including Rockslide; spontaneous combustion, forest fire and earthquake are add-on covers.",
+"d": "e"
+},
+{
+"n": 20,
+"topic": "Instalments",
+"t": "Where premium instalments are allowed under a project policy, the last instalment must be collected",
+"o": [
+"6 months before expiry of the policy",
+"On the date of commencement of testing",
+"At expiry of the policy",
+"3 months before expiry"
+],
+"a": 0,
+"e": "Instalments are allowed if the period exceeds 12 months; minimum interval 3 months; last instalment 6 months before expiry; first instalment 5% more than the others.",
+"d": "m"
+},
+{
+"n": 21,
+"topic": "Perils",
+"t": "Leakage from automatic sprinkler installations excludes:",
+"o": [
+"Repairs or alterations to the building or premises",
+"Accidental leakage during the normal operation of the system",
+"Leakage from the sprinkler heads due to corrosion",
+"Water damage to stocks stored below the sprinkler heads"
+],
+"a": 0,
+"e": "Damage from repairs/alterations to the building, repairs/removal/extension of the sprinkler installation and defects in construction known to the insured are excluded.",
+"d": "e"
+},
+{
+"n": 22,
+"topic": "Terrorism cover",
+"t": "An industrial risk with the terrorism add-on suffers a terrorism loss assessed at ₹60 lakh. The amount payable after the terrorism excess is",
+"o": [
+"₹57 lakh",
+"₹59 lakh",
+"₹35 lakh",
+"₹54 lakh"
+],
+"a": 0,
+"e": "Terrorism excess for industrial risks: 5% of the claim amount subject to a minimum of ₹1 lakh and maximum of ₹25 lakh. 5% of 60 lakh = ₹3 lakh, which lies within the band, so ₹57 lakh is payable.",
+"d": "t"
+},
+{
+"n": 23,
+"topic": "Sum insured",
+"t": "A project's contract value is Rs 500 crore; the principal supplies cement and steel worth Rs 60 crore free of cost to the contractor. The EAR/CAR sum insured should be:",
+"o": [
+"Rs 500 crore",
+"Rs 560 crore",
+"Rs 440 crore",
+"Rs 500 crore plus 10%"
+],
+"a": 1,
+"e": "Sum insured = completely erected value including free-supply items of the principal; otherwise under-insurance. Full answer: Rs 560 crore – free-supply items must be included.",
+"d": "m"
+},
+{
+"n": 24,
+"topic": "AIFT general rules",
+"t": "Buildings with walls or roofs of wooden planks, thatch, grass or hay are treated as kutcha construction and attract an additional rate of",
+"o": [
+"₹4.00‰",
+"₹2.00‰",
+"₹10.00‰",
+"₹1.00‰"
+],
+"a": 0,
+"e": "Construction matters in fire insurance. AIFT GR 9 treats buildings with walls or roofs of wooden planks, thatch, grass, hay, bamboo, leaves or similar materials as \"kutcha\" construction, and loads the rate by ₹4.00 per mille on the building and its contents, because such structures burn fast and completely. Pucca construction (masonry, RCC) attracts no loading.",
+"d": "e"
+},
+{
+"n": 25,
+"topic": "Policy conditions",
+"t": "Under Condition 3 of the SFSP policy, insurance on a building ceases to attach if it remains unoccupied, without the insurer's consent, for more than",
+"o": [
+"15 days",
+"7 days",
+"60 days",
+"30 days"
+],
+"a": 3,
+"e": "Condition 3: cover ceases if the building or containing building becomes unoccupied and so remains for a period of more than 30 days.",
+"d": "e"
+},
+{
+"n": 26,
+"topic": "EEI",
+"t": "Electronic equipment for EEI purposes is characterised by:",
+"o": [
+"High voltage operation above 440 volts",
+"Microprocessor-based equipment working on low-voltage circuits",
+"Equipment weighing more than one tonne",
+"Computers and servers only, excluding medical equipment"
+],
+"a": 1,
+"e": "Mains power is converted by the power-supply unit; computers, medical, audio-visual and telecom equipment qualify, including system software (application software excluded). Full answer: Microprocessor-based equipment working on low-voltage circuits (about ±5 V to ±12 V).",
+"d": "e"
+},
+{
+"n": 27,
+"topic": "FLOP",
+"t": "Under IIB's methodology, the FLOP rate is:",
+"o": [
+"50% of the fire rate for a 12-month indemnity period",
+"100% of the fire + NatCat rate irrespective of the indemnity period",
+"Fixed at 1.00‰ irrespective of the fire rate",
+"Equal to the EQ rate applicable to the risk"
+],
+"a": 1,
+"e": "Correct answer: 100% of the fire + NatCat rate irrespective of the indemnity period. FLOP at 100% of the fire and NatCat rate regardless of indemnity period; MLOP at 1.00‰.",
+"d": "m"
+},
+{
+"n": 28,
+"topic": "Claims procedure",
+"t": "Under EAR/CAR policies, a claim must be reported to the insurer within how many days of its detection?",
+"o": [
+"15 days",
+"14 days",
+"30 days",
+"7 days"
+],
+"a": 1,
+"e": "Project policies require notification within 14 days of detection; the insured may carry out repairs of minor damage up to ₹7,500 on his own.",
+"d": "e"
+},
+{
+"n": 29,
+"topic": "Extensions",
+"t": "Third-party liability cover under EAR/CAR",
+"o": [
+"Covers accidents caused by road-licensed vehicles at the site",
+"Is automatically reinstated after each claim without premium",
+"Cannot be reinstated after a claim and cannot be granted during extended maintenance for projects below ₹100 crore",
+"Covers injury to the contractor's own workmen at the site"
+],
+"a": 2,
+"e": "TPL cannot be reinstated; it is not granted during extended maintenance (project SI below ₹100 crore); it excludes injury to employees of principal/contractor and accidents by road vehicles, vessels or aircraft.",
+"d": "e"
+},
+{
+"n": 30,
+"topic": "Industrial all risks",
+"t": "A cement plant with assets of Rs 800 crore wants a single policy covering fire, breakdown and loss of profits with a Rs 25 lakh deductible. The product is:",
+"o": [
+"SFSP with add-ons",
+"Industrial All Risks policy",
+"Mega risk policy",
+"Bharat Laghu Udyam Suraksha"
+],
+"a": 1,
+"e": "Correct answer: Industrial All Risks policy. IAR suits industrial risks from Rs 100 crore up; a Mega policy needs above Rs 2,500 crore at one location.",
+"d": "m"
+},
+{
+"n": 31,
+"topic": "Short period scale",
+"t": "A godown is insured under SFSP for a period of 5 months. The annual premium at full rate works out to ₹40,000. The short-period premium payable is",
+"o": [
+"₹24,000",
+"₹20,000",
+"₹28,000",
+"₹16,667"
+],
+"a": 0,
+"e": "AIFT Rule 8 short-period scale: for a period not exceeding 5 months, 60% of the annual rate applies, so 60% × ₹40,000 = ₹24,000.",
+"d": "m",
+"w": "Given: 5-month SFSP; annual premium ₹40,000.\nRule (AIFT short-period scale): ≤15 days 10%; 1 month 15%; 2 m 30%; 3 m 40%; 4 m 50%; 5 m 60%; 6 m 70%; 7 m 75%; 8 m 80%; 9 m 85%; >9 m 100%.\n| Working | ₹ |\n| 60% × 40,000 | 24,000 |\nAnswer: ₹24,000 (option A)"
+},
+{
+"n": 32,
+"topic": "Conditions",
+"t": "The condition of average (Condition 10) applies",
+"o": [
+"To the total sum insured as a whole",
+"Separately to each item of the policy",
+"Only to stocks",
+"Only where under-insurance exceeds 15%"
+],
+"a": 1,
+"e": "Condition 10: if property is of greater value than the SI the insured bears a rateable proportion; every item, if more than one, is separately subject to the condition. Full answer: Separately to each item of the policy where there are several items.",
+"d": "e"
+},
+{
+"n": 33,
+"topic": "IAR",
+"t": "Consider the following statements:\n(I) An IAR policy cannot be issued for a petrochemical plant.\n(II) Risks rateable under the petrochemical tariff are outside the scope of IAR.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 2,
+"e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"An IAR policy cannot be issued for a petrochemical plant.\" – true; \"Risks rateable under the petrochemical tariff are outside the scope of IAR.\" – true.",
+"d": "m"
+},
+{
+"n": 34,
+"topic": "Project insurance",
+"t": "Under which policy is the sum insured fixed as the project cost including basic cost of imported and indigenous items, customs duty, incidental expenses and erection cost?",
+"o": [
+"Erection All Risks policy",
+"Machinery Breakdown policy",
+"Deterioration of Stocks policy",
+"Electronic Equipment policy"
+],
+"a": 0,
+"e": "EAR/CAR SI = project cost (imported and indigenous items, customs duty, incidental expenses, erection cost, half escalation; pre-operative expenses for CAR only).",
+"d": "t"
+},
+{
+"n": 35,
+"topic": "Match",
+"t": "Match the policy with the minimum sum insured / refund limit: (A) Declaration policy (B) Floater declaration (C) IAR (D) Mega — (1) Rs 2 crore, 20% (2) Rs 2,500 crore (3) Rs 1 crore, 50% (4) Rs 100 crore",
+"o": [
+"A-3, B-1, C-4, D-2",
+"A-1, B-3, C-4, D-2",
+"A-3, B-4, C-1, D-2",
+"A-3, B-1, C-2, D-4"
+],
+"a": 0,
+"e": "Correct answer: A-3, B-1, C-4, D-2. Declaration Rs 1 crore/50%; floater declaration Rs 2 crore/20%; IAR Rs 100 crore; Mega Rs 2,500 crore.",
+"d": "m"
+},
+{
+"n": 36,
+"topic": "Perils",
+"t": "Riot, strike and malicious damage peril: (I) burglary, housebreaking, theft and larceny are excluded; (II) temporary or permanent dispossession resulting from confiscation or requisition is excluded; (III) loss caused by total or partial cessation of work is excluded; (IV) damage by malicious act of any person is covered. Which are correct?",
+"o": [
+"I, II and III",
+"All four",
+"I and II only",
+"II, III and IV"
+],
+"a": 1,
+"e": "All four are correct; the peril covers visible physical damage by external violent means while excluding theft, dispossession and cessation of work.",
+"d": "m"
+},
+{
+"n": 37,
+"topic": "Extensions",
+"t": "Which project policy extension cannot have its sum insured reinstated after a loss?",
+"o": [
+"Express freight",
+"Air freight",
+"Overtime and holiday rates of wages",
+"Additional customs duty"
+],
+"a": 3,
+"e": "Express freight, overtime/holiday wages and air freight (with an additional excess of 5% of air freight incurred) allow reinstatement of SI; additional customs duty does not.",
+"d": "e"
+},
+{
+"n": 38,
+"topic": "Mid-term revision",
+"t": "Regarding mid-term revision of sum insured under a fire policy, which statement is correct?",
+"o": [
+"Increase is charged on pro-rata basis",
+"Increase is charged on short-period scale; decrease is refunded pro-rata",
+"Both increase and decrease are dealt with on short-period scale",
+"Both increase and decrease are dealt with on pro-rata basis"
+],
+"a": 0,
+"e": "AIFT GR 11 treats the two directions differently: an increase in sum insured mid-term is charged pro rata for the balance period (the insurer simply carries more risk), while a decrease is refunded on the short-period scale (the insurer has already carried the higher risk, and refund at full pro rata would let insureds cut cover after the risky season). The asymmetry protects against selection. Full answer: Increase is charged on pro-rata basis; decrease is refunded on short-period scale.",
+"d": "m"
+},
+{
+"n": 39,
+"topic": "Machinery loss of profit",
+"t": "Unlike a Fire LOP policy, an MLOP policy permits",
+"o": [
+"Payment of the claim without any time excess",
+"Cover without any underlying material damage policy",
+"Indemnity for loss of market and goodwill after the breakdown",
+"Selection of key items of plant and machinery for material damage plus loss of profit cover"
+],
+"a": 3,
+"e": "MLOP indemnifies net profit, insured standing charges and ICOW on the lines of Fire LOP, but the insured may select key machines; a claim must first be admitted under the MI/BPP policy and a 14-day time excess applies.",
+"d": "e"
+},
+{
+"n": 40,
+"topic": "Electronic equipment",
+"t": "Which of the following is NOT an exclusion under Section I of an Electronic Equipment Insurance policy?",
+"o": [
+"Pre-loaded licensed system software forming part of the computer system",
+"Aesthetic defects such as scratches on painted or polished surfaces",
+"Operating media such as lubricating oil and chemicals",
+"Objects made of glass and ceramic sieves"
+],
+"a": 0,
+"e": "The computer system under EEI includes CPU, peripherals, stabilisers, UPS and system software; consumables, glass, ceramics and aesthetic defects are excluded.",
+"d": "m"
+},
+{
+"n": 41,
+"topic": "Machinery breakdown",
+"t": "In an MBD partial loss claim, depreciation is deducted",
+"o": [
+"On the entire machine according to its age at the date of loss",
+"Only on parts with limited life specified by the manufacturer or subject to wear and tear",
+"On all replaced parts at 10% per year of age",
+"Never, under any circumstances in an MBD claim"
+],
+"a": 1,
+"e": "Partial loss: cost of restoring the machine to its former state with no depreciation, except for limited-life/wear-and-tear parts; total loss: actual value immediately before the loss.",
+"d": "e"
+},
+{
+"n": 42,
+"topic": "Add-on covers",
+"t": "The Insurance of Additional Expenses of Rent for Alternative Accommodation can be granted to",
+"o": [
+"Godowns for the full period of reconstruction",
+"Dwellings only for a maximum period of 6 months",
+"Non-manufacturing premises only, for a maximum indemnity period of 3 years",
+"Any industrial risk for a maximum of 12 months"
+],
+"a": 2,
+"e": "Conditions: non-manufacturing risks; under the fire policy not CL policy; max indemnity 3 years; non-kutcha buildings; same city; tenant or owner-occupant; owner-occupant must insure building and contents.",
+"d": "m"
+},
+{
+"n": 43,
+"topic": "Reinsurance",
+"t": "The form of reinsurance regarded as the most effective way of handling catastrophe exposure is",
+"o": [
+"Surplus treaty",
+"Excess of loss reinsurance",
+"Quota share treaty",
+"Facultative reinsurance"
+],
+"a": 1,
+"e": "Catastrophe (event) XoL protects the net retained account against accumulation from a single event, which proportional treaties and facultative placements do not address efficiently.",
+"d": "e"
+},
+{
+"n": 44,
+"topic": "Claims procedure",
+"t": "As per IRDAI regulations, a licensed surveyor must be appointed for assessing a fire claim when the claim amount is",
+"o": [
+"₹50,000 and above",
+"₹5,00,000 and above",
+"₹1,00,000 and above",
+"₹20,000 and above"
+],
+"a": 2,
+"e": "Claims of ₹1 lakh and above (other than motor) must be surveyed by a licensed surveyor; the surveyor is to be appointed within 72 hours of intimation.",
+"d": "m"
+},
+{
+"n": 45,
+"topic": "CPM",
+"t": "Consider the following statements:\n(I) A CPM policy on a tower crane requires the sum insured to be its depreciated value.\n(II) Under CPM the sum insured must be the present-day replacement value including freight, duty and erection, otherwise average applies.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 1,
+"e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"A CPM policy on a tower crane requires the sum insured to be its depreciated value.\" – false; \"Under CPM the sum insured must be the present-day replacement value including freight, duty and erection, otherwise average applies.\" – true.",
+"d": "m"
+},
+{
+"n": 46,
+"topic": "Deductibles",
+"t": "For an IAR or mega-risk policy with sum insured above ₹2,500 crore per location, the MLOP time excess is",
+"o": [
+"7 days of standard gross profit",
+"30 days of standard gross profit",
+"14 days of standard gross profit",
+"21 days of standard gross profit"
+],
+"a": 3,
+"e": "Above ₹2,500 crore: FLOP 14 days and MLOP 21 days; up to ₹2,500 crore: FLOP 7 days (14 for petrochemical) and MLOP 14 days.",
+"d": "m"
+},
+{
+"n": 47,
+"topic": "CAR",
+"t": "The first CAR policy is said to have been issued in 1929 for the construction of:",
+"o": [
+"Howrah Bridge",
+"Lambeth Bridge across the Thames",
+"Hoover Dam",
+"Sydney Harbour Bridge"
+],
+"a": 1,
+"e": "Correct answer: Lambeth Bridge across the Thames. Lambeth Bridge, London, 1929.",
+"d": "m"
+},
+{
+"n": 48,
+"topic": "CAR vs EAR",
+"t": "The minimum policy period for an Erection All Risks policy is",
+"o": [
+"1 month erection plus 1 month testing",
+"3 months including the testing period",
+"6 months of erection plus 1 month of testing",
+"12 months of erection plus 3 months of testing"
+],
+"a": 0,
+"e": "EAR policies are written for the erection period plus a testing and commissioning period, with a minimum of one month erection plus one month testing (\"1E + 1T\"); testing is the riskiest phase, when machinery is first run under load. A CAR policy (civil works, no testing) has a minimum period of three months. Premiums are for the whole project period, not annual.",
+"d": "e"
+},
+{
+"n": 49,
+"topic": "Machinery breakdown",
+"t": "A spare rotor kept for a turbine is insured under MBD. The discount applicable to the spare is",
+"o": [
+"Nil",
+"50%",
+"25%",
+"75%"
+],
+"a": 1,
+"e": "Discount for spares such as rotors of generators, compressors, turbines or windings of transformers is 50%; stand-by machines also get 50% (except DG sets).",
+"d": "m"
+},
+{
+"n": 50,
+"topic": "MCE",
+"t": "Marine-cum-Erection policy: (I) gives continuous cover from supplier's premises through transit, storage and erection; (II) relaxes the 60-day storage limitation of the Institute Cargo Clauses; (III) covers storage at intermediate warehouses / fabricators' workshops; (IV) eliminates separate customs-duty and inland-transit policies for imported items. Which are correct?",
+"o": [
+"All four",
+"I, II and III",
+"I and IV",
+"II, III and IV"
+],
+"a": 0,
+"e": "Correct answer: All four. All four; MCE is rated on both marine and EAR factors.",
+"d": "m"
+}
 ]

@@ -1,702 +1,711 @@
 [
- {
-  "n": 1,
-  "topic": "Machinery breakdown",
-  "t": "A machine with current new replacement value ₹40 lakh is insured under MBD for ₹30 lakh. A breakdown repair costs ₹8 lakh (no depreciable parts, no salvage). Ignoring excess, the amount payable is",
-  "o": [
-   "₹6,00,000",
-   "₹7,50,000",
-   "₹2,00,000",
-   "₹8,00,000"
-  ],
-  "a": 0,
-  "e": "Machinery Breakdown insurance is written on the current new replacement value (CNRV) of each machine – the cost of a new machine of the same kind including freight, duty and erection – because repairs are made with new parts. Insuring for less invites the condition of average: claim × sum insured ÷ CNRV = ₹8 lakh × 30/40 = ₹6,00,000, before the policy excess. Depreciation applies on parts with limited life, and salvage is deducted.",
-  "d": "m"
- },
- {
-  "n": 2,
-  "topic": "Deterioration of stocks",
-  "t": "Under a DOS policy, damage to stock is excluded if the stoppage of the refrigeration plant following an accident lasts",
-  "o": [
-   "Less than 48 hours",
-   "Less than 8 hours",
-   "Less than 72 hours",
-   "Less than 24 hours"
-  ],
-  "a": 3,
-  "e": "DOS excludes damage from stoppage of any section of the plant for less than 24 hours and damage where the chamber temperature does not exceed 40°F (4.4°C).",
-  "d": "m"
- },
- {
-  "n": 3,
-  "topic": "Design defect",
-  "t": "Defective workmanship at the manufacturer's premises versus at site is treated under EAR/CAR as follows:",
-  "o": [
-   "Only workmanship at the manufacturer's premises is covered",
-   "Both are excluded under the basic policy wording",
-   "Both are covered without any additional premium",
-   "Defective workmanship at site is always covered"
-  ],
-  "a": 3,
-  "e": "Faults in erection (workmanship at site) are covered; defective material, casting or workmanship at the manufacturer's premises are excluded subject to the DE wording chosen. Full answer: Defective workmanship at site is always covered; defective workmanship at the manufacturer's premises falls under the design defect exclusion.",
-  "d": "m"
- },
- {
-  "n": 4,
-  "topic": "Project insurance",
-  "t": "The instalment facility for payment of premium under project policies is available only when the policy period exceeds",
-  "o": [
-   "24 months",
-   "18 months",
-   "6 months",
-   "12 months"
-  ],
-  "a": 3,
-  "e": "Instalments are allowed where the period exceeds 12 months, with first instalment 5% higher, minimum interval 3 months and last instalment 6 months before expiry.",
-  "d": "e"
- },
- {
-  "n": 5,
-  "topic": "Rating",
-  "t": "Since 1 January 2020, the minimum rates for fire/IAR risks in India are published by:",
-  "o": [
-   "Tariff Advisory Committee under the Insurance Act",
-   "Insurance Information Bureau of India",
-   "GIC Re as the national reinsurer",
-   "IRDAI directly through its circulars"
-  ],
-  "a": 1,
-  "e": "IIB publishes the risk-occupancy-wise minimum rates (FLEXA, STFI, EQ) based on burning-cost data; the fire tariff was withdrawn with detariffing in 2007.",
-  "d": "m"
- },
- {
-  "n": 6,
-  "topic": "Conditions",
-  "t": "Property insured under both a marine policy and a fire policy is damaged by fire in a warehouse. Under Condition 4 of the SFSP policy, the fire insurer pays",
-  "o": [
-   "Nothing under any circumstances, as the marine policy is primary",
-   "Half the loss, the other half being borne by the marine insurer",
-   "Only the excess beyond what would be payable under the marine policy",
-   "The full loss, with recovery from the marine insurer by contribution"
-  ],
-  "a": 2,
-  "e": "Condition 4: the fire policy does not cover property insured by a marine policy except for any excess beyond the amount payable under the marine policy.",
-  "d": "m"
- },
- {
-  "n": 7,
-  "topic": "Maintenance cover",
-  "t": "The 'maintenance visits' cover under an EAR/CAR policy covers loss or damage to the contract works",
-  "o": [
-   "Caused by the insured contractor while carrying out operations to comply with the maintenance obligations of the contract",
-   "Occurring during the maintenance period from any cause whatsoever",
-   "Occurring during the maintenance period provided it was caused on site during the erection period",
-   "Caused by the principal's own staff after handing over of the works"
-  ],
-  "a": 0,
-  "e": "Maintenance visits cover = damage caused by the contractor during maintenance operations; extended maintenance cover additionally covers damage manifesting in the maintenance period whose cause arose during erection.",
-  "d": "m"
- },
- {
-  "n": 8,
-  "topic": "ALOP",
-  "t": "Under an Advance Loss of Profit policy, the number of claims payable is",
-  "o": [
-   "Only one claim",
-   "One claim per event",
-   "Unlimited within the indemnity period",
-   "A maximum of three claims"
-  ],
-  "a": 0,
-  "e": "ALOP pays only one claim; the surveyor segregates insured and uninsured delay; the policy is often a compulsion from the project financiers.",
-  "d": "e"
- },
- {
-  "n": 9,
-  "topic": "Deductibles",
-  "t": "The minimum deductible for an MBD policy per the circular is",
-  "o": [
-   "1% of the sum insured of each machine",
-   "5% of the claim subject to a minimum of ₹10,000",
-   "2% of the sum insured subject to a minimum of ₹1,500",
-   "₹5,000 flat per claim"
-  ],
-  "a": 0,
-  "e": "MBD: 1% of SI of each machine, minimum ₹2,500; the SI must be declared for the machine as a whole and not apportioned to parts. Full answer: 1% of the sum insured of each machine subject to a minimum of ₹2,500.",
-  "d": "e"
- },
- {
-  "n": 10,
-  "topic": "Instalments",
-  "t": "A 24-month EAR policy with total premium ₹19 lakh is to be paid in instalments. The number of instalments and the first instalment are",
-  "o": [
-   "7 instalments; first instalment ₹2,71,429",
-   "7 instalments; first instalment ₹3,52,857",
-   "6 instalments; first instalment ₹3,16,667",
-   "8 instalments; first instalment ₹2,37,500"
-  ],
-  "a": 1,
-  "e": "n = (T − 6)/3 + 1 = (24 − 6)/3 + 1 = 7. First instalment = 0.05P + 0.95P/n = 95,000 + 18,05,000/7 = 95,000 + 2,57,857 = ₹3,52,857; other instalments ₹2,57,857 each.",
-  "d": "m"
- },
- {
-  "n": 11,
-  "topic": "Declaration policy",
-  "t": "Refund of premium on adjustment of declarations under a Fire Declaration policy cannot exceed",
-  "o": [
-   "80% of the total premium",
-   "25% of the total premium",
-   "50% of the total premium",
-   "20% of the total premium"
-  ],
-  "a": 2,
-  "e": "AIFT GR 14(d): refund on the basis of declarations/cancellation shall not exceed 50% of the total premium (20% for floater declaration policies).",
-  "d": "e"
- },
- {
-  "n": 12,
-  "topic": "Conditions",
-  "t": "Under Condition 13 of the SFSP policy, if the parties cannot agree on a sole arbitrator within 30 days, the dispute is referred to",
-  "o": [
-   "The IRDAI ombudsman",
-   "A court-appointed receiver",
-   "A panel of three arbitrators",
-   "The surveyor as sole arbitrator"
-  ],
-  "a": 2,
-  "e": "Arbitration under the Arbitration and Conciliation Act 1996: sole arbitrator by agreement, failing which within 30 days a panel of three; obtaining the award is a condition precedent to any suit. Full answer: A panel of three arbitrators, one appointed by each party and the third by the two arbitrators.",
-  "d": "m"
- },
- {
-  "n": 13,
-  "topic": "Declaration policy",
-  "t": "Declaration policy for stocks: (I) minimum sum insured Rs 1 crore; (II) provisional premium of 75% of the annual premium; (III) maximum refund on adjustment is 50% of the premium paid; (IV) monthly declarations must be submitted within 30 days of the month end. Which are correct?",
-  "o": [
-   "I, III and IV",
-   "I, II and III",
-   "II, III and IV",
-   "All four"
-  ],
-  "a": 0,
-  "e": "Provisional premium is 100% (full annual premium) collected in advance, not 75%; the other statements are correct.",
-  "d": "m"
- },
- {
-  "n": 14,
-  "topic": "Add-on covers",
-  "t": "Which of the following is NOT covered under the Leakage and Contamination add-on to an SFSP policy?",
-  "o": [
-   "Contamination of oil caused by improper handling by the insured's own employees",
-   "Contamination of chemicals resulting from accidental leakage",
-   "Physical loss of oil by accidental leakage from its storage tank",
-   "Physical loss of chemicals by accidental leakage from pipelines within the premises"
-  ],
-  "a": 0,
-  "e": "The add-on covers physical loss of oils and chemicals by accidental leakage or contamination; losses due to improper handling or controls by the insured's employees are excluded.",
-  "d": "m"
- },
- {
-  "n": 15,
-  "topic": "Short period scale",
-  "t": "An SFSP policy for 7 months on a sum insured of ₹1 crore at ₹1.50‰ annual rate carries a premium of",
-  "o": [
-   "₹12,000",
-   "₹8,750",
-   "₹11,250",
-   "₹15,000"
-  ],
-  "a": 2,
-  "e": "Annual premium = 1,00,00,000 × 1.5/1000 = ₹15,000; for a period not exceeding 7 months the scale is 75% = ₹11,250.",
-  "d": "m"
- },
- {
-  "n": 16,
-  "topic": "RIV vs MV",
-  "t": "Under an RIV policy, until the insured has actually incurred expenditure on reinstatement, the insurer is liable",
-  "o": [
-   "For 50% of the reinstatement cost as an advance against the claim",
-   "For the full reinstatement value on the basis of the estimate",
-   "Only up to the amount that would have been payable without the reinstatement memorandum",
-   "For nothing until the reinstatement is completed"
-  ],
-  "a": 2,
-  "e": "RIV special provision: no payment in excess of the amount payable without the memorandum until expenditure has been incurred by the insured on replacement or reinstatement. Full answer: Only up to the amount that would have been payable without the reinstatement memorandum (market value).",
-  "d": "t"
- },
- {
-  "n": 17,
-  "topic": "Declaration policy",
-  "t": "Under a declaration policy, the two under-insurance tests at the time of a loss are: (I) the sum insured versus the value at risk on the date of loss; (II) the last declared value versus the actual value on the date of declaration; (III) the premium paid versus premium earned; (IV) the stock on the date of loss versus the average of declarations. Which are the correct tests?",
-  "o": [
-   "I and II",
-   "I and IV",
-   "II and III",
-   "III and IV"
-  ],
-  "a": 0,
-  "e": "Two tests apply – against the sum insured at the time of loss and against the last declaration; the lower proportion is paid.",
-  "d": "m"
- },
- {
-  "n": 18,
-  "topic": "Bharat products",
-  "t": "Under Bharat Laghu Udyam Suraksha, start-up expenses are covered inbuilt up to",
-  "o": [
-   "₹5 lakh",
-   "₹50,000",
-   "₹1 lakh",
-   "₹10 lakh"
-  ],
-  "a": 0,
-  "e": "Inbuilt covers: start-up expenses ₹1 lakh under BSUS and ₹5 lakh under BLUS; additions/alterations up to 15% of SI; temporary removal of stocks up to 10%.",
-  "d": "m"
- },
- {
-  "n": 19,
-  "topic": "RIV vs MV",
-  "t": "Under a Reinstatement Value policy, adequacy of the sum insured for applying average is tested with reference to the cost of reinstatement",
-  "o": [
-   "As on the date of reinstatement",
-   "As on the date of inception",
-   "As on the date of loss",
-   "As on the date of the last renewal"
-  ],
-  "a": 0,
-  "e": "RIV special provision 2: if the cost of reinstating the whole property at the time of reinstatement exceeds the SI, the insured bears a rateable proportion; under MV policies adequacy is as on the date of loss.",
-  "d": "t"
- },
- {
-  "n": 20,
-  "topic": "Deductibles",
-  "t": "For a CAR policy covering an irrigation canal project with SI ₹800 crore, the deductibles in the TAC tariff are increased to",
-  "o": [
-   "5 times the minimum amount",
-   "No increase",
-   "10 times the minimum amount",
-   "15 times the minimum amount"
-  ],
-  "a": 3,
-  "e": "Specialised risks – all works in water, dams, canals, hydro projects, tunnels, irrigation systems and caverns – carry 15 times the TAC minimum deductibles irrespective of SI, with ALOP time excess 45 days (max 75). Full answer: 15 times the minimum amount, as it is a specialised risk.",
-  "d": "t"
- },
- {
-  "n": 21,
-  "topic": "Design defect",
-  "t": "Under DE5 wording, which cost remains excluded?",
-  "o": [
-   "Rectification (redesign) charges of the defective part",
-   "Damage to the machine in which the defective part is fitted",
-   "Damage to surrounding property",
-   "Cost of the defective part itself"
-  ],
-  "a": 0,
-  "e": "DE5 pays for surrounding property, connected machine, the machine containing the defect and the cost of the defective part, but not the cost of improving/redesigning the defective part.",
-  "d": "e"
- },
- {
-  "n": 22,
-  "topic": "EEI",
-  "t": "Third-party liability under EEI can be granted up to:",
-  "o": [
-   "5% of SI subject to a maximum of Rs 5 crore per location",
-   "10% of SI subject to a maximum of Rs 10 crore per location",
-   "25% of SI subject to a maximum of Rs 25 crore per location",
-   "Unlimited, as the liability is governed by law"
-  ],
-  "a": 1,
-  "e": "Correct answer: 10% of SI subject to a maximum of Rs 10 crore per location. Same structure as CAR/EAR TPL extension.",
-  "d": "m"
- },
- {
-  "n": 23,
-  "topic": "Declaration policy",
-  "t": "Under a declaration policy, the basis of value for monthly declarations is",
-  "o": [
-   "Reinstatement value",
-   "Market value anterior to the loss",
-   "Selling price",
-   "Cost price"
-  ],
-  "a": 1,
-  "e": "AIFT Rule 14(e): the basis of value for declaration is market value; losses are settled on market value immediately anterior to the loss.",
-  "d": "e"
- },
- {
-  "n": 24,
-  "topic": "ALOP",
-  "t": "The ALOP/DSU time excess for a project with an 18-month erection period (not a specialised risk) is:",
-  "o": [
-   "30 days",
-   "36 days",
-   "45 days",
-   "60 days"
-  ],
-  "a": 1,
-  "e": "30 days for the first 12 months plus 1 day per month beyond 12 → 30 + 6 = 36 days (max 60); specialised risks and CCPPs 45 + 1/month, max 75.",
-  "d": "m"
- },
- {
-  "n": 25,
-  "topic": "Machinery breakdown",
-  "t": "Which of the following is a covered cause of loss under MBD?",
-  "o": [
-   "Damage by lightning",
-   "Damage by flood",
-   "Metallurgical failure of a shaft",
-   "Explosion of a boiler"
-  ],
-  "a": 2,
-  "e": "MBD covers short circuit, entry of foreign bodies, negligence, lubrication failure, insulation failure and metallurgical failure; fire and allied perils (including flood and lightning) and boiler explosions are excluded.",
-  "d": "m"
- },
- {
-  "n": 26,
-  "topic": "CPM",
-  "t": "Under a CPM floater, escalation can be opted up to:",
-  "o": [
-   "10%",
-   "25% at 50% of the full rate",
-   "50% at full rate",
-   "100%"
-  ],
-  "a": 1,
-  "e": "Maximum 25%, premium at 50% of the rate; average applies on the escalated SI from inception to the date of loss.",
-  "d": "m"
- },
- {
-  "n": 27,
-  "topic": "Business interruption",
-  "t": "An insured spends ₹2 crore on increased cost of working and thereby avoids a reduction in turnover of ₹5 crore. The rate of gross profit is 30%. The maximum ICOW payable is",
-  "o": [
-   "₹5 crore",
-   "₹0.6 crore",
-   "₹1.5 crore",
-   "₹2 crore"
-  ],
-  "a": 2,
-  "e": "ICOW is limited to the sum produced by applying the rate of gross profit to the reduction in turnover thereby avoided: 30% × 5 crore = ₹1.5 crore.",
-  "d": "m"
- },
- {
-  "n": 28,
-  "topic": "Exclusions",
-  "t": "Machinery temporarily removed from the insured premises for repairs is covered under SFSP for a period not exceeding",
-  "o": [
-   "60 days",
-   "90 days",
-   "30 days",
-   "15 days"
-  ],
-  "a": 0,
-  "e": "Property removed to any other building is excluded, except machinery and equipment temporarily removed for repairs, cleaning, renovation or similar purposes for not more than 60 days.",
-  "d": "t"
- },
- {
-  "n": 29,
-  "topic": "Claims",
-  "t": "Duties of the insured after a fire: (I) take all reasonable steps to extinguish the fire and minimise loss; (II) co-operate with the fire brigade; (III) give written notice within 15 days with particulars; (IV) abandon the salvage to the insurer. Which are correct?",
-  "o": [
-   "I, II and III",
-   "All four",
-   "I and II",
-   "II, III and IV"
-  ],
-  "a": 0,
-  "e": "Correct answer: I, II and III. Salvage cannot be abandoned to the insurer; the other three are policy duties.",
-  "d": "m"
- },
- {
-  "n": 30,
-  "topic": "RIV vs MV",
-  "t": "A building area 1,000 sq ft, 5 years old, replacement value ₹15 lakh, insured on RIV basis for ₹12 lakh. Loss ₹5 lakh (reinstatement cost), salvage ₹10,000, excess ₹10,000. The amount payable is",
-  "o": [
-   "₹3,92,000",
-   "₹3,82,000",
-   "₹3,32,222",
-   "₹4,90,000"
-  ],
-  "a": 1,
-  "e": "RIV: no depreciation; 5,00,000 − salvage 10,000 = 4,90,000; average 4,90,000 × 12/15 = ₹3,92,000; less excess ₹10,000 = ₹3,82,000.",
-  "d": "t"
- },
- {
-  "n": 31,
-  "topic": "Project insurance",
-  "t": "At final adjustment of an EAR policy with escalation, additional premium becomes chargeable. The correct treatment is",
-  "o": [
-   "Charge the additional premium along with additional escalation premium",
-   "Charge the additional premium only; escalation premium is never adjusted",
-   "Waive the additional premium if the escalation limit was not used",
-   "Refund the escalation premium proportionately"
-  ],
-  "a": 0,
-  "e": "Where additional premium is chargeable at final adjustment, additional escalation premium is also charged; where premium is refundable, no refund is given against escalation premium. Full answer: Charge the additional premium along with additional escalation premium; no refund of escalation premium is ever allowed.",
-  "d": "m"
- },
- {
-  "n": 32,
-  "topic": "Proximate cause",
-  "t": "Stocks in a godown are damaged by water used by the fire brigade to extinguish a fire in the adjoining room. The proximate cause of the damage to the stocks is",
-  "o": [
-   "Fire",
-   "Flood",
-   "Negligence of the fire brigade",
-   "Water"
-  ],
-  "a": 0,
-  "e": "Water damage while extinguishing and damage by fire fighters are losses proximately caused by fire and are payable under the fire peril.",
-  "d": "m"
- },
- {
-  "n": 33,
-  "topic": "Sum insured",
-  "t": "A mid-term increase in the sum insured under a CAR/EAR policy is charged:",
-  "o": [
-   "Pro-rata for the unexpired period of the policy",
-   "At the full rate for the full project period",
-   "On the short-period scale for the unexpired period",
-   "Free of premium up to 10% of the sum insured"
-  ],
-  "a": 1,
-  "e": "Correct answer: At the full rate for the full project period. Unlike fire, project policies charge the full project-period rate on any mid-term increase.",
-  "d": "m"
- },
- {
-  "n": 34,
-  "topic": "Exclusions",
-  "t": "Consider the following statements:\n(I) A transformer that catches fire after an internal short circuit is payable under the SFSP policy.\n(II) The electrical exclusion applies only to the machine in which the electrical fault occurs.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 1,
-  "e": "statement I is false: the transformer itself is excluded (the fault arose from short circuit within it – an MBD claim); R is a true statement of the exclusion – resultant fire damage to other property is payable.",
-  "d": "m"
- },
- {
-  "n": 35,
-  "topic": "Add-ons",
-  "t": "Third-party liability under CAR/EAR is normally offered with an any-one-accident limit up to:",
-  "o": [
-   "5% of SI subject to a maximum of Rs 5 crore at 0.025‰",
-   "10% of SI subject to a maximum of Rs 10 crore at 0.05‰",
-   "25% of SI subject to a maximum of Rs 25 crore at 0.10‰",
-   "Unlimited, at a rate to be agreed with the reinsurers"
-  ],
-  "a": 1,
-  "e": "Higher limits attract higher rates; 50/50 clause, 72-hours clause and loss-minimisation expenses carry nil rate.",
-  "d": "m"
- },
- {
-  "n": 36,
-  "topic": "Numeric",
-  "t": "A CPM floater for excavators (group 3) of Rs 5 crore on an all-India basis. The premium before extensions is:",
-  "o": [
-   "Rs 5,00,000",
-   "Rs 5,50,000",
-   "Rs 4,00,000",
-   "Rs 6,00,000"
-  ],
-  "a": 1,
-  "e": "Correct answer: Rs 5,50,000. 1.00% × 5 crore = 5,00,000 + 10% floater loading = Rs 5,50,000.",
-  "d": "m"
- },
- {
-  "n": 37,
-  "topic": "AIFT sections",
-  "t": "Under AIFT 2001, rating of storage risks located outside the compounds of industrial/manufacturing risks (godowns, cold storages) is dealt with in",
-  "o": [
-   "Section V",
-   "Section IV",
-   "Section VI",
-   "Section VII"
-  ],
-  "a": 2,
-  "e": "AIFT: Section III simple risks, IV industrial, V utilities outside industrial compounds, VI storage risks, VII tank farms/gas holders, VIII add-on covers.",
-  "d": "m"
- },
- {
-  "n": 38,
-  "topic": "Rating",
-  "t": "A factory with sum insured above ₹50 crore has an incurred claims ratio of 8% for the preceding 36 months. The claims experience adjustment under AIFT is",
-  "o": [
-   "10% discount",
-   "5% discount",
-   "15% discount",
-   "No discount or loading"
-  ],
-  "a": 0,
-  "e": "Rule 16: ICR up to 5% – 15% discount; above 5% up to 10% – 10%; above 10% up to 15% – 5%; 15–30% – nil; 30–40% – 2.5% loading; 40–55% – 5%; 55–75% – 10%; 75–100% – 15%; above 100% – refer to TAC.",
-  "d": "t"
- },
- {
-  "n": 39,
-  "topic": "Fire policy key points",
-  "t": "A paint factory's annual SFSP premium is ₹90. The premium actually chargeable is",
-  "o": [
-   "₹150, the minimum for industrial risks",
-   "₹50, the minimum premium",
-   "₹100, the minimum premium per policy",
-   "₹90, as computed"
-  ],
-  "a": 2,
-  "e": "AIFT Rule 6: minimum premium is ₹100 per policy, except ₹50 for risks rateable under Section III and tiny sector industries under Section IV.",
-  "d": "m"
- },
- {
-  "n": 40,
-  "topic": "Other covers",
-  "t": "Match: (A) Construction annual policy (B) Machinery leasing insurance (C) Aero-engine breakdown (D) Comprehensive project insurance — (1) protects the lessor as owner (2) gas-turbine engines between scheduled overhauls (3) contractors with many similar works on declaration/turnover basis (4) combined construction and erection in one contract",
-  "o": [
-   "A-3, B-1, C-2, D-4",
-   "A-1, B-3, C-2, D-4",
-   "A-3, B-2, C-1, D-4",
-   "A-4, B-1, C-2, D-3"
-  ],
-  "a": 0,
-  "e": "Correct answer: A-3, B-1, C-2, D-4. IC-77 chapter on special covers in international markets.",
-  "d": "t"
- },
- {
-  "n": 41,
-  "topic": "Business interruption",
-  "t": "Standard turnover ₹20 crore, annual turnover ₹100 crore, rate of GP 30%, sum insured ₹15 crore, turnover during the interruption ₹10 crore. The FLOP claim payable is",
-  "o": [
-   "₹5 crore",
-   "₹10 crore",
-   "₹1.5 crore",
-   "₹3 crore"
-  ],
-  "a": 2,
-  "e": "Sum to be insured = 30% × 100 = ₹30 crore; SI ₹15 crore gives 50% under-insurance. Loss of GP = (20 − 10) × 30% = ₹3 crore; after average ₹1.5 crore.",
-  "d": "t"
- },
- {
-  "n": 42,
-  "topic": "Business interruption",
-  "t": "Insured standing charges ₹6,00,000; uninsured standing charges ₹2,00,000; net trading loss for the year ₹2,00,000. The gross profit for the LOP policy is",
-  "o": [
-   "₹4,00,000",
-   "₹4,50,000",
-   "₹8,00,000",
-   "₹6,00,000"
-  ],
-  "a": 1,
-  "e": "GP = insured standing charges − (insured standing charges × net loss ÷ total standing charges) = 6,00,000 − (6,00,000 × 2,00,000/8,00,000) = 6,00,000 − 1,50,000 = ₹4,50,000.",
-  "d": "t"
- },
- {
-  "n": 43,
-  "topic": "Electronic equipment",
-  "t": "Under an EEI policy, which of the following is NOT excluded?",
-  "o": [
-   "Lubricating oil, fuel and chemicals used in the equipment",
-   "Aesthetic defects such as scratches on painted surfaces",
-   "Damage to the keyboard of a computer by an insured peril",
-   "Bulbs, valves, fuses and other consumable parts"
-  ],
-  "a": 2,
-  "e": "EEI excludes operating media (oil, fuel, chemicals), bulbs/valves/fuses/belts, aesthetic defects and consequential loss; the keyboard is part of the computer system and is covered.",
-  "d": "m"
- },
- {
-  "n": 44,
-  "topic": "MBD",
-  "t": "Consider the following statements:\n(I) An MBD policy can be issued on first-loss basis for a large plant.\n(II) First-loss and agreed-value bases are not permitted under MBD; SI must be the current replacement value.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 1,
-  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"An MBD policy can be issued on first-loss basis for a large plant.\" – false; \"First-loss and agreed-value bases are not permitted under MBD; SI must be the current replacement value.\" – true.",
-  "d": "m"
- },
- {
-  "n": 45,
-  "topic": "IRDAI – regulator",
-  "t": "The minimum paid-up equity capital required to start a life or general insurance company in India is:",
-  "o": [
-   "₹50 crore",
-   "₹100 crore",
-   "₹200 crore",
-   "₹500 crore"
-  ],
-  "a": 1,
-  "e": "★ Core fact (asked across III papers). ₹100 crore for a direct insurer; ₹200 crore for a reinsurer (Section 6 of the Insurance Act).",
-  "d": "e"
- },
- {
-  "n": 46,
-  "topic": "RIV vs MV",
-  "t": "Under a Reinstatement Value policy, within how many months of the date of loss must the insured intimate his intention to reinstate?",
-  "o": [
-   "18 months",
-   "6 months",
-   "3 months",
-   "12 months"
-  ],
-  "a": 1,
-  "e": "The RIV memorandum is without effect if the insured fails to intimate intention to replace/reinstate within 6 months of the loss; reinstatement must be completed within 12 months (extendable).",
-  "d": "t"
- },
- {
-  "n": 47,
-  "topic": "Claims",
-  "t": "'Ex-gratia' payment in fire claims means:",
-  "o": [
-   "Payment under the policy terms",
-   "A payment made",
-   "Payment by the reinsurer",
-   "Interest on delayed claims"
-  ],
-  "a": 1,
-  "e": "Correct answer: A payment made as a matter of grace where the policy does not strictly cover the loss or liability is doubtful. Ex-gratia is outside strict policy liability, usually for commercial or goodwill reasons.",
-  "d": "m"
- },
- {
-  "n": 48,
-  "topic": "Instalments",
-  "t": "Where premium under a project policy is paid in instalments, the minimum interval between two instalments is",
-  "o": [
-   "3 months",
-   "6 months",
-   "1 month",
-   "2 months"
-  ],
-  "a": 0,
-  "e": "Instalment rules: period above 12 months, first instalment 5% more than the others, minimum interval 3 months, last instalment 6 months before expiry.",
-  "d": "e"
- },
- {
-  "n": 49,
-  "topic": "Claims",
-  "t": "Proximate cause is:",
-  "o": [
-   "The last event before the loss",
-   "The active",
-   "The nearest in time",
-   "The most expensive cause"
-  ],
-  "a": 1,
-  "e": "The classic Pawsey v Scottish Union definition; fire claims are decided on the proximate cause, not the remote or the nearest in time. Full answer: The active, efficient cause that sets in motion a train of events bringing about the result without intervention of a new independent source.",
-  "d": "e"
- },
- {
-  "n": 50,
-  "topic": "Cancellation",
-  "t": "An annual SFSP policy (premium ₹12,000) is cancelled by the insurer by giving 15 days' notice, exactly 4 months after inception. The refund due to the insured is",
-  "o": [
-   "₹4,800",
-   "Nil",
-   "₹6,000",
-   "₹8,000"
-  ],
-  "a": 3,
-  "e": "Cancellation at the insurer's option: refund on pro-rata basis for the unexpired term = 12,000 × 8/12 = ₹8,000. (At the insured's option, short-period scale would apply.)",
-  "d": "m"
- }
+{
+"n": 1,
+"topic": "Machinery breakdown",
+"t": "A machine with current new replacement value ₹40 lakh is insured under MBD for ₹30 lakh. A breakdown repair costs ₹8 lakh (no depreciable parts, no salvage). Ignoring excess, the amount payable is",
+"o": [
+"₹6,00,000",
+"₹7,50,000",
+"₹2,00,000",
+"₹8,00,000"
+],
+"a": 0,
+"e": "Machinery Breakdown insurance is written on the current new replacement value (CNRV) of each machine – the cost of a new machine of the same kind including freight, duty and erection – because repairs are made with new parts. Insuring for less invites the condition of average: claim × sum insured ÷ CNRV = ₹8 lakh × 30/40 = ₹6,00,000, before the policy excess. Depreciation applies on parts with limited life, and salvage is deducted.",
+"d": "m",
+"w": "Given: MBD; CNRV ₹40 lakh; SI ₹30 lakh; repair ₹8 lakh; no depreciable parts/salvage.\nRule (condition of average): if sum insured < value at risk, claim = loss × SI ÷ value at risk.\n| Working | ₹ |\n| 8,00,000 × 30/40 | 6,00,000 |\nAnswer: ₹6,00,000 (option A)"
+},
+{
+"n": 2,
+"topic": "Deterioration of stocks",
+"t": "Under a DOS policy, damage to stock is excluded if the stoppage of the refrigeration plant following an accident lasts",
+"o": [
+"Less than 48 hours",
+"Less than 8 hours",
+"Less than 72 hours",
+"Less than 24 hours"
+],
+"a": 3,
+"e": "DOS excludes damage from stoppage of any section of the plant for less than 24 hours and damage where the chamber temperature does not exceed 40°F (4.4°C).",
+"d": "m"
+},
+{
+"n": 3,
+"topic": "Design defect",
+"t": "Defective workmanship at the manufacturer's premises versus at site is treated under EAR/CAR as follows:",
+"o": [
+"Only workmanship at the manufacturer's premises is covered",
+"Both are excluded under the basic policy wording",
+"Both are covered without any additional premium",
+"Defective workmanship at site is always covered"
+],
+"a": 3,
+"e": "Faults in erection (workmanship at site) are covered; defective material, casting or workmanship at the manufacturer's premises are excluded subject to the DE wording chosen. Full answer: Defective workmanship at site is always covered; defective workmanship at the manufacturer's premises falls under the design defect exclusion.",
+"d": "m"
+},
+{
+"n": 4,
+"topic": "Project insurance",
+"t": "The instalment facility for payment of premium under project policies is available only when the policy period exceeds",
+"o": [
+"24 months",
+"18 months",
+"6 months",
+"12 months"
+],
+"a": 3,
+"e": "Instalments are allowed where the period exceeds 12 months, with first instalment 5% higher, minimum interval 3 months and last instalment 6 months before expiry.",
+"d": "e"
+},
+{
+"n": 5,
+"topic": "Rating",
+"t": "Since 1 January 2020, the minimum rates for fire/IAR risks in India are published by:",
+"o": [
+"Tariff Advisory Committee under the Insurance Act",
+"Insurance Information Bureau of India",
+"GIC Re as the national reinsurer",
+"IRDAI directly through its circulars"
+],
+"a": 1,
+"e": "IIB publishes the risk-occupancy-wise minimum rates (FLEXA, STFI, EQ) based on burning-cost data; the fire tariff was withdrawn with detariffing in 2007.",
+"d": "m"
+},
+{
+"n": 6,
+"topic": "Conditions",
+"t": "Property insured under both a marine policy and a fire policy is damaged by fire in a warehouse. Under Condition 4 of the SFSP policy, the fire insurer pays",
+"o": [
+"Nothing under any circumstances, as the marine policy is primary",
+"Half the loss, the other half being borne by the marine insurer",
+"Only the excess beyond what would be payable under the marine policy",
+"The full loss, with recovery from the marine insurer by contribution"
+],
+"a": 2,
+"e": "Condition 4: the fire policy does not cover property insured by a marine policy except for any excess beyond the amount payable under the marine policy.",
+"d": "m"
+},
+{
+"n": 7,
+"topic": "Maintenance cover",
+"t": "The 'maintenance visits' cover under an EAR/CAR policy covers loss or damage to the contract works",
+"o": [
+"Caused by the insured contractor while carrying out operations to comply with the maintenance obligations of the contract",
+"Occurring during the maintenance period from any cause whatsoever",
+"Occurring during the maintenance period provided it was caused on site during the erection period",
+"Caused by the principal's own staff after handing over of the works"
+],
+"a": 0,
+"e": "Maintenance visits cover = damage caused by the contractor during maintenance operations; extended maintenance cover additionally covers damage manifesting in the maintenance period whose cause arose during erection.",
+"d": "m"
+},
+{
+"n": 8,
+"topic": "ALOP",
+"t": "Under an Advance Loss of Profit policy, the number of claims payable is",
+"o": [
+"Only one claim",
+"One claim per event",
+"Unlimited within the indemnity period",
+"A maximum of three claims"
+],
+"a": 0,
+"e": "ALOP pays only one claim; the surveyor segregates insured and uninsured delay; the policy is often a compulsion from the project financiers.",
+"d": "e"
+},
+{
+"n": 9,
+"topic": "Deductibles",
+"t": "The minimum deductible for an MBD policy per the circular is",
+"o": [
+"1% of the sum insured of each machine",
+"5% of the claim subject to a minimum of ₹10,000",
+"2% of the sum insured subject to a minimum of ₹1,500",
+"₹5,000 flat per claim"
+],
+"a": 0,
+"e": "MBD: 1% of SI of each machine, minimum ₹2,500; the SI must be declared for the machine as a whole and not apportioned to parts. Full answer: 1% of the sum insured of each machine subject to a minimum of ₹2,500.",
+"d": "e"
+},
+{
+"n": 10,
+"topic": "Instalments",
+"t": "A 24-month EAR policy with total premium ₹19 lakh is to be paid in instalments. The number of instalments and the first instalment are",
+"o": [
+"7 instalments; first instalment ₹2,71,429",
+"7 instalments; first instalment ₹3,52,857",
+"6 instalments; first instalment ₹3,16,667",
+"8 instalments; first instalment ₹2,37,500"
+],
+"a": 1,
+"e": "n = (T − 6)/3 + 1 = (24 − 6)/3 + 1 = 7. First instalment = 0.05P + 0.95P/n = 95,000 + 18,05,000/7 = 95,000 + 2,57,857 = ₹3,52,857; other instalments ₹2,57,857 each.",
+"d": "m",
+"w": "Given: 24-month EAR; premium ₹19 lakh.\nRule (CAR/EAR instalments): n = (policy months − 6) ÷ 3 + 1; first instalment = 5% of premium + (95% ÷ n); every later instalment = 95% ÷ n; last instalment falls 6 months before expiry.\n| Step | Working | ₹ |\n| n | (24 − 6)/3 + 1 | 7 |\n| 95% ÷ n | 18,05,000 ÷ 7 | 2,57,857 |\n| First instalment | 95,000 + 2,57,857 | 3,52,857 |\nAnswer: 7 instalments; first ₹3,52,857 (option B)"
+},
+{
+"n": 11,
+"topic": "Declaration policy",
+"t": "Refund of premium on adjustment of declarations under a Fire Declaration policy cannot exceed",
+"o": [
+"80% of the total premium",
+"25% of the total premium",
+"50% of the total premium",
+"20% of the total premium"
+],
+"a": 2,
+"e": "AIFT GR 14(d): refund on the basis of declarations/cancellation shall not exceed 50% of the total premium (20% for floater declaration policies).",
+"d": "e"
+},
+{
+"n": 12,
+"topic": "Conditions",
+"t": "Under Condition 13 of the SFSP policy, if the parties cannot agree on a sole arbitrator within 30 days, the dispute is referred to",
+"o": [
+"The IRDAI ombudsman",
+"A court-appointed receiver",
+"A panel of three arbitrators",
+"The surveyor as sole arbitrator"
+],
+"a": 2,
+"e": "Arbitration under the Arbitration and Conciliation Act 1996: sole arbitrator by agreement, failing which within 30 days a panel of three; obtaining the award is a condition precedent to any suit. Full answer: A panel of three arbitrators, one appointed by each party and the third by the two arbitrators.",
+"d": "m"
+},
+{
+"n": 13,
+"topic": "Declaration policy",
+"t": "Declaration policy for stocks: (I) minimum sum insured Rs 1 crore; (II) provisional premium of 75% of the annual premium; (III) maximum refund on adjustment is 50% of the premium paid; (IV) monthly declarations must be submitted within 30 days of the month end. Which are correct?",
+"o": [
+"I, III and IV",
+"I, II and III",
+"II, III and IV",
+"All four"
+],
+"a": 0,
+"e": "Provisional premium is 100% (full annual premium) collected in advance, not 75%; the other statements are correct.",
+"d": "m"
+},
+{
+"n": 14,
+"topic": "Add-on covers",
+"t": "Which of the following is NOT covered under the Leakage and Contamination add-on to an SFSP policy?",
+"o": [
+"Contamination of oil caused by improper handling by the insured's own employees",
+"Contamination of chemicals resulting from accidental leakage",
+"Physical loss of oil by accidental leakage from its storage tank",
+"Physical loss of chemicals by accidental leakage from pipelines within the premises"
+],
+"a": 0,
+"e": "The add-on covers physical loss of oils and chemicals by accidental leakage or contamination; losses due to improper handling or controls by the insured's employees are excluded.",
+"d": "m"
+},
+{
+"n": 15,
+"topic": "Short period scale",
+"t": "An SFSP policy for 7 months on a sum insured of ₹1 crore at ₹1.50‰ annual rate carries a premium of",
+"o": [
+"₹12,000",
+"₹8,750",
+"₹11,250",
+"₹15,000"
+],
+"a": 2,
+"e": "Annual premium = 1,00,00,000 × 1.5/1000 = ₹15,000; for a period not exceeding 7 months the scale is 75% = ₹11,250.",
+"d": "m",
+"w": "Given: 7-month SFSP; SI ₹1 crore; annual rate ₹1.50‰.\nRule (AIFT short-period scale): ≤15 days 10%; 1 month 15%; 2 m 30%; 3 m 40%; 4 m 50%; 5 m 60%; 6 m 70%; 7 m 75%; 8 m 80%; 9 m 85%; >9 m 100%.\n| Step | Working | ₹ |\n| Annual premium | 1,00,00,000 × 1.5/1000 | 15,000 |\n| 7 months = 75% | 15,000 × 75% | 11,250 |\nAnswer: ₹11,250 (option C)"
+},
+{
+"n": 16,
+"topic": "RIV vs MV",
+"t": "Under an RIV policy, until the insured has actually incurred expenditure on reinstatement, the insurer is liable",
+"o": [
+"For 50% of the reinstatement cost as an advance against the claim",
+"For the full reinstatement value on the basis of the estimate",
+"Only up to the amount that would have been payable without the reinstatement memorandum",
+"For nothing until the reinstatement is completed"
+],
+"a": 2,
+"e": "RIV special provision: no payment in excess of the amount payable without the memorandum until expenditure has been incurred by the insured on replacement or reinstatement. Full answer: Only up to the amount that would have been payable without the reinstatement memorandum (market value).",
+"d": "t"
+},
+{
+"n": 17,
+"topic": "Declaration policy",
+"t": "Under a declaration policy, the two under-insurance tests at the time of a loss are: (I) the sum insured versus the value at risk on the date of loss; (II) the last declared value versus the actual value on the date of declaration; (III) the premium paid versus premium earned; (IV) the stock on the date of loss versus the average of declarations. Which are the correct tests?",
+"o": [
+"I and II",
+"I and IV",
+"II and III",
+"III and IV"
+],
+"a": 0,
+"e": "Two tests apply – against the sum insured at the time of loss and against the last declaration; the lower proportion is paid.",
+"d": "m"
+},
+{
+"n": 18,
+"topic": "Bharat products",
+"t": "Under Bharat Laghu Udyam Suraksha, start-up expenses are covered inbuilt up to",
+"o": [
+"₹5 lakh",
+"₹50,000",
+"₹1 lakh",
+"₹10 lakh"
+],
+"a": 0,
+"e": "Inbuilt covers: start-up expenses ₹1 lakh under BSUS and ₹5 lakh under BLUS; additions/alterations up to 15% of SI; temporary removal of stocks up to 10%.",
+"d": "m"
+},
+{
+"n": 19,
+"topic": "RIV vs MV",
+"t": "Under a Reinstatement Value policy, adequacy of the sum insured for applying average is tested with reference to the cost of reinstatement",
+"o": [
+"As on the date of reinstatement",
+"As on the date of inception",
+"As on the date of loss",
+"As on the date of the last renewal"
+],
+"a": 0,
+"e": "RIV special provision 2: if the cost of reinstating the whole property at the time of reinstatement exceeds the SI, the insured bears a rateable proportion; under MV policies adequacy is as on the date of loss.",
+"d": "t"
+},
+{
+"n": 20,
+"topic": "Deductibles",
+"t": "For a CAR policy covering an irrigation canal project with SI ₹800 crore, the deductibles in the TAC tariff are increased to",
+"o": [
+"5 times the minimum amount",
+"No increase",
+"10 times the minimum amount",
+"15 times the minimum amount"
+],
+"a": 3,
+"e": "Specialised risks – all works in water, dams, canals, hydro projects, tunnels, irrigation systems and caverns – carry 15 times the TAC minimum deductibles irrespective of SI, with ALOP time excess 45 days (max 75). Full answer: 15 times the minimum amount, as it is a specialised risk.",
+"d": "t"
+},
+{
+"n": 21,
+"topic": "Design defect",
+"t": "Under DE5 wording, which cost remains excluded?",
+"o": [
+"Rectification (redesign) charges of the defective part",
+"Damage to the machine in which the defective part is fitted",
+"Damage to surrounding property",
+"Cost of the defective part itself"
+],
+"a": 0,
+"e": "DE5 pays for surrounding property, connected machine, the machine containing the defect and the cost of the defective part, but not the cost of improving/redesigning the defective part.",
+"d": "e"
+},
+{
+"n": 22,
+"topic": "EEI",
+"t": "Third-party liability under EEI can be granted up to:",
+"o": [
+"5% of SI subject to a maximum of Rs 5 crore per location",
+"10% of SI subject to a maximum of Rs 10 crore per location",
+"25% of SI subject to a maximum of Rs 25 crore per location",
+"Unlimited, as the liability is governed by law"
+],
+"a": 1,
+"e": "Correct answer: 10% of SI subject to a maximum of Rs 10 crore per location. Same structure as CAR/EAR TPL extension.",
+"d": "m"
+},
+{
+"n": 23,
+"topic": "Declaration policy",
+"t": "Under a declaration policy, the basis of value for monthly declarations is",
+"o": [
+"Reinstatement value",
+"Market value anterior to the loss",
+"Selling price",
+"Cost price"
+],
+"a": 1,
+"e": "AIFT Rule 14(e): the basis of value for declaration is market value; losses are settled on market value immediately anterior to the loss.",
+"d": "e"
+},
+{
+"n": 24,
+"topic": "ALOP",
+"t": "The ALOP/DSU time excess for a project with an 18-month erection period (not a specialised risk) is:",
+"o": [
+"30 days",
+"36 days",
+"45 days",
+"60 days"
+],
+"a": 1,
+"e": "30 days for the first 12 months plus 1 day per month beyond 12 → 30 + 6 = 36 days (max 60); specialised risks and CCPPs 45 + 1/month, max 75.",
+"d": "m"
+},
+{
+"n": 25,
+"topic": "Machinery breakdown",
+"t": "Which of the following is a covered cause of loss under MBD?",
+"o": [
+"Damage by lightning",
+"Damage by flood",
+"Metallurgical failure of a shaft",
+"Explosion of a boiler"
+],
+"a": 2,
+"e": "MBD covers short circuit, entry of foreign bodies, negligence, lubrication failure, insulation failure and metallurgical failure; fire and allied perils (including flood and lightning) and boiler explosions are excluded.",
+"d": "m"
+},
+{
+"n": 26,
+"topic": "CPM",
+"t": "Under a CPM floater, escalation can be opted up to:",
+"o": [
+"10%",
+"25% at 50% of the full rate",
+"50% at full rate",
+"100%"
+],
+"a": 1,
+"e": "Maximum 25%, premium at 50% of the rate; average applies on the escalated SI from inception to the date of loss.",
+"d": "m"
+},
+{
+"n": 27,
+"topic": "Business interruption",
+"t": "An insured spends ₹2 crore on increased cost of working and thereby avoids a reduction in turnover of ₹5 crore. The rate of gross profit is 30%. The maximum ICOW payable is",
+"o": [
+"₹5 crore",
+"₹0.6 crore",
+"₹1.5 crore",
+"₹2 crore"
+],
+"a": 2,
+"e": "ICOW is limited to the sum produced by applying the rate of gross profit to the reduction in turnover thereby avoided: 30% × 5 crore = ₹1.5 crore.",
+"d": "m",
+"w": "Given: ICOW spent ₹2 crore; reduction in turnover avoided ₹5 crore; rate of GP 30%.\nRule: ICOW is limited to rate of GP × reduction in turnover avoided (the economic limit).\n| Working | ₹ crore |\n| 30% × 5 | 1.5 |\nAnswer: ₹1.5 crore (option C)"
+},
+{
+"n": 28,
+"topic": "Exclusions",
+"t": "Machinery temporarily removed from the insured premises for repairs is covered under SFSP for a period not exceeding",
+"o": [
+"60 days",
+"90 days",
+"30 days",
+"15 days"
+],
+"a": 0,
+"e": "Property removed to any other building is excluded, except machinery and equipment temporarily removed for repairs, cleaning, renovation or similar purposes for not more than 60 days.",
+"d": "t"
+},
+{
+"n": 29,
+"topic": "Claims",
+"t": "Duties of the insured after a fire: (I) take all reasonable steps to extinguish the fire and minimise loss; (II) co-operate with the fire brigade; (III) give written notice within 15 days with particulars; (IV) abandon the salvage to the insurer. Which are correct?",
+"o": [
+"I, II and III",
+"All four",
+"I and II",
+"II, III and IV"
+],
+"a": 0,
+"e": "Correct answer: I, II and III. Salvage cannot be abandoned to the insurer; the other three are policy duties.",
+"d": "m"
+},
+{
+"n": 30,
+"topic": "RIV vs MV",
+"t": "A building area 1,000 sq ft, 5 years old, replacement value ₹15 lakh, insured on RIV basis for ₹12 lakh. Loss ₹5 lakh (reinstatement cost), salvage ₹10,000, excess ₹10,000. The amount payable is",
+"o": [
+"₹3,92,000",
+"₹3,82,000",
+"₹3,32,222",
+"₹4,90,000"
+],
+"a": 1,
+"e": "RIV: no depreciation; 5,00,000 − salvage 10,000 = 4,90,000; average 4,90,000 × 12/15 = ₹3,92,000; less excess ₹10,000 = ₹3,82,000.",
+"d": "t",
+"w": "Given: Reinstatement value basis; replacement value ₹15 lakh; SI ₹12 lakh; loss ₹5 lakh; salvage ₹10,000; excess ₹10,000.\nRule: RIV – no depreciation; average on replacement value.\n| Step | Working | ₹ |\n| Loss | | 5,00,000 |\n| Less: salvage | | 10,000 |\n| | | 4,90,000 |\n| Average | 4,90,000 × 12/15 | 3,92,000 |\n| Less: excess | | 10,000 |\n| Payable | | 3,82,000 |\nAnswer: ₹3,82,000 (option B)"
+},
+{
+"n": 31,
+"topic": "Project insurance",
+"t": "At final adjustment of an EAR policy with escalation, additional premium becomes chargeable. The correct treatment is",
+"o": [
+"Charge the additional premium along with additional escalation premium",
+"Charge the additional premium only; escalation premium is never adjusted",
+"Waive the additional premium if the escalation limit was not used",
+"Refund the escalation premium proportionately"
+],
+"a": 0,
+"e": "Where additional premium is chargeable at final adjustment, additional escalation premium is also charged; where premium is refundable, no refund is given against escalation premium. Full answer: Charge the additional premium along with additional escalation premium; no refund of escalation premium is ever allowed.",
+"d": "m"
+},
+{
+"n": 32,
+"topic": "Proximate cause",
+"t": "Stocks in a godown are damaged by water used by the fire brigade to extinguish a fire in the adjoining room. The proximate cause of the damage to the stocks is",
+"o": [
+"Fire",
+"Flood",
+"Negligence of the fire brigade",
+"Water"
+],
+"a": 0,
+"e": "Water damage while extinguishing and damage by fire fighters are losses proximately caused by fire and are payable under the fire peril.",
+"d": "m"
+},
+{
+"n": 33,
+"topic": "Sum insured",
+"t": "A mid-term increase in the sum insured under a CAR/EAR policy is charged:",
+"o": [
+"Pro-rata for the unexpired period of the policy",
+"At the full rate for the full project period",
+"On the short-period scale for the unexpired period",
+"Free of premium up to 10% of the sum insured"
+],
+"a": 1,
+"e": "Correct answer: At the full rate for the full project period. Unlike fire, project policies charge the full project-period rate on any mid-term increase.",
+"d": "m"
+},
+{
+"n": 34,
+"topic": "Exclusions",
+"t": "Consider the following statements:\n(I) A transformer that catches fire after an internal short circuit is payable under the SFSP policy.\n(II) The electrical exclusion applies only to the machine in which the electrical fault occurs.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 1,
+"e": "statement I is false: the transformer itself is excluded (the fault arose from short circuit within it – an MBD claim); R is a true statement of the exclusion – resultant fire damage to other property is payable.",
+"d": "m"
+},
+{
+"n": 35,
+"topic": "Add-ons",
+"t": "Third-party liability under CAR/EAR is normally offered with an any-one-accident limit up to:",
+"o": [
+"5% of SI subject to a maximum of Rs 5 crore at 0.025‰",
+"10% of SI subject to a maximum of Rs 10 crore at 0.05‰",
+"25% of SI subject to a maximum of Rs 25 crore at 0.10‰",
+"Unlimited, at a rate to be agreed with the reinsurers"
+],
+"a": 1,
+"e": "Higher limits attract higher rates; 50/50 clause, 72-hours clause and loss-minimisation expenses carry nil rate.",
+"d": "m"
+},
+{
+"n": 36,
+"topic": "Numeric",
+"t": "A CPM floater for excavators (group 3) of Rs 5 crore on an all-India basis. The premium before extensions is:",
+"o": [
+"Rs 5,00,000",
+"Rs 5,50,000",
+"Rs 4,00,000",
+"Rs 6,00,000"
+],
+"a": 1,
+"e": "Correct answer: Rs 5,50,000. 1.00% × 5 crore = 5,00,000 + 10% floater loading = Rs 5,50,000.",
+"d": "m",
+"w": "Given: CPM floater, excavators (group 3, rate 1.00%); SI ₹5 crore; all-India basis.\nRule: Floater loading 10%.\n| Step | Working | ₹ |\n| Basic premium | 1.00% × 5 crore | 5,00,000 |\n| Floater loading | 10% | 50,000 |\n| Total | | 5,50,000 |\nAnswer: ₹5,50,000 (option B)"
+},
+{
+"n": 37,
+"topic": "AIFT sections",
+"t": "Under AIFT 2001, rating of storage risks located outside the compounds of industrial/manufacturing risks (godowns, cold storages) is dealt with in",
+"o": [
+"Section V",
+"Section IV",
+"Section VI",
+"Section VII"
+],
+"a": 2,
+"e": "AIFT: Section III simple risks, IV industrial, V utilities outside industrial compounds, VI storage risks, VII tank farms/gas holders, VIII add-on covers.",
+"d": "m"
+},
+{
+"n": 38,
+"topic": "Rating",
+"t": "A factory with sum insured above ₹50 crore has an incurred claims ratio of 8% for the preceding 36 months. The claims experience adjustment under AIFT is",
+"o": [
+"10% discount",
+"5% discount",
+"15% discount",
+"No discount or loading"
+],
+"a": 0,
+"e": "Rule 16: ICR up to 5% – 15% discount; above 5% up to 10% – 10%; above 10% up to 15% – 5%; 15–30% – nil; 30–40% – 2.5% loading; 40–55% – 5%; 55–75% – 10%; 75–100% – 15%; above 100% – refer to TAC.",
+"d": "t"
+},
+{
+"n": 39,
+"topic": "Fire policy key points",
+"t": "A paint factory's annual SFSP premium is ₹90. The premium actually chargeable is",
+"o": [
+"₹150, the minimum for industrial risks",
+"₹50, the minimum premium",
+"₹100, the minimum premium per policy",
+"₹90, as computed"
+],
+"a": 2,
+"e": "AIFT Rule 6: minimum premium is ₹100 per policy, except ₹50 for risks rateable under Section III and tiny sector industries under Section IV.",
+"d": "m"
+},
+{
+"n": 40,
+"topic": "Other covers",
+"t": "Match: (A) Construction annual policy (B) Machinery leasing insurance (C) Aero-engine breakdown (D) Comprehensive project insurance — (1) protects the lessor as owner (2) gas-turbine engines between scheduled overhauls (3) contractors with many similar works on declaration/turnover basis (4) combined construction and erection in one contract",
+"o": [
+"A-3, B-1, C-2, D-4",
+"A-1, B-3, C-2, D-4",
+"A-3, B-2, C-1, D-4",
+"A-4, B-1, C-2, D-3"
+],
+"a": 0,
+"e": "Correct answer: A-3, B-1, C-2, D-4. IC-77 chapter on special covers in international markets.",
+"d": "t"
+},
+{
+"n": 41,
+"topic": "Business interruption",
+"t": "Standard turnover ₹20 crore, annual turnover ₹100 crore, rate of GP 30%, sum insured ₹15 crore, turnover during the interruption ₹10 crore. The FLOP claim payable is",
+"o": [
+"₹5 crore",
+"₹10 crore",
+"₹1.5 crore",
+"₹3 crore"
+],
+"a": 2,
+"e": "Sum to be insured = 30% × 100 = ₹30 crore; SI ₹15 crore gives 50% under-insurance. Loss of GP = (20 − 10) × 30% = ₹3 crore; after average ₹1.5 crore.",
+"d": "t",
+"w": "Given: Standard turnover ₹20 crore; annual turnover ₹100 crore; GP 30%; SI ₹15 crore; turnover during interruption ₹10 crore.\nRule (Fire LOP): rate of GP = GP ÷ turnover; loss of GP = rate × (adjusted standard turnover − actual turnover); + increased cost of working (≤ GP saved) − savings in standing charges; average if SI < rate × annual turnover.\n| Step | Working | ₹ crore |\n| Loss of GP | 30% × (20 − 10) | 3 |\n| Sum that should have been insured | 30% × 100 | 30 |\n| After average | 3 × 15/30 | 1.5 |\nAnswer: ₹1.5 crore (option C)"
+},
+{
+"n": 42,
+"topic": "Business interruption",
+"t": "Insured standing charges ₹6,00,000; uninsured standing charges ₹2,00,000; net trading loss for the year ₹2,00,000. The gross profit for the LOP policy is",
+"o": [
+"₹4,00,000",
+"₹4,50,000",
+"₹8,00,000",
+"₹6,00,000"
+],
+"a": 1,
+"e": "GP = insured standing charges − (insured standing charges × net loss ÷ total standing charges) = 6,00,000 − (6,00,000 × 2,00,000/8,00,000) = 6,00,000 − 1,50,000 = ₹4,50,000.",
+"d": "t",
+"w": "Given: Insured SC ₹6,00,000; uninsured SC ₹2,00,000; net trading loss ₹2,00,000.\nRule: GP = insured SC − (insured SC × net loss ÷ total SC).\n| Step | Working | ₹ |\n| Share of loss | 6,00,000 × 2,00,000/8,00,000 | 1,50,000 |\n| GP | 6,00,000 − 1,50,000 | 4,50,000 |\nAnswer: ₹4,50,000 (option B)"
+},
+{
+"n": 43,
+"topic": "Electronic equipment",
+"t": "Under an EEI policy, which of the following is NOT excluded?",
+"o": [
+"Lubricating oil, fuel and chemicals used in the equipment",
+"Aesthetic defects such as scratches on painted surfaces",
+"Damage to the keyboard of a computer by an insured peril",
+"Bulbs, valves, fuses and other consumable parts"
+],
+"a": 2,
+"e": "EEI excludes operating media (oil, fuel, chemicals), bulbs/valves/fuses/belts, aesthetic defects and consequential loss; the keyboard is part of the computer system and is covered.",
+"d": "m"
+},
+{
+"n": 44,
+"topic": "MBD",
+"t": "Consider the following statements:\n(I) An MBD policy can be issued on first-loss basis for a large plant.\n(II) First-loss and agreed-value bases are not permitted under MBD; SI must be the current replacement value.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 1,
+"e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true. In short: \"An MBD policy can be issued on first-loss basis for a large plant.\" – false; \"First-loss and agreed-value bases are not permitted under MBD; SI must be the current replacement value.\" – true.",
+"d": "m"
+},
+{
+"n": 45,
+"topic": "IRDAI – regulator",
+"t": "The minimum paid-up equity capital required to start a life or general insurance company in India is:",
+"o": [
+"₹50 crore",
+"₹100 crore",
+"₹200 crore",
+"₹500 crore"
+],
+"a": 1,
+"e": "★ Core fact (asked across III papers). ₹100 crore for a direct insurer; ₹200 crore for a reinsurer (Section 6 of the Insurance Act).",
+"d": "e"
+},
+{
+"n": 46,
+"topic": "RIV vs MV",
+"t": "Under a Reinstatement Value policy, within how many months of the date of loss must the insured intimate his intention to reinstate?",
+"o": [
+"18 months",
+"6 months",
+"3 months",
+"12 months"
+],
+"a": 1,
+"e": "The RIV memorandum is without effect if the insured fails to intimate intention to replace/reinstate within 6 months of the loss; reinstatement must be completed within 12 months (extendable).",
+"d": "t"
+},
+{
+"n": 47,
+"topic": "Claims",
+"t": "'Ex-gratia' payment in fire claims means:",
+"o": [
+"Payment under the policy terms",
+"A payment made",
+"Payment by the reinsurer",
+"Interest on delayed claims"
+],
+"a": 1,
+"e": "Correct answer: A payment made as a matter of grace where the policy does not strictly cover the loss or liability is doubtful. Ex-gratia is outside strict policy liability, usually for commercial or goodwill reasons.",
+"d": "m"
+},
+{
+"n": 48,
+"topic": "Instalments",
+"t": "Where premium under a project policy is paid in instalments, the minimum interval between two instalments is",
+"o": [
+"3 months",
+"6 months",
+"1 month",
+"2 months"
+],
+"a": 0,
+"e": "Instalment rules: period above 12 months, first instalment 5% more than the others, minimum interval 3 months, last instalment 6 months before expiry.",
+"d": "e"
+},
+{
+"n": 49,
+"topic": "Claims",
+"t": "Proximate cause is:",
+"o": [
+"The last event before the loss",
+"The active",
+"The nearest in time",
+"The most expensive cause"
+],
+"a": 1,
+"e": "The classic Pawsey v Scottish Union definition; fire claims are decided on the proximate cause, not the remote or the nearest in time. Full answer: The active, efficient cause that sets in motion a train of events bringing about the result without intervention of a new independent source.",
+"d": "e"
+},
+{
+"n": 50,
+"topic": "Cancellation",
+"t": "An annual SFSP policy (premium ₹12,000) is cancelled by the insurer by giving 15 days' notice, exactly 4 months after inception. The refund due to the insured is",
+"o": [
+"₹4,800",
+"Nil",
+"₹6,000",
+"₹8,000"
+],
+"a": 3,
+"e": "Cancellation at the insurer's option: refund on pro-rata basis for the unexpired term = 12,000 × 8/12 = ₹8,000. (At the insured's option, short-period scale would apply.)",
+"d": "m",
+"w": "Given: Annual premium ₹12,000; insurer cancels after 4 months.\nRule: Insurer's cancellation → pro-rata refund for the unexpired period.\n| Working | ₹ |\n| 12,000 × 8/12 | 8,000 |\nAnswer: ₹8,000 (option D)"
+}
 ]

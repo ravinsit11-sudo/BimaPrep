@@ -1,702 +1,707 @@
 [
- {
-  "n": 1,
-  "topic": "Liquidity measures",
-  "t": "The two basic measures of liquidity are:",
-  "o": [
-   "Current ratio and quick ratio",
-   "Gross profit ratio and operating ratio",
-   "Current ratio and average collection period",
-   "Inventory turnover and current ratio"
-  ],
-  "a": 0,
-  "e": "Correct answer: Current ratio and quick ratio. Current ratio (CA/CL) and quick/acid-test ratio ((CA − inventory − prepaid)/CL).",
-  "d": "e"
- },
- {
-  "n": 2,
-  "topic": "Data warehouse",
-  "t": "A data warehouse in an insurance company should NOT be used for:",
-  "o": [
-   "Analysis of data across the business",
-   "Day-to-day policy administration and transaction processing",
-   "Mining of data for patterns and trends",
-   "Reporting to the management on performance"
-  ],
-  "a": 1,
-  "e": "A warehouse is a copy of historical transaction data, organised for analysis and reporting, refreshed periodically. Running live operations on it would corrupt the analytical copy and slow both. Transaction processing belongs to the operational (OLTP) system; analysis belongs to the warehouse (OLAP).",
-  "d": "t"
- },
- {
-  "n": 3,
-  "topic": "Premium Recognition and UPR",
-  "t": "Net written premium of the Fire segment during the preceding twelve months is ₹400 crore. Under the percentage method the UPR for Fire is:",
-  "o": [
-   "₹100 crore",
-   "₹400 crore",
-   "₹300 crore",
-   "₹200 crore"
-  ],
-  "a": 3,
-  "e": "Segments other than Marine Hull carry UPR at 50% of net written premium: 50% × 400 = ₹200 crore. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
-  "d": "t"
- },
- {
-  "n": 4,
-  "topic": "Bank Reconciliation Statement",
-  "t": "Cash book shows a favourable balance of ₹5,00,000. Cheques issued but not presented ₹1,20,000; cheques deposited but not yet credited ₹80,000; bank charges debited by bank not recorded in cash book ₹2,000. Balance as per pass book is:",
-  "o": [
-   "₹4,58,000",
-   "₹5,38,000",
-   "₹4,62,000",
-   "₹5,42,000"
-  ],
-  "a": 1,
-  "e": "₹5,00,000 + ₹1,20,000 − ₹80,000 − ₹2,000 = ₹5,38,000. Concept: a bank reconciliation explains the difference between the cash book (the firm's record) and the pass book (the bank's record). Starting from the cash book balance: add cheques issued but not yet presented (the bank has not reduced the balance yet) and amounts the bank has credited that the firm has not recorded (interest, dividends, direct deposits); subtract cheques deposited but not yet collected and amounts the bank has debited that the firm has not recorded (bank charges, dishonoured cheques). For an overdraft the signs reverse. Reconciliation is a control against errors and fraud and is mandatory at every office.",
-  "d": "t"
- },
- {
-  "n": 5,
-  "topic": "Solvency Margin",
-  "t": "RSM 2 is determined as:",
-  "o": [
-   "30% of the higher of Gross Incurred Claims × Factor B and Net Incurred Claims",
-   "20% of Gross Incurred Claims only, without any factor",
-   "30% of Net Incurred Claims only, without any factor",
-   "20% of the higher of Gross Incurred Claims × Factor B and Net Incurred Claims"
-  ],
-  "a": 0,
-  "e": "RSM 2 (claims basis) is 30% of the higher of gross incurred claims multiplied by Factor B and net incurred claims.",
-  "d": "e"
- },
- {
-  "n": 6,
-  "topic": "GST ITC",
-  "t": "Consider the following statements:\n(I) GST removes the cascading effect of taxes.\n(II) Credit of GST paid on inputs is available to the assessee.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 2,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; input tax credit is the mechanism that removes cascading. In short: \"GST removes the cascading effect of taxes.\" – true; \"Credit of GST paid on inputs is available to the assessee.\" – true.",
-  "d": "m"
- },
- {
-  "n": 7,
-  "topic": "Taxation",
-  "t": "Deduction for life insurance premium under Section 80C of the Income Tax Act is available up to an overall limit of:",
-  "o": [
-   "₹1 lakh",
-   "₹1.5 lakh",
-   "₹2 lakh",
-   "₹2.5 lakh"
-  ],
-  "a": 1,
-  "e": "★ Core fact (asked across III papers). ₹1,50,000 aggregate for all 80C items; premium qualifies only up to 10% of the sum assured for policies issued after 1 April 2012.",
-  "d": "e"
- },
- {
-  "n": 8,
-  "topic": "Claims and Reserves",
-  "t": "A reported motor TP claim initially reserved at ₹5 lakh is likely to settle at ₹8 lakh based on court trends. The expected ₹3 lakh development belongs to:",
-  "o": [
-   "IBNER reserves",
-   "IBNR reserves",
-   "Premium Deficiency Reserve",
-   "Unearned Premium Reserve"
-  ],
-  "a": 0,
-  "e": "IBNER reflects expected changes in estimates of claims already reported. Concept: IBNR (incurred but not reported) provides for accidents that have happened but have not yet been intimated – including claims in transit between branch and system – while IBNER (incurred but not enough reported) provides for expected development in the estimates of claims already on the books. Both are estimated statistically by the Appointed Actuary from past reporting and settlement patterns, and are part of outstanding claims for every incurred-claims and solvency computation.",
-  "d": "m"
- },
- {
-  "n": 9,
-  "topic": "Financial sector",
-  "t": "Exposure to financial and insurance activities (Section K of NIC 2008) may go up to:",
-  "o": [
-   "15%",
-   "20%",
-   "25%",
-   "30%"
-  ],
-  "a": 3,
-  "e": "Correct answer: 30%. 30% for all insurers, against 15% for any other industrial sector; infrastructure is outside the sector cap.",
-  "d": "m"
- },
- {
-  "n": 10,
-  "topic": "Returns periodicity",
-  "t": "Investment returns in Annexure INV-III (Forms 1 to 7) are filed:",
-  "o": [
-   "Monthly within 15 days",
-   "Quarterly within 45 days",
-   "Half-yearly within 60 days",
-   "Annually within 90 days"
-  ],
-  "a": 1,
-  "e": "Correct answer: Quarterly within 45 days. All forms are quarterly, within 45 days; the principal officer for filing is the CEO.",
-  "d": "m"
- },
- {
-  "n": 11,
-  "topic": "IFRS and Ind AS",
-  "t": "MCA made adoption of Ind AS mandatory for all listed companies and certain others from which financial year?",
-  "o": [
-   "FY 2017-18",
-   "FY 2016-17",
-   "FY 2018-19",
-   "FY 2015-16"
-  ],
-  "a": 1,
-  "e": "In 2015 the MCA mandated Ind AS for listed companies and a few others with effect from FY 2016-17. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts.",
-  "d": "m"
- },
- {
-  "n": 12,
-  "topic": "Investment Valuation",
-  "t": "Real estate carried at ₹100 crore is revalued downward to ₹90 crore. The ₹10 crore reduction is:",
-  "o": [
-   "Debited to the Revaluation Reserve under equity",
-   "Debited to the Fair Value Change Account under equity",
-   "Ignored until the property is actually sold",
-   "Charged to the Profit and Loss Account as a loss"
-  ],
-  "a": 0,
-  "e": "Gains and losses from changes in the carrying amount of real estate are taken to equity under the Revaluation Reserve.",
-  "d": "e"
- },
- {
-  "n": 13,
-  "topic": "MS Excel – filter",
-  "t": "To activate AutoFilter on a data range in Excel, the shortcut is:",
-  "o": [
-   "Ctrl+Shift+L",
-   "Ctrl+H",
-   "Ctrl+K",
-   "Ctrl+;"
-  ],
-  "a": 0,
-  "e": "Filters let you show only rows meeting criteria – claims above ₹1 lakh, policies expiring next month. Ctrl+H is Find and Replace, Ctrl+K inserts a hyperlink, Ctrl+; inserts today's date and Ctrl+Shift+: the current time.",
-  "d": "t"
- },
- {
-  "n": 14,
-  "topic": "Solvency Margin",
-  "t": "Unutilised GST input credit has been outstanding for 150 days. For solvency computation it is:",
-  "o": [
-   "Admissible, as the limit is 365 days",
-   "Valued at zero, as the limit is 120 days",
-   "Admissible, as the limit is 180 days",
-   "Admissible at 75 percent"
-  ],
-  "a": 1,
-  "e": "GST unutilised credit outstanding for more than 120 days is placed at zero value. Concept: for solvency, IRDAI treats doubtful or illiquid assets as worthless so that the margin is measured prudently. The ageing limits to remember are: agents' balances and outstanding premium in India – 30 days; co-insurers' balances – 90 days; GST input credit – 120 days; balances with other reinsurers – 180 days; balances with Indian reinsurers and foreign reinsurer branches – 365 days. Deferred tax assets from accumulated losses, deferred expenses, furniture, fictitious assets, employee loans and the debit balance of the P&L appropriation account are wholly excluded, and 75% of other DTA is excluded.",
-  "d": "m"
- },
- {
-  "n": 15,
-  "topic": "TDS on investment income",
-  "t": "Income tax deducted at source on interest, dividend and rent receivable on investments is shown under:",
-  "o": [
-   "Current liabilities",
-   "Advance taxes paid",
-   "Investment income (net)",
-   "Provisions"
-  ],
-  "a": 1,
-  "e": "Correct answer: Advance taxes paid. Income is recognised gross and the TDS is shown under 'advance taxes paid'.",
-  "d": "m"
- },
- {
-  "n": 16,
-  "topic": "Books of account",
-  "t": "Which is NOT included in 'books of account' under s.2(13) of the Companies Act 2013?",
-  "o": [
-   "Sums received and expended",
-   "Sales and purchases of goods and services",
-   "Assets and liabilities",
-   "Minutes of Board meetings"
-  ],
-  "a": 3,
-  "e": "Books of account cover receipts/expenditure, sales/purchases, assets/liabilities and prescribed cost items (s.148); minutes are statutory registers, not books of account.",
-  "d": "t"
- },
- {
-  "n": 17,
-  "topic": "MS Excel – edit cell",
-  "t": "To edit the contents of the active cell in Excel without retyping, press:",
-  "o": [
-   "F1",
-   "F2",
-   "F5",
-   "F7"
-  ],
-  "a": 1,
-  "e": "F2 enters edit mode with the cursor at the end of the cell's contents; Enter confirms and Esc cancels. F5 opens Go To, F7 spelling, F4 toggles absolute references ($A$1) while editing a formula – a key skill when copying formulas.",
-  "d": "e"
- },
- {
-  "n": 18,
-  "topic": "Housing sector company",
-  "t": "A \"housing sector company\" for the purpose of the investment pattern is a company engaged in:",
-  "o": [
-   "Hotel business and hospitality services",
-   "Housing finance or housing-related activities",
-   "Information technology and software services",
-   "Mining and extraction of minerals"
-  ],
-  "a": 1,
-  "e": "Housing finance is a long-duration asset class that matches insurers' long-term liabilities and serves a social purpose, which is why it is bracketed with infrastructure for the minimum-investment requirement. Full answer: Housing finance or housing-related activities (such as HUDCO, NHB and housing finance companies).",
-  "d": "e"
- },
- {
-  "n": 19,
-  "topic": "Premium Definitions",
-  "t": "'Net Retained Premium' is another name for:",
-  "o": [
-   "Net Written Premium",
-   "Net Earned Premium",
-   "Gross Direct Premium",
-   "Gross Written Premium"
-  ],
-  "a": 0,
-  "e": "Net premium, net written premium and net retained premium are the same measure: GWP less reinsurance ceded. Concept: the premium chain runs Gross Direct Premium (excluding GST) + reinsurance accepted = Gross Written Premium; GWP − reinsurance ceded = Net Written Premium (also called net retained premium). The retention ratio (NWP/GWP) shows how much risk the insurer keeps for its own account – low retention means heavy dependence on reinsurers.",
-  "d": "e"
- },
- {
-  "n": 20,
-  "topic": "Supplement: Insurance Act and IRDAI Rules",
-  "t": "In the IRDAI format of insurer financial statements, Schedule 2 to the Revenue Account presents:",
-  "o": [
-   "Commission",
-   "Operating expenses related to insurance business",
-   "Premium earned (net)",
-   "Claims incurred (net)"
-  ],
-  "a": 3,
-  "e": "Schedule 1 is premium earned, Schedule 2 claims incurred, Schedule 3 commission and Schedule 4 operating expenses.",
-  "d": "e"
- },
- {
-  "n": 21,
-  "topic": "Principles",
-  "t": "Non-disclosure of a material fact by the proposer makes the contract:",
-  "o": [
-   "Void ab initio without any option to the insurer",
-   "Voidable at the option of the insurer",
-   "Illegal and unenforceable by either party",
-   "Automatically continued on revised terms with loading"
-  ],
-  "a": 1,
-  "e": "★ Core fact (asked across III papers). Breach of utmost good faith renders the contract voidable, not void; the insurer may elect to avoid it (subject to Section 45 for life).",
-  "d": "e"
- },
- {
-  "n": 22,
-  "topic": "Taxation",
-  "t": "Deduction for health insurance premium under Section 80D for an individual below 60 years (self and family) is up to:",
-  "o": [
-   "₹15,000",
-   "₹25,000",
-   "₹50,000",
-   "₹75,000"
-  ],
-  "a": 1,
-  "e": "★ Core fact (asked across III papers). ₹25,000; ₹50,000 where the insured is a senior citizen; an additional ₹25,000/₹50,000 for parents.",
-  "d": "e"
- },
- {
-  "n": 23,
-  "topic": "Classification – three categories",
-  "t": "Under the IRDAI investment regulations, an insurer's investments are classified as:",
-  "o": [
-   "Short-term and long-term",
-   "Approved investments",
-   "Domestic and foreign",
-   "Safe and risky"
-  ],
-  "a": 1,
-  "e": "\"Approved\" investments are those specifically recognised (government securities, qualifying equity and debt); \"deemed approved\" are instruments treated as approved when they satisfy prescribed rating and other conditions; \"other investments\" are everything else permitted within limits. The classification drives the pattern-of-investment percentages. Full answer: Approved investments, deemed approved investments (meeting specified conditions) and other investments.",
-  "d": "m"
- },
- {
-  "n": 24,
-  "topic": "Preparation of Financial Statements",
-  "t": "For all items in the Balance Sheet, Revenue Account and Profit and Loss Account, insurers must show:",
-  "o": [
-   "Budgeted amounts for the next financial year",
-   "Corresponding amounts for the immediately preceding financial year",
-   "Only the current year figures without comparison",
-   "Five-year averages of the amounts"
-  ],
-  "a": 1,
-  "e": "The general instructions require comparative figures for the immediately preceding financial year. Concept: IRDAI prescribes the format of a general insurer's accounts: Form B-RA (Revenue Account, one for each of fire, marine and miscellaneous, showing policyholders' results), Form B-PL (Profit and Loss Account, the shareholders' account) and Form B-BS (Balance Sheet), with schedules for premium, claims, commission, expenses and investments, and segment-wise reporting (motor OD and TP, health, PA and travel, crop, workmen's compensation and so on). Comparative figures for the previous year and rounding to the nearest lakh are required by the general instructions.",
-  "d": "m"
- },
- {
-  "n": 25,
-  "topic": "Accounting Standards",
-  "t": "Financial reporting for interim periods is covered by:",
-  "o": [
-   "AS 26",
-   "AS 24",
-   "AS 25",
-   "AS 17"
-  ],
-  "a": 2,
-  "e": "AS 25 is Financial Reporting for Interim Reporting Periods. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts.",
-  "d": "m"
- },
- {
-  "n": 26,
-  "topic": "Topology",
-  "t": "In an office network every workstation is cabled to a central switch and all data passes through it. The topology is:",
-  "o": [
-   "Bus",
-   "Ring",
-   "Star",
-   "Mesh"
-  ],
-  "a": 2,
-  "e": "Star – point-to-point to a hub/switch; bus – single backbone; ring – closed loop with token; mesh – every node to every other.",
-  "d": "m"
- },
- {
-  "n": 27,
-  "topic": "Solvency ratio numeric",
-  "t": "ASM Rs 900 crore; RSM Rs 500 crore. Solvency ratio and status:",
-  "o": [
-   "180% – above the control level",
-   "1.8 – below control level",
-   "56% – below",
-   "150% – at control level"
-  ],
-  "a": 0,
-  "e": "Correct answer: 180% – above the control level. 900 ÷ 500 = 1.80 = 180%, above the 150% control level.",
-  "d": "m"
- },
- {
-  "n": 28,
-  "topic": "Network types",
-  "t": "Match: (A) LAN (B) MAN (C) WAN (D) Internet — (1) Global network of networks on TCP/IP (2) City or campus, links LANs over fibre (3) Limited area, high speed, no leased lines (4) Across regional or national boundaries",
-  "o": [
-   "A-3, B-2, C-4, D-1",
-   "A-2, B-3, C-4, D-1",
-   "A-3, B-4, C-2, D-1",
-   "A-3, B-2, C-1, D-4"
-  ],
-  "a": 0,
-  "e": "Correct answer: A-3, B-2, C-4, D-1. As described in the IT material.",
-  "d": "e"
- },
- {
-  "n": 29,
-  "topic": "FD cap",
-  "t": "Consider the following statements:\n(I) An insurer may keep 25% of its investment assets in bank fixed deposits.\n(II) Fixed and certificate deposits of scheduled banks are capped at 15% of investment assets.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 1,
-  "e": "The assertion is wrong; the reason states the correct legal position. A false, R true. In short: \"An insurer may keep 25% of its investment assets in bank fixed deposits.\" – false; \"Fixed and certificate deposits of scheduled banks are capped at 15% of investment assets.\" – true.",
-  "d": "m"
- },
- {
-  "n": 30,
-  "topic": "Final Accounts and Segments",
-  "t": "An insurer's gross direct premium is ₹2,000 crore, of which Marine Cargo contributes ₹230 crore. Is a separate segment schedule required for Marine Cargo?",
-  "o": [
-   "No, because only the listed segments need separate schedules",
-   "No, because the threshold is 15%",
-   "Yes, because it contributes 11.5%, more than 10% of gross direct premium",
-   "Yes, because every segment above ₹100 crore is shown separately"
-  ],
-  "a": 2,
-  "e": "Any other sub-segment contributing more than 10% of total gross direct premium must be shown separately; 230/2,000 = 11.5%.",
-  "d": "m"
- },
- {
-  "n": 31,
-  "topic": "Net retention numeric",
-  "t": "Gross direct premium Rs 5,000 crore; RI accepted Rs 500 crore; RI ceded Rs 1,650 crore. Net retention ratio:",
-  "o": [
-   "67%",
-   "70%",
-   "77%",
-   "60%"
-  ],
-  "a": 1,
-  "e": "Correct answer: 70%. Net premium = 5,500 − 1,650 = 3,850; ÷ (5,000 + 500) = 70%.",
-  "d": "m"
- },
- {
-  "n": 32,
-  "topic": "Insurance Act – 2025 amendment",
-  "t": "Which sections of the Insurance Act were omitted by the Insurance Laws (Amendment) Act 2025?",
-  "o": [
-   "Sections 27 and 27E",
-   "Sections 27A",
-   "Sections 28 and 29",
-   "Sections 30 and 31"
-  ],
-  "a": 1,
-  "e": "The detailed investment prescriptions in sections 27A–27D were removed so that the pattern of investment is now entirely set by IRDAI regulations under a simplified section 27, which also expressly permits investment in eligible private limited companies. Section 27E – the ban on investing policyholders' funds outside India – and section 28 (returns) were retained. Full answer: Sections 27A, 27B, 27C and 27D.",
-  "d": "m"
- },
- {
-  "n": 33,
-  "topic": "Companies Act 2013",
-  "t": "Corporate Social Responsibility (CSR) is governed by which section of the Companies Act, 2013?",
-  "o": [
-   "Section 135",
-   "Section 138",
-   "Section 149",
-   "Section 177"
-  ],
-  "a": 0,
-  "e": "Section 135 of the Companies Act, 2013 deals with CSR; 138 is internal audit, 149 Board of Directors and 177 Audit Committee.",
-  "d": "e"
- },
- {
-  "n": 34,
-  "topic": "E-mail – Bcc",
-  "t": "If you put a person's address in the Bcc field of an e-mail:",
-  "o": [
-   "The person will not receive the mail at all",
-   "The person will receive the mail but not the attachment",
-   "The person will not know about the other recipients",
-   "The other recipients will not know that this person received the mail"
-  ],
-  "a": 3,
-  "e": "\"Blind carbon copy\" hides the Bcc recipient from everyone else; the Bcc recipient sees the To and Cc recipients but not other Bcc addresses. It is used for bulk mail to customers so that their addresses are not exposed to each other – a privacy practice insurers should follow.",
-  "d": "m"
- },
- {
-  "n": 35,
-  "topic": "Solvency Margin",
-  "t": "Match the solvency ageing limit: the 120-day limit applies to:",
-  "o": [
-   "Agents' balances",
-   "Co-insurers' balances",
-   "Foreign reinsurers without branches in India",
-   "GST unutilised credit"
-  ],
-  "a": 3,
-  "e": "GST unutilised credit is placed at zero beyond 120 days. Concept: for solvency, IRDAI treats doubtful or illiquid assets as worthless so that the margin is measured prudently. The ageing limits to remember are: agents' balances and outstanding premium in India – 30 days; co-insurers' balances – 90 days; GST input credit – 120 days; balances with other reinsurers – 180 days; balances with Indian reinsurers and foreign reinsurer branches – 365 days. Deferred tax assets from accumulated losses, deferred expenses, furniture, fictitious assets, employee loans and the debit balance of the P&L appropriation account are wholly excluded, and 75% of other DTA is excluded.",
-  "d": "m"
- },
- {
-  "n": 36,
-  "topic": "Expenses of Management",
-  "t": "Allowable expenses of management computed under the regulations are ₹1,500 crore. The additional allowance for Insurtech and Insurance Awareness expenses is:",
-  "o": [
-   "₹225 crore",
-   "₹150 crore",
-   "₹50 crore",
-   "₹75 crore"
-  ],
-  "a": 3,
-  "e": "5% of the allowable expenses is additionally permitted: 5% × 1,500 = ₹75 crore. Concept: IRDAI caps the expenses of management of a general insurer at 30% of gross premium written in India, with additional allowances of 15% of the incremental premium from rural business and from PMFBY/government schemes, and a further 5% of allowable expenses for Insurtech and insurance awareness spending. The limit keeps acquisition and administration costs from eroding policyholders' funds; excess expenses must be borne by shareholders and reported to the regulator.",
-  "d": "m"
- },
- {
-  "n": 37,
-  "topic": "AS numbers",
-  "t": "Match: (A) AS 3 (B) AS 13 (C) AS 17 (D) AS 29 — (1) Segment reporting (2) Cash flow statements (3) Provisions, contingent liabilities and contingent assets (4) Accounting for investments",
-  "o": [
-   "A-2, B-4, C-1, D-3",
-   "A-4, B-2, C-1, D-3",
-   "A-2, B-1, C-4, D-3",
-   "A-2, B-4, C-3, D-1"
-  ],
-  "a": 0,
-  "e": "Correct answer: A-2, B-4, C-1, D-3. AS 3 cash flow; AS 13 investments; AS 17 segment reporting; AS 29 provisions and contingencies.",
-  "d": "m"
- },
- {
-  "n": 38,
-  "topic": "Expenses of Management",
-  "t": "Rural sector premium was ₹400 crore in the previous year and ₹600 crore in the current year. The additional allowable expenses of management on this account are:",
-  "o": [
-   "₹15 crore",
-   "₹90 crore",
-   "₹30 crore",
-   "₹60 crore"
-  ],
-  "a": 2,
-  "e": "15% of the incremental rural premium: 15% × (600 − 400) = ₹30 crore. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
-  "d": "t"
- },
- {
-  "n": 39,
-  "topic": "MACT TDS",
-  "t": "From 1 April 2026, TDS on interest on MACT awards is:",
-  "o": [
-   "10%",
-   "20%",
-   "Not applicable",
-   "5%"
-  ],
-  "a": 2,
-  "e": "Correct answer: Not applicable. The presentation highlights that no TDS applies to interest on MACT awards from 01.04.2026.",
-  "d": "m"
- },
- {
-  "n": 40,
-  "topic": "Committee functions",
-  "t": "The Investment Committee: (I) recommends the Investment Policy and operational framework; (II) implements the Board-approved policy; (III) approves SOPs for investment operations; (IV) reports to the Board on portfolio performance, safety and soundness.",
-  "o": [
-   "All four",
-   "I, II and III",
-   "I, III and IV",
-   "II, III and IV"
-  ],
-  "a": 0,
-  "e": "Correct answer: All four. All four; any appointment or removal of a member needs Board approval.",
-  "d": "t"
- },
- {
-  "n": 41,
-  "topic": "Business continuity",
-  "t": "A business continuity plan (BCP) differs from a disaster recovery plan in that:",
-  "o": [
-   "They are the same plan under two different names",
-   "BCP covers how the whole business continues to operate during a disruption",
-   "DR covers the people while BCP covers the IT systems",
-   "BCP is only for the IT systems of the organisation"
-  ],
-  "a": 1,
-  "e": "DR is a component of BCP. A fire at the head office needs an alternate work site, staff communication and manual processes (BCP) as well as restored systems from the DR site (DR). Both are tested through drills and reviewed after incidents. Full answer: BCP covers how the whole business continues to operate during a disruption (people, premises, processes, communication), while DR specifically restores IT systems and data.",
-  "d": "m"
- },
- {
-  "n": 42,
-  "topic": "Credit rating agencies",
-  "t": "Which of the following is a SEBI-registered credit rating agency in India?",
-  "o": [
-   "CRISIL Ratings",
-   "The Reserve Bank of India",
-   "The Life Insurance Corporation",
-   "The Bombay Stock Exchange"
-  ],
-  "a": 0,
-  "e": "Seven agencies are registered with SEBI. Their ratings determine whether a debt instrument qualifies as approved (typically AA and above), deemed approved or other investment, and a downgrade must be reported in Form 2. Insurers must not rely on ratings alone but conduct their own credit assessment. Full answer: CRISIL Ratings, ICRA, CARE Ratings, India Ratings, Brickwork, Acuite and Infomerics.",
-  "d": "e"
- },
- {
-  "n": 43,
-  "topic": "Employee loans",
-  "t": "Loans to employees under Schedule IV: (I) only to full-time employees; (II) purposes include vehicle, computer, furniture, house, children's education, festival advance; (III) aggregate per employee not above Rs 1 crore linked to fixed remuneration; (IV) admissible for ASM.",
-  "o": [
-   "I, II and III",
-   "I, II and IV",
-   "II, III and IV",
-   "All four"
-  ],
-  "a": 0,
-  "e": "Correct answer: I, II and III. Such loans and advances are not admissible for the Available Solvency Margin.",
-  "d": "m"
- },
- {
-  "n": 44,
-  "topic": "SEZ",
-  "t": "A supply to a unit in a Special Economic Zone is treated as:",
-  "o": [
-   "Intra-State – CGST + SGST",
-   "Inter-State – IGST",
-   "Exempt",
-   "Non-taxable"
-  ],
-  "a": 1,
-  "e": "Correct answer: Inter-State – IGST (zero-rated). SEZs are treated as foreign territory; supplies to/from them are inter-State and zero-rated.",
-  "d": "m"
- },
- {
-  "n": 45,
-  "topic": "Internet – browser",
-  "t": "Software used to view web pages on the internet is called a:",
-  "o": [
-   "Compiler (such as GCC or Java compiler)",
-   "Browser (such as Chrome, Edge or Firefox)",
-   "Spreadsheet (such as Excel or Calc)",
-   "Router (such as Cisco or Netgear)"
-  ],
-  "a": 1,
-  "e": "A browser requests pages from web servers using HTTP/HTTPS and renders them. The padlock and \"https\" indicate an encrypted connection – customers should look for it before entering card or policy details on an insurer's portal.",
-  "d": "e"
- },
- {
-  "n": 46,
-  "topic": "IRDAI AFI Regulations 2024",
-  "t": "Under the IRDAI (Actuarial, Finance and Investment Functions of Insurers) Regulations, 2024, loans and advances by insurance companies are covered in:",
-  "o": [
-   "Schedule III",
-   "Schedule V",
-   "Schedule IV",
-   "Schedule II"
-  ],
-  "a": 2,
-  "e": "Schedule I is actuarial, II finance, III investment, IV loans and advances, and V inspection and supply of returns.",
-  "d": "e"
- },
- {
-  "n": 47,
-  "topic": "DBMS advantage",
-  "t": "An advantage of using a database management system over separate files is:",
-  "o": [
-   "Data isolation – each department keeps its own data",
-   "Controlling redundancy – the same data is not stored in many places",
-   "Data loss – the data is deleted after processing",
-   "Slower retrieval – the data takes longer to access"
-  ],
-  "a": 1,
-  "e": "When each department keeps its own customer file, addresses diverge and reports disagree. A DBMS centralises data, enforces integrity rules, controls access by user rights, supports backup and recovery, and allows ad hoc queries – the foundation of a single customer view. Full answer: Controlling redundancy – the same data is not stored in many places, reducing inconsistency.",
-  "d": "m"
- },
- {
-  "n": 48,
-  "topic": "Solvency Margin",
-  "t": "Reinsurers' balances, other than Indian reinsurers and foreign reinsurers with branches in India, are inadmissible if outstanding beyond:",
-  "o": [
-   "30 days",
-   "365 days",
-   "180 days",
-   "90 days"
-  ],
-  "a": 2,
-  "e": "Other reinsurers' balances are placed at zero after 180 days; Indian/FRB balances after 365 days. Concept: for solvency, IRDAI treats doubtful or illiquid assets as worthless so that the margin is measured prudently. The ageing limits to remember are: agents' balances and outstanding premium in India – 30 days; co-insurers' balances – 90 days; GST input credit – 120 days; balances with other reinsurers – 180 days; balances with Indian reinsurers and foreign reinsurer branches – 365 days. Deferred tax assets from accumulated losses, deferred expenses, furniture, fictitious assets, employee loans and the debit balance of the P&L appropriation account are wholly excluded, and 75% of other DTA is excluded.",
-  "d": "m"
- },
- {
-  "n": 49,
-  "topic": "Final Accounts and Segments",
-  "t": "The Revenue Account (Policyholders' Account) of a general insurer is prepared in:",
-  "o": [
-   "Form B-BS",
-   "Form A-RA",
-   "Form B-RA",
-   "Form B-PL"
-  ],
-  "a": 2,
-  "e": "Form B-RA is the Revenue Account, B-PL the Profit and Loss Account and B-BS the Balance Sheet. Concept: IRDAI prescribes the format of a general insurer's accounts: Form B-RA (Revenue Account, one for each of fire, marine and miscellaneous, showing policyholders' results), Form B-PL (Profit and Loss Account, the shareholders' account) and Form B-BS (Balance Sheet), with schedules for premium, claims, commission, expenses and investments, and segment-wise reporting (motor OD and TP, health, PA and travel, crop, workmen's compensation and so on). Comparative figures for the previous year and rounding to the nearest lakh are required by the general instructions.",
-  "d": "m"
- },
- {
-  "n": 50,
-  "topic": "Classification",
-  "t": "An investment that does not fulfil the eligibility for Approved or Deemed Approved status but is permitted within limits is classified as:",
-  "o": [
-   "Restricted investment",
-   "Other investment",
-   "Non-performing asset",
-   "Unapproved investment"
-  ],
-  "a": 1,
-  "e": "Three classes: approved, deemed approved (e.g. rated corporate bonds) and other investments (max 15% of investment assets).",
-  "d": "m"
- }
+{
+"n": 1,
+"topic": "Liquidity measures",
+"t": "The two basic measures of liquidity are:",
+"o": [
+"Current ratio and quick ratio",
+"Gross profit ratio and operating ratio",
+"Current ratio and average collection period",
+"Inventory turnover and current ratio"
+],
+"a": 0,
+"e": "Correct answer: Current ratio and quick ratio. Current ratio (CA/CL) and quick/acid-test ratio ((CA − inventory − prepaid)/CL).",
+"d": "e"
+},
+{
+"n": 2,
+"topic": "Data warehouse",
+"t": "A data warehouse in an insurance company should NOT be used for:",
+"o": [
+"Analysis of data across the business",
+"Day-to-day policy administration and transaction processing",
+"Mining of data for patterns and trends",
+"Reporting to the management on performance"
+],
+"a": 1,
+"e": "A warehouse is a copy of historical transaction data, organised for analysis and reporting, refreshed periodically. Running live operations on it would corrupt the analytical copy and slow both. Transaction processing belongs to the operational (OLTP) system; analysis belongs to the warehouse (OLAP).",
+"d": "t"
+},
+{
+"n": 3,
+"topic": "Premium Recognition and UPR",
+"t": "Net written premium of the Fire segment during the preceding twelve months is ₹400 crore. Under the percentage method the UPR for Fire is:",
+"o": [
+"₹100 crore",
+"₹400 crore",
+"₹300 crore",
+"₹200 crore"
+],
+"a": 3,
+"e": "Segments other than Marine Hull carry UPR at 50% of net written premium: 50% × 400 = ₹200 crore. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
+"d": "t"
+},
+{
+"n": 4,
+"topic": "Bank Reconciliation Statement",
+"t": "Cash book shows a favourable balance of ₹5,00,000. Cheques issued but not presented ₹1,20,000; cheques deposited but not yet credited ₹80,000; bank charges debited by bank not recorded in cash book ₹2,000. Balance as per pass book is:",
+"o": [
+"₹4,58,000",
+"₹5,38,000",
+"₹4,62,000",
+"₹5,42,000"
+],
+"a": 1,
+"e": "₹5,00,000 + ₹1,20,000 − ₹80,000 − ₹2,000 = ₹5,38,000. Concept: a bank reconciliation explains the difference between the cash book (the firm's record) and the pass book (the bank's record). Starting from the cash book balance: add cheques issued but not yet presented (the bank has not reduced the balance yet) and amounts the bank has credited that the firm has not recorded (interest, dividends, direct deposits); subtract cheques deposited but not yet collected and amounts the bank has debited that the firm has not recorded (bank charges, dishonoured cheques). For an overdraft the signs reverse. Reconciliation is a control against errors and fraud and is mandatory at every office.",
+"d": "t",
+"w": "Rule (bank reconciliation, from cash book to pass book): ADD cheques issued but not presented and credits by the bank not in cash book (interest, dividend, direct deposits); SUBTRACT cheques deposited but not collected and bank debits not in cash book (charges, dishonoured cheques). From pass book to cash book reverse the signs. For an overdraft, reverse again.\n| Item | Adjustment | ₹ |\n| Cash book balance | | 5,00,000 |\n| Cheques issued not presented | add | +1,20,000 |\n| Cheques deposited not credited | subtract | −80,000 |\n| Bank charges not recorded | subtract | −2,000 |\n| Pass book balance | | 5,38,000 |\nAnswer: ₹5,38,000 (option B)"
+},
+{
+"n": 5,
+"topic": "Solvency Margin",
+"t": "RSM 2 is determined as:",
+"o": [
+"30% of the higher of Gross Incurred Claims × Factor B and Net Incurred Claims",
+"20% of Gross Incurred Claims only, without any factor",
+"30% of Net Incurred Claims only, without any factor",
+"20% of the higher of Gross Incurred Claims × Factor B and Net Incurred Claims"
+],
+"a": 0,
+"e": "RSM 2 (claims basis) is 30% of the higher of gross incurred claims multiplied by Factor B and net incurred claims.",
+"d": "e"
+},
+{
+"n": 6,
+"topic": "GST ITC",
+"t": "Consider the following statements:\n(I) GST removes the cascading effect of taxes.\n(II) Credit of GST paid on inputs is available to the assessee.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 2,
+"e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; input tax credit is the mechanism that removes cascading. In short: \"GST removes the cascading effect of taxes.\" – true; \"Credit of GST paid on inputs is available to the assessee.\" – true.",
+"d": "m"
+},
+{
+"n": 7,
+"topic": "Taxation",
+"t": "Deduction for life insurance premium under Section 80C of the Income Tax Act is available up to an overall limit of:",
+"o": [
+"₹1 lakh",
+"₹1.5 lakh",
+"₹2 lakh",
+"₹2.5 lakh"
+],
+"a": 1,
+"e": "★ Core fact (asked across III papers). ₹1,50,000 aggregate for all 80C items; premium qualifies only up to 10% of the sum assured for policies issued after 1 April 2012.",
+"d": "e"
+},
+{
+"n": 8,
+"topic": "Claims and Reserves",
+"t": "A reported motor TP claim initially reserved at ₹5 lakh is likely to settle at ₹8 lakh based on court trends. The expected ₹3 lakh development belongs to:",
+"o": [
+"IBNER reserves",
+"IBNR reserves",
+"Premium Deficiency Reserve",
+"Unearned Premium Reserve"
+],
+"a": 0,
+"e": "IBNER reflects expected changes in estimates of claims already reported. Concept: IBNR (incurred but not reported) provides for accidents that have happened but have not yet been intimated – including claims in transit between branch and system – while IBNER (incurred but not enough reported) provides for expected development in the estimates of claims already on the books. Both are estimated statistically by the Appointed Actuary from past reporting and settlement patterns, and are part of outstanding claims for every incurred-claims and solvency computation.",
+"d": "m"
+},
+{
+"n": 9,
+"topic": "Financial sector",
+"t": "Exposure to financial and insurance activities (Section K of NIC 2008) may go up to:",
+"o": [
+"15%",
+"20%",
+"25%",
+"30%"
+],
+"a": 3,
+"e": "Correct answer: 30%. 30% for all insurers, against 15% for any other industrial sector; infrastructure is outside the sector cap.",
+"d": "m"
+},
+{
+"n": 10,
+"topic": "Returns periodicity",
+"t": "Investment returns in Annexure INV-III (Forms 1 to 7) are filed:",
+"o": [
+"Monthly within 15 days",
+"Quarterly within 45 days",
+"Half-yearly within 60 days",
+"Annually within 90 days"
+],
+"a": 1,
+"e": "Correct answer: Quarterly within 45 days. All forms are quarterly, within 45 days; the principal officer for filing is the CEO.",
+"d": "m"
+},
+{
+"n": 11,
+"topic": "IFRS and Ind AS",
+"t": "MCA made adoption of Ind AS mandatory for all listed companies and certain others from which financial year?",
+"o": [
+"FY 2017-18",
+"FY 2016-17",
+"FY 2018-19",
+"FY 2015-16"
+],
+"a": 1,
+"e": "In 2015 the MCA mandated Ind AS for listed companies and a few others with effect from FY 2016-17. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts.",
+"d": "m"
+},
+{
+"n": 12,
+"topic": "Investment Valuation",
+"t": "Real estate carried at ₹100 crore is revalued downward to ₹90 crore. The ₹10 crore reduction is:",
+"o": [
+"Debited to the Revaluation Reserve under equity",
+"Debited to the Fair Value Change Account under equity",
+"Ignored until the property is actually sold",
+"Charged to the Profit and Loss Account as a loss"
+],
+"a": 0,
+"e": "Gains and losses from changes in the carrying amount of real estate are taken to equity under the Revaluation Reserve.",
+"d": "e"
+},
+{
+"n": 13,
+"topic": "MS Excel – filter",
+"t": "To activate AutoFilter on a data range in Excel, the shortcut is:",
+"o": [
+"Ctrl+Shift+L",
+"Ctrl+H",
+"Ctrl+K",
+"Ctrl+;"
+],
+"a": 0,
+"e": "Filters let you show only rows meeting criteria – claims above ₹1 lakh, policies expiring next month. Ctrl+H is Find and Replace, Ctrl+K inserts a hyperlink, Ctrl+; inserts today's date and Ctrl+Shift+: the current time.",
+"d": "t"
+},
+{
+"n": 14,
+"topic": "Solvency Margin",
+"t": "Unutilised GST input credit has been outstanding for 150 days. For solvency computation it is:",
+"o": [
+"Admissible, as the limit is 365 days",
+"Valued at zero, as the limit is 120 days",
+"Admissible, as the limit is 180 days",
+"Admissible at 75 percent"
+],
+"a": 1,
+"e": "GST unutilised credit outstanding for more than 120 days is placed at zero value. Concept: for solvency, IRDAI treats doubtful or illiquid assets as worthless so that the margin is measured prudently. The ageing limits to remember are: agents' balances and outstanding premium in India – 30 days; co-insurers' balances – 90 days; GST input credit – 120 days; balances with other reinsurers – 180 days; balances with Indian reinsurers and foreign reinsurer branches – 365 days. Deferred tax assets from accumulated losses, deferred expenses, furniture, fictitious assets, employee loans and the debit balance of the P&L appropriation account are wholly excluded, and 75% of other DTA is excluded.",
+"d": "m"
+},
+{
+"n": 15,
+"topic": "TDS on investment income",
+"t": "Income tax deducted at source on interest, dividend and rent receivable on investments is shown under:",
+"o": [
+"Current liabilities",
+"Advance taxes paid",
+"Investment income (net)",
+"Provisions"
+],
+"a": 1,
+"e": "Correct answer: Advance taxes paid. Income is recognised gross and the TDS is shown under 'advance taxes paid'.",
+"d": "m"
+},
+{
+"n": 16,
+"topic": "Books of account",
+"t": "Which is NOT included in 'books of account' under s.2(13) of the Companies Act 2013?",
+"o": [
+"Sums received and expended",
+"Sales and purchases of goods and services",
+"Assets and liabilities",
+"Minutes of Board meetings"
+],
+"a": 3,
+"e": "Books of account cover receipts/expenditure, sales/purchases, assets/liabilities and prescribed cost items (s.148); minutes are statutory registers, not books of account.",
+"d": "t"
+},
+{
+"n": 17,
+"topic": "MS Excel – edit cell",
+"t": "To edit the contents of the active cell in Excel without retyping, press:",
+"o": [
+"F1",
+"F2",
+"F5",
+"F7"
+],
+"a": 1,
+"e": "F2 enters edit mode with the cursor at the end of the cell's contents; Enter confirms and Esc cancels. F5 opens Go To, F7 spelling, F4 toggles absolute references ($A$1) while editing a formula – a key skill when copying formulas.",
+"d": "e"
+},
+{
+"n": 18,
+"topic": "Housing sector company",
+"t": "A \"housing sector company\" for the purpose of the investment pattern is a company engaged in:",
+"o": [
+"Hotel business and hospitality services",
+"Housing finance or housing-related activities",
+"Information technology and software services",
+"Mining and extraction of minerals"
+],
+"a": 1,
+"e": "Housing finance is a long-duration asset class that matches insurers' long-term liabilities and serves a social purpose, which is why it is bracketed with infrastructure for the minimum-investment requirement. Full answer: Housing finance or housing-related activities (such as HUDCO, NHB and housing finance companies).",
+"d": "e"
+},
+{
+"n": 19,
+"topic": "Premium Definitions",
+"t": "'Net Retained Premium' is another name for:",
+"o": [
+"Net Written Premium",
+"Net Earned Premium",
+"Gross Direct Premium",
+"Gross Written Premium"
+],
+"a": 0,
+"e": "Net premium, net written premium and net retained premium are the same measure: GWP less reinsurance ceded. Concept: the premium chain runs Gross Direct Premium (excluding GST) + reinsurance accepted = Gross Written Premium; GWP − reinsurance ceded = Net Written Premium (also called net retained premium). The retention ratio (NWP/GWP) shows how much risk the insurer keeps for its own account – low retention means heavy dependence on reinsurers.",
+"d": "e"
+},
+{
+"n": 20,
+"topic": "Supplement: Insurance Act and IRDAI Rules",
+"t": "In the IRDAI format of insurer financial statements, Schedule 2 to the Revenue Account presents:",
+"o": [
+"Commission",
+"Operating expenses related to insurance business",
+"Premium earned (net)",
+"Claims incurred (net)"
+],
+"a": 3,
+"e": "Schedule 1 is premium earned, Schedule 2 claims incurred, Schedule 3 commission and Schedule 4 operating expenses.",
+"d": "e"
+},
+{
+"n": 21,
+"topic": "Principles",
+"t": "Non-disclosure of a material fact by the proposer makes the contract:",
+"o": [
+"Void ab initio without any option to the insurer",
+"Voidable at the option of the insurer",
+"Illegal and unenforceable by either party",
+"Automatically continued on revised terms with loading"
+],
+"a": 1,
+"e": "★ Core fact (asked across III papers). Breach of utmost good faith renders the contract voidable, not void; the insurer may elect to avoid it (subject to Section 45 for life).",
+"d": "e"
+},
+{
+"n": 22,
+"topic": "Taxation",
+"t": "Deduction for health insurance premium under Section 80D for an individual below 60 years (self and family) is up to:",
+"o": [
+"₹15,000",
+"₹25,000",
+"₹50,000",
+"₹75,000"
+],
+"a": 1,
+"e": "★ Core fact (asked across III papers). ₹25,000; ₹50,000 where the insured is a senior citizen; an additional ₹25,000/₹50,000 for parents.",
+"d": "e"
+},
+{
+"n": 23,
+"topic": "Classification – three categories",
+"t": "Under the IRDAI investment regulations, an insurer's investments are classified as:",
+"o": [
+"Short-term and long-term",
+"Approved investments",
+"Domestic and foreign",
+"Safe and risky"
+],
+"a": 1,
+"e": "\"Approved\" investments are those specifically recognised (government securities, qualifying equity and debt); \"deemed approved\" are instruments treated as approved when they satisfy prescribed rating and other conditions; \"other investments\" are everything else permitted within limits. The classification drives the pattern-of-investment percentages. Full answer: Approved investments, deemed approved investments (meeting specified conditions) and other investments.",
+"d": "m"
+},
+{
+"n": 24,
+"topic": "Preparation of Financial Statements",
+"t": "For all items in the Balance Sheet, Revenue Account and Profit and Loss Account, insurers must show:",
+"o": [
+"Budgeted amounts for the next financial year",
+"Corresponding amounts for the immediately preceding financial year",
+"Only the current year figures without comparison",
+"Five-year averages of the amounts"
+],
+"a": 1,
+"e": "The general instructions require comparative figures for the immediately preceding financial year. Concept: IRDAI prescribes the format of a general insurer's accounts: Form B-RA (Revenue Account, one for each of fire, marine and miscellaneous, showing policyholders' results), Form B-PL (Profit and Loss Account, the shareholders' account) and Form B-BS (Balance Sheet), with schedules for premium, claims, commission, expenses and investments, and segment-wise reporting (motor OD and TP, health, PA and travel, crop, workmen's compensation and so on). Comparative figures for the previous year and rounding to the nearest lakh are required by the general instructions.",
+"d": "m"
+},
+{
+"n": 25,
+"topic": "Accounting Standards",
+"t": "Financial reporting for interim periods is covered by:",
+"o": [
+"AS 26",
+"AS 24",
+"AS 25",
+"AS 17"
+],
+"a": 2,
+"e": "AS 25 is Financial Reporting for Interim Reporting Periods. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts.",
+"d": "m"
+},
+{
+"n": 26,
+"topic": "Topology",
+"t": "In an office network every workstation is cabled to a central switch and all data passes through it. The topology is:",
+"o": [
+"Bus",
+"Ring",
+"Star",
+"Mesh"
+],
+"a": 2,
+"e": "Star – point-to-point to a hub/switch; bus – single backbone; ring – closed loop with token; mesh – every node to every other.",
+"d": "m"
+},
+{
+"n": 27,
+"topic": "Solvency ratio numeric",
+"t": "ASM Rs 900 crore; RSM Rs 500 crore. Solvency ratio and status:",
+"o": [
+"180% – above the control level",
+"1.8 – below control level",
+"56% – below",
+"150% – at control level"
+],
+"a": 0,
+"e": "Correct answer: 180% – above the control level. 900 ÷ 500 = 1.80 = 180%, above the 150% control level.",
+"d": "m",
+"w": "Rule: RSM 1 = 20% × higher of (gross premium × Factor A, net premium); RSM 2 = 30% × higher of (gross incurred claims × Factor B, net incurred claims); RSM = higher of RSM 1 and RSM 2; control level: ASM ≥ 150% of RSM.\n| Working | Result |\n| 900 ÷ 500 | 1.80 = 180% > 150% |\nAnswer: 180% – above the control level (option A)"
+},
+{
+"n": 28,
+"topic": "Network types",
+"t": "Match: (A) LAN (B) MAN (C) WAN (D) Internet — (1) Global network of networks on TCP/IP (2) City or campus, links LANs over fibre (3) Limited area, high speed, no leased lines (4) Across regional or national boundaries",
+"o": [
+"A-3, B-2, C-4, D-1",
+"A-2, B-3, C-4, D-1",
+"A-3, B-4, C-2, D-1",
+"A-3, B-2, C-1, D-4"
+],
+"a": 0,
+"e": "Correct answer: A-3, B-2, C-4, D-1. As described in the IT material.",
+"d": "e"
+},
+{
+"n": 29,
+"topic": "FD cap",
+"t": "Consider the following statements:\n(I) An insurer may keep 25% of its investment assets in bank fixed deposits.\n(II) Fixed and certificate deposits of scheduled banks are capped at 15% of investment assets.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 1,
+"e": "The assertion is wrong; the reason states the correct legal position. A false, R true. In short: \"An insurer may keep 25% of its investment assets in bank fixed deposits.\" – false; \"Fixed and certificate deposits of scheduled banks are capped at 15% of investment assets.\" – true.",
+"d": "m"
+},
+{
+"n": 30,
+"topic": "Final Accounts and Segments",
+"t": "An insurer's gross direct premium is ₹2,000 crore, of which Marine Cargo contributes ₹230 crore. Is a separate segment schedule required for Marine Cargo?",
+"o": [
+"No, because only the listed segments need separate schedules",
+"No, because the threshold is 15%",
+"Yes, because it contributes 11.5%, more than 10% of gross direct premium",
+"Yes, because every segment above ₹100 crore is shown separately"
+],
+"a": 2,
+"e": "Any other sub-segment contributing more than 10% of total gross direct premium must be shown separately; 230/2,000 = 11.5%.",
+"d": "m",
+"w": "Rule: Any sub-segment contributing more than 10% of total gross direct premium needs a separate schedule.\n| Working | Result |\n| 230 ÷ 2,000 | 11.5% > 10% → separate schedule |\nAnswer: Yes, 11.5% (option C)"
+},
+{
+"n": 31,
+"topic": "Net retention numeric",
+"t": "Gross direct premium Rs 5,000 crore; RI accepted Rs 500 crore; RI ceded Rs 1,650 crore. Net retention ratio:",
+"o": [
+"67%",
+"70%",
+"77%",
+"60%"
+],
+"a": 1,
+"e": "Correct answer: 70%. Net premium = 5,500 − 1,650 = 3,850; ÷ (5,000 + 500) = 70%.",
+"d": "m",
+"w": "Formula (premium chain): Gross Direct Premium (excl. GST) + reinsurance accepted = Gross Written Premium; GWP − reinsurance ceded = Net Written Premium; retention ratio = NWP ÷ GWP.\n| Step | Working | Result |\n| GWP | 5,000 + 500 | ₹5,500 crore |\n| NWP | 5,500 − 1,650 | ₹3,850 crore |\n| Retention ratio | 3,850 ÷ 5,500 | 70% |\nAnswer: 70% (option B)"
+},
+{
+"n": 32,
+"topic": "Insurance Act – 2025 amendment",
+"t": "Which sections of the Insurance Act were omitted by the Insurance Laws (Amendment) Act 2025?",
+"o": [
+"Sections 27 and 27E",
+"Sections 27A",
+"Sections 28 and 29",
+"Sections 30 and 31"
+],
+"a": 1,
+"e": "The detailed investment prescriptions in sections 27A–27D were removed so that the pattern of investment is now entirely set by IRDAI regulations under a simplified section 27, which also expressly permits investment in eligible private limited companies. Section 27E – the ban on investing policyholders' funds outside India – and section 28 (returns) were retained. Full answer: Sections 27A, 27B, 27C and 27D.",
+"d": "m"
+},
+{
+"n": 33,
+"topic": "Companies Act 2013",
+"t": "Corporate Social Responsibility (CSR) is governed by which section of the Companies Act, 2013?",
+"o": [
+"Section 135",
+"Section 138",
+"Section 149",
+"Section 177"
+],
+"a": 0,
+"e": "Section 135 of the Companies Act, 2013 deals with CSR; 138 is internal audit, 149 Board of Directors and 177 Audit Committee.",
+"d": "e"
+},
+{
+"n": 34,
+"topic": "E-mail – Bcc",
+"t": "If you put a person's address in the Bcc field of an e-mail:",
+"o": [
+"The person will not receive the mail at all",
+"The person will receive the mail but not the attachment",
+"The person will not know about the other recipients",
+"The other recipients will not know that this person received the mail"
+],
+"a": 3,
+"e": "\"Blind carbon copy\" hides the Bcc recipient from everyone else; the Bcc recipient sees the To and Cc recipients but not other Bcc addresses. It is used for bulk mail to customers so that their addresses are not exposed to each other – a privacy practice insurers should follow.",
+"d": "m"
+},
+{
+"n": 35,
+"topic": "Solvency Margin",
+"t": "Match the solvency ageing limit: the 120-day limit applies to:",
+"o": [
+"Agents' balances",
+"Co-insurers' balances",
+"Foreign reinsurers without branches in India",
+"GST unutilised credit"
+],
+"a": 3,
+"e": "GST unutilised credit is placed at zero beyond 120 days. Concept: for solvency, IRDAI treats doubtful or illiquid assets as worthless so that the margin is measured prudently. The ageing limits to remember are: agents' balances and outstanding premium in India – 30 days; co-insurers' balances – 90 days; GST input credit – 120 days; balances with other reinsurers – 180 days; balances with Indian reinsurers and foreign reinsurer branches – 365 days. Deferred tax assets from accumulated losses, deferred expenses, furniture, fictitious assets, employee loans and the debit balance of the P&L appropriation account are wholly excluded, and 75% of other DTA is excluded.",
+"d": "m"
+},
+{
+"n": 36,
+"topic": "Expenses of Management",
+"t": "Allowable expenses of management computed under the regulations are ₹1,500 crore. The additional allowance for Insurtech and Insurance Awareness expenses is:",
+"o": [
+"₹225 crore",
+"₹150 crore",
+"₹50 crore",
+"₹75 crore"
+],
+"a": 3,
+"e": "5% of the allowable expenses is additionally permitted: 5% × 1,500 = ₹75 crore. Concept: IRDAI caps the expenses of management of a general insurer at 30% of gross premium written in India, with additional allowances of 15% of the incremental premium from rural business and from PMFBY/government schemes, and a further 5% of allowable expenses for Insurtech and insurance awareness spending. The limit keeps acquisition and administration costs from eroding policyholders' funds; excess expenses must be borne by shareholders and reported to the regulator.",
+"d": "m"
+},
+{
+"n": 37,
+"topic": "AS numbers",
+"t": "Match: (A) AS 3 (B) AS 13 (C) AS 17 (D) AS 29 — (1) Segment reporting (2) Cash flow statements (3) Provisions, contingent liabilities and contingent assets (4) Accounting for investments",
+"o": [
+"A-2, B-4, C-1, D-3",
+"A-4, B-2, C-1, D-3",
+"A-2, B-1, C-4, D-3",
+"A-2, B-4, C-3, D-1"
+],
+"a": 0,
+"e": "Correct answer: A-2, B-4, C-1, D-3. AS 3 cash flow; AS 13 investments; AS 17 segment reporting; AS 29 provisions and contingencies.",
+"d": "m"
+},
+{
+"n": 38,
+"topic": "Expenses of Management",
+"t": "Rural sector premium was ₹400 crore in the previous year and ₹600 crore in the current year. The additional allowable expenses of management on this account are:",
+"o": [
+"₹15 crore",
+"₹90 crore",
+"₹30 crore",
+"₹60 crore"
+],
+"a": 2,
+"e": "15% of the incremental rural premium: 15% × (600 − 400) = ₹30 crore. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
+"d": "t",
+"w": "Rule: Additional EoM allowance = 15% of the incremental rural-sector premium.\n| Working | ₹ crore |\n| 15% × (600 − 400) | 30 |\nAnswer: ₹30 crore (option C)"
+},
+{
+"n": 39,
+"topic": "MACT TDS",
+"t": "From 1 April 2026, TDS on interest on MACT awards is:",
+"o": [
+"10%",
+"20%",
+"Not applicable",
+"5%"
+],
+"a": 2,
+"e": "Correct answer: Not applicable. The presentation highlights that no TDS applies to interest on MACT awards from 01.04.2026.",
+"d": "m"
+},
+{
+"n": 40,
+"topic": "Committee functions",
+"t": "The Investment Committee: (I) recommends the Investment Policy and operational framework; (II) implements the Board-approved policy; (III) approves SOPs for investment operations; (IV) reports to the Board on portfolio performance, safety and soundness.",
+"o": [
+"All four",
+"I, II and III",
+"I, III and IV",
+"II, III and IV"
+],
+"a": 0,
+"e": "Correct answer: All four. All four; any appointment or removal of a member needs Board approval.",
+"d": "t"
+},
+{
+"n": 41,
+"topic": "Business continuity",
+"t": "A business continuity plan (BCP) differs from a disaster recovery plan in that:",
+"o": [
+"They are the same plan under two different names",
+"BCP covers how the whole business continues to operate during a disruption",
+"DR covers the people while BCP covers the IT systems",
+"BCP is only for the IT systems of the organisation"
+],
+"a": 1,
+"e": "DR is a component of BCP. A fire at the head office needs an alternate work site, staff communication and manual processes (BCP) as well as restored systems from the DR site (DR). Both are tested through drills and reviewed after incidents. Full answer: BCP covers how the whole business continues to operate during a disruption (people, premises, processes, communication), while DR specifically restores IT systems and data.",
+"d": "m"
+},
+{
+"n": 42,
+"topic": "Credit rating agencies",
+"t": "Which of the following is a SEBI-registered credit rating agency in India?",
+"o": [
+"CRISIL Ratings",
+"The Reserve Bank of India",
+"The Life Insurance Corporation",
+"The Bombay Stock Exchange"
+],
+"a": 0,
+"e": "Seven agencies are registered with SEBI. Their ratings determine whether a debt instrument qualifies as approved (typically AA and above), deemed approved or other investment, and a downgrade must be reported in Form 2. Insurers must not rely on ratings alone but conduct their own credit assessment. Full answer: CRISIL Ratings, ICRA, CARE Ratings, India Ratings, Brickwork, Acuite and Infomerics.",
+"d": "e"
+},
+{
+"n": 43,
+"topic": "Employee loans",
+"t": "Loans to employees under Schedule IV: (I) only to full-time employees; (II) purposes include vehicle, computer, furniture, house, children's education, festival advance; (III) aggregate per employee not above Rs 1 crore linked to fixed remuneration; (IV) admissible for ASM.",
+"o": [
+"I, II and III",
+"I, II and IV",
+"II, III and IV",
+"All four"
+],
+"a": 0,
+"e": "Correct answer: I, II and III. Such loans and advances are not admissible for the Available Solvency Margin.",
+"d": "m"
+},
+{
+"n": 44,
+"topic": "SEZ",
+"t": "A supply to a unit in a Special Economic Zone is treated as:",
+"o": [
+"Intra-State – CGST + SGST",
+"Inter-State – IGST",
+"Exempt",
+"Non-taxable"
+],
+"a": 1,
+"e": "Correct answer: Inter-State – IGST (zero-rated). SEZs are treated as foreign territory; supplies to/from them are inter-State and zero-rated.",
+"d": "m"
+},
+{
+"n": 45,
+"topic": "Internet – browser",
+"t": "Software used to view web pages on the internet is called a:",
+"o": [
+"Compiler (such as GCC or Java compiler)",
+"Browser (such as Chrome, Edge or Firefox)",
+"Spreadsheet (such as Excel or Calc)",
+"Router (such as Cisco or Netgear)"
+],
+"a": 1,
+"e": "A browser requests pages from web servers using HTTP/HTTPS and renders them. The padlock and \"https\" indicate an encrypted connection – customers should look for it before entering card or policy details on an insurer's portal.",
+"d": "e"
+},
+{
+"n": 46,
+"topic": "IRDAI AFI Regulations 2024",
+"t": "Under the IRDAI (Actuarial, Finance and Investment Functions of Insurers) Regulations, 2024, loans and advances by insurance companies are covered in:",
+"o": [
+"Schedule III",
+"Schedule V",
+"Schedule IV",
+"Schedule II"
+],
+"a": 2,
+"e": "Schedule I is actuarial, II finance, III investment, IV loans and advances, and V inspection and supply of returns.",
+"d": "e"
+},
+{
+"n": 47,
+"topic": "DBMS advantage",
+"t": "An advantage of using a database management system over separate files is:",
+"o": [
+"Data isolation – each department keeps its own data",
+"Controlling redundancy – the same data is not stored in many places",
+"Data loss – the data is deleted after processing",
+"Slower retrieval – the data takes longer to access"
+],
+"a": 1,
+"e": "When each department keeps its own customer file, addresses diverge and reports disagree. A DBMS centralises data, enforces integrity rules, controls access by user rights, supports backup and recovery, and allows ad hoc queries – the foundation of a single customer view. Full answer: Controlling redundancy – the same data is not stored in many places, reducing inconsistency.",
+"d": "m"
+},
+{
+"n": 48,
+"topic": "Solvency Margin",
+"t": "Reinsurers' balances, other than Indian reinsurers and foreign reinsurers with branches in India, are inadmissible if outstanding beyond:",
+"o": [
+"30 days",
+"365 days",
+"180 days",
+"90 days"
+],
+"a": 2,
+"e": "Other reinsurers' balances are placed at zero after 180 days; Indian/FRB balances after 365 days. Concept: for solvency, IRDAI treats doubtful or illiquid assets as worthless so that the margin is measured prudently. The ageing limits to remember are: agents' balances and outstanding premium in India – 30 days; co-insurers' balances – 90 days; GST input credit – 120 days; balances with other reinsurers – 180 days; balances with Indian reinsurers and foreign reinsurer branches – 365 days. Deferred tax assets from accumulated losses, deferred expenses, furniture, fictitious assets, employee loans and the debit balance of the P&L appropriation account are wholly excluded, and 75% of other DTA is excluded.",
+"d": "m"
+},
+{
+"n": 49,
+"topic": "Final Accounts and Segments",
+"t": "The Revenue Account (Policyholders' Account) of a general insurer is prepared in:",
+"o": [
+"Form B-BS",
+"Form A-RA",
+"Form B-RA",
+"Form B-PL"
+],
+"a": 2,
+"e": "Form B-RA is the Revenue Account, B-PL the Profit and Loss Account and B-BS the Balance Sheet. Concept: IRDAI prescribes the format of a general insurer's accounts: Form B-RA (Revenue Account, one for each of fire, marine and miscellaneous, showing policyholders' results), Form B-PL (Profit and Loss Account, the shareholders' account) and Form B-BS (Balance Sheet), with schedules for premium, claims, commission, expenses and investments, and segment-wise reporting (motor OD and TP, health, PA and travel, crop, workmen's compensation and so on). Comparative figures for the previous year and rounding to the nearest lakh are required by the general instructions.",
+"d": "m"
+},
+{
+"n": 50,
+"topic": "Classification",
+"t": "An investment that does not fulfil the eligibility for Approved or Deemed Approved status but is permitted within limits is classified as:",
+"o": [
+"Restricted investment",
+"Other investment",
+"Non-performing asset",
+"Unapproved investment"
+],
+"a": 1,
+"e": "Three classes: approved, deemed approved (e.g. rated corporate bonds) and other investments (max 15% of investment assets).",
+"d": "m"
+}
 ]

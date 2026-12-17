@@ -1,702 +1,709 @@
 [
- {
-  "n": 1,
-  "topic": "Advance loss of profit",
-  "t": "An ALOP policy is issued on a hydro-electric project (a specialised risk) whose erection period is 24 months. The time excess under the deductibles circular is",
-  "o": [
-   "42 days",
-   "45 days",
-   "75 days",
-   "57 days"
-  ],
-  "a": 3,
-  "e": "Specialised risks: 45 days for the first year plus 1 day for each erection month beyond 12, not exceeding 75 days: 45 + 12 = 57 days. (Ordinary projects: 30 days + 1 day per month, maximum 60.)",
-  "d": "t"
- },
- {
-  "n": 2,
-  "topic": "Perils",
-  "t": "Consider the following statements:\n(I) Loss of stocks by theft during the confusion after a fire is payable under SFSP.\n(II) The SFSP policy excludes loss by theft during or after an insured peril.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 1,
-  "e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true (Laghu/Sookshma give theft cover within 7 days). In short: \"Loss of stocks by theft during the confusion after a fire is payable under SFSP.\" – false; \"The SFSP policy excludes loss by theft during or after an insured peril.\" – true.",
-  "d": "m"
- },
- {
-  "n": 3,
-  "topic": "Reinsurance",
-  "t": "Underwriters keep the risk excess of loss cover (single large loss) and the catastrophe cover (event losses) distinct by means of the",
-  "o": [
-   "Two-risk warranty",
-   "Hours clause",
-   "Event limit clause",
-   "Single-risk warranty"
-  ],
-  "a": 0,
-  "e": "The two-risk warranty requires that at least two risks be involved before the CAT cover responds, keeping it separate from the per-risk XoL.",
-  "d": "m"
- },
- {
-  "n": 4,
-  "topic": "Declaration policy",
-  "t": "Under a declaration policy, the reinstatement premium collected after a claim is",
-  "o": [
-   "Distinct from and not taken into account in the final adjustment of premium",
-   "Adjusted against the next monthly declaration of stocks",
-   "Added to the declarations for computing the refund",
-   "Refunded to the insured at the end of the policy year"
-  ],
-  "a": 0,
-  "e": "Declaration Clause condition 5: extra premium on the loss amount pro-rata to expiry is not taken into account in the final adjustment; the notes also state RI premium is not considered for declaration refund.",
-  "d": "m"
- },
- {
-  "n": 5,
-  "topic": "CAR vs EAR",
-  "t": "An EAR policy ends on",
-  "o": [
-   "The date of expiry or the date of commercial production",
-   "The end of the defects liability period of the contract",
-   "The date of final payment to the erection contractor",
-   "The date of handing over of the plant to the principal"
-  ],
-  "a": 0,
-  "e": "An EAR policy's cover runs through erection and testing and ends at the earlier of the expiry date or the date of commercial production – the moment the plant starts normal operation, when operational covers (MB, fire) take over. A CAR policy ends at expiry or handing over of the works to the principal. The difference reflects what the two policies insure: machinery versus civil works. Full answer: The date of expiry or the date of commercial production, whichever is earlier.",
-  "d": "e"
- },
- {
-  "n": 6,
-  "topic": "Fire extinguishing appliances",
-  "t": "Carbon dioxide extinguishers are chiefly suited for fires involving",
-  "o": [
-   "Thatched roofs and hay stacks",
-   "Ordinary combustibles such as wood and paper",
-   "Metals such as magnesium",
-   "Electrical equipment and flammable liquids"
-  ],
-  "a": 3,
-  "e": "CO2 and dry chemical extinguishers are used on electrical and flammable-liquid fires; foam is for oil/gasoline type liquids; water/sprinklers for ordinary combustibles.",
-  "d": "e"
- },
- {
-  "n": 7,
-  "topic": "Claims",
-  "t": "Ex-gratia settlements of fire claims are approved by",
-  "o": [
-   "The Board of Directors",
-   "The claim settling authority",
-   "The Regional claims committee",
-   "The surveyor"
-  ],
-  "a": 0,
-  "e": "As per the question bank, ex-gratia payments (outside policy terms) are made with the approval of the Board of Directors.",
-  "d": "e"
- },
- {
-  "n": 8,
-  "topic": "Excess",
-  "t": "Under EAR/SCE, the excess is applied on the net claim amount after adjusting",
-  "o": [
-   "Under-insurance and third-party recovery only",
-   "Depreciation, salvage and under-insurance",
-   "Depreciation only, before any other adjustment",
-   "Salvage only, before any other adjustment"
-  ],
-  "a": 1,
-  "e": "Excess is deducted last, after depreciation, salvage and under-insurance have been applied to the assessed loss.",
-  "d": "e"
- },
- {
-  "n": 9,
-  "topic": "Insurable interest",
-  "t": "A director takes out a fire policy in his own name on a building owned by the company of which he is a director. On a fire loss the claim is",
-  "o": [
-   "Payable in full",
-   "Payable to the company on the director's request",
-   "Not payable",
-   "Payable in proportion to his shareholding"
-  ],
-  "a": 2,
-  "e": "A company is a separate legal entity; a director or shareholder has no insurable interest in its assets, so the policy is void for want of insurable interest. Full answer: Not payable, as the director has no insurable interest in the company's property.",
-  "d": "m"
- },
- {
-  "n": 10,
-  "topic": "Declaration policy",
-  "t": "If the same policy were a floater declaration policy with the computed refund of Rs 17,400 on a premium of Rs 60,500, the refund actually payable is:",
-  "o": [
-   "Rs 17,400",
-   "Rs 12,100",
-   "Rs 30,250",
-   "Nil"
-  ],
-  "a": 1,
-  "e": "Correct answer: Rs 12,100. Floater declaration refund is capped at 20% of the premium: 60,500 × 20% = Rs 12,100.",
-  "d": "m"
- },
- {
-  "n": 11,
-  "topic": "IRDAI – regulator",
-  "t": "The permitted limit of foreign direct investment in an Indian insurance company is currently:",
-  "o": [
-   "26%",
-   "49%",
-   "74%",
-   "100%"
-  ],
-  "a": 3,
-  "e": "★ Core fact. The limit was 26% (2000), 49% (2015), 74% (Insurance (Amendment) Act 2021) and is now 100% under the Insurance Laws (Amendment) Act 2025 ('Sabka Bima Sabki Raksha'), subject to prescribed conditions. Intermediaries were allowed 100% earlier. Expect questions that test whether you know the latest step.",
-  "d": "m"
- },
- {
-  "n": 12,
-  "topic": "Policyholder protection",
-  "t": "An Insurance Ombudsman can entertain a complaint where the value of the claim, including expenses, does not exceed:",
-  "o": [
-   "₹20 lakh",
-   "₹30 lakh",
-   "₹50 lakh",
-   "₹1 crore"
-  ],
-  "a": 2,
-  "e": "★ Core fact (asked across III papers). The limit was raised to ₹50 lakh by the amended Insurance Ombudsman Rules.",
-  "d": "m"
- },
- {
-  "n": 13,
-  "topic": "Engineering statutes",
-  "t": "Which of the following Acts is specifically relevant to insurance of mining machinery?",
-  "o": [
-   "The Indian Stamp Act, 1899",
-   "The Insurance Rules, 1939",
-   "The IRDA Act, 1999",
-   "The Indian Mines Act, 1952"
-  ],
-  "a": 3,
-  "e": "Engineering underwriters work with the statutes that govern the plant they insure: the Factories Act 1948 (safety of plant and workers), the Indian Boilers Act 1923 (inspection and certification of boilers, relevant to Boiler and Pressure Plant insurance) and the Mines Act 1952 (safety in mines, relevant to mining machinery and CPM insurance). Compliance with these affects both acceptance and claims.",
-  "d": "m"
- },
- {
-  "n": 14,
-  "topic": "Add-on covers",
-  "t": "Leakage and Contamination cover under AIFT applies to",
-  "o": [
-   "Oils and chemicals in land tanks only",
-   "Any liquid stock stored in drums and barrels",
-   "Molten metal in furnaces and ladles",
-   "Foodgrains and sugar stored in silos"
-  ],
-  "a": 0,
-  "e": "The extension applies to oils and chemicals only; each claim carries an excess of 1% per tank with a minimum of ₹60,000, and rates are ₹5‰/₹6‰ (leakage) or ₹10‰/₹12‰ (leakage and contamination).",
-  "d": "m"
- },
- {
-  "n": 15,
-  "topic": "Add-on covers",
-  "t": "The Loss of Rent clause limits the amount payable to",
-  "o": [
-   "The proportion of the sum insured on rent that the period necessary for reinstatement bears to the term of the rent insured",
-   "12 months' rent irrespective of the term of the rent insured",
-   "The market rent of similar premises for the period of reinstatement",
-   "The full rent for the whole indemnity period selected"
-  ],
-  "a": 0,
-  "e": "Rent clause: payable only if the building is unfit for occupation due to an insured peril, limited to SI × (reinstatement period / term of rent insured).",
-  "d": "e"
- },
- {
-  "n": 16,
-  "topic": "Excess",
-  "t": "For an EAR policy with SI ₹80 crore at an unprotected site, the excess for a fire claim during the storage/erection period is",
-  "o": [
-   "₹5,000 per claim",
-   "20% of the claim amount",
-   "10% of the claim amount subject to a minimum of the testing period excess, with an upper limit of ₹2 crore",
-   "10% of the claim amount with an upper limit of ₹5 crore"
-  ],
-  "a": 1,
-  "e": "Fire at unprotected sites: SI below ₹50 crore – 10% of claim (min testing excess, cap ₹2 crore); SI above ₹50 crore – 20% of claim (min testing excess, cap ₹3 crore). Full answer: 20% of the claim amount subject to a minimum of the testing period excess, with an upper limit of ₹3 crore.",
-  "d": "m"
- },
- {
-  "n": 17,
-  "topic": "Fire hazards",
-  "t": "Which of the following is a passive fire protection measure?",
-  "o": [
-   "Automatic sprinklers",
-   "Compartmentation with fire doors",
-   "Smoke detectors",
-   "Fire alarm systems"
-  ],
-  "a": 1,
-  "e": "Passive systems (fire doors, compartmentation) prevent spread; active systems (extinguishers, detectors, alarms, sprinklers) detect, alert, stop or contain fire.",
-  "d": "m"
- },
- {
-  "n": 18,
-  "topic": "Partial insurance",
-  "t": "A factory wishes to insure only one item of plant in a block under a fire policy. This is permissible only if the item is a",
-  "o": [
-   "Compressor",
-   "Boiler",
-   "Transformer",
-   "Generator"
-  ],
-  "a": 1,
-  "e": "AIFT GR 7: a policy covering only specified machinery in the same block is not permissible, except for boilers; plinth and foundations may also be excluded.",
-  "d": "m"
- },
- {
-  "n": 19,
-  "topic": "CAR",
-  "t": "Which of the following is NOT excluded under Section I of a CAR policy?",
-  "o": [
-   "Loss discovered only at the time of taking inventory",
-   "Wear and tear, rust, scratching of painted surfaces",
-   "Collapse of a partly built bridge pier during a flood",
-   "Cost of rectifying a design error unless physical damage results"
-  ],
-  "a": 2,
-  "e": "Correct answer: Collapse of a partly built bridge pier during a flood. Collapse caused by flood is a sudden and unforeseen insured event; the others are policy exclusions.",
-  "d": "m"
- },
- {
-  "n": 20,
-  "topic": "Cancellation",
-  "t": "A policy on stock of ₹50 lakh at ₹2‰ (annual premium ₹10,000) is cancelled after exactly 3 months and replaced with the same insurer by a new annual policy on ₹30 lakh of the identical stock; ₹20 lakh is not replaced. The refund on the cancelled policy is",
-  "o": [
-   "₹6,000",
-   "₹7,500",
-   "₹4,500",
-   "₹6,900"
-  ],
-  "a": 3,
-  "e": "Replaced SI ₹30 lakh (premium ₹6,000): pro-rata refund for 9 months = 6,000 × 9/12 = ₹4,500. Not replaced ₹20 lakh (premium ₹4,000): short-period charge for 3 months = 40% = ₹1,600, refund ₹2,400. Total refund = 4,500 + 2,400 = ₹6,900.",
-  "d": "t"
- },
- {
-  "n": 21,
-  "topic": "MLOP",
-  "t": "Machinery loss of profits: (I) covers loss of gross profit following breakdown of selected key machines; (II) sum insured = net profit plus standing charges; (III) sum insured can be adjusted downward up to 50% at expiry with a refund up to 50% of premium; (IV) the MD policy must be with the same insurer and run concurrently. Which are correct?",
-  "o": [
-   "All four",
-   "I, II and III",
-   "I and II",
-   "II, III and IV"
-  ],
-  "a": 0,
-  "e": "Correct answer: All four. All four; cover is granted normally only after one year of trouble-free commercial production.",
-  "d": "m"
- },
- {
-  "n": 22,
-  "topic": "Reinsurance of fire",
-  "t": "For earthquake rating and reinsurance purposes, India is divided into:",
-  "o": [
-   "Two zones",
-   "Three zones",
-   "Four zones",
-   "Five zones"
-  ],
-  "a": 2,
-  "e": "Four seismic zones (I–IV); EQ rates are highest in zone I (e.g. 0.50‰ for industrial risks) and lowest in zone IV (0.05‰).",
-  "d": "m"
- },
- {
-  "n": 23,
-  "topic": "Add-ons",
-  "t": "Under the air-freight endorsement, each claim is subject to a minimum excess of what percentage of the admissible air freight (over the policy excess)?",
-  "o": [
-   "1%",
-   "5%",
-   "10%",
-   "20%"
-  ],
-  "a": 1,
-  "e": "Correct answer: 5%. 5% of the admissible air freight.",
-  "d": "m"
- },
- {
-  "n": 24,
-  "topic": "Machinery breakdown",
-  "t": "Refractory lining of a 3-year-old furnace is destroyed in an MBD claim and replaced at a cost of ₹6,00,000. Ignoring excess, the amount payable is",
-  "o": [
-   "₹1,20,000",
-   "₹2,40,000",
-   "₹6,00,000",
-   "₹3,60,000"
-  ],
-  "a": 1,
-  "e": "Refractory material depreciates at 20% per year subject to a maximum of 80%: 3 years = 60%; payable 6,00,000 × 40% = ₹2,40,000.",
-  "d": "t"
- },
- {
-  "n": 25,
-  "topic": "Policy family",
-  "t": "Match the product with the sum insured band: (A) Bharat Sookshma Udyam Suraksha (B) Bharat Laghu Udyam Suraksha (C) Standard Fire & Special Perils (D) Industrial All Risks — (1) above Rs 50 crore (2) Rs 100 crore and above (3) up to Rs 5 crore (4) above Rs 5 crore up to Rs 50 crore",
-  "o": [
-   "A-3, B-4, C-1, D-2",
-   "A-4, B-3, C-1, D-2",
-   "A-3, B-4, C-2, D-1",
-   "A-3, B-1, C-4, D-2"
-  ],
-  "a": 0,
-  "e": "Sookshma covers total SI up to Rs 5 crore, Laghu above 5 up to 50 crore, SFSP above 50 crore, IAR from Rs 100 crore and the Mega policy above Rs 2,500 crore; Bharat Griha Raksha covers dwellings of any value.",
-  "d": "e"
- },
- {
-  "n": 26,
-  "topic": "Perils",
-  "t": "Impact damage under SFSP does NOT cover impact by:",
-  "o": [
-   "Rail/road vehicles belonging to third parties",
-   "Animals belonging to third parties",
-   "The insured's own forklift truck",
-   "A third party's crane"
-  ],
-  "a": 2,
-  "e": "Impact by the insured's own vehicles or animals (or those of employees) is excluded; it is available as the add-on 'impact damage by insured's own vehicles'.",
-  "d": "m"
- },
- {
-  "n": 27,
-  "topic": "Machinery loss of profit",
-  "t": "Loss of Profit following a boiler explosion is covered under",
-  "o": [
-   "Contractor's Plant and Machinery loss of profit",
-   "Fire Loss of Profit as an extension of the fire policy",
-   "Advance Loss of Profit under the EAR policy",
-   "Boiler/Pressure Plant Loss of Profit"
-  ],
-  "a": 3,
-  "e": "MLOP and BPPLOP cover BI losses consequent on material damage under the respective MB/BPP policies: net profit, insured standing charges and ICW. Full answer: Boiler/Pressure Plant Loss of Profit (BPPLOP), on the lines of MLOP.",
-  "d": "e"
- },
- {
-  "n": 28,
-  "topic": "Rating",
-  "t": "In the AIFT rate computation sequence, the tariff extra for kutcha construction is applied",
-  "o": [
-   "After the sprinkler reduction and the deletion of STFI/RSMTD",
-   "On the voluntary deductible discount allowed to the insured",
-   "After the FEA discount for fire extinguishing appliances",
-   "On the basic rate before any reduction or discount"
-  ],
-  "a": 0,
-  "e": "Rule 21: (1) basic rate; (2) 5% sprinkler reduction; (3) reduction for deleted perils; (4) kutcha extra on 1-2-3; (5) claims experience; (6) FEA discount; (7) voluntary deductible discount on total premium.",
-  "d": "m"
- },
- {
-  "n": 29,
-  "topic": "Bharat Griha Raksha",
-  "t": "A dwelling has a carpet area of 1,200 sq ft and the construction rate is Rs 32,292 per sq m. The sum insured for the home building is approximately:",
-  "o": [
-   "Rs 36 lakh",
-   "Rs 3.9 crore",
-   "Rs 24 lakh",
-   "Rs 42 lakh"
-  ],
-  "a": 0,
-  "e": "1,200 sq ft ÷ 10.764 = 111.48 sq m × 32,292 ≈ Rs 36 lakh; SI = carpet area × rate of construction per unit area.",
-  "d": "m"
- },
- {
-  "n": 30,
-  "topic": "Boiler",
-  "t": "Consider the following statements:\n(I) A boiler owner needs both a fire policy and a boiler explosion policy.\n(II) The fire policy covers explosion damage to surrounding property and explosion originating elsewhere, while the boiler policy covers the boiler's own explosion/collapse.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 2,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"A boiler owner needs both a fire policy and a boiler explosion policy.\" – true; \"The fire policy covers explosion damage to surrounding property and explosion originating elsewhere, while the boiler policy covers the boiler's own explosion/collapse.\" – true.",
-  "d": "m"
- },
- {
-  "n": 31,
-  "topic": "Claims",
-  "t": "A manufacturer's finished goods valued at ₹1 crore per the latest sale invoice are destroyed by fire; the gross profit margin is 15%. The amount payable under the fire policy is",
-  "o": [
-   "₹85 lakh",
-   "₹1 crore",
-   "₹15 lakh",
-   "₹1.15 crore"
-  ],
-  "a": 0,
-  "e": "Profit is not payable under a material damage policy; finished goods are valued at invoice value less gross profit: 100 − 15 = ₹85 lakh.",
-  "d": "t"
- },
- {
-  "n": 32,
-  "topic": "SFSP perils",
-  "t": "A distribution transformer in a factory burns out due to an internal short circuit, and the resulting fire spreads to three adjoining motors. Under the SFSP policy the insurer is liable for",
-  "o": [
-   "Nothing, as the loss originated from an electrical fault",
-   "The transformer and the three motors",
-   "The transformer only, being the origin of the fire",
-   "The three motors only; the transformer is excluded"
-  ],
-  "a": 3,
-  "e": "SFSP excludes loss to the electrical machine in which the short circuit originates, but the ensuing fire damage to other property is covered.",
-  "d": "m"
- },
- {
-  "n": 33,
-  "topic": "Perils",
-  "t": "Dispossession of a factory by unlawful occupation during a labour agitation is",
-  "o": [
-   "Covered under Impact Damage",
-   "Covered under RSMD",
-   "Covered under the Terrorism add-on",
-   "Excluded under RSMD"
-  ],
-  "a": 3,
-  "e": "RSMD excludes permanent or temporary dispossession from confiscation by authority or unlawful occupation, cessation of work, and burglary/theft.",
-  "d": "e"
- },
- {
-  "n": 34,
-  "topic": "Bharat products",
-  "t": "The tariff general regulations, policy wordings and add-ons of AIFT 2001 stood de-notified for dwellings and for risks up to ₹50 crore with effect from",
-  "o": [
-   "1 January 2007",
-   "28 December 2020",
-   "1 April 2011",
-   "1 April 2021"
-  ],
-  "a": 3,
-  "e": "IRDAI's notification of 28 December 2020 de-notified AIFT for such risks with effect from 1 April 2021, introducing Bharat Griha Raksha, Sookshma Udyam Suraksha and Laghu Udyam Suraksha.",
-  "d": "e"
- },
- {
-  "n": 35,
-  "topic": "Petrochemical",
-  "t": "Under the petrochemical tariff, flammable materials are classified into classes A, B, C and D on the basis of:",
-  "o": [
-   "Boiling point",
-   "Flash point",
-   "Specific gravity",
-   "Vapour density"
-  ],
-  "a": 1,
-  "e": "Classification by flash point; the basic rate depends on the properties of the chemicals, quantity of flammables, type of process, temperature/pressure and material of construction.",
-  "d": "m"
- },
- {
-  "n": 36,
-  "topic": "Machinery breakdown",
-  "t": "Mid-term increase of sum insured under MBD/EEI/BPP/CPM policies is charged",
-  "o": [
-   "At the full annual premium on the increased amount",
-   "On the short-period scale for the unexpired period",
-   "Free of premium, if the increase is below 10% of the sum insured",
-   "Pro-rata for the unexpired period of the policy"
-  ],
-  "a": 1,
-  "e": "Operational engineering policies: increase/decrease of SI is on short-period scale; if the policy is renewed with the same insurer at the enhanced SI, the difference between short-period and pro-rata premium is refunded.",
-  "d": "m"
- },
- {
-  "n": 37,
-  "topic": "Practice of insurance",
-  "t": "Subrogation and contribution are described as corollaries of which principle of insurance?",
-  "o": [
-   "Insurable interest",
-   "Proximate cause",
-   "Indemnity",
-   "Utmost good faith"
-  ],
-  "a": 2,
-  "e": "Indemnity is the essence of the fire contract; subrogation and contribution exist to ensure the insured does not recover more than the loss.",
-  "d": "e"
- },
- {
-  "n": 38,
-  "topic": "Clauses",
-  "t": "The Local Authorities clause extending an RIV policy is granted",
-  "o": [
-   "Without any additional premium",
-   "Only for stocks and machinery",
-   "At 10% of the policy rate",
-   "Only where notice has already been served by the authority"
-  ],
-  "a": 0,
-  "e": "The clause covers additional cost of reinstatement to comply with building regulations; no additional premium is charged; costs for regulations notified before the loss or for undamaged property are excluded. Full answer: Without any additional premium, with reinstatement to be completed within 12 months.",
-  "d": "m"
- },
- {
-  "n": 39,
-  "topic": "Deductibles circular",
-  "t": "The time excess for a Machinery Loss of Profit policy under the minimum deductibles circular is",
-  "o": [
-   "14 days of standard gross profit",
-   "21 days of standard gross profit",
-   "3 days of standard gross profit",
-   "7 days of standard gross profit"
-  ],
-  "a": 0,
-  "e": "Circular effective 01.04.2011: MLOP 14 days of standard gross profit (21 days for IAR/mega risks above ₹2,500 crore); FLOP 7 days.",
-  "d": "e"
- },
- {
-  "n": 40,
-  "topic": "Claims timelines",
-  "t": "For health insurance, the maximum time an insurer may take to decide a cashless authorisation request under the 2024 master circular is:",
-  "o": [
-   "1 hour",
-   "3 hours",
-   "6 hours",
-   "24 hours"
-  ],
-  "a": 0,
-  "e": "★ Core fact (asked across III papers). Cashless authorisation within 1 hour of request; final discharge authorisation within 3 hours.",
-  "d": "m"
- },
- {
-  "n": 41,
-  "topic": "Comprehensive project",
-  "t": "In a Comprehensive Project insurance contract, Section 3 covers:",
-  "o": [
-   "Marine cargo in transit to the project site",
-   "Delay in commissioning / financial loss from delay",
-   "Third-party liability arising from the project works",
-   "Contractor's plant and machinery used at the site"
-  ],
-  "a": 1,
-  "e": "Section 1A project works, 1B marine cargo, Section 2 TPL, Section 3 delay; extended defects liability is standard.",
-  "d": "t"
- },
- {
-  "n": 42,
-  "topic": "Book vs today",
-  "t": "IC-57 was written when the All India Fire Tariff applied. Which of the following statements reflect the position today? (I) fire rates are minimum rates published by IIB from 1 January 2020; (II) the Bharat Griha Raksha, Sookshma and Laghu products replaced SFSP for dwellings and risks up to Rs 50 crore from 1 April 2021; (III) arbitration on quantum has been removed from retail policies; (IV) service tax at 15% applies to fire premiums.",
-  "o": [
-   "I, II and III",
-   "All four",
-   "I and II",
-   "II, III and IV"
-  ],
-  "a": 0,
-  "e": "Correct answer: I, II and III. GST at 18% applies, not service tax; the other three statements are current.",
-  "d": "m"
- },
- {
-  "n": 43,
-  "topic": "Contract works",
-  "t": "In the European market, 'Contract Works insurance' means:",
-  "o": [
-   "An annual floater for small contractors on declaration basis",
-   "A combined CAR + EAR cover for projects with substantial civil and erection content",
-   "Marine cargo cover for materials in transit to site",
-   "Professional indemnity cover for consulting contractors"
-  ],
-  "a": 1,
-  "e": "Correct answer: A combined CAR + EAR cover for projects with substantial civil and erection content, eliminating gaps and overlaps. In Britain the term is used for annual floaters on declaration/turnover basis.",
-  "d": "m"
- },
- {
-  "n": 44,
-  "topic": "EEI",
-  "t": "EEI rating: (I) basic rate 1% of sum insured; (II) portable/movable equipment attracts 10% loading and pre-acceptance inspection; (III) the AMC warranty can be waived for equipment above Rs 1 lakh with 100% loading; (IV) three months of trouble-free operation is required before cover. Which are correct?",
-  "o": [
-   "All four",
-   "I, II and III",
-   "I and IV",
-   "II, III and IV"
-  ],
-  "a": 0,
-  "e": "Correct answer: All four. All four; the AMC requirement cannot be deleted for medical equipment.",
-  "d": "m"
- },
- {
-  "n": 45,
-  "topic": "Business interruption",
-  "t": "Turnover before fire ₹50 lakh, net profit ₹5 lakh, standing charges ₹10 lakh. After the fire the turnover falls to ₹25 lakh. The loss of gross profit payable under FLOP (sum insured adequate) is",
-  "o": [
-   "₹5,00,000",
-   "₹2,50,000",
-   "₹15,00,000",
-   "₹7,50,000"
-  ],
-  "a": 3,
-  "e": "Fire loss of profit indemnifies the loss of gross profit from reduced turnover. Gross profit here means net profit plus insured standing charges = ₹5 lakh + ₹10 lakh = ₹15 lakh; the rate of gross profit = 15/50 = 30% of turnover. Shortage in turnover = ₹50 lakh − ₹25 lakh = ₹25 lakh; loss of gross profit = 30% × ₹25 lakh = ₹7,50,000 (plus any increased cost of working, less savings in standing charges). Had the sum insured been less than the annual gross profit, average would reduce the claim.",
-  "d": "t"
- },
- {
-  "n": 46,
-  "topic": "Risk management",
-  "t": "Match the stage of risk management with the activity: (A) Risk identification (B) Risk evaluation (C) Risk control (D) Risk financing — (1) estimating the maximum probable loss (2) checklists and questionnaires (3) insurance and retention decisions (4) loss prevention and housekeeping",
-  "o": [
-   "A-2, B-1, C-4, D-3",
-   "A-1, B-2, C-4, D-3",
-   "A-2, B-4, C-1, D-3",
-   "A-2, B-1, C-3, D-4"
-  ],
-  "a": 0,
-  "e": "Identification uses checklists; evaluation estimates MPL; control is prevention; financing decides insurance/retention.",
-  "d": "m"
- },
- {
-  "n": 47,
-  "topic": "Tariff rules",
-  "t": "Long-term fire policies (exceeding 12 months) are permitted only for:",
-  "o": [
-   "Godowns",
-   "Dwellings",
-   "Offices",
-   "Shops"
-  ],
-  "a": 1,
-  "e": "Dwellings can be insured long-term (Griha Raksha up to 10 years with 10% annual escalation); other risks are annual.",
-  "d": "m"
- },
- {
-  "n": 48,
-  "topic": "CAR vs EAR",
-  "t": "A CAR policy period ends on",
-  "o": [
-   "The date of commencement of commercial production",
-   "The end of the maintenance period under the contract",
-   "The date of expiry or the date of handing over the works to the principal",
-   "The date of final payment to the contractor by the principal"
-  ],
-  "a": 2,
-  "e": "Project policies end when the risk passes out of the contractor's hands. A CAR policy ends on the date of expiry or the date the completed works are handed over to the principal, whichever is earlier; an EAR policy ends on expiry or the date of commercial production (after testing), whichever is earlier. Cover for the maintenance (defects liability) period is a separate extension.",
-  "d": "e"
- },
- {
-  "n": 49,
-  "topic": "Warranties",
-  "t": "A paint factory rated at ₹2.00‰ as 'water based' will carry the warranty that",
-  "o": [
-   "The factory works in a single shift only",
-   "Hazardous goods do not exceed 25% of the stock at any time",
-   "Other than water-based paint manufacturing is not carried out",
-   "Nitrocellulose paints are stored in sealed drums in a separate block"
-  ],
-  "a": 2,
-  "e": "Rates differ by process (water based 2.00‰, other than water based 3.25‰, nitrocellulose based 4.50‰), so a warranty restricts the process to the one rated.",
-  "d": "m"
- },
- {
-  "n": 50,
-  "topic": "Declaration policy",
-  "t": "A declaration policy of Rs 2 crore (rate 2.00‰, premium paid Rs 40,000). The twelve monthly declarations total Rs 17.10 crore. The premium refund is:",
-  "o": [
-   "Rs 11,500",
-   "Rs 20,000",
-   "Rs 5,700",
-   "Rs 8,000"
-  ],
-  "a": 0,
-  "e": "Average declared value 17.10/12 = Rs 1.425 crore; premium on it = 1,42,50,000 × 0.002 = 28,500; refund = 40,000 − 28,500 = 11,500, within the 50% limit.",
-  "d": "t"
- }
+{
+"n": 1,
+"topic": "Advance loss of profit",
+"t": "An ALOP policy is issued on a hydro-electric project (a specialised risk) whose erection period is 24 months. The time excess under the deductibles circular is",
+"o": [
+"42 days",
+"45 days",
+"75 days",
+"57 days"
+],
+"a": 3,
+"e": "Specialised risks: 45 days for the first year plus 1 day for each erection month beyond 12, not exceeding 75 days: 45 + 12 = 57 days. (Ordinary projects: 30 days + 1 day per month, maximum 60.)",
+"d": "t"
+},
+{
+"n": 2,
+"topic": "Perils",
+"t": "Consider the following statements:\n(I) Loss of stocks by theft during the confusion after a fire is payable under SFSP.\n(II) The SFSP policy excludes loss by theft during or after an insured peril.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 1,
+"e": "The assertion is wrong; the reason states the correct legal position. statement I is false; statement II is true (Laghu/Sookshma give theft cover within 7 days). In short: \"Loss of stocks by theft during the confusion after a fire is payable under SFSP.\" – false; \"The SFSP policy excludes loss by theft during or after an insured peril.\" – true.",
+"d": "m"
+},
+{
+"n": 3,
+"topic": "Reinsurance",
+"t": "Underwriters keep the risk excess of loss cover (single large loss) and the catastrophe cover (event losses) distinct by means of the",
+"o": [
+"Two-risk warranty",
+"Hours clause",
+"Event limit clause",
+"Single-risk warranty"
+],
+"a": 0,
+"e": "The two-risk warranty requires that at least two risks be involved before the CAT cover responds, keeping it separate from the per-risk XoL.",
+"d": "m"
+},
+{
+"n": 4,
+"topic": "Declaration policy",
+"t": "Under a declaration policy, the reinstatement premium collected after a claim is",
+"o": [
+"Distinct from and not taken into account in the final adjustment of premium",
+"Adjusted against the next monthly declaration of stocks",
+"Added to the declarations for computing the refund",
+"Refunded to the insured at the end of the policy year"
+],
+"a": 0,
+"e": "Declaration Clause condition 5: extra premium on the loss amount pro-rata to expiry is not taken into account in the final adjustment; the notes also state RI premium is not considered for declaration refund.",
+"d": "m"
+},
+{
+"n": 5,
+"topic": "CAR vs EAR",
+"t": "An EAR policy ends on",
+"o": [
+"The date of expiry or the date of commercial production",
+"The end of the defects liability period of the contract",
+"The date of final payment to the erection contractor",
+"The date of handing over of the plant to the principal"
+],
+"a": 0,
+"e": "An EAR policy's cover runs through erection and testing and ends at the earlier of the expiry date or the date of commercial production – the moment the plant starts normal operation, when operational covers (MB, fire) take over. A CAR policy ends at expiry or handing over of the works to the principal. The difference reflects what the two policies insure: machinery versus civil works. Full answer: The date of expiry or the date of commercial production, whichever is earlier.",
+"d": "e"
+},
+{
+"n": 6,
+"topic": "Fire extinguishing appliances",
+"t": "Carbon dioxide extinguishers are chiefly suited for fires involving",
+"o": [
+"Thatched roofs and hay stacks",
+"Ordinary combustibles such as wood and paper",
+"Metals such as magnesium",
+"Electrical equipment and flammable liquids"
+],
+"a": 3,
+"e": "CO2 and dry chemical extinguishers are used on electrical and flammable-liquid fires; foam is for oil/gasoline type liquids; water/sprinklers for ordinary combustibles.",
+"d": "e"
+},
+{
+"n": 7,
+"topic": "Claims",
+"t": "Ex-gratia settlements of fire claims are approved by",
+"o": [
+"The Board of Directors",
+"The claim settling authority",
+"The Regional claims committee",
+"The surveyor"
+],
+"a": 0,
+"e": "As per the question bank, ex-gratia payments (outside policy terms) are made with the approval of the Board of Directors.",
+"d": "e"
+},
+{
+"n": 8,
+"topic": "Excess",
+"t": "Under EAR/SCE, the excess is applied on the net claim amount after adjusting",
+"o": [
+"Under-insurance and third-party recovery only",
+"Depreciation, salvage and under-insurance",
+"Depreciation only, before any other adjustment",
+"Salvage only, before any other adjustment"
+],
+"a": 1,
+"e": "Excess is deducted last, after depreciation, salvage and under-insurance have been applied to the assessed loss.",
+"d": "e"
+},
+{
+"n": 9,
+"topic": "Insurable interest",
+"t": "A director takes out a fire policy in his own name on a building owned by the company of which he is a director. On a fire loss the claim is",
+"o": [
+"Payable in full",
+"Payable to the company on the director's request",
+"Not payable",
+"Payable in proportion to his shareholding"
+],
+"a": 2,
+"e": "A company is a separate legal entity; a director or shareholder has no insurable interest in its assets, so the policy is void for want of insurable interest. Full answer: Not payable, as the director has no insurable interest in the company's property.",
+"d": "m"
+},
+{
+"n": 10,
+"topic": "Declaration policy",
+"t": "If the same policy were a floater declaration policy with the computed refund of Rs 17,400 on a premium of Rs 60,500, the refund actually payable is:",
+"o": [
+"Rs 17,400",
+"Rs 12,100",
+"Rs 30,250",
+"Nil"
+],
+"a": 1,
+"e": "Correct answer: Rs 12,100. Floater declaration refund is capped at 20% of the premium: 60,500 × 20% = Rs 12,100.",
+"d": "m",
+"w": "Given: Floater declaration policy; computed refund ₹17,400; premium ₹60,500.\nRule: Refund under a floater declaration policy is capped at 20% of the premium (ordinary declaration: 50%).\n| Working | ₹ |\n| 20% × 60,500 | 12,100 |\nAnswer: ₹12,100 (option B)"
+},
+{
+"n": 11,
+"topic": "IRDAI – regulator",
+"t": "The permitted limit of foreign direct investment in an Indian insurance company is currently:",
+"o": [
+"26%",
+"49%",
+"74%",
+"100%"
+],
+"a": 3,
+"e": "★ Core fact. The limit was 26% (2000), 49% (2015), 74% (Insurance (Amendment) Act 2021) and is now 100% under the Insurance Laws (Amendment) Act 2025 ('Sabka Bima Sabki Raksha'), subject to prescribed conditions. Intermediaries were allowed 100% earlier. Expect questions that test whether you know the latest step.",
+"d": "m"
+},
+{
+"n": 12,
+"topic": "Policyholder protection",
+"t": "An Insurance Ombudsman can entertain a complaint where the value of the claim, including expenses, does not exceed:",
+"o": [
+"₹20 lakh",
+"₹30 lakh",
+"₹50 lakh",
+"₹1 crore"
+],
+"a": 2,
+"e": "★ Core fact (asked across III papers). The limit was raised to ₹50 lakh by the amended Insurance Ombudsman Rules.",
+"d": "m"
+},
+{
+"n": 13,
+"topic": "Engineering statutes",
+"t": "Which of the following Acts is specifically relevant to insurance of mining machinery?",
+"o": [
+"The Indian Stamp Act, 1899",
+"The Insurance Rules, 1939",
+"The IRDA Act, 1999",
+"The Indian Mines Act, 1952"
+],
+"a": 3,
+"e": "Engineering underwriters work with the statutes that govern the plant they insure: the Factories Act 1948 (safety of plant and workers), the Indian Boilers Act 1923 (inspection and certification of boilers, relevant to Boiler and Pressure Plant insurance) and the Mines Act 1952 (safety in mines, relevant to mining machinery and CPM insurance). Compliance with these affects both acceptance and claims.",
+"d": "m"
+},
+{
+"n": 14,
+"topic": "Add-on covers",
+"t": "Leakage and Contamination cover under AIFT applies to",
+"o": [
+"Oils and chemicals in land tanks only",
+"Any liquid stock stored in drums and barrels",
+"Molten metal in furnaces and ladles",
+"Foodgrains and sugar stored in silos"
+],
+"a": 0,
+"e": "The extension applies to oils and chemicals only; each claim carries an excess of 1% per tank with a minimum of ₹60,000, and rates are ₹5‰/₹6‰ (leakage) or ₹10‰/₹12‰ (leakage and contamination).",
+"d": "m"
+},
+{
+"n": 15,
+"topic": "Add-on covers",
+"t": "The Loss of Rent clause limits the amount payable to",
+"o": [
+"The proportion of the sum insured on rent that the period necessary for reinstatement bears to the term of the rent insured",
+"12 months' rent irrespective of the term of the rent insured",
+"The market rent of similar premises for the period of reinstatement",
+"The full rent for the whole indemnity period selected"
+],
+"a": 0,
+"e": "Rent clause: payable only if the building is unfit for occupation due to an insured peril, limited to SI × (reinstatement period / term of rent insured).",
+"d": "e"
+},
+{
+"n": 16,
+"topic": "Excess",
+"t": "For an EAR policy with SI ₹80 crore at an unprotected site, the excess for a fire claim during the storage/erection period is",
+"o": [
+"₹5,000 per claim",
+"20% of the claim amount",
+"10% of the claim amount subject to a minimum of the testing period excess, with an upper limit of ₹2 crore",
+"10% of the claim amount with an upper limit of ₹5 crore"
+],
+"a": 1,
+"e": "Fire at unprotected sites: SI below ₹50 crore – 10% of claim (min testing excess, cap ₹2 crore); SI above ₹50 crore – 20% of claim (min testing excess, cap ₹3 crore). Full answer: 20% of the claim amount subject to a minimum of the testing period excess, with an upper limit of ₹3 crore.",
+"d": "m"
+},
+{
+"n": 17,
+"topic": "Fire hazards",
+"t": "Which of the following is a passive fire protection measure?",
+"o": [
+"Automatic sprinklers",
+"Compartmentation with fire doors",
+"Smoke detectors",
+"Fire alarm systems"
+],
+"a": 1,
+"e": "Passive systems (fire doors, compartmentation) prevent spread; active systems (extinguishers, detectors, alarms, sprinklers) detect, alert, stop or contain fire.",
+"d": "m"
+},
+{
+"n": 18,
+"topic": "Partial insurance",
+"t": "A factory wishes to insure only one item of plant in a block under a fire policy. This is permissible only if the item is a",
+"o": [
+"Compressor",
+"Boiler",
+"Transformer",
+"Generator"
+],
+"a": 1,
+"e": "AIFT GR 7: a policy covering only specified machinery in the same block is not permissible, except for boilers; plinth and foundations may also be excluded.",
+"d": "m"
+},
+{
+"n": 19,
+"topic": "CAR",
+"t": "Which of the following is NOT excluded under Section I of a CAR policy?",
+"o": [
+"Loss discovered only at the time of taking inventory",
+"Wear and tear, rust, scratching of painted surfaces",
+"Collapse of a partly built bridge pier during a flood",
+"Cost of rectifying a design error unless physical damage results"
+],
+"a": 2,
+"e": "Correct answer: Collapse of a partly built bridge pier during a flood. Collapse caused by flood is a sudden and unforeseen insured event; the others are policy exclusions.",
+"d": "m"
+},
+{
+"n": 20,
+"topic": "Cancellation",
+"t": "A policy on stock of ₹50 lakh at ₹2‰ (annual premium ₹10,000) is cancelled after exactly 3 months and replaced with the same insurer by a new annual policy on ₹30 lakh of the identical stock; ₹20 lakh is not replaced. The refund on the cancelled policy is",
+"o": [
+"₹6,000",
+"₹7,500",
+"₹4,500",
+"₹6,900"
+],
+"a": 3,
+"e": "Replaced SI ₹30 lakh (premium ₹6,000): pro-rata refund for 9 months = 6,000 × 9/12 = ₹4,500. Not replaced ₹20 lakh (premium ₹4,000): short-period charge for 3 months = 40% = ₹1,600, refund ₹2,400. Total refund = 4,500 + 2,400 = ₹6,900.",
+"d": "t",
+"w": "Given: Policy ₹50 lakh at ₹2‰ (₹10,000) cancelled after 3 months; ₹30 lakh replaced with the same insurer, ₹20 lakh not replaced.\nRule: Replaced portion – pro-rata refund; unreplaced portion – short-period scale retained.\n| Portion | Working | Refund ₹ |\n| Replaced ₹30 lakh (premium 6,000) | pro-rata 9/12 × 6,000 | 4,500 |\n| Not replaced ₹20 lakh (premium 4,000) | retain 40% = 1,600; refund 4,000 − 1,600 | 2,400 |\n| Total refund | | 6,900 |\nAnswer: ₹6,900 (option D)"
+},
+{
+"n": 21,
+"topic": "MLOP",
+"t": "Machinery loss of profits: (I) covers loss of gross profit following breakdown of selected key machines; (II) sum insured = net profit plus standing charges; (III) sum insured can be adjusted downward up to 50% at expiry with a refund up to 50% of premium; (IV) the MD policy must be with the same insurer and run concurrently. Which are correct?",
+"o": [
+"All four",
+"I, II and III",
+"I and II",
+"II, III and IV"
+],
+"a": 0,
+"e": "Correct answer: All four. All four; cover is granted normally only after one year of trouble-free commercial production.",
+"d": "m"
+},
+{
+"n": 22,
+"topic": "Reinsurance of fire",
+"t": "For earthquake rating and reinsurance purposes, India is divided into:",
+"o": [
+"Two zones",
+"Three zones",
+"Four zones",
+"Five zones"
+],
+"a": 2,
+"e": "Four seismic zones (I–IV); EQ rates are highest in zone I (e.g. 0.50‰ for industrial risks) and lowest in zone IV (0.05‰).",
+"d": "m"
+},
+{
+"n": 23,
+"topic": "Add-ons",
+"t": "Under the air-freight endorsement, each claim is subject to a minimum excess of what percentage of the admissible air freight (over the policy excess)?",
+"o": [
+"1%",
+"5%",
+"10%",
+"20%"
+],
+"a": 1,
+"e": "Correct answer: 5%. 5% of the admissible air freight.",
+"d": "m"
+},
+{
+"n": 24,
+"topic": "Machinery breakdown",
+"t": "Refractory lining of a 3-year-old furnace is destroyed in an MBD claim and replaced at a cost of ₹6,00,000. Ignoring excess, the amount payable is",
+"o": [
+"₹1,20,000",
+"₹2,40,000",
+"₹6,00,000",
+"₹3,60,000"
+],
+"a": 1,
+"e": "Refractory material depreciates at 20% per year subject to a maximum of 80%: 3 years = 60%; payable 6,00,000 × 40% = ₹2,40,000.",
+"d": "t",
+"w": "Given: Refractory lining, 3 years; replacement ₹6,00,000; 20% per year max 80%.\n| Step | Working | ₹ |\n| Depreciation | 3 × 20% = 60% | 3,60,000 |\n| Payable | 6,00,000 × 40% | 2,40,000 |\nAnswer: ₹2,40,000 (option B)"
+},
+{
+"n": 25,
+"topic": "Policy family",
+"t": "Match the product with the sum insured band: (A) Bharat Sookshma Udyam Suraksha (B) Bharat Laghu Udyam Suraksha (C) Standard Fire & Special Perils (D) Industrial All Risks — (1) above Rs 50 crore (2) Rs 100 crore and above (3) up to Rs 5 crore (4) above Rs 5 crore up to Rs 50 crore",
+"o": [
+"A-3, B-4, C-1, D-2",
+"A-4, B-3, C-1, D-2",
+"A-3, B-4, C-2, D-1",
+"A-3, B-1, C-4, D-2"
+],
+"a": 0,
+"e": "Sookshma covers total SI up to Rs 5 crore, Laghu above 5 up to 50 crore, SFSP above 50 crore, IAR from Rs 100 crore and the Mega policy above Rs 2,500 crore; Bharat Griha Raksha covers dwellings of any value.",
+"d": "e"
+},
+{
+"n": 26,
+"topic": "Perils",
+"t": "Impact damage under SFSP does NOT cover impact by:",
+"o": [
+"Rail/road vehicles belonging to third parties",
+"Animals belonging to third parties",
+"The insured's own forklift truck",
+"A third party's crane"
+],
+"a": 2,
+"e": "Impact by the insured's own vehicles or animals (or those of employees) is excluded; it is available as the add-on 'impact damage by insured's own vehicles'.",
+"d": "m"
+},
+{
+"n": 27,
+"topic": "Machinery loss of profit",
+"t": "Loss of Profit following a boiler explosion is covered under",
+"o": [
+"Contractor's Plant and Machinery loss of profit",
+"Fire Loss of Profit as an extension of the fire policy",
+"Advance Loss of Profit under the EAR policy",
+"Boiler/Pressure Plant Loss of Profit"
+],
+"a": 3,
+"e": "MLOP and BPPLOP cover BI losses consequent on material damage under the respective MB/BPP policies: net profit, insured standing charges and ICW. Full answer: Boiler/Pressure Plant Loss of Profit (BPPLOP), on the lines of MLOP.",
+"d": "e"
+},
+{
+"n": 28,
+"topic": "Rating",
+"t": "In the AIFT rate computation sequence, the tariff extra for kutcha construction is applied",
+"o": [
+"After the sprinkler reduction and the deletion of STFI/RSMTD",
+"On the voluntary deductible discount allowed to the insured",
+"After the FEA discount for fire extinguishing appliances",
+"On the basic rate before any reduction or discount"
+],
+"a": 0,
+"e": "Rule 21: (1) basic rate; (2) 5% sprinkler reduction; (3) reduction for deleted perils; (4) kutcha extra on 1-2-3; (5) claims experience; (6) FEA discount; (7) voluntary deductible discount on total premium.",
+"d": "m"
+},
+{
+"n": 29,
+"topic": "Bharat Griha Raksha",
+"t": "A dwelling has a carpet area of 1,200 sq ft and the construction rate is Rs 32,292 per sq m. The sum insured for the home building is approximately:",
+"o": [
+"Rs 36 lakh",
+"Rs 3.9 crore",
+"Rs 24 lakh",
+"Rs 42 lakh"
+],
+"a": 0,
+"e": "1,200 sq ft ÷ 10.764 = 111.48 sq m × 32,292 ≈ Rs 36 lakh; SI = carpet area × rate of construction per unit area.",
+"d": "m",
+"w": "Given: Carpet area 1,200 sq ft; construction rate ₹32,292 per sq m.\nRule: SI = carpet area × rate per unit area; 1 sq m = 10.764 sq ft.\n| Step | Working | Result |\n| Area in sq m | 1,200 ÷ 10.764 | 111.48 sq m |\n| SI | 111.48 × 32,292 | ≈ ₹36,00,000 |\nAnswer: ≈ ₹36 lakh (option A)"
+},
+{
+"n": 30,
+"topic": "Boiler",
+"t": "Consider the following statements:\n(I) A boiler owner needs both a fire policy and a boiler explosion policy.\n(II) The fire policy covers explosion damage to surrounding property and explosion originating elsewhere, while the boiler policy covers the boiler's own explosion/collapse.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 2,
+"e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"A boiler owner needs both a fire policy and a boiler explosion policy.\" – true; \"The fire policy covers explosion damage to surrounding property and explosion originating elsewhere, while the boiler policy covers the boiler's own explosion/collapse.\" – true.",
+"d": "m"
+},
+{
+"n": 31,
+"topic": "Claims",
+"t": "A manufacturer's finished goods valued at ₹1 crore per the latest sale invoice are destroyed by fire; the gross profit margin is 15%. The amount payable under the fire policy is",
+"o": [
+"₹85 lakh",
+"₹1 crore",
+"₹15 lakh",
+"₹1.15 crore"
+],
+"a": 0,
+"e": "Profit is not payable under a material damage policy; finished goods are valued at invoice value less gross profit: 100 − 15 = ₹85 lakh.",
+"d": "t",
+"w": "Given: Finished goods ₹1 crore at sale invoice; GP margin 15%.\nRule: Finished goods are paid at cost (invoice less gross profit).\n| Working | ₹ lakh |\n| 100 − 15 | 85 |\nAnswer: ₹85 lakh (option A)"
+},
+{
+"n": 32,
+"topic": "SFSP perils",
+"t": "A distribution transformer in a factory burns out due to an internal short circuit, and the resulting fire spreads to three adjoining motors. Under the SFSP policy the insurer is liable for",
+"o": [
+"Nothing, as the loss originated from an electrical fault",
+"The transformer and the three motors",
+"The transformer only, being the origin of the fire",
+"The three motors only; the transformer is excluded"
+],
+"a": 3,
+"e": "SFSP excludes loss to the electrical machine in which the short circuit originates, but the ensuing fire damage to other property is covered.",
+"d": "m"
+},
+{
+"n": 33,
+"topic": "Perils",
+"t": "Dispossession of a factory by unlawful occupation during a labour agitation is",
+"o": [
+"Covered under Impact Damage",
+"Covered under RSMD",
+"Covered under the Terrorism add-on",
+"Excluded under RSMD"
+],
+"a": 3,
+"e": "RSMD excludes permanent or temporary dispossession from confiscation by authority or unlawful occupation, cessation of work, and burglary/theft.",
+"d": "e"
+},
+{
+"n": 34,
+"topic": "Bharat products",
+"t": "The tariff general regulations, policy wordings and add-ons of AIFT 2001 stood de-notified for dwellings and for risks up to ₹50 crore with effect from",
+"o": [
+"1 January 2007",
+"28 December 2020",
+"1 April 2011",
+"1 April 2021"
+],
+"a": 3,
+"e": "IRDAI's notification of 28 December 2020 de-notified AIFT for such risks with effect from 1 April 2021, introducing Bharat Griha Raksha, Sookshma Udyam Suraksha and Laghu Udyam Suraksha.",
+"d": "e"
+},
+{
+"n": 35,
+"topic": "Petrochemical",
+"t": "Under the petrochemical tariff, flammable materials are classified into classes A, B, C and D on the basis of:",
+"o": [
+"Boiling point",
+"Flash point",
+"Specific gravity",
+"Vapour density"
+],
+"a": 1,
+"e": "Classification by flash point; the basic rate depends on the properties of the chemicals, quantity of flammables, type of process, temperature/pressure and material of construction.",
+"d": "m"
+},
+{
+"n": 36,
+"topic": "Machinery breakdown",
+"t": "Mid-term increase of sum insured under MBD/EEI/BPP/CPM policies is charged",
+"o": [
+"At the full annual premium on the increased amount",
+"On the short-period scale for the unexpired period",
+"Free of premium, if the increase is below 10% of the sum insured",
+"Pro-rata for the unexpired period of the policy"
+],
+"a": 1,
+"e": "Operational engineering policies: increase/decrease of SI is on short-period scale; if the policy is renewed with the same insurer at the enhanced SI, the difference between short-period and pro-rata premium is refunded.",
+"d": "m"
+},
+{
+"n": 37,
+"topic": "Practice of insurance",
+"t": "Subrogation and contribution are described as corollaries of which principle of insurance?",
+"o": [
+"Insurable interest",
+"Proximate cause",
+"Indemnity",
+"Utmost good faith"
+],
+"a": 2,
+"e": "Indemnity is the essence of the fire contract; subrogation and contribution exist to ensure the insured does not recover more than the loss.",
+"d": "e"
+},
+{
+"n": 38,
+"topic": "Clauses",
+"t": "The Local Authorities clause extending an RIV policy is granted",
+"o": [
+"Without any additional premium",
+"Only for stocks and machinery",
+"At 10% of the policy rate",
+"Only where notice has already been served by the authority"
+],
+"a": 0,
+"e": "The clause covers additional cost of reinstatement to comply with building regulations; no additional premium is charged; costs for regulations notified before the loss or for undamaged property are excluded. Full answer: Without any additional premium, with reinstatement to be completed within 12 months.",
+"d": "m"
+},
+{
+"n": 39,
+"topic": "Deductibles circular",
+"t": "The time excess for a Machinery Loss of Profit policy under the minimum deductibles circular is",
+"o": [
+"14 days of standard gross profit",
+"21 days of standard gross profit",
+"3 days of standard gross profit",
+"7 days of standard gross profit"
+],
+"a": 0,
+"e": "Circular effective 01.04.2011: MLOP 14 days of standard gross profit (21 days for IAR/mega risks above ₹2,500 crore); FLOP 7 days.",
+"d": "e"
+},
+{
+"n": 40,
+"topic": "Claims timelines",
+"t": "For health insurance, the maximum time an insurer may take to decide a cashless authorisation request under the 2024 master circular is:",
+"o": [
+"1 hour",
+"3 hours",
+"6 hours",
+"24 hours"
+],
+"a": 0,
+"e": "★ Core fact (asked across III papers). Cashless authorisation within 1 hour of request; final discharge authorisation within 3 hours.",
+"d": "m"
+},
+{
+"n": 41,
+"topic": "Comprehensive project",
+"t": "In a Comprehensive Project insurance contract, Section 3 covers:",
+"o": [
+"Marine cargo in transit to the project site",
+"Delay in commissioning / financial loss from delay",
+"Third-party liability arising from the project works",
+"Contractor's plant and machinery used at the site"
+],
+"a": 1,
+"e": "Section 1A project works, 1B marine cargo, Section 2 TPL, Section 3 delay; extended defects liability is standard.",
+"d": "t"
+},
+{
+"n": 42,
+"topic": "Book vs today",
+"t": "IC-57 was written when the All India Fire Tariff applied. Which of the following statements reflect the position today? (I) fire rates are minimum rates published by IIB from 1 January 2020; (II) the Bharat Griha Raksha, Sookshma and Laghu products replaced SFSP for dwellings and risks up to Rs 50 crore from 1 April 2021; (III) arbitration on quantum has been removed from retail policies; (IV) service tax at 15% applies to fire premiums.",
+"o": [
+"I, II and III",
+"All four",
+"I and II",
+"II, III and IV"
+],
+"a": 0,
+"e": "Correct answer: I, II and III. GST at 18% applies, not service tax; the other three statements are current.",
+"d": "m"
+},
+{
+"n": 43,
+"topic": "Contract works",
+"t": "In the European market, 'Contract Works insurance' means:",
+"o": [
+"An annual floater for small contractors on declaration basis",
+"A combined CAR + EAR cover for projects with substantial civil and erection content",
+"Marine cargo cover for materials in transit to site",
+"Professional indemnity cover for consulting contractors"
+],
+"a": 1,
+"e": "Correct answer: A combined CAR + EAR cover for projects with substantial civil and erection content, eliminating gaps and overlaps. In Britain the term is used for annual floaters on declaration/turnover basis.",
+"d": "m"
+},
+{
+"n": 44,
+"topic": "EEI",
+"t": "EEI rating: (I) basic rate 1% of sum insured; (II) portable/movable equipment attracts 10% loading and pre-acceptance inspection; (III) the AMC warranty can be waived for equipment above Rs 1 lakh with 100% loading; (IV) three months of trouble-free operation is required before cover. Which are correct?",
+"o": [
+"All four",
+"I, II and III",
+"I and IV",
+"II, III and IV"
+],
+"a": 0,
+"e": "Correct answer: All four. All four; the AMC requirement cannot be deleted for medical equipment.",
+"d": "m"
+},
+{
+"n": 45,
+"topic": "Business interruption",
+"t": "Turnover before fire ₹50 lakh, net profit ₹5 lakh, standing charges ₹10 lakh. After the fire the turnover falls to ₹25 lakh. The loss of gross profit payable under FLOP (sum insured adequate) is",
+"o": [
+"₹5,00,000",
+"₹2,50,000",
+"₹15,00,000",
+"₹7,50,000"
+],
+"a": 3,
+"e": "Fire loss of profit indemnifies the loss of gross profit from reduced turnover. Gross profit here means net profit plus insured standing charges = ₹5 lakh + ₹10 lakh = ₹15 lakh; the rate of gross profit = 15/50 = 30% of turnover. Shortage in turnover = ₹50 lakh − ₹25 lakh = ₹25 lakh; loss of gross profit = 30% × ₹25 lakh = ₹7,50,000 (plus any increased cost of working, less savings in standing charges). Had the sum insured been less than the annual gross profit, average would reduce the claim.",
+"d": "t",
+"w": "Given: Turnover ₹50 lakh; net profit ₹5 lakh; standing charges ₹10 lakh; turnover after fire ₹25 lakh; SI adequate.\nRule (Fire LOP): rate of GP = GP ÷ turnover; loss of GP = rate × (adjusted standard turnover − actual turnover); + increased cost of working (≤ GP saved) − savings in standing charges; average if SI < rate × annual turnover.\n| Step | Working | ₹ |\n| Gross profit | 5 + 10 lakh | 15,00,000 |\n| Rate of GP | 15/50 | 30% |\n| Shortage in turnover | 50 − 25 | 25,00,000 |\n| Loss of GP | 30% × 25,00,000 | 7,50,000 |\nAnswer: ₹7,50,000 (option D)"
+},
+{
+"n": 46,
+"topic": "Risk management",
+"t": "Match the stage of risk management with the activity: (A) Risk identification (B) Risk evaluation (C) Risk control (D) Risk financing — (1) estimating the maximum probable loss (2) checklists and questionnaires (3) insurance and retention decisions (4) loss prevention and housekeeping",
+"o": [
+"A-2, B-1, C-4, D-3",
+"A-1, B-2, C-4, D-3",
+"A-2, B-4, C-1, D-3",
+"A-2, B-1, C-3, D-4"
+],
+"a": 0,
+"e": "Identification uses checklists; evaluation estimates MPL; control is prevention; financing decides insurance/retention.",
+"d": "m"
+},
+{
+"n": 47,
+"topic": "Tariff rules",
+"t": "Long-term fire policies (exceeding 12 months) are permitted only for:",
+"o": [
+"Godowns",
+"Dwellings",
+"Offices",
+"Shops"
+],
+"a": 1,
+"e": "Dwellings can be insured long-term (Griha Raksha up to 10 years with 10% annual escalation); other risks are annual.",
+"d": "m"
+},
+{
+"n": 48,
+"topic": "CAR vs EAR",
+"t": "A CAR policy period ends on",
+"o": [
+"The date of commencement of commercial production",
+"The end of the maintenance period under the contract",
+"The date of expiry or the date of handing over the works to the principal",
+"The date of final payment to the contractor by the principal"
+],
+"a": 2,
+"e": "Project policies end when the risk passes out of the contractor's hands. A CAR policy ends on the date of expiry or the date the completed works are handed over to the principal, whichever is earlier; an EAR policy ends on expiry or the date of commercial production (after testing), whichever is earlier. Cover for the maintenance (defects liability) period is a separate extension.",
+"d": "e"
+},
+{
+"n": 49,
+"topic": "Warranties",
+"t": "A paint factory rated at ₹2.00‰ as 'water based' will carry the warranty that",
+"o": [
+"The factory works in a single shift only",
+"Hazardous goods do not exceed 25% of the stock at any time",
+"Other than water-based paint manufacturing is not carried out",
+"Nitrocellulose paints are stored in sealed drums in a separate block"
+],
+"a": 2,
+"e": "Rates differ by process (water based 2.00‰, other than water based 3.25‰, nitrocellulose based 4.50‰), so a warranty restricts the process to the one rated.",
+"d": "m"
+},
+{
+"n": 50,
+"topic": "Declaration policy",
+"t": "A declaration policy of Rs 2 crore (rate 2.00‰, premium paid Rs 40,000). The twelve monthly declarations total Rs 17.10 crore. The premium refund is:",
+"o": [
+"Rs 11,500",
+"Rs 20,000",
+"Rs 5,700",
+"Rs 8,000"
+],
+"a": 0,
+"e": "Average declared value 17.10/12 = Rs 1.425 crore; premium on it = 1,42,50,000 × 0.002 = 28,500; refund = 40,000 − 28,500 = 11,500, within the 50% limit.",
+"d": "t",
+"w": "Given: Declaration policy SI ₹2 crore at 2.00‰ (premium ₹40,000); declarations total ₹17.10 crore.\n| Step | Working | ₹ |\n| Average declared value | 17.10/12 | 1.425 crore |\n| Premium on average | 1,42,50,000 × 2/1000 | 28,500 |\n| Refund | 40,000 − 28,500 | 11,500 (≤ 50% cap 20,000) |\nAnswer: ₹11,500 (option A)"
+}
 ]

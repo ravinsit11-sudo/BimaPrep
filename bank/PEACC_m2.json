@@ -1,702 +1,714 @@
 [
- {
-  "n": 1,
-  "topic": "Cables",
-  "t": "The most popular Ethernet cables for wired LANs are:",
-  "o": [
-   "Coaxial",
-   "Category 5 and 6 UTP",
-   "Fibre optic only",
-   "Twin-lead"
-  ],
-  "a": 1,
-  "e": "Correct answer: Category 5 and 6 UTP. Unshielded twisted pair Cat 5/6; fibre optic for very high-speed networks.",
-  "d": "e"
- },
- {
-  "n": 2,
-  "topic": "Supply types",
-  "t": "Match: (A) Zero-rated supply (B) Exempt supply (C) Taxable supply (D) Non-taxable supply — (1) Supply leviable to tax under s.2(108) (2) Export or supply to SEZ (3) Nil rate or wholly exempt, includes non-taxable (4) Attracts nil rate",
-  "o": [
-   "A-2, B-3, C-1, D-4",
-   "A-3, B-2, C-1, D-4",
-   "A-2, B-1, C-3, D-4",
-   "A-2, B-3, C-4, D-1"
-  ],
-  "a": 0,
-  "e": "Correct answer: A-2, B-3, C-1, D-4. As classified in IC-46 Unit 19.",
-  "d": "m"
- },
- {
-  "n": 3,
-  "topic": "Bank Reconciliation Statement",
-  "t": "Dividend collected by the bank on the firm's behalf but not entered in the cash book:",
-  "o": [
-   "Increases the pass book balance relative to the cash book",
-   "Is an error committed by the bank in the pass book",
-   "Has no effect on the reconciliation of the two balances",
-   "Decreases the pass book balance relative to the cash book"
-  ],
-  "a": 0,
-  "e": "Interest and dividends collected by the bank raise the pass book until recorded in the cash book. Concept: a bank reconciliation explains the difference between the cash book (the firm's record) and the pass book (the bank's record). Starting from the cash book balance: add cheques issued but not yet presented (the bank has not reduced the balance yet) and amounts the bank has credited that the firm has not recorded (interest, dividends, direct deposits); subtract cheques deposited but not yet collected and amounts the bank has debited that the firm has not recorded (bank charges, dishonoured cheques). For an overdraft the signs reverse. Reconciliation is a control against errors and fraud and is mandatory at every office.",
-  "d": "t"
- },
- {
-  "n": 4,
-  "topic": "Premium Definitions",
-  "t": "An insurer books gross direct premium of ₹1,200 crore, accepts reinsurance inward of ₹100 crore and cedes ₹300 crore. Net Written Premium is:",
-  "o": [
-   "₹900 crore",
-   "₹1,300 crore",
-   "₹800 crore",
-   "₹1,000 crore"
-  ],
-  "a": 3,
-  "e": "GWP = 1,200 + 100 = ₹1,300 crore; Net Premium = GWP − ceded = 1,300 − 300 = ₹1,000 crore. Concept: the premium chain runs Gross Direct Premium (excluding GST) + reinsurance accepted = Gross Written Premium; GWP − reinsurance ceded = Net Written Premium (also called net retained premium). The retention ratio (NWP/GWP) shows how much risk the insurer keeps for its own account – low retention means heavy dependence on reinsurers.",
-  "d": "m"
- },
- {
-  "n": 5,
-  "topic": "MS Excel – rows and columns",
-  "t": "To select the entire row and the entire column of the active cell in Excel, press respectively:",
-  "o": [
-   "Shift+Space and Ctrl+Space",
-   "Ctrl+Space and Shift+Space",
-   "Ctrl+A and Ctrl+B",
-   "Alt+R and Alt+C"
-  ],
-  "a": 0,
-  "e": "Shift+Space selects the row, Ctrl+Space the column, Ctrl+A the whole sheet (or current region). Ctrl+9 hides the selected row and Ctrl+0 the column; Ctrl+Shift+9 and Ctrl+Shift+0 unhide them. Ctrl+– deletes the selection and Ctrl++ inserts.",
-  "d": "t"
- },
- {
-  "n": 6,
-  "topic": "Accounting Abbreviations",
-  "t": "FIFO, a method of inventory valuation, stands for:",
-  "o": [
-   "First-In, First-Out",
-   "Final-In, First-Out",
-   "Fixed-Income, Fixed-Output",
-   "First-Issued, Fully-Owned"
-  ],
-  "a": 0,
-  "e": "FIFO assumes the earliest purchased items are issued first; LIFO is Last-In, First-Out. Concept: accounting and finance abbreviations recur in the paper. CAPEX is spending on long-term assets (capitalised and depreciated), OPEX the running costs charged to revenue; FIFO and LIFO are inventory-valuation assumptions; NPV discounts future cash flows to today to appraise a project; ROE measures profit relative to shareholders' equity; WACC is the blended cost of debt and equity used as a discount rate; deferred tax assets and liabilities (AS 22) arise from timing differences between book profit and taxable profit.",
-  "d": "m"
- },
- {
-  "n": 7,
-  "topic": "Premium Recognition and UPR",
-  "t": "A branch receives a cheque on 28 March for a policy commencing 5 April. The accountant credits it to premium income of the current year. This is:",
-  "o": [
-   "Correct, as the proposal was accepted before the year end",
-   "Incorrect; it should be treated as unearned premium reserve",
-   "Incorrect; it is premium received in advance and a current liability",
-   "Correct, as the cash has been received before the year end"
-  ],
-  "a": 2,
-  "e": "Premium for risks incepting after the accounting period is premium received in advance, shown under current liabilities.",
-  "d": "e"
- },
- {
-  "n": 8,
-  "topic": "Bank Reconciliation Statement",
-  "t": "Cash book shows an overdraft of ₹1,00,000. Cheques issued but not presented ₹30,000; cheques deposited not cleared ₹20,000; bank charges ₹2,000 not recorded. Overdraft as per pass book is:",
-  "o": [
-   "₹92,000",
-   "₹88,000",
-   "₹1,12,000",
-   "₹1,08,000"
-  ],
-  "a": 0,
-  "e": "Overdraft 1,00,000 − 30,000 + 20,000 + 2,000 = ₹92,000 overdraft. Concept: a bank reconciliation explains the difference between the cash book (the firm's record) and the pass book (the bank's record). Starting from the cash book balance: add cheques issued but not yet presented (the bank has not reduced the balance yet) and amounts the bank has credited that the firm has not recorded (interest, dividends, direct deposits); subtract cheques deposited but not yet collected and amounts the bank has debited that the firm has not recorded (bank charges, dishonoured cheques). For an overdraft the signs reverse. Reconciliation is a control against errors and fraud and is mandatory at every office.",
-  "d": "t"
- },
- {
-  "n": 9,
-  "topic": "Investment Valuation",
-  "t": "Loans made by an insurer are measured at:",
-  "o": [
-   "Fair value at the balance sheet date",
-   "Historical cost subject to impairment provisions",
-   "Present value of the future cash flows",
-   "Lower of cost and market value at the year end"
-  ],
-  "a": 1,
-  "e": "Loans are measured at historical cost subject to impairment provisions. Concept: IRDAI's valuation rules depend on the type of investment: listed and actively traded equity and derivatives are carried at fair value, with unrealised gains and losses parked in the Fair Value Change Account under equity (not in profit, so they cannot be distributed); debt securities including government securities are held to maturity at amortised historical cost; unlisted or thinly traded equity, derivatives and loans are at historical cost subject to impairment; and revaluation of real estate goes to the Revaluation Reserve. The aim is prudence – profits are recognised only when realised.",
-  "d": "m"
- },
- {
-  "n": 10,
-  "topic": "Debt investee base",
-  "t": "For debt exposure, the investee-company percentage is applied to:",
-  "o": [
-   "Paid-up equity share capital only",
-   "Paid-up share capital + free reserves",
-   "Total assets of the investee company",
-   "Net worth of the investee company"
-  ],
-  "a": 1,
-  "e": "Equity exposure uses paid-up equity; debt exposure uses capital + free reserves + debentures/bonds, each capped also at 10% of investment assets. Full answer: Paid-up share capital + free reserves (excluding revaluation reserve) + debentures/bonds including CPs.",
-  "d": "t"
- },
- {
-  "n": 11,
-  "topic": "SBSR omitted",
-  "t": "The Sabka Bima Sabki Raksha (Amendment) Act 2025 omitted sections:",
-  "o": [
-   "27 and 27E",
-   "27A, 27B, 27C and 27D",
-   "28 and 29",
-   "30 and 31"
-  ],
-  "a": 1,
-  "e": "The detailed investment lists in 27A–27D were dropped; the framework now runs through s.27 and the IRDAI regulations.",
-  "d": "m"
- },
- {
-  "n": 12,
-  "topic": "Insurance Act 1938 – key sections",
-  "t": "Section 41 of the Insurance Act 1938 prohibits:",
-  "o": [
-   "Assignment of a life policy without the consent of the insurer",
-   "Payment of any rebate of premium or commission as an inducement to buy insurance",
-   "Nomination by a minor in a motor or life policy",
-   "Issue of a policy without a prior medical examination of the proposer"
-  ],
-  "a": 1,
-  "e": "★ Core fact (asked across III papers). Section 41 bars rebating; contravention attracts a penalty of up to ₹10 lakh.",
-  "d": "e"
- },
- {
-  "n": 13,
-  "topic": "Solvency shortfall numeric",
-  "t": "RSM Rs 400 crore; ASM Rs 540 crore. To reach the control level the insurer needs additional ASM of:",
-  "o": [
-   "Nil",
-   "Rs 60 crore",
-   "Rs 140 crore",
-   "Rs 200 crore"
-  ],
-  "a": 1,
-  "e": "Correct answer: Rs 60 crore. Required ASM = 1.5 × 400 = 600; shortfall 600 − 540 = Rs 60 crore.",
-  "d": "m"
- },
- {
-  "n": 14,
-  "topic": "Approved FD",
-  "t": "Fixed deposits are approved investments only with banks included in:",
-  "o": [
-   "The First Schedule to the Banking Regulation Act",
-   "The Second Schedule to the RBI Act",
-   "The list of nationalised banks",
-   "The Third Schedule to the Companies Act"
-  ],
-  "a": 1,
-  "e": "Correct answer: The Second Schedule to the RBI Act (scheduled banks). Second Schedule to the Reserve Bank of India Act 1934; the FD + CD cap is 15% of investment assets.",
-  "d": "m"
- },
- {
-  "n": 15,
-  "topic": "Ratio Analysis",
-  "t": "Net incurred claims ₹690 crore and net earned premium ₹920 crore. The net incurred claims ratio is:",
-  "o": [
-   "69%",
-   "133%",
-   "75%",
-   "25%"
-  ],
-  "a": 2,
-  "e": "Net incurred claims ratio = 690 / 920 = 75%. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
-  "d": "t"
- },
- {
-  "n": 16,
-  "topic": "UPR numeric",
-  "t": "Net written premium of the preceding 12 months: marine hull Rs 40 crore; fire Rs 200 crore. Minimum UPR under s.64V(1)(ii)(b):",
-  "o": [
-   "Rs 120 crore",
-   "Rs 140 crore",
-   "Rs 240 crore",
-   "Rs 100 crore"
-  ],
-  "a": 1,
-  "e": "Correct answer: Rs 140 crore. 100% of 40 = 40 + 50% of 200 = 100 → Rs 140 crore (unless the pro-rata method is adopted).",
-  "d": "m"
- },
- {
-  "n": 17,
-  "topic": "Exposure – group",
-  "t": "An insurer's investment in companies belonging to the same group is limited to:",
-  "o": [
-   "5% of investment assets",
-   "15% of investment assets",
-   "30% of investment assets",
-   "50% of investment assets"
-  ],
-  "a": 1,
-  "e": "Group exposure (15%) sits between the single-company limit and the industry-sector limit (also 15%), so that the failure of one business house cannot cripple the insurer. Exposure to the insurer's own promoter group is further restricted by the notes to the regulations.",
-  "d": "m"
- },
- {
-  "n": 18,
-  "topic": "Section 27E",
-  "t": "Section 27E of the Insurance Act prohibits an insurer from investing policyholders' funds:",
-  "o": [
-   "In equity shares of unlisted companies",
-   "In private companies and partnership firms",
-   "Directly or indirectly outside India",
-   "In government securities of the State Governments"
-  ],
-  "a": 2,
-  "e": "Policyholders' money must stay within the Indian financial system, where the regulator can supervise it and where it is available to meet rupee claims. Shareholders' funds have some flexibility, but the policyholders' fund – the bulk of an insurer's assets – cannot be deployed abroad.",
-  "d": "e"
- },
- {
-  "n": 19,
-  "topic": "ERP",
-  "t": "An ERP (Enterprise Resource Planning) system is:",
-  "o": [
-   "A single database shared by all the departments",
-   "Integrated software that connects the functional systems of an organisation",
-   "An antivirus package for the whole organisation",
-   "A spreadsheet used for planning the resources"
-  ],
-  "a": 1,
-  "e": "ERP removes silos: a purchase order in procurement updates accounts and inventory automatically. Insurers typically run a core insurance system for business and an ERP for finance and HR, integrated through interfaces. Full answer: Integrated software that connects the functional systems of an organisation – finance, HR, procurement, operations – on a common database so that data flows across departments.",
-  "d": "m"
- },
- {
-  "n": 20,
-  "topic": "CRAs",
-  "t": "Which is NOT a SEBI-registered credit rating agency listed in the presentation?",
-  "o": [
-   "CRISIL Ratings",
-   "Brickwork Ratings",
-   "Moody's India",
-   "Infomerics Valuation and Rating"
-  ],
-  "a": 2,
-  "e": "Correct answer: Moody's India. The seven: CRISIL, India Ratings & Research, CARE, Brickwork, Acuité, Infomerics, ICRA.",
-  "d": "m"
- },
- {
-  "n": 21,
-  "topic": "Solvency Margin",
-  "t": "'Solvency Ratio' is defined as the ratio of:",
-  "o": [
-   "Net worth to net premium written",
-   "Available Solvency Margin to Required Solvency Margin",
-   "Total assets to total liabilities",
-   "RSM 1 to RSM 2 for each line of business"
-  ],
-  "a": 1,
-  "e": "Solvency ratio = Total ASM / Total RSM. Concept: the solvency margin is the cushion of admissible assets over liabilities that protects policyholders if claims turn out worse than expected. Required Solvency Margin (RSM) is the higher of a premium-based figure (RSM 1, 20% of the higher of gross premium × Factor A and net premium) and a claims-based figure (RSM 2, 30% of the higher of gross incurred claims × Factor B and net incurred claims), computed line by line; Available Solvency Margin (ASM) is what the insurer actually has after excluding inadmissible assets; the ratio ASM/RSM must stay at or above the 150% control level or the insurer must file a financial plan with IRDAI.",
-  "d": "m"
- },
- {
-  "n": 22,
-  "topic": "Accounting policies",
-  "t": "Accounting policies: (I) depend on the nature and structure of the enterprise; (II) may be changed freely every year; (III) any change must be disclosed with its impact in the notes under AS 1; (IV) insurer statements are prepared on the historical cost convention and accrual basis.",
-  "o": [
-   "I, III and IV",
-   "I, II and III",
-   "II, III and IV",
-   "All four"
-  ],
-  "a": 0,
-  "e": "Changes are permitted only in exceptional circumstances with full, fair and adequate disclosure (AS 1); the other three statements are correct.",
-  "d": "m"
- },
- {
-  "n": 23,
-  "topic": "MS Word – Save As",
-  "t": "The function key that opens \"Save As\" in MS Word is:",
-  "o": [
-   "F1",
-   "F5",
-   "F7",
-   "F12"
-  ],
-  "a": 3,
-  "e": "F12 saves under a new name or format (for example as PDF); Shift+F12 is a plain save. F1 opens help, F5 opens Find/Replace/Go To, F7 runs the spell check, F4 repeats the last action, and Shift+F3 toggles the case of selected text.",
-  "d": "m"
- },
- {
-  "n": 24,
-  "topic": "Cloud computing",
-  "t": "\"Cloud computing\" means:",
-  "o": [
-   "Storing data in the sky",
-   "Using computing resources",
-   "Weather forecasting",
-   "A type of virus"
-  ],
-  "a": 1,
-  "e": "Cloud services come as infrastructure (IaaS), platform (PaaS) or software (SaaS). Insurers use them for scalability and disaster recovery, subject to IRDAI's outsourcing and data-localisation requirements, which require policyholder data to be stored in India and the insurer to retain control and audit rights. Full answer: Using computing resources – servers, storage, software – delivered over the internet by a provider on a pay-per-use basis, instead of owning and running them in-house.",
-  "d": "m"
- },
- {
-  "n": 25,
-  "topic": "DTA solvency",
-  "t": "An insurer has DTA of Rs 40 crore from accumulated losses and Rs 20 crore of other DTA. For solvency the DTA counted is:",
-  "o": [
-   "Rs 60 crore",
-   "Rs 20 crore",
-   "Rs 5 crore",
-   "Nil"
-  ],
-  "a": 2,
-  "e": "DTA on accumulated losses is valued at zero; 75% of other DTA is also excluded, leaving 25% of 20 = Rs 5 crore.",
-  "d": "t"
- },
- {
-  "n": 26,
-  "topic": "Broker net worth",
-  "t": "A direct broker's net worth must at no time fall below:",
-  "o": [
-   "Rs 75 lakh",
-   "Rs 50 lakh",
-   "Rs 10 lakh",
-   "Rs 1 crore"
-  ],
-  "a": 1,
-  "e": "Correct answer: Rs 50 lakh. Direct broker: capital Rs 75 lakh, net worth Rs 50 lakh, deposit Rs 10 lakh.",
-  "d": "t"
- },
- {
-  "n": 27,
-  "topic": "Co-insurance",
-  "t": "An arrangement where two or more insurers enter into a single contract with the insured to cover a risk in agreed proportions is:",
-  "o": [
-   "Reinsurance",
-   "Co-insurance",
-   "Double insurance",
-   "Pooling"
-  ],
-  "a": 1,
-  "e": "Co-insurance – the leader administers the policy and may charge administration charges (on which GST applies).",
-  "d": "e"
- },
- {
-  "n": 28,
-  "topic": "Networking devices",
-  "t": "A router is a device that:",
-  "o": [
-   "Joins computers within one local area network only",
-   "Forwards data packets between networks by reading address information and consulting a routing table",
-   "Prints documents sent to it over the network",
-   "Stores backups of the data on the network"
-  ],
-  "a": 1,
-  "e": "Routers direct traffic between networks and form the backbone of the internet; switches connect devices within a LAN; gateways connect networks using different protocols; hubs simply repeat signals. A home \"Wi-Fi router\" combines router, switch and wireless access point.",
-  "d": "t"
- },
- {
-  "n": 29,
-  "topic": "Accounting Standards",
-  "t": "Recognition of Deferred Tax Assets and Deferred Tax Liabilities is governed by:",
-  "o": [
-   "AS 26",
-   "AS 25",
-   "AS 20",
-   "AS 22"
-  ],
-  "a": 3,
-  "e": "AS 22 Taxes on Income deals with deferred tax assets and liabilities. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts.",
-  "d": "m"
- },
- {
-  "n": 30,
-  "topic": "Cyber security – encryption",
-  "t": "Encryption protects data by:",
-  "o": [
-   "Compressing it so that it cannot be opened",
-   "Converting it into unreadable form using a key",
-   "Deleting it after it has been read",
-   "Printing it in a secret code on paper"
-  ],
-  "a": 1,
-  "e": "Encryption serves confidentiality: HTTPS encrypts data in transit; disk and database encryption protect data at rest; digital signatures use encryption techniques for integrity and authentication. Loss of the key means loss of the data, so key management is critical. Full answer: Converting it into unreadable form using a key, so that only authorised holders of the key can read it – whether the data is stored or in transit.",
-  "d": "m"
- },
- {
-  "n": 31,
-  "topic": "Accounting Principles",
-  "t": "A company has capital of ₹500 crore and liabilities of ₹900 crore. It then borrows a further ₹100 crore. Total assets after the borrowing are:",
-  "o": [
-   "₹1,300 crore",
-   "₹600 crore",
-   "₹1,500 crore",
-   "₹1,400 crore"
-  ],
-  "a": 2,
-  "e": "Assets = Capital + Liabilities = 500 + (900 + 100) = ₹1,500 crore. Concept: the accounting equation Assets = Capital + Liabilities is the foundation of double entry – every asset is financed either by the owners (capital, including retained profits) or by outsiders (liabilities). Rearranged, Capital = Assets − Liabilities is the net worth. Any transaction changes at least two items so that the equation always balances.",
-  "d": "m"
- },
- {
-  "n": 32,
-  "topic": "Supplement: Insurance Act and IRDAI Rules",
-  "t": "Under Ind AS 117, the simplified Premium Allocation Approach (PAA) is typically available for contracts with a coverage period of:",
-  "o": [
-   "One year or less",
-   "Five years or less",
-   "More than ten years",
-   "Any period, at the insurer's option"
-  ],
-  "a": 0,
-  "e": "PAA is permitted for short-duration contracts (coverage of one year or less) or where it approximates the general model, making it relevant to most general insurance business.",
-  "d": "e"
- },
- {
-  "n": 33,
-  "topic": "PowerPoint",
-  "t": "Circling, underlining or drawing arrows on slides while presenting is the PowerPoint feature called:",
-  "o": [
-   "Animation",
-   "Writing on slides",
-   "Embedding",
-   "Narration"
-  ],
-  "a": 1,
-  "e": "Other features: templates, animation, movie/sound with narration, tables and charts, embedding documents, macros.",
-  "d": "e"
- },
- {
-  "n": 34,
-  "topic": "Data mining",
-  "t": "Data mining is NOT used for:",
-  "o": [
-   "Finding patterns in existing data",
-   "Updating transaction records",
-   "Classifying new data into existing groups",
-   "Clustering data into similar groups"
-  ],
-  "a": 1,
-  "e": "Data mining discovers knowledge – associations (customers who buy motor also buy health), classifications (likely fraud / not fraud), clusters (customer segments) and predictions. It reads data; it does not update operational records, which is the job of transaction systems.",
-  "d": "m"
- },
- {
-  "n": 35,
-  "topic": "IRDAI AFI Regulations 2024",
-  "t": "Investment functions of insurers are set out in which schedule of the IRDAI AFI Regulations, 2024?",
-  "o": [
-   "Schedule III",
-   "Schedule II",
-   "Schedule I",
-   "Schedule IV"
-  ],
-  "a": 0,
-  "e": "Schedule III covers investment functions. Concept: IRDAI prescribes the format of a general insurer's accounts: Form B-RA (Revenue Account, one for each of fire, marine and miscellaneous, showing policyholders' results), Form B-PL (Profit and Loss Account, the shareholders' account) and Form B-BS (Balance Sheet), with schedules for premium, claims, commission, expenses and investments, and segment-wise reporting (motor OD and TP, health, PA and travel, crop, workmen's compensation and so on). Comparative figures for the previous year and rounding to the nearest lakh are required by the general instructions.",
-  "d": "m"
- },
- {
-  "n": 36,
-  "topic": "Premium Definitions",
-  "t": "Net Written Premium ₹800 crore; opening UPR ₹350 crore; closing UPR ₹380 crore. Net Earned Premium is:",
-  "o": [
-   "₹830 crore",
-   "₹770 crore",
-   "₹420 crore",
-   "₹800 crore"
-  ],
-  "a": 1,
-  "e": "NEP = 800 − (380 − 350) = ₹770 crore. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
-  "d": "t"
- },
- {
-  "n": 37,
-  "topic": "Ratios match",
-  "t": "Match the ratio with its formula: (A) Net earnings ratio (B) Operating profit ratio (C) Underwriting balance ratio (D) Technical reserves ratio — (1) Underwriting profit ÷ net premium (2) PAT ÷ net premium (3) (URR + PDR + outstanding claims incl. IBNR/IBNER) ÷ net premium (4) (Underwriting result + investment income) ÷ net premium",
-  "o": [
-   "A-2, B-4, C-1, D-3",
-   "A-4, B-2, C-1, D-3",
-   "A-2, B-1, C-4, D-3",
-   "A-2, B-4, C-3, D-1"
-  ],
-  "a": 0,
-  "e": "Net earnings = PAT/NP; operating profit adds investment income; underwriting balance = UW profit/NP; technical reserves ratio as stated.",
-  "d": "t"
- },
- {
-  "n": 38,
-  "topic": "Training",
-  "t": "To use an application effectively a user should be trained on:",
-  "o": [
-   "The programming language in which it was written",
-   "The hardware on which the software runs",
-   "The functional features of the software",
-   "Soft skills and communication skills"
-  ],
-  "a": 2,
-  "e": "Correct answer: The functional features of the software. From the IT question bank.",
-  "d": "e"
- },
- {
-  "n": 39,
-  "topic": "Trial balance",
-  "t": "The trial balance: (I) lists balances of all ledger accounts on a date; (II) proves the arithmetical accuracy of posting; (III) guarantees that no error of principle exists; (IV) is the starting point for final accounts.",
-  "o": [
-   "I, II and IV",
-   "I, II and III",
-   "II, III and IV",
-   "All four"
-  ],
-  "a": 0,
-  "e": "A trial balance that agrees shows only arithmetical accuracy; errors of principle, compensating errors and errors of omission do not disturb it, so III is wrong.",
-  "d": "m"
- },
- {
-  "n": 40,
-  "topic": "Ratio Analysis",
-  "t": "Net premium ₹1,500 crore; gross direct premium income ₹1,900 crore; reinsurance accepted ₹100 crore. Net retention ratio is:",
-  "o": [
-   "78.9%",
-   "75%",
-   "79%",
-   "80%"
-  ],
-  "a": 1,
-  "e": "Net retention ratio = 1,500 / (1,900 + 100) = 75%. Concept: the premium chain runs Gross Direct Premium (excluding GST) + reinsurance accepted = Gross Written Premium; GWP − reinsurance ceded = Net Written Premium (also called net retained premium). The retention ratio (NWP/GWP) shows how much risk the insurer keeps for its own account – low retention means heavy dependence on reinsurers.",
-  "d": "m"
- },
- {
-  "n": 41,
-  "topic": "Section 27",
-  "t": "Investment of an insurer's assets is dealt with by which section of the Insurance Act 1938?",
-  "o": [
-   "Section 27",
-   "Section 28",
-   "Section 29",
-   "Section 31"
-  ],
-  "a": 0,
-  "e": "s.27 – investment of assets (now permitting private limited companies); s.28 – returns of investments; s.27E – no investment outside India.",
-  "d": "e"
- },
- {
-  "n": 42,
-  "topic": "Premium Definitions",
-  "t": "Net Written Premium is ₹1,000 crore, opening Unearned Premium Reserve ₹450 crore and closing UPR ₹520 crore. Net Earned Premium is:",
-  "o": [
-   "₹930 crore",
-   "₹480 crore",
-   "₹1,070 crore",
-   "₹1,000 crore"
-  ],
-  "a": 0,
-  "e": "NEP = NWP − (closing UPR − opening UPR) = 1,000 − 70 = ₹930 crore. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
-  "d": "t"
- },
- {
-  "n": 43,
-  "topic": "Investment – 2025 amendment effect",
-  "t": "Which statement about investment under the Insurance Laws (Amendment) Act 2025 is correct?",
-  "o": [
-   "Policyholders' funds may now be invested abroad",
-   "Insurers may now invest in eligible private limited companies",
-   "All investment limits were abolished",
-   "Insurers must invest only in government securities"
-  ],
-  "a": 1,
-  "e": "The amendment widened the permissible asset classes but did not loosen the fundamental safeguards: section 27E still prohibits overseas investment of policyholders' funds, and the pattern and exposure norms continue under the 2024 Regulations as amended in 2026, including the 5% cap on private companies, AIFs and venture funds for general insurers. Full answer: Insurers may now invest in eligible private limited companies, within the limits set by IRDAI regulations, while the bar on investing policyholders' funds outside India continues.",
-  "d": "t"
- },
- {
-  "n": 44,
-  "topic": "Claims and Reserves",
-  "t": "Gross claims paid during the year ₹600 crore; gross outstanding claims (including IBNR) at year end ₹900 crore and at the beginning ₹820 crore. Gross Incurred Claims are:",
-  "o": [
-   "₹520 crore",
-   "₹1,420 crore",
-   "₹1,500 crore",
-   "₹680 crore"
-  ],
-  "a": 3,
-  "e": "Gross incurred = paid + closing outstanding − opening outstanding = 600 + 900 − 820 = ₹680 crore. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
-  "d": "t"
- },
- {
-  "n": 45,
-  "topic": "Read-only document",
-  "t": "To send a document to colleagues so that they cannot alter it in normal circumstances, you would:",
-  "o": [
-   "Make it a read-only file before sending it",
-   "Convert it to a PDF and send that instead",
-   "Either of the above will serve the purpose",
-   "Neither of the methods will serve the purpose"
-  ],
-  "a": 2,
-  "e": "Marking a file read-only or distributing a PDF both discourage editing; a PDF is the stronger choice because it preserves formatting across devices and is not editable in ordinary viewers. For legal authentication, a digital signature is added.",
-  "d": "m"
- },
- {
-  "n": 46,
-  "topic": "CIA triad",
-  "t": "The CIA triad of information security stands for:",
-  "o": [
-   "Control, Inspection and Audit of systems",
-   "Confidentiality, Integrity, Availability",
-   "Compliance, Identity and Access management",
-   "Cyber, Internet and Application security"
-  ],
-  "a": 1,
-  "e": "Correct answer: Confidentiality, Integrity, Availability. The objectives of every IT security policy.",
-  "d": "e"
- },
- {
-  "n": 47,
-  "topic": "Investment – liquidity",
-  "t": "Why do general insurers keep a part of their portfolio in liquid, short-term instruments?",
-  "o": [
-   "To speculate on the short-term movements in interest rates and earn trading profits",
-   "To meet claims and expenses as they fall due without selling long-term investments at the wrong time",
-   "Because IRDAI bans long-term investments by general insurers beyond a prescribed limit",
-   "To earn higher returns than equity shares over the long term with lower risk"
-  ],
-  "a": 1,
-  "e": "Liquidity is the first requirement of an insurer's portfolio: claims are unpredictable in timing and a catastrophe can demand large sums quickly. Treasury bills, liquid mutual funds and short deposits provide this cushion, at the cost of lower yield than longer-dated bonds or equity.",
-  "d": "e"
- },
- {
-  "n": 48,
-  "topic": "Investment Valuation",
-  "t": "Unlisted equity securities and those not actively traded are measured at:",
-  "o": [
-   "Net realisable value",
-   "Historical cost",
-   "Fair value through profit and loss",
-   "Fair value through FVCA"
-  ],
-  "a": 1,
-  "e": "Unlisted and not actively traded equity and derivatives are carried at historical cost. Concept: IRDAI's valuation rules depend on the type of investment: listed and actively traded equity and derivatives are carried at fair value, with unrealised gains and losses parked in the Fair Value Change Account under equity (not in profit, so they cannot be distributed); debt securities including government securities are held to maturity at amortised historical cost; unlisted or thinly traded equity, derivatives and loans are at historical cost subject to impairment; and revaluation of real estate goes to the Revaluation Reserve. The aim is prudence – profits are recognised only when realised.",
-  "d": "m"
- },
- {
-  "n": 49,
-  "topic": "Bank Reconciliation Statement",
-  "t": "Pass book shows a favourable balance of ₹3,20,000. Cheques issued but not presented ₹60,000; cheques deposited but not collected ₹45,000; interest of ₹5,000 credited by bank not recorded in the cash book. Balance as per cash book is:",
-  "o": [
-   "₹3,10,000",
-   "₹3,40,000",
-   "₹3,30,000",
-   "₹3,00,000"
-  ],
-  "a": 3,
-  "e": "Starting from pass book: 3,20,000 − 60,000 + 45,000 − 5,000 = ₹3,00,000. Concept: a bank reconciliation explains the difference between the cash book (the firm's record) and the pass book (the bank's record). Starting from the cash book balance: add cheques issued but not yet presented (the bank has not reduced the balance yet) and amounts the bank has credited that the firm has not recorded (interest, dividends, direct deposits); subtract cheques deposited but not yet collected and amounts the bank has debited that the firm has not recorded (bank charges, dishonoured cheques). For an overdraft the signs reverse. Reconciliation is a control against errors and fraud and is mandatory at every office.",
-  "d": "t"
- },
- {
-  "n": 50,
-  "topic": "Switch layer",
-  "t": "Consider the following statements:\n(I) A switch cannot route packets between two different networks.\n(II) Switches work at the data-link layer using MAC addresses, whereas routing needs layer-3 logical addressing.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 2,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; statement II explains statement I. In short: \"A switch cannot route packets between two different networks.\" – true; \"Switches work at the data-link layer using MAC addresses, whereas routing needs layer-3 logical addressing.\" – true.",
-  "d": "m"
- }
+{
+"n": 1,
+"topic": "Cables",
+"t": "The most popular Ethernet cables for wired LANs are:",
+"o": [
+"Coaxial",
+"Category 5 and 6 UTP",
+"Fibre optic only",
+"Twin-lead"
+],
+"a": 1,
+"e": "Correct answer: Category 5 and 6 UTP. Unshielded twisted pair Cat 5/6; fibre optic for very high-speed networks.",
+"d": "e"
+},
+{
+"n": 2,
+"topic": "Supply types",
+"t": "Match: (A) Zero-rated supply (B) Exempt supply (C) Taxable supply (D) Non-taxable supply — (1) Supply leviable to tax under s.2(108) (2) Export or supply to SEZ (3) Nil rate or wholly exempt, includes non-taxable (4) Attracts nil rate",
+"o": [
+"A-2, B-3, C-1, D-4",
+"A-3, B-2, C-1, D-4",
+"A-2, B-1, C-3, D-4",
+"A-2, B-3, C-4, D-1"
+],
+"a": 0,
+"e": "Correct answer: A-2, B-3, C-1, D-4. As classified in IC-46 Unit 19.",
+"d": "m"
+},
+{
+"n": 3,
+"topic": "Bank Reconciliation Statement",
+"t": "Dividend collected by the bank on the firm's behalf but not entered in the cash book:",
+"o": [
+"Increases the pass book balance relative to the cash book",
+"Is an error committed by the bank in the pass book",
+"Has no effect on the reconciliation of the two balances",
+"Decreases the pass book balance relative to the cash book"
+],
+"a": 0,
+"e": "Interest and dividends collected by the bank raise the pass book until recorded in the cash book. Concept: a bank reconciliation explains the difference between the cash book (the firm's record) and the pass book (the bank's record). Starting from the cash book balance: add cheques issued but not yet presented (the bank has not reduced the balance yet) and amounts the bank has credited that the firm has not recorded (interest, dividends, direct deposits); subtract cheques deposited but not yet collected and amounts the bank has debited that the firm has not recorded (bank charges, dishonoured cheques). For an overdraft the signs reverse. Reconciliation is a control against errors and fraud and is mandatory at every office.",
+"d": "t"
+},
+{
+"n": 4,
+"topic": "Premium Definitions",
+"t": "An insurer books gross direct premium of ₹1,200 crore, accepts reinsurance inward of ₹100 crore and cedes ₹300 crore. Net Written Premium is:",
+"o": [
+"₹900 crore",
+"₹1,300 crore",
+"₹800 crore",
+"₹1,000 crore"
+],
+"a": 3,
+"e": "GWP = 1,200 + 100 = ₹1,300 crore; Net Premium = GWP − ceded = 1,300 − 300 = ₹1,000 crore. Concept: the premium chain runs Gross Direct Premium (excluding GST) + reinsurance accepted = Gross Written Premium; GWP − reinsurance ceded = Net Written Premium (also called net retained premium). The retention ratio (NWP/GWP) shows how much risk the insurer keeps for its own account – low retention means heavy dependence on reinsurers.",
+"d": "m",
+"w": "Formula (premium chain): Gross Direct Premium (excl. GST) + reinsurance accepted = Gross Written Premium; GWP − reinsurance ceded = Net Written Premium; retention ratio = NWP ÷ GWP.\n| Step | Working | ₹ crore |\n| GWP | 1,200 + 100 | 1,300 |\n| NWP | 1,300 − 300 | 1,000 |\nAnswer: ₹1,000 crore (option D)"
+},
+{
+"n": 5,
+"topic": "MS Excel – rows and columns",
+"t": "To select the entire row and the entire column of the active cell in Excel, press respectively:",
+"o": [
+"Shift+Space and Ctrl+Space",
+"Ctrl+Space and Shift+Space",
+"Ctrl+A and Ctrl+B",
+"Alt+R and Alt+C"
+],
+"a": 0,
+"e": "Shift+Space selects the row, Ctrl+Space the column, Ctrl+A the whole sheet (or current region). Ctrl+9 hides the selected row and Ctrl+0 the column; Ctrl+Shift+9 and Ctrl+Shift+0 unhide them. Ctrl+– deletes the selection and Ctrl++ inserts.",
+"d": "t"
+},
+{
+"n": 6,
+"topic": "Accounting Abbreviations",
+"t": "FIFO, a method of inventory valuation, stands for:",
+"o": [
+"First-In, First-Out",
+"Final-In, First-Out",
+"Fixed-Income, Fixed-Output",
+"First-Issued, Fully-Owned"
+],
+"a": 0,
+"e": "FIFO assumes the earliest purchased items are issued first; LIFO is Last-In, First-Out. Concept: accounting and finance abbreviations recur in the paper. CAPEX is spending on long-term assets (capitalised and depreciated), OPEX the running costs charged to revenue; FIFO and LIFO are inventory-valuation assumptions; NPV discounts future cash flows to today to appraise a project; ROE measures profit relative to shareholders' equity; WACC is the blended cost of debt and equity used as a discount rate; deferred tax assets and liabilities (AS 22) arise from timing differences between book profit and taxable profit.",
+"d": "m"
+},
+{
+"n": 7,
+"topic": "Premium Recognition and UPR",
+"t": "A branch receives a cheque on 28 March for a policy commencing 5 April. The accountant credits it to premium income of the current year. This is:",
+"o": [
+"Correct, as the proposal was accepted before the year end",
+"Incorrect; it should be treated as unearned premium reserve",
+"Incorrect; it is premium received in advance and a current liability",
+"Correct, as the cash has been received before the year end"
+],
+"a": 2,
+"e": "Premium for risks incepting after the accounting period is premium received in advance, shown under current liabilities.",
+"d": "e"
+},
+{
+"n": 8,
+"topic": "Bank Reconciliation Statement",
+"t": "Cash book shows an overdraft of ₹1,00,000. Cheques issued but not presented ₹30,000; cheques deposited not cleared ₹20,000; bank charges ₹2,000 not recorded. Overdraft as per pass book is:",
+"o": [
+"₹92,000",
+"₹88,000",
+"₹1,12,000",
+"₹1,08,000"
+],
+"a": 0,
+"e": "Overdraft 1,00,000 − 30,000 + 20,000 + 2,000 = ₹92,000 overdraft. Concept: a bank reconciliation explains the difference between the cash book (the firm's record) and the pass book (the bank's record). Starting from the cash book balance: add cheques issued but not yet presented (the bank has not reduced the balance yet) and amounts the bank has credited that the firm has not recorded (interest, dividends, direct deposits); subtract cheques deposited but not yet collected and amounts the bank has debited that the firm has not recorded (bank charges, dishonoured cheques). For an overdraft the signs reverse. Reconciliation is a control against errors and fraud and is mandatory at every office.",
+"d": "t",
+"w": "Rule (bank reconciliation, from cash book to pass book): ADD cheques issued but not presented and credits by the bank not in cash book (interest, dividend, direct deposits); SUBTRACT cheques deposited but not collected and bank debits not in cash book (charges, dishonoured cheques). From pass book to cash book reverse the signs. For an overdraft, reverse again. Cash book shows an OVERDRAFT, so the signs reverse.\n| Item | Effect on overdraft | ₹ |\n| Overdraft per cash book | | 1,00,000 |\n| Cheques issued not presented | bank has not yet debited → reduce | −30,000 |\n| Cheques deposited not cleared | bank has not yet credited → increase | +20,000 |\n| Bank charges not recorded | bank has debited → increase | +2,000 |\n| Overdraft per pass book | | 92,000 |\nAnswer: ₹92,000 overdraft (option A)"
+},
+{
+"n": 9,
+"topic": "Investment Valuation",
+"t": "Loans made by an insurer are measured at:",
+"o": [
+"Fair value at the balance sheet date",
+"Historical cost subject to impairment provisions",
+"Present value of the future cash flows",
+"Lower of cost and market value at the year end"
+],
+"a": 1,
+"e": "Loans are measured at historical cost subject to impairment provisions. Concept: IRDAI's valuation rules depend on the type of investment: listed and actively traded equity and derivatives are carried at fair value, with unrealised gains and losses parked in the Fair Value Change Account under equity (not in profit, so they cannot be distributed); debt securities including government securities are held to maturity at amortised historical cost; unlisted or thinly traded equity, derivatives and loans are at historical cost subject to impairment; and revaluation of real estate goes to the Revaluation Reserve. The aim is prudence – profits are recognised only when realised.",
+"d": "m"
+},
+{
+"n": 10,
+"topic": "Debt investee base",
+"t": "For debt exposure, the investee-company percentage is applied to:",
+"o": [
+"Paid-up equity share capital only",
+"Paid-up share capital + free reserves",
+"Total assets of the investee company",
+"Net worth of the investee company"
+],
+"a": 1,
+"e": "Equity exposure uses paid-up equity; debt exposure uses capital + free reserves + debentures/bonds, each capped also at 10% of investment assets. Full answer: Paid-up share capital + free reserves (excluding revaluation reserve) + debentures/bonds including CPs.",
+"d": "t"
+},
+{
+"n": 11,
+"topic": "SBSR omitted",
+"t": "The Sabka Bima Sabki Raksha (Amendment) Act 2025 omitted sections:",
+"o": [
+"27 and 27E",
+"27A, 27B, 27C and 27D",
+"28 and 29",
+"30 and 31"
+],
+"a": 1,
+"e": "The detailed investment lists in 27A–27D were dropped; the framework now runs through s.27 and the IRDAI regulations.",
+"d": "m"
+},
+{
+"n": 12,
+"topic": "Insurance Act 1938 – key sections",
+"t": "Section 41 of the Insurance Act 1938 prohibits:",
+"o": [
+"Assignment of a life policy without the consent of the insurer",
+"Payment of any rebate of premium or commission as an inducement to buy insurance",
+"Nomination by a minor in a motor or life policy",
+"Issue of a policy without a prior medical examination of the proposer"
+],
+"a": 1,
+"e": "★ Core fact (asked across III papers). Section 41 bars rebating; contravention attracts a penalty of up to ₹10 lakh.",
+"d": "e"
+},
+{
+"n": 13,
+"topic": "Solvency shortfall numeric",
+"t": "RSM Rs 400 crore; ASM Rs 540 crore. To reach the control level the insurer needs additional ASM of:",
+"o": [
+"Nil",
+"Rs 60 crore",
+"Rs 140 crore",
+"Rs 200 crore"
+],
+"a": 1,
+"e": "Correct answer: Rs 60 crore. Required ASM = 1.5 × 400 = 600; shortfall 600 − 540 = Rs 60 crore.",
+"d": "m",
+"w": "Rule: RSM 1 = 20% × higher of (gross premium × Factor A, net premium); RSM 2 = 30% × higher of (gross incurred claims × Factor B, net incurred claims); RSM = higher of RSM 1 and RSM 2; control level: ASM ≥ 150% of RSM.\n| Step | Working | ₹ crore |\n| Required ASM at control level | 1.5 × 400 | 600 |\n| Shortfall | 600 − 540 | 60 |\nAnswer: ₹60 crore (option B)"
+},
+{
+"n": 14,
+"topic": "Approved FD",
+"t": "Fixed deposits are approved investments only with banks included in:",
+"o": [
+"The First Schedule to the Banking Regulation Act",
+"The Second Schedule to the RBI Act",
+"The list of nationalised banks",
+"The Third Schedule to the Companies Act"
+],
+"a": 1,
+"e": "Correct answer: The Second Schedule to the RBI Act (scheduled banks). Second Schedule to the Reserve Bank of India Act 1934; the FD + CD cap is 15% of investment assets.",
+"d": "m"
+},
+{
+"n": 15,
+"topic": "Ratio Analysis",
+"t": "Net incurred claims ₹690 crore and net earned premium ₹920 crore. The net incurred claims ratio is:",
+"o": [
+"69%",
+"133%",
+"75%",
+"25%"
+],
+"a": 2,
+"e": "Net incurred claims ratio = 690 / 920 = 75%. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
+"d": "t",
+"w": "Formula: Net incurred claims ratio = net incurred claims ÷ net earned premium.\n| Working | Result |\n| 690 ÷ 920 | 75% |\nAnswer: 75% (option C)"
+},
+{
+"n": 16,
+"topic": "UPR numeric",
+"t": "Net written premium of the preceding 12 months: marine hull Rs 40 crore; fire Rs 200 crore. Minimum UPR under s.64V(1)(ii)(b):",
+"o": [
+"Rs 120 crore",
+"Rs 140 crore",
+"Rs 240 crore",
+"Rs 100 crore"
+],
+"a": 1,
+"e": "Correct answer: Rs 140 crore. 100% of 40 = 40 + 50% of 200 = 100 → Rs 140 crore (unless the pro-rata method is adopted).",
+"d": "m",
+"w": "Rule (percentage method, s.64V): UPR = 100% of marine hull NWP + 50% of all other NWP of the preceding 12 months.\n| Segment | Working | ₹ crore |\n| Marine hull | 100% × 40 | 40 |\n| Fire | 50% × 200 | 100 |\n| Minimum UPR | | 140 |\nAnswer: ₹140 crore (option B)"
+},
+{
+"n": 17,
+"topic": "Exposure – group",
+"t": "An insurer's investment in companies belonging to the same group is limited to:",
+"o": [
+"5% of investment assets",
+"15% of investment assets",
+"30% of investment assets",
+"50% of investment assets"
+],
+"a": 1,
+"e": "Group exposure (15%) sits between the single-company limit and the industry-sector limit (also 15%), so that the failure of one business house cannot cripple the insurer. Exposure to the insurer's own promoter group is further restricted by the notes to the regulations.",
+"d": "m"
+},
+{
+"n": 18,
+"topic": "Section 27E",
+"t": "Section 27E of the Insurance Act prohibits an insurer from investing policyholders' funds:",
+"o": [
+"In equity shares of unlisted companies",
+"In private companies and partnership firms",
+"Directly or indirectly outside India",
+"In government securities of the State Governments"
+],
+"a": 2,
+"e": "Policyholders' money must stay within the Indian financial system, where the regulator can supervise it and where it is available to meet rupee claims. Shareholders' funds have some flexibility, but the policyholders' fund – the bulk of an insurer's assets – cannot be deployed abroad.",
+"d": "e"
+},
+{
+"n": 19,
+"topic": "ERP",
+"t": "An ERP (Enterprise Resource Planning) system is:",
+"o": [
+"A single database shared by all the departments",
+"Integrated software that connects the functional systems of an organisation",
+"An antivirus package for the whole organisation",
+"A spreadsheet used for planning the resources"
+],
+"a": 1,
+"e": "ERP removes silos: a purchase order in procurement updates accounts and inventory automatically. Insurers typically run a core insurance system for business and an ERP for finance and HR, integrated through interfaces. Full answer: Integrated software that connects the functional systems of an organisation – finance, HR, procurement, operations – on a common database so that data flows across departments.",
+"d": "m"
+},
+{
+"n": 20,
+"topic": "CRAs",
+"t": "Which is NOT a SEBI-registered credit rating agency listed in the presentation?",
+"o": [
+"CRISIL Ratings",
+"Brickwork Ratings",
+"Moody's India",
+"Infomerics Valuation and Rating"
+],
+"a": 2,
+"e": "Correct answer: Moody's India. The seven: CRISIL, India Ratings & Research, CARE, Brickwork, Acuité, Infomerics, ICRA.",
+"d": "m"
+},
+{
+"n": 21,
+"topic": "Solvency Margin",
+"t": "'Solvency Ratio' is defined as the ratio of:",
+"o": [
+"Net worth to net premium written",
+"Available Solvency Margin to Required Solvency Margin",
+"Total assets to total liabilities",
+"RSM 1 to RSM 2 for each line of business"
+],
+"a": 1,
+"e": "Solvency ratio = Total ASM / Total RSM. Concept: the solvency margin is the cushion of admissible assets over liabilities that protects policyholders if claims turn out worse than expected. Required Solvency Margin (RSM) is the higher of a premium-based figure (RSM 1, 20% of the higher of gross premium × Factor A and net premium) and a claims-based figure (RSM 2, 30% of the higher of gross incurred claims × Factor B and net incurred claims), computed line by line; Available Solvency Margin (ASM) is what the insurer actually has after excluding inadmissible assets; the ratio ASM/RSM must stay at or above the 150% control level or the insurer must file a financial plan with IRDAI.",
+"d": "m"
+},
+{
+"n": 22,
+"topic": "Accounting policies",
+"t": "Accounting policies: (I) depend on the nature and structure of the enterprise; (II) may be changed freely every year; (III) any change must be disclosed with its impact in the notes under AS 1; (IV) insurer statements are prepared on the historical cost convention and accrual basis.",
+"o": [
+"I, III and IV",
+"I, II and III",
+"II, III and IV",
+"All four"
+],
+"a": 0,
+"e": "Changes are permitted only in exceptional circumstances with full, fair and adequate disclosure (AS 1); the other three statements are correct.",
+"d": "m"
+},
+{
+"n": 23,
+"topic": "MS Word – Save As",
+"t": "The function key that opens \"Save As\" in MS Word is:",
+"o": [
+"F1",
+"F5",
+"F7",
+"F12"
+],
+"a": 3,
+"e": "F12 saves under a new name or format (for example as PDF); Shift+F12 is a plain save. F1 opens help, F5 opens Find/Replace/Go To, F7 runs the spell check, F4 repeats the last action, and Shift+F3 toggles the case of selected text.",
+"d": "m"
+},
+{
+"n": 24,
+"topic": "Cloud computing",
+"t": "\"Cloud computing\" means:",
+"o": [
+"Storing data in the sky",
+"Using computing resources",
+"Weather forecasting",
+"A type of virus"
+],
+"a": 1,
+"e": "Cloud services come as infrastructure (IaaS), platform (PaaS) or software (SaaS). Insurers use them for scalability and disaster recovery, subject to IRDAI's outsourcing and data-localisation requirements, which require policyholder data to be stored in India and the insurer to retain control and audit rights. Full answer: Using computing resources – servers, storage, software – delivered over the internet by a provider on a pay-per-use basis, instead of owning and running them in-house.",
+"d": "m"
+},
+{
+"n": 25,
+"topic": "DTA solvency",
+"t": "An insurer has DTA of Rs 40 crore from accumulated losses and Rs 20 crore of other DTA. For solvency the DTA counted is:",
+"o": [
+"Rs 60 crore",
+"Rs 20 crore",
+"Rs 5 crore",
+"Nil"
+],
+"a": 2,
+"e": "DTA on accumulated losses is valued at zero; 75% of other DTA is also excluded, leaving 25% of 20 = Rs 5 crore.",
+"d": "t",
+"w": "Rule (inadmissible assets for solvency): agents' balances/outstanding premium > 30 days; co-insurer balances > 90 days; GST credit > 120 days; other reinsurer balances > 180 days; Indian reinsurer / foreign reinsurer branch balances > 365 days; DTA on accumulated losses 100% excluded, 75% of other DTA excluded.\n| Item | Working | ₹ crore |\n| DTA from accumulated losses | 100% excluded | 0 |\n| Other DTA | 25% × 20 | 5 |\n| Counted for solvency | | 5 |\nAnswer: ₹5 crore (option C)"
+},
+{
+"n": 26,
+"topic": "Broker net worth",
+"t": "A direct broker's net worth must at no time fall below:",
+"o": [
+"Rs 75 lakh",
+"Rs 50 lakh",
+"Rs 10 lakh",
+"Rs 1 crore"
+],
+"a": 1,
+"e": "Correct answer: Rs 50 lakh. Direct broker: capital Rs 75 lakh, net worth Rs 50 lakh, deposit Rs 10 lakh.",
+"d": "t"
+},
+{
+"n": 27,
+"topic": "Co-insurance",
+"t": "An arrangement where two or more insurers enter into a single contract with the insured to cover a risk in agreed proportions is:",
+"o": [
+"Reinsurance",
+"Co-insurance",
+"Double insurance",
+"Pooling"
+],
+"a": 1,
+"e": "Co-insurance – the leader administers the policy and may charge administration charges (on which GST applies).",
+"d": "e"
+},
+{
+"n": 28,
+"topic": "Networking devices",
+"t": "A router is a device that:",
+"o": [
+"Joins computers within one local area network only",
+"Forwards data packets between networks by reading address information and consulting a routing table",
+"Prints documents sent to it over the network",
+"Stores backups of the data on the network"
+],
+"a": 1,
+"e": "Routers direct traffic between networks and form the backbone of the internet; switches connect devices within a LAN; gateways connect networks using different protocols; hubs simply repeat signals. A home \"Wi-Fi router\" combines router, switch and wireless access point.",
+"d": "t"
+},
+{
+"n": 29,
+"topic": "Accounting Standards",
+"t": "Recognition of Deferred Tax Assets and Deferred Tax Liabilities is governed by:",
+"o": [
+"AS 26",
+"AS 25",
+"AS 20",
+"AS 22"
+],
+"a": 3,
+"e": "AS 22 Taxes on Income deals with deferred tax assets and liabilities. Concept: accounting standards make financial statements comparable and reliable by prescribing how items are recognised, measured and disclosed. Indian GAAP standards (AS 1 to AS 29) are issued by ICAI's Accounting Standards Board (set up in 1977) and notified by the Ministry of Corporate Affairs; Ind AS are the converged Indian versions of IFRS, mandated in phases from FY 2016-17 for listed and large companies. Insurers follow IRDAI's accounting regulations and will move to Ind AS 117 (the counterpart of IFRS 17) for insurance contracts.",
+"d": "m"
+},
+{
+"n": 30,
+"topic": "Cyber security – encryption",
+"t": "Encryption protects data by:",
+"o": [
+"Compressing it so that it cannot be opened",
+"Converting it into unreadable form using a key",
+"Deleting it after it has been read",
+"Printing it in a secret code on paper"
+],
+"a": 1,
+"e": "Encryption serves confidentiality: HTTPS encrypts data in transit; disk and database encryption protect data at rest; digital signatures use encryption techniques for integrity and authentication. Loss of the key means loss of the data, so key management is critical. Full answer: Converting it into unreadable form using a key, so that only authorised holders of the key can read it – whether the data is stored or in transit.",
+"d": "m"
+},
+{
+"n": 31,
+"topic": "Accounting Principles",
+"t": "A company has capital of ₹500 crore and liabilities of ₹900 crore. It then borrows a further ₹100 crore. Total assets after the borrowing are:",
+"o": [
+"₹1,300 crore",
+"₹600 crore",
+"₹1,500 crore",
+"₹1,400 crore"
+],
+"a": 2,
+"e": "Assets = Capital + Liabilities = 500 + (900 + 100) = ₹1,500 crore. Concept: the accounting equation Assets = Capital + Liabilities is the foundation of double entry – every asset is financed either by the owners (capital, including retained profits) or by outsiders (liabilities). Rearranged, Capital = Assets − Liabilities is the net worth. Any transaction changes at least two items so that the equation always balances.",
+"d": "m",
+"w": "Formula: Assets = Capital + Liabilities.\n| Step | Working | ₹ crore |\n| Liabilities after borrowing | 900 + 100 | 1,000 |\n| Total assets | 500 + 1,000 | 1,500 |\nAnswer: ₹1,500 crore (option C)"
+},
+{
+"n": 32,
+"topic": "Supplement: Insurance Act and IRDAI Rules",
+"t": "Under Ind AS 117, the simplified Premium Allocation Approach (PAA) is typically available for contracts with a coverage period of:",
+"o": [
+"One year or less",
+"Five years or less",
+"More than ten years",
+"Any period, at the insurer's option"
+],
+"a": 0,
+"e": "PAA is permitted for short-duration contracts (coverage of one year or less) or where it approximates the general model, making it relevant to most general insurance business.",
+"d": "e"
+},
+{
+"n": 33,
+"topic": "PowerPoint",
+"t": "Circling, underlining or drawing arrows on slides while presenting is the PowerPoint feature called:",
+"o": [
+"Animation",
+"Writing on slides",
+"Embedding",
+"Narration"
+],
+"a": 1,
+"e": "Other features: templates, animation, movie/sound with narration, tables and charts, embedding documents, macros.",
+"d": "e"
+},
+{
+"n": 34,
+"topic": "Data mining",
+"t": "Data mining is NOT used for:",
+"o": [
+"Finding patterns in existing data",
+"Updating transaction records",
+"Classifying new data into existing groups",
+"Clustering data into similar groups"
+],
+"a": 1,
+"e": "Data mining discovers knowledge – associations (customers who buy motor also buy health), classifications (likely fraud / not fraud), clusters (customer segments) and predictions. It reads data; it does not update operational records, which is the job of transaction systems.",
+"d": "m"
+},
+{
+"n": 35,
+"topic": "IRDAI AFI Regulations 2024",
+"t": "Investment functions of insurers are set out in which schedule of the IRDAI AFI Regulations, 2024?",
+"o": [
+"Schedule III",
+"Schedule II",
+"Schedule I",
+"Schedule IV"
+],
+"a": 0,
+"e": "Schedule III covers investment functions. Concept: IRDAI prescribes the format of a general insurer's accounts: Form B-RA (Revenue Account, one for each of fire, marine and miscellaneous, showing policyholders' results), Form B-PL (Profit and Loss Account, the shareholders' account) and Form B-BS (Balance Sheet), with schedules for premium, claims, commission, expenses and investments, and segment-wise reporting (motor OD and TP, health, PA and travel, crop, workmen's compensation and so on). Comparative figures for the previous year and rounding to the nearest lakh are required by the general instructions.",
+"d": "m"
+},
+{
+"n": 36,
+"topic": "Premium Definitions",
+"t": "Net Written Premium ₹800 crore; opening UPR ₹350 crore; closing UPR ₹380 crore. Net Earned Premium is:",
+"o": [
+"₹830 crore",
+"₹770 crore",
+"₹420 crore",
+"₹800 crore"
+],
+"a": 1,
+"e": "NEP = 800 − (380 − 350) = ₹770 crore. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
+"d": "t",
+"w": "Formula: Net Earned Premium = Net Written Premium − (closing UPR − opening UPR); a rise in UPR reduces NEP, a fall adds to it.\n| Step | Working | ₹ crore |\n| Increase in UPR | 380 − 350 | 30 |\n| NEP | 800 − 30 | 770 |\nAnswer: ₹770 crore (option B)"
+},
+{
+"n": 37,
+"topic": "Ratios match",
+"t": "Match the ratio with its formula: (A) Net earnings ratio (B) Operating profit ratio (C) Underwriting balance ratio (D) Technical reserves ratio — (1) Underwriting profit ÷ net premium (2) PAT ÷ net premium (3) (URR + PDR + outstanding claims incl. IBNR/IBNER) ÷ net premium (4) (Underwriting result + investment income) ÷ net premium",
+"o": [
+"A-2, B-4, C-1, D-3",
+"A-4, B-2, C-1, D-3",
+"A-2, B-1, C-4, D-3",
+"A-2, B-4, C-3, D-1"
+],
+"a": 0,
+"e": "Net earnings = PAT/NP; operating profit adds investment income; underwriting balance = UW profit/NP; technical reserves ratio as stated.",
+"d": "t"
+},
+{
+"n": 38,
+"topic": "Training",
+"t": "To use an application effectively a user should be trained on:",
+"o": [
+"The programming language in which it was written",
+"The hardware on which the software runs",
+"The functional features of the software",
+"Soft skills and communication skills"
+],
+"a": 2,
+"e": "Correct answer: The functional features of the software. From the IT question bank.",
+"d": "e"
+},
+{
+"n": 39,
+"topic": "Trial balance",
+"t": "The trial balance: (I) lists balances of all ledger accounts on a date; (II) proves the arithmetical accuracy of posting; (III) guarantees that no error of principle exists; (IV) is the starting point for final accounts.",
+"o": [
+"I, II and IV",
+"I, II and III",
+"II, III and IV",
+"All four"
+],
+"a": 0,
+"e": "A trial balance that agrees shows only arithmetical accuracy; errors of principle, compensating errors and errors of omission do not disturb it, so III is wrong.",
+"d": "m"
+},
+{
+"n": 40,
+"topic": "Ratio Analysis",
+"t": "Net premium ₹1,500 crore; gross direct premium income ₹1,900 crore; reinsurance accepted ₹100 crore. Net retention ratio is:",
+"o": [
+"78.9%",
+"75%",
+"79%",
+"80%"
+],
+"a": 1,
+"e": "Net retention ratio = 1,500 / (1,900 + 100) = 75%. Concept: the premium chain runs Gross Direct Premium (excluding GST) + reinsurance accepted = Gross Written Premium; GWP − reinsurance ceded = Net Written Premium (also called net retained premium). The retention ratio (NWP/GWP) shows how much risk the insurer keeps for its own account – low retention means heavy dependence on reinsurers.",
+"d": "m",
+"w": "Formula (premium chain): Gross Direct Premium (excl. GST) + reinsurance accepted = Gross Written Premium; GWP − reinsurance ceded = Net Written Premium; retention ratio = NWP ÷ GWP.\n| Step | Working | Result |\n| GWP | 1,900 + 100 | ₹2,000 crore |\n| Net retention ratio | 1,500 ÷ 2,000 | 75% |\nAnswer: 75% (option B)"
+},
+{
+"n": 41,
+"topic": "Section 27",
+"t": "Investment of an insurer's assets is dealt with by which section of the Insurance Act 1938?",
+"o": [
+"Section 27",
+"Section 28",
+"Section 29",
+"Section 31"
+],
+"a": 0,
+"e": "s.27 – investment of assets (now permitting private limited companies); s.28 – returns of investments; s.27E – no investment outside India.",
+"d": "e"
+},
+{
+"n": 42,
+"topic": "Premium Definitions",
+"t": "Net Written Premium is ₹1,000 crore, opening Unearned Premium Reserve ₹450 crore and closing UPR ₹520 crore. Net Earned Premium is:",
+"o": [
+"₹930 crore",
+"₹480 crore",
+"₹1,070 crore",
+"₹1,000 crore"
+],
+"a": 0,
+"e": "NEP = NWP − (closing UPR − opening UPR) = 1,000 − 70 = ₹930 crore. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
+"d": "t",
+"w": "Formula: Net Earned Premium = Net Written Premium − (closing UPR − opening UPR); a rise in UPR reduces NEP, a fall adds to it.\n| Step | Working | ₹ crore |\n| Increase in UPR | 520 − 450 | 70 |\n| NEP | 1,000 − 70 | 930 |\nAnswer: ₹930 crore (option A)"
+},
+{
+"n": 43,
+"topic": "Investment – 2025 amendment effect",
+"t": "Which statement about investment under the Insurance Laws (Amendment) Act 2025 is correct?",
+"o": [
+"Policyholders' funds may now be invested abroad",
+"Insurers may now invest in eligible private limited companies",
+"All investment limits were abolished",
+"Insurers must invest only in government securities"
+],
+"a": 1,
+"e": "The amendment widened the permissible asset classes but did not loosen the fundamental safeguards: section 27E still prohibits overseas investment of policyholders' funds, and the pattern and exposure norms continue under the 2024 Regulations as amended in 2026, including the 5% cap on private companies, AIFs and venture funds for general insurers. Full answer: Insurers may now invest in eligible private limited companies, within the limits set by IRDAI regulations, while the bar on investing policyholders' funds outside India continues.",
+"d": "t"
+},
+{
+"n": 44,
+"topic": "Claims and Reserves",
+"t": "Gross claims paid during the year ₹600 crore; gross outstanding claims (including IBNR) at year end ₹900 crore and at the beginning ₹820 crore. Gross Incurred Claims are:",
+"o": [
+"₹520 crore",
+"₹1,420 crore",
+"₹1,500 crore",
+"₹680 crore"
+],
+"a": 3,
+"e": "Gross incurred = paid + closing outstanding − opening outstanding = 600 + 900 − 820 = ₹680 crore. Concept: premium is earned only as the risk period runs, so the part of written premium that relates to cover still to be provided after the balance-sheet date is carried as the Unearned Premium Reserve. The percentage method takes 50% of the net written premium of the preceding twelve months (100% for marine hull, whose voyages and policies are long-tailed); the 1/365 method computes the exact unexpired fraction policy by policy. If expected claims and expenses on the unexpired risk exceed the UPR, a Premium Deficiency Reserve tops it up; UPR plus PDR is the Reserve for Unexpired Risks. Changing the method needs prior approval because it changes reported profit.",
+"d": "t",
+"w": "Formula: Incurred claims = claims paid + outstanding at end (incl. IBNR) − outstanding at beginning (incl. IBNR).\n| Item | ₹ crore |\n| Gross claims paid | 600 |\n| Add: closing outstanding | 900 |\n| Less: opening outstanding | 820 |\n| Gross incurred claims | 680 |\nAnswer: ₹680 crore (option D)"
+},
+{
+"n": 45,
+"topic": "Read-only document",
+"t": "To send a document to colleagues so that they cannot alter it in normal circumstances, you would:",
+"o": [
+"Make it a read-only file before sending it",
+"Convert it to a PDF and send that instead",
+"Either of the above will serve the purpose",
+"Neither of the methods will serve the purpose"
+],
+"a": 2,
+"e": "Marking a file read-only or distributing a PDF both discourage editing; a PDF is the stronger choice because it preserves formatting across devices and is not editable in ordinary viewers. For legal authentication, a digital signature is added.",
+"d": "m"
+},
+{
+"n": 46,
+"topic": "CIA triad",
+"t": "The CIA triad of information security stands for:",
+"o": [
+"Control, Inspection and Audit of systems",
+"Confidentiality, Integrity, Availability",
+"Compliance, Identity and Access management",
+"Cyber, Internet and Application security"
+],
+"a": 1,
+"e": "Correct answer: Confidentiality, Integrity, Availability. The objectives of every IT security policy.",
+"d": "e"
+},
+{
+"n": 47,
+"topic": "Investment – liquidity",
+"t": "Why do general insurers keep a part of their portfolio in liquid, short-term instruments?",
+"o": [
+"To speculate on the short-term movements in interest rates and earn trading profits",
+"To meet claims and expenses as they fall due without selling long-term investments at the wrong time",
+"Because IRDAI bans long-term investments by general insurers beyond a prescribed limit",
+"To earn higher returns than equity shares over the long term with lower risk"
+],
+"a": 1,
+"e": "Liquidity is the first requirement of an insurer's portfolio: claims are unpredictable in timing and a catastrophe can demand large sums quickly. Treasury bills, liquid mutual funds and short deposits provide this cushion, at the cost of lower yield than longer-dated bonds or equity.",
+"d": "e"
+},
+{
+"n": 48,
+"topic": "Investment Valuation",
+"t": "Unlisted equity securities and those not actively traded are measured at:",
+"o": [
+"Net realisable value",
+"Historical cost",
+"Fair value through profit and loss",
+"Fair value through FVCA"
+],
+"a": 1,
+"e": "Unlisted and not actively traded equity and derivatives are carried at historical cost. Concept: IRDAI's valuation rules depend on the type of investment: listed and actively traded equity and derivatives are carried at fair value, with unrealised gains and losses parked in the Fair Value Change Account under equity (not in profit, so they cannot be distributed); debt securities including government securities are held to maturity at amortised historical cost; unlisted or thinly traded equity, derivatives and loans are at historical cost subject to impairment; and revaluation of real estate goes to the Revaluation Reserve. The aim is prudence – profits are recognised only when realised.",
+"d": "m"
+},
+{
+"n": 49,
+"topic": "Bank Reconciliation Statement",
+"t": "Pass book shows a favourable balance of ₹3,20,000. Cheques issued but not presented ₹60,000; cheques deposited but not collected ₹45,000; interest of ₹5,000 credited by bank not recorded in the cash book. Balance as per cash book is:",
+"o": [
+"₹3,10,000",
+"₹3,40,000",
+"₹3,30,000",
+"₹3,00,000"
+],
+"a": 3,
+"e": "Starting from pass book: 3,20,000 − 60,000 + 45,000 − 5,000 = ₹3,00,000. Concept: a bank reconciliation explains the difference between the cash book (the firm's record) and the pass book (the bank's record). Starting from the cash book balance: add cheques issued but not yet presented (the bank has not reduced the balance yet) and amounts the bank has credited that the firm has not recorded (interest, dividends, direct deposits); subtract cheques deposited but not yet collected and amounts the bank has debited that the firm has not recorded (bank charges, dishonoured cheques). For an overdraft the signs reverse. Reconciliation is a control against errors and fraud and is mandatory at every office.",
+"d": "t",
+"w": "Rule (bank reconciliation, from cash book to pass book): ADD cheques issued but not presented and credits by the bank not in cash book (interest, dividend, direct deposits); SUBTRACT cheques deposited but not collected and bank debits not in cash book (charges, dishonoured cheques). From pass book to cash book reverse the signs. For an overdraft, reverse again.\nStart from the pass book, so reverse the signs.\n| Item | Adjustment | ₹ |\n| Pass book balance | | 3,20,000 |\n| Cheques issued not presented | subtract | −60,000 |\n| Cheques deposited not collected | add | +45,000 |\n| Interest credited by bank, not in cash book | subtract | −5,000 |\n| Cash book balance | | 3,00,000 |\nAnswer: ₹3,00,000 (option D)"
+},
+{
+"n": 50,
+"topic": "Switch layer",
+"t": "Consider the following statements:\n(I) A switch cannot route packets between two different networks.\n(II) Switches work at the data-link layer using MAC addresses, whereas routing needs layer-3 logical addressing.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 2,
+"e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true; statement II explains statement I. In short: \"A switch cannot route packets between two different networks.\" – true; \"Switches work at the data-link layer using MAC addresses, whereas routing needs layer-3 logical addressing.\" – true.",
+"d": "m"
+}
 ]

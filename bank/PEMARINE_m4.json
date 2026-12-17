@@ -1,727 +1,729 @@
 [
- {
-  "n": 1,
-  "topic": "Recoveries",
-  "t": "A container with 20 declared packages weighing 1,500 kg is lost by an MTO at an unknown stage. The MTO's limit is:",
-  "o": [
-   "3,000 SDR",
-   "13,333.40 SDR",
-   "12,500 SDR",
-   "666.67 SDR"
-  ],
-  "a": 1,
-  "e": "Correct answer: 13,333.40 SDR. Higher of 2 SDR/kg (3,000) and 666.67 SDR per package (13,333.40).",
-  "d": "m"
- },
- {
-  "n": 2,
-  "topic": "Shipping documents & carriers",
-  "t": "Whether the Insurers are entitled to recover the amount of claim from the Carriers/bailees/other third parties towards recovery under Letter of Subrogation more than what he has paid to the Insured ?",
-  "o": [
-   "The Insurer is entitled to recover the amount of claim from the Road Carrier under a Letter of Subrogation more than what he has paid to the Insured for settlement of the claim",
-   "The Insurer is entitled to recover the amount of claim from the Port Authorities under a Letter of Subrogation more than what he has paid to the Insured for settlement of the claim",
-   "The Insurer is entitled to recover the amount of claim from the Customs Authorities under a Letter of Subrogation more than what he has paid to the Insured for settlement of the claim",
-   "The Insurer is entitled to recover the amount of claim from the Excise Authorities under a Letter of Subrogation more than what he has paid to the Insured for settlement of the claim",
-   "The Insurer is not entitled to recover the amount of claim from the Carriers/bailees/other third parties under a Letter of Subrogation more than what he has paid to the Insured for settlement of the claim"
-  ],
-  "a": 4,
-  "e": "Correct answer: The Insurer is not entitled to recover the amount of claim from the Carriers/bailees/other third parties under a Letter of Subrogation more than what he has paid to the Insured for settlement of the claim.",
-  "d": "m"
- },
- {
-  "n": 3,
-  "topic": "STOP",
-  "t": "Under the training example the premium on all insured movements of Rs 900 crore is Rs 30,90,500 (average 0.0343%). Sales turnover is Rs 590 crore. The STOP rate charged on sales is:",
-  "o": [
-   "0.0343%",
-   "0.0523%",
-   "0.0275%",
-   "0.04%"
-  ],
-  "a": 1,
-  "e": "Correct answer: 0.0523%. 30,90,500 ÷ 590 crore = 0.0523% on sales.",
-  "d": "t"
- },
- {
-  "n": 4,
-  "topic": "ICC duration",
-  "t": "Imported goods insured under ICC (A) were discharged at the Indian port but, owing to the importer's delay in clearance, lay in the port warehouse for 75 days before being destroyed by fire. The claim is",
-  "o": [
-   "Not payable",
-   "Payable, since the goods had not yet reached the final warehouse",
-   "Payable, since fire is a named peril",
-   "Payable subject to an additional premium for the delay"
-  ],
-  "a": 0,
-  "e": "Under the Duration clause (clause 8) the insurance ends on delivery to the final warehouse, on use for storage other than in the ordinary course of transit, or on expiry of 60 days after completion of discharge at the final port, whichever first occurs. Full answer: Not payable, since cover terminated on expiry of 60 days after completion of discharge.",
-  "d": "m"
- },
- {
-  "n": 5,
-  "topic": "Cargo practice (III question bank)",
-  "t": "The Insurers want the list of critical items to write a DSU Policy? What is the definition of the Critical items?",
-  "o": [
-   "The items which are sometimes customised",
-   "The items which are precision in nature and difficult for early replacement for project",
-   "The items which are fragile in nature and difficult for early replacement for project",
-   "The project machineries which are prone to damage during its installation and difficult for early replacement",
-   "None of the statement is true"
-  ],
-  "a": 0,
-  "e": "Correct answer: The items which are sometimes customised, oversized, high valued and difficult for early replacement for the project.",
-  "d": "m"
- },
- {
-  "n": 6,
-  "topic": "Institute clauses",
-  "t": "A heavy machine is damaged due to its fall while loading on the vehicle inside the factory premises and sustained damage. The cover is under Institute Cargo Clauses A, 1/01/1982. Which one of the statements on the admissibility of the claim is correct?",
-  "o": [
-   "The claim for damage to the machine is admissible due to its fall while loading",
-   "The claim for damage to the machine is not admissible due to careless handling",
-   "The claim for damage to the machine is not admissible due to falling within the factory premises of the Insured",
-   "The claim for damage to the machine is admissible due to an accidental happening",
-   "The claim for damage to the machine during loading is not admissble in absence of cover for loading risk under 1982 Clauses"
-  ],
-  "a": 4,
-  "e": "Correct answer: The claim for damage to the machine during loading is not admissble in absence of cover for loading risk under 1982 Clauses.",
-  "d": "m"
- },
- {
-  "n": 7,
-  "topic": "Subsidiary interests",
-  "t": "Match the cover: (A) Loss of hire (B) Premium reducing insurance (C) Builders' risks (D) Charterers' liability — (1) keel laying to completion including trials and launching (2) loss of premium on TL/CTL reducing 1/12th a month (3) H&M damage and P&I liabilities under the charter party (4) vessel laid up for repairs after an H&M loss while under charter",
-  "o": [
-   "A-4, B-2, C-1, D-3",
-   "A-2, B-4, C-1, D-3",
-   "A-4, B-1, C-2, D-3",
-   "A-4, B-2, C-3, D-1"
-  ],
-  "a": 0,
-  "e": "Correct answer: A-4, B-2, C-1, D-3. Loss of hire requires repairs to commence within 12 months of expiry.",
-  "d": "m"
- },
- {
-  "n": 8,
-  "topic": "Aviation underwriting",
-  "t": "Match the safety programme: (A) IOSA (B) USOAP (C) IASA (D) LOSA — (1) FAA assessment of countries whose carriers fly to the USA (2) IATA operational safety audit of airlines (3) ICAO audit of member states' safety oversight (4) data-driven assessment of crew performance",
-  "o": [
-   "A-2, B-3, C-1, D-4",
-   "A-3, B-2, C-1, D-4",
-   "A-2, B-1, C-3, D-4",
-   "A-2, B-3, C-4, D-1"
-  ],
-  "a": 0,
-  "e": "Correct answer: A-2, B-3, C-1, D-4. FOQA uses flight data recorders; CRM focuses on communication and teamwork.",
-  "d": "m"
- },
- {
-  "n": 9,
-  "topic": "Institute clauses",
-  "t": "How many perils are covered under Inland Transit (Rail or Road) Clause B-2010",
-  "o": [
-   "7 perils",
-   "6 Perils",
-   "5 Perils",
-   "4 Perils",
-   "8 Perils"
-  ],
-  "a": 0,
-  "e": "Correct answer: 7 perils. Correct answer: 7 perils.",
-  "d": "m"
- },
- {
-  "n": 10,
-  "topic": "Types of cargo covers",
-  "t": "Which one of the statements on Duty policy is untrue?",
-  "o": [
-   "Duty policy is freely assignable",
-   "Duty policy is not freely assignable",
-   "Duty policy is assignable subject to approval of the Insurers",
-   "Duty policy is assignable prior to customs clearance",
-   "None of the statement is correct"
-  ],
-  "a": 0,
-  "e": "Correct answer: Duty policy is freely assignable. Correct answer: Duty policy is freely assignable.",
-  "d": "m"
- },
- {
-  "n": 11,
-  "topic": "Increased Value policy – numerical",
-  "t": "A marine policy was issued for ₹10 lakh and an Increased Value policy for ₹5 lakh on the same transit. The consignment is a total loss and its market value on the date of arrival is ₹14 lakh. The claim payable under the IV policy is",
-  "o": [
-   "₹3 lakh",
-   "₹4 lakh",
-   "₹3.75 lakh",
-   "₹5 lakh"
-  ],
-  "a": 0,
-  "e": "Actual loss = ₹14 lakh − ₹10 lakh = ₹4 lakh; 75% = ₹3 lakh. 75% of IV sum insured ₹5 lakh = ₹3.75 lakh. The lesser, ₹3 lakh, is payable.",
-  "d": "t"
- },
- {
-  "n": 12,
-  "topic": "Recoveries – carriers' time limits",
-  "t": "Under the Carriage by Road Act 2007, a notice of loss or damage must be given to the common carrier within:",
-  "o": [
-   "3 days of the date of receipt of the goods",
-   "30 days of the date of receipt of goods",
-   "180 days of the date of receipt of the goods",
-   "2 years of the date of receipt of the goods"
-  ],
-  "a": 1,
-  "e": "The Carriage by Road Act (which replaced the Carriers Act 1865) requires notice within 30 days and the suit to be filed within the Limitation Act period. For sea carriage under Hague-Visby, suit must be brought within one year of delivery; for air under the Montreal Convention within two years, with written complaint within 7 days (damage) or 21 days (delay). Insurers' recovery departments track these dates.",
-  "d": "t"
- },
- {
-  "n": 13,
-  "topic": "Marine Insurance Act & principles",
-  "t": "Where a vessel insured under a voyage policy deviates from the agreed course without lawful excuse, the insurer",
-  "o": [
-   "Remains liable if the vessel regains her route before the loss",
-   "Is discharged from liability from the time of deviation",
-   "Is liable but may charge an additional premium for the deviation",
-   "Is liable only for a total loss of the vessel"
-  ],
-  "a": 1,
-  "e": "Deviation discharges the insurer from the time of deviation; excuses include saving life, authorised deviation, and ensuring safety of ship or subject-matter. ICC include a held-covered provision for deviation. Full answer: Is discharged from liability from the time of deviation, even if the vessel has regained her route before the loss.",
-  "d": "m"
- },
- {
-  "n": 14,
-  "topic": "Cargo claims",
-  "t": "Which among the following is not the duties and responsibilities of the Surveyors as per IRDA Rules 2015?",
-  "o": [
-   "Declaring wheather he has any interest in the subject matter in question or weather it pertains to any of his relatives, business partners or through material shareholding",
-   "Bringing to the notice of the Authority , any change of the information or particulars furnished at the time of issuance of license",
-   "To disclose purchase of all office furniture, equipment, Books and periodicals for IRDA Audit purpose",
-   "Maintaining confidentiality and neutrality without jeopardising the liability of the Insurer and claim of the insured",
-   "Conducting inspection and reinspection of the property in question after suffering a loss"
-  ],
-  "a": 2,
-  "e": "Correct answer: To disclose purchase of all office furniture, equipment, Books and periodicals for IRDA Audit purpose.",
-  "d": "m"
- },
- {
-  "n": 15,
-  "topic": "Institute clauses",
-  "t": "When the duration of cover by Air transit under Inland Transit (Rail or Road) Clause A 2010 terminates",
-  "o": [
-   "Until expiry of 7 days after unloading the subject matter insured from the Aircraft at the destination town",
-   "Until expiry of 30 days after unloading the subject matter insured from the Aircraft at the destination town",
-   "Until expiry of 60 days after unloading the subject matter insured from the Aircraft at the destination town",
-   "Until expiry of 15 days after unloading the subject matter insured from the Aircraft at the destination town",
-   "Until expiry of 5 days after unloading the subject matter insured from the Aircraft at the destination town"
-  ],
-  "a": 0,
-  "e": "Correct answer: Until expiry of 7 days after unloading the subject matter insured from the Aircraft at the destination town.",
-  "d": "m"
- },
- {
-  "n": 16,
-  "topic": "Marine Insurance Act – definition",
-  "t": "Section 1 of the Marine Insurance Act defines a contract of marine insurance as one in which the insurer undertakes to indemnify the assured against:",
-  "o": [
-   "All losses whatsoever suffered by the assured during the voyage",
-   "Marine losses – losses incident to a marine adventure – in the manner and to the extent agreed",
-   "Loss of profit only arising from the marine adventure",
-   "Liability only of the assured to third parties"
-  ],
-  "a": 1,
-  "e": "The definition contains three ideas: indemnity (not a benefit), marine adventure (property, freight or liability exposed to maritime perils) and \"in the manner and to the extent agreed\" (the policy terms govern). Section 2 allows the contract to extend to inland waters and land risks incidental to a sea voyage – the basis of warehouse-to-warehouse cover.",
-  "d": "m"
- },
- {
-  "n": 17,
-  "topic": "Cargo practice (III question bank)",
-  "t": "What is a validity period of a Marine cover note?",
-  "o": [
-   "15 days",
-   "30 days",
-   "60 days",
-   "45 days",
-   "90 days"
-  ],
-  "a": 1,
-  "e": "Correct answer: 30 days. Correct answer: 30 days.",
-  "d": "m"
- },
- {
-  "n": 18,
-  "topic": "Marine Insurance Act 1963",
-  "t": "Find out that under which circumstance breach of warranty is excused under Sec 34 of the Marine Insurance Act, 1906",
-  "o": [
-   "Where the warranty can not be complied with due to Change of circumstances",
-   "Where warranty is subsequently remedied",
-   "Where the loss is not material to the breach of warranty",
-   "Where the insured has failed to comply with the warranty inadvertently",
-   "Where the employees of the the insured committed breach without the privity of the Insured"
-  ],
-  "a": 0,
-  "e": "Correct answer: Where the warranty can not be complied with due to Change of circumstances. Correct answer: Where the warranty can not be complied with due to Change of circumstances.",
-  "d": "m"
- },
- {
-  "n": 19,
-  "topic": "Incoterms – purpose",
-  "t": "Why should a cargo underwriter examine the sale contract (Incoterms) before accepting a risk?",
-  "o": [
-   "To fix the premium only",
-   "Because the terms of sale decide",
-   "Incoterms are irrelevant to insurance",
-   "To calculate GST"
-  ],
-  "a": 1,
-  "e": "Issuing a warehouse-to-warehouse policy to a buyer whose risk starts only on loading (FOB/CFR) leaves the pre-loading leg uninsured for the buyer and insured by nobody. Insurable interest must exist at the time of loss; the Incoterm shows whether it did. Full answer: Because the terms of sale decide when risk passes from seller to buyer and therefore who has insurable interest during each leg of the transit – a policy cannot create interest where none exists.",
-  "d": "m"
- },
- {
-  "n": 20,
-  "topic": "Institute clauses",
-  "t": "Find out the cover available under Institute Rubber Clauses?",
-  "o": [
-   "Condensation",
-   "Malicious act",
-   "Country damage",
-   "Insect damage",
-   "Contamination"
-  ],
-  "a": 0,
-  "e": "Correct answer: Condensation. Correct answer: Condensation.",
-  "d": "m"
- },
- {
-  "n": 21,
-  "topic": "Cargo practice (III question bank)",
-  "t": "Which one of the statements on Amonia Nitrate is correct?",
-  "o": [
-   "It does not have explosive reaction but has self heating reaction",
-   "It does not have explosive and self heating reaction",
-   "It is a combustible material but does not explode",
-   "It burns due to contact with fire",
-   "It has violent and explosive reaction"
-  ],
-  "a": 4,
-  "e": "Correct answer: It has violent and explosive reaction. Correct answer: It has violent and explosive reaction.",
-  "d": "m"
- },
- {
-  "n": 22,
-  "topic": "Shipping documents & carriers",
-  "t": "The Ocean Carrier some times issue Streight Bill of Lading for carriage of the goods. Under which cases the Carrier issue Streight Bill of Lading ?",
-  "o": [
-   "A streight bill of lading indicates that the goods are consigned to a particuler person and it is not negotiable",
-   "A streight bill of lading indicates that the goods are consigned to a Notify party and it is negotiable",
-   "A streight bill of lading indicates that the goods are consigned to a Bank and it is negotiable",
-   "A streight bill of lading indicates that the goods are consigned to a specific consignee and it is negotiable",
-   "A streight bill of lading indicates that the goods are consigned to a freight forwarder and it is negotiable"
-  ],
-  "a": 4,
-  "e": "Correct answer: A streight bill of lading indicates that the goods are consigned to a freight forwarder and it is negotiable.",
-  "d": "m"
- },
- {
-  "n": 23,
-  "topic": "Cargo practice (III question bank)",
-  "t": "Does All Risk policy cover damage to the cargo due to Jerks and Jolts? Find out the correct answer.",
-  "o": [
-   "Damage to cargo due to jerks and jolts is excluded under All Risk policy",
-   "Damage to cargo due to jerks and jolts is excluded under All risk policy, but may covered by payment of Additional premium",
-   "Damage to cargo due to jerks and jolts is an oridinary breakage, which is not covered under the All Risk policy",
-   "Damage to cargo due to jerks and jolts is not covered under All Risk policy due to insufficiency of packing",
-   "Damage to cargo due to jerks and Jolts is covered under All Risk policy, unless specifically excluded"
-  ],
-  "a": 4,
-  "e": "Correct answer: Damage to cargo due to jerks and Jolts is covered under All Risk policy, unless specifically excluded.",
-  "d": "m"
- },
- {
-  "n": 24,
-  "topic": "Cargo claims",
-  "t": "Which document is necessary to establish landed but missing claim of the consignment?",
-  "o": [
-   "A copy of Bill of Lading",
-   "A copy of Landed but missing certificate issued by the Port Authorities",
-   "A copy of Bill of Entry",
-   "A copy of Packing list",
-   "A copy of Sale contract"
-  ],
-  "a": 1,
-  "e": "Correct answer: A copy of Landed but missing certificate issued by the Port Authorities. Correct answer: A copy of Landed but missing certificate issued by the Port Authorities.",
-  "d": "m"
- },
- {
-  "n": 25,
-  "topic": "Marine Insurance Act 1963",
-  "t": "Does partial interest of any nature insurable under Sec 8 of the Marine insurance Act,1906?",
-  "o": [
-   "Partial interest is not insurable",
-   "Partial interest is insurable if there is no joint owner of the property",
-   "Partial interest is insurable subject to prompt notice is given to the insurer",
-   "Pertial interest is insurable if a part of the risk is Re-insured",
-   "Partial interest is insurable where the interest of joint owner of property is included and for undivided bulk cargo"
-  ],
-  "a": 4,
-  "e": "Correct answer: Partial interest is insurable where the interest of joint owner of property is included and for undivided bulk cargo.",
-  "d": "m"
- },
- {
-  "n": 26,
-  "topic": "Cargo claims",
-  "t": "There is no provision to cover consequential loss under the marine policy except one . Find out which marine policy covers consequential loss ?",
-  "o": [
-   "Buyer's contingency Insurance Policy",
-   "Seller's Contingency Insurance Policy",
-   "Stock throughput Policy",
-   "Sales Turnover Policy",
-   "Delay in start up Insurance"
-  ],
-  "a": 4,
-  "e": "Correct answer: Delay in start up Insurance. Correct answer: Delay in start up Insurance.",
-  "d": "m"
- },
- {
-  "n": 27,
-  "topic": "Total loss & abandonment",
-  "t": "When notice of abandonment is accepted by the insurer, what is transferred to the insurer?",
-  "o": [
-   "Rights only",
-   "Title only",
-   "Rights and title but not liabilities",
-   "The rights"
-  ],
-  "a": 3,
-  "e": "On acceptance of abandonment the insurer takes over whatever remains of the subject-matter with all rights and also liabilities (e.g. wreck removal); this is why insurers normally decline to accept abandonment while settling as a total loss. Full answer: The rights, title and liabilities attaching to the subject-matter.",
-  "d": "m"
- },
- {
-  "n": 28,
-  "topic": "Cargo claims",
-  "t": "Which types of losses are commonly happened to the Butter consignment ?",
-  "o": [
-   "Theft, Pilferage, Non delivery, water damage",
-   "Fire, spoilage, deterioration, solidification",
-   "Taint damage, melting due to heat, Theft, Pilferage",
-   "Fire, Taint damage, melting, solidification",
-   "Contamination, Deterioration due to rise in temperature, Mould damage, Theft"
-  ],
-  "a": 4,
-  "e": "Correct answer: Contamination, Deterioration due to rise in temperature, Mould damage, Theft. Correct answer: Contamination, Deterioration due to rise in temperature, Mould damage, Theft.",
-  "d": "m"
- },
- {
-  "n": 29,
-  "topic": "Documents",
-  "t": "A marine cover note is:",
-  "o": [
-   "The final policy evidencing the contract of insurance",
-   "A temporary document evidencing that insurance has been granted pending issue of the policy",
-   "An endorsement altering the terms of the policy",
-   "A certificate issued under an open cover"
-  ],
-  "a": 1,
-  "e": "Endorsements record alterations; certificates evidence declarations under open covers/policies (e-marine lets the insured generate them).",
-  "d": "e"
- },
- {
-  "n": 30,
-  "topic": "Marine hull",
-  "t": "Which of the following is NOT an exclusion under the Hull and Machinery (ITC Hulls) policy?",
-  "o": [
-   "Piracy",
-   "Removal or disposal of obstructions or wrecks",
-   "Loss of life, personal injury or illness",
-   "Loss of or damage to cargo on the insured vessel"
-  ],
-  "a": 0,
-  "e": "Piracy is a named insured peril (clause 6.1.5) in ITC Hulls. The 3/4ths collision clause excludes wreck removal, loss of life/injury, cargo on the insured vessel and pollution.",
-  "d": "m"
- },
- {
-  "n": 31,
-  "topic": "Shipping documents & carriers",
-  "t": "The insurer is not discharged from the liability as from the time of deviation, and it is immaterial that the ship may have regained her route before any loss occurs. Find out any one of the situations where the insurer will not be discharged from the liability despite deviation of the vessel",
-  "o": [
-   "When a vessel deviates from her designated course with the knowledge and consent of the Insured for a special trading but returns to her original course before the loss occurs",
-   "When a vessel deviates from her designated course due to unlawful excuse",
-   "When a vessel deviates from her designated course under instruction of the insured for unloading the cargo at a different port other than the port named in the policy but returns to her original course prior to occurrence of loss due to failure to unload the goods therein due to strike at the Port of discharge",
-   "When a vessel deviates from her customary route due to the reasons within the control of the Insured",
-   "When a vessel deviates for the purpose of aiding a ship in distress to save a human lives"
-  ],
-  "a": 4,
-  "e": "Correct answer: When a vessel deviates for the purpose of aiding a ship in distress to save a human lives. Correct answer: When a vessel deviates for the purpose of aiding a ship in distress to save a human lives.",
-  "d": "m"
- },
- {
-  "n": 32,
-  "topic": "Aviation – market",
-  "t": "The aviation insurance market worldwide is centred on:",
-  "o": [
-   "Mumbai",
-   "The London market",
-   "Tokyo only",
-   "The ICAO headquarters"
-  ],
-  "a": 1,
-  "e": "London's lead underwriters set terms for most airline fleets, and the AVN series of clauses (for example AVN 1C hull and liability policy, AVN 48B war exclusion, AVN 52 extended war liability) provide a common language. Indian airline programmes are placed with Indian insurers fronting and reinsuring on these forms. Full answer: The London market (Lloyd's and company underwriters), with other centres in the USA and Europe, using standard wordings and clauses issued by the Aviation Insurance Clauses Group (AVN clauses).",
-  "d": "e"
- },
- {
-  "n": 33,
-  "topic": "Insurable interest",
-  "t": "Who has insurable interest in a marine adventure? (I) the owner of cargo even though it is mortgaged; (II) a bareboat charterer of the ship; (III) a person who has agreed to buy the goods; (IV) a time charterer of the vessel, in the hull. Which are correct?",
-  "o": [
-   "I, II and III",
-   "All four",
-   "I and III",
-   "II, III and IV"
-  ],
-  "a": 0,
-  "e": "A time or voyage charterer has no insurable interest in the hull; the bareboat charterer operates the vessel and may insure as deemed owner.",
-  "d": "m"
- },
- {
-  "n": 34,
-  "topic": "Cargo practice (III question bank)",
-  "t": "What is the scope of cover under DSU Policy?",
-  "o": [
-   "DSU policy covers loss/damage/delay in arrival of the project cargo due to events which give rise to an indemnifiable claim under the base marine cargo policy",
-   "DSU policy covers financial losses of the Insured due to delay by any reason whatsoever",
-   "DSU policy covers financial losses of the Insured causing delay in project due to damage to the project machinery during installation",
-   "DSU policy covers financial losses of the Insured due to delay in arrival of the consignment at site even though there is no accident to the carrying conveyance",
-   "DSU policy covers financial losses of the Insured caused by delay in project due to non availability of project machineries in time"
-  ],
-  "a": 0,
-  "e": "Correct answer: DSU policy covers loss/damage/delay in arrival of the project cargo due to events which give rise to an indemnifiable claim under the base marine cargo policy.",
-  "d": "m"
- },
- {
-  "n": 35,
-  "topic": "Aviation – drones",
-  "t": "Insurance of remotely piloted aircraft systems (drones) in India:",
-  "o": [
-   "Is prohibited under the Aircraft Rules",
-   "Is regulated under the Drone Rules 2021",
-   "Falls under motor insurance as a vehicle",
-   "Requires no registration with the DGCA"
-  ],
-  "a": 1,
-  "e": "The Drone Rules 2021 created categories by weight, a Digital Sky registration platform and remote-pilot certificates. Operators in commercial use must carry third-party liability insurance; Indian insurers offer hull plus liability products priced on category, payload and operating zone. It is the fastest-growing aviation sub-class. Full answer: Is regulated under the Drone Rules 2021 (DGCA), with third-party liability cover required for operations and hull cover available, rated on the drone's category, use and operator's certification.",
-  "d": "t"
- },
- {
-  "n": 36,
-  "topic": "Aviation underwriting",
-  "t": "Consider the following statements:\n(I) General aviation pilots on average are less proficient than airline pilots.\n(II) Pilots start in general aviation and graduate to airlines with experience and training.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 2,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"General aviation pilots on average are less proficient than airline pilots.\" – true; \"Pilots start in general aviation and graduate to airlines with experience and training.\" – true.",
-  "d": "m"
- },
- {
-  "n": 37,
-  "topic": "Incoterms & terms of sale",
-  "t": "Inland Transit ( Rail or Road) Clause-B ( Basic cover) covers the risks of physical loss of or damage to the insured goods caused by overturning of the carrying vehicle. A vehicle along with iron pipes was overturned in a pond . The vehicle was retrieved after few days along with the cargo but few pipes found rusted due to contact with water and the Insured claimed for rust damage. The cover specifically excludes Rusting, pitting, corrosion and Oxidation. Your opinion is sought for admissibility of the claim ?",
-  "o": [
-   "The claim for rust damage to the pipes due to contact with water arising out of overturning of the carrying vehicle is admissible under ITC(B)",
-   "The claim for rust damage to the pipes is not admissible due to specific exclusion of rust damage in the policy",
-   "The claim for rust damage to the pipes is not admissible due to negligence of the carrier who failed to manoeuvre the vehicle",
-   "The claim for rust damage to the pipes due to overturning of the carrying vehicle is admissible since the rust damage was caused by accident to the carrying vehicle",
-   "The claim for rust damage to the pipes due to contact with water is not admissible due to delay in retreaving the cargo caused aggravation of loss"
-  ],
-  "a": 1,
-  "e": "Correct answer: The claim for rust damage to the pipes is not admissible due to specific exclusion of rust damage in the policy.",
-  "d": "m"
- },
- {
-  "n": 38,
-  "topic": "ICC duration",
-  "t": "Under ICC (Air), cover terminates at the latest on expiry of how many days after unloading from the aircraft at the final place of discharge?",
-  "o": [
-   "60 days",
-   "15 days",
-   "7 days",
-   "30 days"
-  ],
-  "a": 3,
-  "e": "ICC (Air) allow 30 days after unloading from the aircraft (compared with 60 days after discharge from the overseas vessel under ICC (A), (B) and (C)) if the goods have not earlier reached the final warehouse.",
-  "d": "m"
- },
- {
-  "n": 39,
-  "topic": "Duty & IV",
-  "t": "Duty and increased value insurances: (I) granted only for goods imported into India and only if the CIF value is insured on the same risks; (II) not granted after arrival of the vessel except under open covers; (III) freely assignable; (IV) no claim unless the CIF policy claim is payable. Which are correct?",
-  "o": [
-   "I, II and IV",
-   "All four",
-   "I and II",
-   "II, III and IV"
-  ],
-  "a": 0,
-  "e": "Correct answer: I, II and IV. These policies are not assignable.",
-  "d": "m"
- },
- {
-  "n": 40,
-  "topic": "Underwriting & rating",
-  "t": "Cargo carried in a liner vessel is accepted without over-age additional premium if the vessel's age does not exceed",
-  "o": [
-   "20 years",
-   "15 years",
-   "25 years",
-   "10 years"
-  ],
-  "a": 2,
-  "e": "Under the Institute Classification Clause vessels over 15 years attract over-age loading, except liners (vessels operating a regular pattern of trading between advertised ports) which are accepted up to 25 years.",
-  "d": "m"
- },
- {
-  "n": 41,
-  "topic": "Incoterms & terms of sale",
-  "t": "Who undertakes to unload the goods at the place of delivery under DPU Incoterms?",
-  "o": [
-   "The Seller undertakes to unload at the place of unloading",
-   "The Carrier undertakes to unload at the place of unloading",
-   "The Clearing and Forwarding Agent undertakes to unload at the place of unloading",
-   "The Freight forwarder undertakes to unload at the place of unloading",
-   "The buyer undertakes to unload at the place of unloading"
-  ],
-  "a": 0,
-  "e": "Correct answer: The Seller undertakes to unload at the place of unloading. Correct answer: The Seller undertakes to unload at the place of unloading.",
-  "d": "m"
- },
- {
-  "n": 42,
-  "topic": "Incoterms & terms of sale",
-  "t": "Where the legal principle of \"uberrima fides\" applies ?",
-  "o": [
-   "Principle of Utmost Good Faith",
-   "Principle of contribution",
-   "Principle of subrogation",
-   "Principle of contribution",
-   "Principle of Insurable interest"
-  ],
-  "a": 0,
-  "e": "Correct answer: Principle of Utmost Good Faith. Correct answer: Principle of Utmost Good Faith.",
-  "d": "m"
- },
- {
-  "n": 43,
-  "topic": "Hull & vessels",
-  "t": "The ship carrying Solid bulk cargo involves serious hazards. Which risks are not associated with Solid bulk cargo?",
-  "o": [
-   "It reduces the ship stability",
-   "The ship may be capsized due to liquefaction of cargo",
-   "There is a threat of fire, explosion, spontaneous combustion",
-   "There is a threat of collision damage to the vessel",
-   "Damage to ship structure due to poor loading procedures"
-  ],
-  "a": 3,
-  "e": "Correct answer: There is a threat of collision damage to the vessel. Correct answer: There is a threat of collision damage to the vessel.",
-  "d": "m"
- },
- {
-  "n": 44,
-  "topic": "Incoterms & terms of sale",
-  "t": "A consinment of rice is unloaded at the port of loading for export under FOB terms. The nomination of the vessel is done well in advance. The vessel is expected to arrive within the estimated time of arrival but delayed due to engine failure. The cargo is damaged due to fire at port within the period of two weeks. Please specify whether the storage at port in this circumstance is incidental to transit?",
-  "o": [
-   "The storage at port herein is not incidental to transit unless prompt notice is given to the Insurer",
-   "The storage at Port herein is not incidental to transit due to failure of the insured to arrange for a substitue vessel",
-   "The storage at Port herein is not incidental to transit due to delay in arrival of the vessel .",
-   "The storage at Port herein is not incidental to transit due to delay in loading the cargo by any reason whatsoever",
-   "The storage at port herein is incidental to transit within the period of two weeks due to the reason beyond control of the insured"
-  ],
-  "a": 4,
-  "e": "Correct answer: The storage at port herein is incidental to transit within the period of two weeks due to the reason beyond control of the insured.",
-  "d": "m"
- },
- {
-  "n": 45,
-  "topic": "Agreed value settlement – numerical",
-  "t": "2,000 bags are insured for an agreed value of ₹44 lakh. 400 bags are totally lost; the market value of the consignment on arrival is ₹60 lakh. The basic policy pays",
-  "o": [
-   "₹8.8 lakh",
-   "₹12 lakh",
-   "₹9 lakh",
-   "₹11 lakh"
-  ],
-  "a": 0,
-  "e": "Total loss of part under a valued policy = 400/2,000 × ₹44 lakh = ₹8.8 lakh; the higher arrived market value is recoverable only under an IV policy.",
-  "d": "t"
- },
- {
-  "n": 46,
-  "topic": "Claims procedure",
-  "t": "Marine cargo claims may be settled in foreign currency in which of the following cases?",
-  "o": [
-   "Export claims where the insurer is satisfied that ownership of the goods vests in a non-resident claimant",
-   "Any claim where the claimant is an Indian entity that paid premium in rupees",
-   "Inland transit claims of exporters for goods sent to the port",
-   "All import claims of Indian importers for goods from abroad"
-  ],
-  "a": 0,
-  "e": "Exchange control permits foreign currency settlement for exports where the overseas buyer owns the goods, for government imports to facilitate replacement, and for merchanting trade; Indian claimants are paid in rupees.",
-  "d": "m"
- },
- {
-  "n": 47,
-  "topic": "Types of cargo policies",
-  "t": "The main difference between an open cover and an open policy is that",
-  "o": [
-   "An open cover is for inland transits only and an open policy for overseas",
-   "An open cover is an unstamped agreement under which stamped certificates/policies are issued per declaration",
-   "An open policy requires no declarations of shipments",
-   "An open cover is issued for 24 months and an open policy for 12 months"
-  ],
-  "a": 1,
-  "e": "Both run for 12 months and oblige the insured to declare all shipments; the open cover is an agreement to insure (export/import) under which individual certificates are issued, while the open policy (mainly inland) is a stamped contract for a sum insured. Full answer: An open cover is an unstamped agreement under which stamped certificates/policies are issued per declaration, whereas an open policy is itself a stamped policy.",
-  "d": "m"
- },
- {
-  "n": 48,
-  "topic": "Types of covers",
-  "t": "Consider the following statements:\n(I) Premium under an open policy is paid in advance on the full sum insured.\n(II) Section 64VB requires premium before risk assumption, and declarations only exhaust the sum insured.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 2,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Premium under an open policy is paid in advance on the full sum insured.\" – true; \"Section 64VB requires premium before risk assumption, and declarations only exhaust the sum insured.\" – true.",
-  "d": "m"
- },
- {
-  "n": 49,
-  "topic": "Marine hull",
-  "t": "The 'Inchmaree' (additional perils) clause of ITC Hulls covers loss of or damage to the vessel caused by",
-  "o": [
-   "Ordinary wear and tear of machinery",
-   "Negligence of master",
-   "War, strikes and malicious acts",
-   "Deliberate scuttling by the owner"
-  ],
-  "a": 1,
-  "e": "Clause 6.2 (named after the Inchmaree case) adds bursting of boilers, latent defect in machinery/hull, negligence of master/crew/pilots/repairers/charterers, barratry and contact with aircraft, subject to the due diligence proviso. Full answer: Negligence of master, officers, crew or pilots, latent defects and bursting of boilers, provided it did not result from want of due diligence by the owners or managers.",
-  "d": "m"
- },
- {
-  "n": 50,
-  "topic": "Cargo practice (III question bank)",
-  "t": "Where CMR convention is adopted ?",
-  "o": [
-   "Adopted majority countries in Europe, North Africans , Arabian and Soviet Union countries",
-   "Adopted majority countries in Asia, North Africans , Arabian and Soviet Union countries",
-   "Adopted majority countries in Asia, South Africas , Arabian and Soviet Union countries",
-   "Adopted majority countries in Asia, South Africas, UK and Soviet Union countries",
-   "Adopted majority countries in Asia, South Africas, North America and Soviet Union countries"
-  ],
-  "a": 0,
-  "e": "Correct answer: Adopted majority countries in Europe, North Africans , Arabian and Soviet Union countries. Correct answer: Adopted majority countries in Europe, North Africans , Arabian and Soviet Union countries.",
-  "d": "m"
- }
+{
+"n": 1,
+"topic": "Recoveries",
+"t": "A container with 20 declared packages weighing 1,500 kg is lost by an MTO at an unknown stage. The MTO's limit is:",
+"o": [
+"3,000 SDR",
+"13,333.40 SDR",
+"12,500 SDR",
+"666.67 SDR"
+],
+"a": 1,
+"e": "Correct answer: 13,333.40 SDR. Higher of 2 SDR/kg (3,000) and 666.67 SDR per package (13,333.40).",
+"d": "m"
+},
+{
+"n": 2,
+"topic": "Shipping documents & carriers",
+"t": "Whether the Insurers are entitled to recover the amount of claim from the Carriers/bailees/other third parties towards recovery under Letter of Subrogation more than what he has paid to the Insured ?",
+"o": [
+"The Insurer is entitled to recover the amount of claim from the Road Carrier under a Letter of Subrogation more than what he has paid to the Insured for settlement of the claim",
+"The Insurer is entitled to recover the amount of claim from the Port Authorities under a Letter of Subrogation more than what he has paid to the Insured for settlement of the claim",
+"The Insurer is entitled to recover the amount of claim from the Customs Authorities under a Letter of Subrogation more than what he has paid to the Insured for settlement of the claim",
+"The Insurer is entitled to recover the amount of claim from the Excise Authorities under a Letter of Subrogation more than what he has paid to the Insured for settlement of the claim",
+"The Insurer is not entitled to recover the amount of claim from the Carriers/bailees/other third parties under a Letter of Subrogation more than what he has paid to the Insured for settlement of the claim"
+],
+"a": 4,
+"e": "Correct answer: The Insurer is not entitled to recover the amount of claim from the Carriers/bailees/other third parties under a Letter of Subrogation more than what he has paid to the Insured for settlement of the claim.",
+"d": "m"
+},
+{
+"n": 3,
+"topic": "STOP",
+"t": "Under the training example the premium on all insured movements of Rs 900 crore is Rs 30,90,500 (average 0.0343%). Sales turnover is Rs 590 crore. The STOP rate charged on sales is:",
+"o": [
+"0.0343%",
+"0.0523%",
+"0.0275%",
+"0.04%"
+],
+"a": 1,
+"e": "Correct answer: 0.0523%. 30,90,500 ÷ 590 crore = 0.0523% on sales.",
+"d": "t",
+"w": "Given: Premium on all movements ₹30,90,500; sales turnover ₹590 crore.\nRule (STOP): rate on sales = total premium ÷ sales turnover.\n| Working | Result |\n| 30,90,500 ÷ 590,00,00,000 | 0.0523% |\nAnswer: 0.0523% (option B)"
+},
+{
+"n": 4,
+"topic": "ICC duration",
+"t": "Imported goods insured under ICC (A) were discharged at the Indian port but, owing to the importer's delay in clearance, lay in the port warehouse for 75 days before being destroyed by fire. The claim is",
+"o": [
+"Not payable",
+"Payable, since the goods had not yet reached the final warehouse",
+"Payable, since fire is a named peril",
+"Payable subject to an additional premium for the delay"
+],
+"a": 0,
+"e": "Under the Duration clause (clause 8) the insurance ends on delivery to the final warehouse, on use for storage other than in the ordinary course of transit, or on expiry of 60 days after completion of discharge at the final port, whichever first occurs. Full answer: Not payable, since cover terminated on expiry of 60 days after completion of discharge.",
+"d": "m"
+},
+{
+"n": 5,
+"topic": "Cargo practice (III question bank)",
+"t": "The Insurers want the list of critical items to write a DSU Policy? What is the definition of the Critical items?",
+"o": [
+"The items which are sometimes customised",
+"The items which are precision in nature and difficult for early replacement for project",
+"The items which are fragile in nature and difficult for early replacement for project",
+"The project machineries which are prone to damage during its installation and difficult for early replacement",
+"None of the statement is true"
+],
+"a": 0,
+"e": "Correct answer: The items which are sometimes customised, oversized, high valued and difficult for early replacement for the project.",
+"d": "m"
+},
+{
+"n": 6,
+"topic": "Institute clauses",
+"t": "A heavy machine is damaged due to its fall while loading on the vehicle inside the factory premises and sustained damage. The cover is under Institute Cargo Clauses A, 1/01/1982. Which one of the statements on the admissibility of the claim is correct?",
+"o": [
+"The claim for damage to the machine is admissible due to its fall while loading",
+"The claim for damage to the machine is not admissible due to careless handling",
+"The claim for damage to the machine is not admissible due to falling within the factory premises of the Insured",
+"The claim for damage to the machine is admissible due to an accidental happening",
+"The claim for damage to the machine during loading is not admissble in absence of cover for loading risk under 1982 Clauses"
+],
+"a": 4,
+"e": "Correct answer: The claim for damage to the machine during loading is not admissble in absence of cover for loading risk under 1982 Clauses.",
+"d": "m"
+},
+{
+"n": 7,
+"topic": "Subsidiary interests",
+"t": "Match the cover: (A) Loss of hire (B) Premium reducing insurance (C) Builders' risks (D) Charterers' liability — (1) keel laying to completion including trials and launching (2) loss of premium on TL/CTL reducing 1/12th a month (3) H&M damage and P&I liabilities under the charter party (4) vessel laid up for repairs after an H&M loss while under charter",
+"o": [
+"A-4, B-2, C-1, D-3",
+"A-2, B-4, C-1, D-3",
+"A-4, B-1, C-2, D-3",
+"A-4, B-2, C-3, D-1"
+],
+"a": 0,
+"e": "Correct answer: A-4, B-2, C-1, D-3. Loss of hire requires repairs to commence within 12 months of expiry.",
+"d": "m"
+},
+{
+"n": 8,
+"topic": "Aviation underwriting",
+"t": "Match the safety programme: (A) IOSA (B) USOAP (C) IASA (D) LOSA — (1) FAA assessment of countries whose carriers fly to the USA (2) IATA operational safety audit of airlines (3) ICAO audit of member states' safety oversight (4) data-driven assessment of crew performance",
+"o": [
+"A-2, B-3, C-1, D-4",
+"A-3, B-2, C-1, D-4",
+"A-2, B-1, C-3, D-4",
+"A-2, B-3, C-4, D-1"
+],
+"a": 0,
+"e": "Correct answer: A-2, B-3, C-1, D-4. FOQA uses flight data recorders; CRM focuses on communication and teamwork.",
+"d": "m"
+},
+{
+"n": 9,
+"topic": "Institute clauses",
+"t": "How many perils are covered under Inland Transit (Rail or Road) Clause B-2010",
+"o": [
+"7 perils",
+"6 Perils",
+"5 Perils",
+"4 Perils",
+"8 Perils"
+],
+"a": 0,
+"e": "Correct answer: 7 perils. Correct answer: 7 perils.",
+"d": "m"
+},
+{
+"n": 10,
+"topic": "Types of cargo covers",
+"t": "Which one of the statements on Duty policy is untrue?",
+"o": [
+"Duty policy is freely assignable",
+"Duty policy is not freely assignable",
+"Duty policy is assignable subject to approval of the Insurers",
+"Duty policy is assignable prior to customs clearance",
+"None of the statement is correct"
+],
+"a": 0,
+"e": "Correct answer: Duty policy is freely assignable. Correct answer: Duty policy is freely assignable.",
+"d": "m"
+},
+{
+"n": 11,
+"topic": "Increased Value policy – numerical",
+"t": "A marine policy was issued for ₹10 lakh and an Increased Value policy for ₹5 lakh on the same transit. The consignment is a total loss and its market value on the date of arrival is ₹14 lakh. The claim payable under the IV policy is",
+"o": [
+"₹3 lakh",
+"₹4 lakh",
+"₹3.75 lakh",
+"₹5 lakh"
+],
+"a": 0,
+"e": "Actual loss = ₹14 lakh − ₹10 lakh = ₹4 lakh; 75% = ₹3 lakh. 75% of IV sum insured ₹5 lakh = ₹3.75 lakh. The lesser, ₹3 lakh, is payable.",
+"d": "t"
+},
+{
+"n": 12,
+"topic": "Recoveries – carriers' time limits",
+"t": "Under the Carriage by Road Act 2007, a notice of loss or damage must be given to the common carrier within:",
+"o": [
+"3 days of the date of receipt of the goods",
+"30 days of the date of receipt of goods",
+"180 days of the date of receipt of the goods",
+"2 years of the date of receipt of the goods"
+],
+"a": 1,
+"e": "The Carriage by Road Act (which replaced the Carriers Act 1865) requires notice within 30 days and the suit to be filed within the Limitation Act period. For sea carriage under Hague-Visby, suit must be brought within one year of delivery; for air under the Montreal Convention within two years, with written complaint within 7 days (damage) or 21 days (delay). Insurers' recovery departments track these dates.",
+"d": "t"
+},
+{
+"n": 13,
+"topic": "Marine Insurance Act & principles",
+"t": "Where a vessel insured under a voyage policy deviates from the agreed course without lawful excuse, the insurer",
+"o": [
+"Remains liable if the vessel regains her route before the loss",
+"Is discharged from liability from the time of deviation",
+"Is liable but may charge an additional premium for the deviation",
+"Is liable only for a total loss of the vessel"
+],
+"a": 1,
+"e": "Deviation discharges the insurer from the time of deviation; excuses include saving life, authorised deviation, and ensuring safety of ship or subject-matter. ICC include a held-covered provision for deviation. Full answer: Is discharged from liability from the time of deviation, even if the vessel has regained her route before the loss.",
+"d": "m"
+},
+{
+"n": 14,
+"topic": "Cargo claims",
+"t": "Which among the following is not the duties and responsibilities of the Surveyors as per IRDA Rules 2015?",
+"o": [
+"Declaring wheather he has any interest in the subject matter in question or weather it pertains to any of his relatives, business partners or through material shareholding",
+"Bringing to the notice of the Authority , any change of the information or particulars furnished at the time of issuance of license",
+"To disclose purchase of all office furniture, equipment, Books and periodicals for IRDA Audit purpose",
+"Maintaining confidentiality and neutrality without jeopardising the liability of the Insurer and claim of the insured",
+"Conducting inspection and reinspection of the property in question after suffering a loss"
+],
+"a": 2,
+"e": "Correct answer: To disclose purchase of all office furniture, equipment, Books and periodicals for IRDA Audit purpose.",
+"d": "m"
+},
+{
+"n": 15,
+"topic": "Institute clauses",
+"t": "When the duration of cover by Air transit under Inland Transit (Rail or Road) Clause A 2010 terminates",
+"o": [
+"Until expiry of 7 days after unloading the subject matter insured from the Aircraft at the destination town",
+"Until expiry of 30 days after unloading the subject matter insured from the Aircraft at the destination town",
+"Until expiry of 60 days after unloading the subject matter insured from the Aircraft at the destination town",
+"Until expiry of 15 days after unloading the subject matter insured from the Aircraft at the destination town",
+"Until expiry of 5 days after unloading the subject matter insured from the Aircraft at the destination town"
+],
+"a": 0,
+"e": "Correct answer: Until expiry of 7 days after unloading the subject matter insured from the Aircraft at the destination town.",
+"d": "m"
+},
+{
+"n": 16,
+"topic": "Marine Insurance Act – definition",
+"t": "Section 1 of the Marine Insurance Act defines a contract of marine insurance as one in which the insurer undertakes to indemnify the assured against:",
+"o": [
+"All losses whatsoever suffered by the assured during the voyage",
+"Marine losses – losses incident to a marine adventure – in the manner and to the extent agreed",
+"Loss of profit only arising from the marine adventure",
+"Liability only of the assured to third parties"
+],
+"a": 1,
+"e": "The definition contains three ideas: indemnity (not a benefit), marine adventure (property, freight or liability exposed to maritime perils) and \"in the manner and to the extent agreed\" (the policy terms govern). Section 2 allows the contract to extend to inland waters and land risks incidental to a sea voyage – the basis of warehouse-to-warehouse cover.",
+"d": "m"
+},
+{
+"n": 17,
+"topic": "Cargo practice (III question bank)",
+"t": "What is a validity period of a Marine cover note?",
+"o": [
+"15 days",
+"30 days",
+"60 days",
+"45 days",
+"90 days"
+],
+"a": 1,
+"e": "Correct answer: 30 days. Correct answer: 30 days.",
+"d": "m"
+},
+{
+"n": 18,
+"topic": "Marine Insurance Act 1963",
+"t": "Find out that under which circumstance breach of warranty is excused under Sec 34 of the Marine Insurance Act, 1906",
+"o": [
+"Where the warranty can not be complied with due to Change of circumstances",
+"Where warranty is subsequently remedied",
+"Where the loss is not material to the breach of warranty",
+"Where the insured has failed to comply with the warranty inadvertently",
+"Where the employees of the the insured committed breach without the privity of the Insured"
+],
+"a": 0,
+"e": "Correct answer: Where the warranty can not be complied with due to Change of circumstances. Correct answer: Where the warranty can not be complied with due to Change of circumstances.",
+"d": "m"
+},
+{
+"n": 19,
+"topic": "Incoterms – purpose",
+"t": "Why should a cargo underwriter examine the sale contract (Incoterms) before accepting a risk?",
+"o": [
+"To fix the premium only",
+"Because the terms of sale decide",
+"Incoterms are irrelevant to insurance",
+"To calculate GST"
+],
+"a": 1,
+"e": "Issuing a warehouse-to-warehouse policy to a buyer whose risk starts only on loading (FOB/CFR) leaves the pre-loading leg uninsured for the buyer and insured by nobody. Insurable interest must exist at the time of loss; the Incoterm shows whether it did. Full answer: Because the terms of sale decide when risk passes from seller to buyer and therefore who has insurable interest during each leg of the transit – a policy cannot create interest where none exists.",
+"d": "m"
+},
+{
+"n": 20,
+"topic": "Institute clauses",
+"t": "Find out the cover available under Institute Rubber Clauses?",
+"o": [
+"Condensation",
+"Malicious act",
+"Country damage",
+"Insect damage",
+"Contamination"
+],
+"a": 0,
+"e": "Correct answer: Condensation. Correct answer: Condensation.",
+"d": "m"
+},
+{
+"n": 21,
+"topic": "Cargo practice (III question bank)",
+"t": "Which one of the statements on Amonia Nitrate is correct?",
+"o": [
+"It does not have explosive reaction but has self heating reaction",
+"It does not have explosive and self heating reaction",
+"It is a combustible material but does not explode",
+"It burns due to contact with fire",
+"It has violent and explosive reaction"
+],
+"a": 4,
+"e": "Correct answer: It has violent and explosive reaction. Correct answer: It has violent and explosive reaction.",
+"d": "m"
+},
+{
+"n": 22,
+"topic": "Shipping documents & carriers",
+"t": "The Ocean Carrier some times issue Streight Bill of Lading for carriage of the goods. Under which cases the Carrier issue Streight Bill of Lading ?",
+"o": [
+"A streight bill of lading indicates that the goods are consigned to a particuler person and it is not negotiable",
+"A streight bill of lading indicates that the goods are consigned to a Notify party and it is negotiable",
+"A streight bill of lading indicates that the goods are consigned to a Bank and it is negotiable",
+"A streight bill of lading indicates that the goods are consigned to a specific consignee and it is negotiable",
+"A streight bill of lading indicates that the goods are consigned to a freight forwarder and it is negotiable"
+],
+"a": 4,
+"e": "Correct answer: A streight bill of lading indicates that the goods are consigned to a freight forwarder and it is negotiable.",
+"d": "m"
+},
+{
+"n": 23,
+"topic": "Cargo practice (III question bank)",
+"t": "Does All Risk policy cover damage to the cargo due to Jerks and Jolts? Find out the correct answer.",
+"o": [
+"Damage to cargo due to jerks and jolts is excluded under All Risk policy",
+"Damage to cargo due to jerks and jolts is excluded under All risk policy, but may covered by payment of Additional premium",
+"Damage to cargo due to jerks and jolts is an oridinary breakage, which is not covered under the All Risk policy",
+"Damage to cargo due to jerks and jolts is not covered under All Risk policy due to insufficiency of packing",
+"Damage to cargo due to jerks and Jolts is covered under All Risk policy, unless specifically excluded"
+],
+"a": 4,
+"e": "Correct answer: Damage to cargo due to jerks and Jolts is covered under All Risk policy, unless specifically excluded.",
+"d": "m"
+},
+{
+"n": 24,
+"topic": "Cargo claims",
+"t": "Which document is necessary to establish landed but missing claim of the consignment?",
+"o": [
+"A copy of Bill of Lading",
+"A copy of Landed but missing certificate issued by the Port Authorities",
+"A copy of Bill of Entry",
+"A copy of Packing list",
+"A copy of Sale contract"
+],
+"a": 1,
+"e": "Correct answer: A copy of Landed but missing certificate issued by the Port Authorities. Correct answer: A copy of Landed but missing certificate issued by the Port Authorities.",
+"d": "m"
+},
+{
+"n": 25,
+"topic": "Marine Insurance Act 1963",
+"t": "Does partial interest of any nature insurable under Sec 8 of the Marine insurance Act,1906?",
+"o": [
+"Partial interest is not insurable",
+"Partial interest is insurable if there is no joint owner of the property",
+"Partial interest is insurable subject to prompt notice is given to the insurer",
+"Pertial interest is insurable if a part of the risk is Re-insured",
+"Partial interest is insurable where the interest of joint owner of property is included and for undivided bulk cargo"
+],
+"a": 4,
+"e": "Correct answer: Partial interest is insurable where the interest of joint owner of property is included and for undivided bulk cargo.",
+"d": "m"
+},
+{
+"n": 26,
+"topic": "Cargo claims",
+"t": "There is no provision to cover consequential loss under the marine policy except one . Find out which marine policy covers consequential loss ?",
+"o": [
+"Buyer's contingency Insurance Policy",
+"Seller's Contingency Insurance Policy",
+"Stock throughput Policy",
+"Sales Turnover Policy",
+"Delay in start up Insurance"
+],
+"a": 4,
+"e": "Correct answer: Delay in start up Insurance. Correct answer: Delay in start up Insurance.",
+"d": "m"
+},
+{
+"n": 27,
+"topic": "Total loss & abandonment",
+"t": "When notice of abandonment is accepted by the insurer, what is transferred to the insurer?",
+"o": [
+"Rights only",
+"Title only",
+"Rights and title but not liabilities",
+"The rights"
+],
+"a": 3,
+"e": "On acceptance of abandonment the insurer takes over whatever remains of the subject-matter with all rights and also liabilities (e.g. wreck removal); this is why insurers normally decline to accept abandonment while settling as a total loss. Full answer: The rights, title and liabilities attaching to the subject-matter.",
+"d": "m"
+},
+{
+"n": 28,
+"topic": "Cargo claims",
+"t": "Which types of losses are commonly happened to the Butter consignment ?",
+"o": [
+"Theft, Pilferage, Non delivery, water damage",
+"Fire, spoilage, deterioration, solidification",
+"Taint damage, melting due to heat, Theft, Pilferage",
+"Fire, Taint damage, melting, solidification",
+"Contamination, Deterioration due to rise in temperature, Mould damage, Theft"
+],
+"a": 4,
+"e": "Correct answer: Contamination, Deterioration due to rise in temperature, Mould damage, Theft. Correct answer: Contamination, Deterioration due to rise in temperature, Mould damage, Theft.",
+"d": "m"
+},
+{
+"n": 29,
+"topic": "Documents",
+"t": "A marine cover note is:",
+"o": [
+"The final policy evidencing the contract of insurance",
+"A temporary document evidencing that insurance has been granted pending issue of the policy",
+"An endorsement altering the terms of the policy",
+"A certificate issued under an open cover"
+],
+"a": 1,
+"e": "Endorsements record alterations; certificates evidence declarations under open covers/policies (e-marine lets the insured generate them).",
+"d": "e"
+},
+{
+"n": 30,
+"topic": "Marine hull",
+"t": "Which of the following is NOT an exclusion under the Hull and Machinery (ITC Hulls) policy?",
+"o": [
+"Piracy",
+"Removal or disposal of obstructions or wrecks",
+"Loss of life, personal injury or illness",
+"Loss of or damage to cargo on the insured vessel"
+],
+"a": 0,
+"e": "Piracy is a named insured peril (clause 6.1.5) in ITC Hulls. The 3/4ths collision clause excludes wreck removal, loss of life/injury, cargo on the insured vessel and pollution.",
+"d": "m"
+},
+{
+"n": 31,
+"topic": "Shipping documents & carriers",
+"t": "The insurer is not discharged from the liability as from the time of deviation, and it is immaterial that the ship may have regained her route before any loss occurs. Find out any one of the situations where the insurer will not be discharged from the liability despite deviation of the vessel",
+"o": [
+"When a vessel deviates from her designated course with the knowledge and consent of the Insured for a special trading but returns to her original course before the loss occurs",
+"When a vessel deviates from her designated course due to unlawful excuse",
+"When a vessel deviates from her designated course under instruction of the insured for unloading the cargo at a different port other than the port named in the policy but returns to her original course prior to occurrence of loss due to failure to unload the goods therein due to strike at the Port of discharge",
+"When a vessel deviates from her customary route due to the reasons within the control of the Insured",
+"When a vessel deviates for the purpose of aiding a ship in distress to save a human lives"
+],
+"a": 4,
+"e": "Correct answer: When a vessel deviates for the purpose of aiding a ship in distress to save a human lives. Correct answer: When a vessel deviates for the purpose of aiding a ship in distress to save a human lives.",
+"d": "m"
+},
+{
+"n": 32,
+"topic": "Aviation – market",
+"t": "The aviation insurance market worldwide is centred on:",
+"o": [
+"Mumbai",
+"The London market",
+"Tokyo only",
+"The ICAO headquarters"
+],
+"a": 1,
+"e": "London's lead underwriters set terms for most airline fleets, and the AVN series of clauses (for example AVN 1C hull and liability policy, AVN 48B war exclusion, AVN 52 extended war liability) provide a common language. Indian airline programmes are placed with Indian insurers fronting and reinsuring on these forms. Full answer: The London market (Lloyd's and company underwriters), with other centres in the USA and Europe, using standard wordings and clauses issued by the Aviation Insurance Clauses Group (AVN clauses).",
+"d": "e"
+},
+{
+"n": 33,
+"topic": "Insurable interest",
+"t": "Who has insurable interest in a marine adventure? (I) the owner of cargo even though it is mortgaged; (II) a bareboat charterer of the ship; (III) a person who has agreed to buy the goods; (IV) a time charterer of the vessel, in the hull. Which are correct?",
+"o": [
+"I, II and III",
+"All four",
+"I and III",
+"II, III and IV"
+],
+"a": 0,
+"e": "A time or voyage charterer has no insurable interest in the hull; the bareboat charterer operates the vessel and may insure as deemed owner.",
+"d": "m"
+},
+{
+"n": 34,
+"topic": "Cargo practice (III question bank)",
+"t": "What is the scope of cover under DSU Policy?",
+"o": [
+"DSU policy covers loss/damage/delay in arrival of the project cargo due to events which give rise to an indemnifiable claim under the base marine cargo policy",
+"DSU policy covers financial losses of the Insured due to delay by any reason whatsoever",
+"DSU policy covers financial losses of the Insured causing delay in project due to damage to the project machinery during installation",
+"DSU policy covers financial losses of the Insured due to delay in arrival of the consignment at site even though there is no accident to the carrying conveyance",
+"DSU policy covers financial losses of the Insured caused by delay in project due to non availability of project machineries in time"
+],
+"a": 0,
+"e": "Correct answer: DSU policy covers loss/damage/delay in arrival of the project cargo due to events which give rise to an indemnifiable claim under the base marine cargo policy.",
+"d": "m"
+},
+{
+"n": 35,
+"topic": "Aviation – drones",
+"t": "Insurance of remotely piloted aircraft systems (drones) in India:",
+"o": [
+"Is prohibited under the Aircraft Rules",
+"Is regulated under the Drone Rules 2021",
+"Falls under motor insurance as a vehicle",
+"Requires no registration with the DGCA"
+],
+"a": 1,
+"e": "The Drone Rules 2021 created categories by weight, a Digital Sky registration platform and remote-pilot certificates. Operators in commercial use must carry third-party liability insurance; Indian insurers offer hull plus liability products priced on category, payload and operating zone. It is the fastest-growing aviation sub-class. Full answer: Is regulated under the Drone Rules 2021 (DGCA), with third-party liability cover required for operations and hull cover available, rated on the drone's category, use and operator's certification.",
+"d": "t"
+},
+{
+"n": 36,
+"topic": "Aviation underwriting",
+"t": "Consider the following statements:\n(I) General aviation pilots on average are less proficient than airline pilots.\n(II) Pilots start in general aviation and graduate to airlines with experience and training.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 2,
+"e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"General aviation pilots on average are less proficient than airline pilots.\" – true; \"Pilots start in general aviation and graduate to airlines with experience and training.\" – true.",
+"d": "m"
+},
+{
+"n": 37,
+"topic": "Incoterms & terms of sale",
+"t": "Inland Transit ( Rail or Road) Clause-B ( Basic cover) covers the risks of physical loss of or damage to the insured goods caused by overturning of the carrying vehicle. A vehicle along with iron pipes was overturned in a pond . The vehicle was retrieved after few days along with the cargo but few pipes found rusted due to contact with water and the Insured claimed for rust damage. The cover specifically excludes Rusting, pitting, corrosion and Oxidation. Your opinion is sought for admissibility of the claim ?",
+"o": [
+"The claim for rust damage to the pipes due to contact with water arising out of overturning of the carrying vehicle is admissible under ITC(B)",
+"The claim for rust damage to the pipes is not admissible due to specific exclusion of rust damage in the policy",
+"The claim for rust damage to the pipes is not admissible due to negligence of the carrier who failed to manoeuvre the vehicle",
+"The claim for rust damage to the pipes due to overturning of the carrying vehicle is admissible since the rust damage was caused by accident to the carrying vehicle",
+"The claim for rust damage to the pipes due to contact with water is not admissible due to delay in retreaving the cargo caused aggravation of loss"
+],
+"a": 1,
+"e": "Correct answer: The claim for rust damage to the pipes is not admissible due to specific exclusion of rust damage in the policy.",
+"d": "m"
+},
+{
+"n": 38,
+"topic": "ICC duration",
+"t": "Under ICC (Air), cover terminates at the latest on expiry of how many days after unloading from the aircraft at the final place of discharge?",
+"o": [
+"60 days",
+"15 days",
+"7 days",
+"30 days"
+],
+"a": 3,
+"e": "ICC (Air) allow 30 days after unloading from the aircraft (compared with 60 days after discharge from the overseas vessel under ICC (A), (B) and (C)) if the goods have not earlier reached the final warehouse.",
+"d": "m"
+},
+{
+"n": 39,
+"topic": "Duty & IV",
+"t": "Duty and increased value insurances: (I) granted only for goods imported into India and only if the CIF value is insured on the same risks; (II) not granted after arrival of the vessel except under open covers; (III) freely assignable; (IV) no claim unless the CIF policy claim is payable. Which are correct?",
+"o": [
+"I, II and IV",
+"All four",
+"I and II",
+"II, III and IV"
+],
+"a": 0,
+"e": "Correct answer: I, II and IV. These policies are not assignable.",
+"d": "m"
+},
+{
+"n": 40,
+"topic": "Underwriting & rating",
+"t": "Cargo carried in a liner vessel is accepted without over-age additional premium if the vessel's age does not exceed",
+"o": [
+"20 years",
+"15 years",
+"25 years",
+"10 years"
+],
+"a": 2,
+"e": "Under the Institute Classification Clause vessels over 15 years attract over-age loading, except liners (vessels operating a regular pattern of trading between advertised ports) which are accepted up to 25 years.",
+"d": "m"
+},
+{
+"n": 41,
+"topic": "Incoterms & terms of sale",
+"t": "Who undertakes to unload the goods at the place of delivery under DPU Incoterms?",
+"o": [
+"The Seller undertakes to unload at the place of unloading",
+"The Carrier undertakes to unload at the place of unloading",
+"The Clearing and Forwarding Agent undertakes to unload at the place of unloading",
+"The Freight forwarder undertakes to unload at the place of unloading",
+"The buyer undertakes to unload at the place of unloading"
+],
+"a": 0,
+"e": "Correct answer: The Seller undertakes to unload at the place of unloading. Correct answer: The Seller undertakes to unload at the place of unloading.",
+"d": "m"
+},
+{
+"n": 42,
+"topic": "Incoterms & terms of sale",
+"t": "Where the legal principle of \"uberrima fides\" applies ?",
+"o": [
+"Principle of Utmost Good Faith",
+"Principle of contribution",
+"Principle of subrogation",
+"Principle of contribution",
+"Principle of Insurable interest"
+],
+"a": 0,
+"e": "Correct answer: Principle of Utmost Good Faith. Correct answer: Principle of Utmost Good Faith.",
+"d": "m"
+},
+{
+"n": 43,
+"topic": "Hull & vessels",
+"t": "The ship carrying Solid bulk cargo involves serious hazards. Which risks are not associated with Solid bulk cargo?",
+"o": [
+"It reduces the ship stability",
+"The ship may be capsized due to liquefaction of cargo",
+"There is a threat of fire, explosion, spontaneous combustion",
+"There is a threat of collision damage to the vessel",
+"Damage to ship structure due to poor loading procedures"
+],
+"a": 3,
+"e": "Correct answer: There is a threat of collision damage to the vessel. Correct answer: There is a threat of collision damage to the vessel.",
+"d": "m"
+},
+{
+"n": 44,
+"topic": "Incoterms & terms of sale",
+"t": "A consinment of rice is unloaded at the port of loading for export under FOB terms. The nomination of the vessel is done well in advance. The vessel is expected to arrive within the estimated time of arrival but delayed due to engine failure. The cargo is damaged due to fire at port within the period of two weeks. Please specify whether the storage at port in this circumstance is incidental to transit?",
+"o": [
+"The storage at port herein is not incidental to transit unless prompt notice is given to the Insurer",
+"The storage at Port herein is not incidental to transit due to failure of the insured to arrange for a substitue vessel",
+"The storage at Port herein is not incidental to transit due to delay in arrival of the vessel .",
+"The storage at Port herein is not incidental to transit due to delay in loading the cargo by any reason whatsoever",
+"The storage at port herein is incidental to transit within the period of two weeks due to the reason beyond control of the insured"
+],
+"a": 4,
+"e": "Correct answer: The storage at port herein is incidental to transit within the period of two weeks due to the reason beyond control of the insured.",
+"d": "m"
+},
+{
+"n": 45,
+"topic": "Agreed value settlement – numerical",
+"t": "2,000 bags are insured for an agreed value of ₹44 lakh. 400 bags are totally lost; the market value of the consignment on arrival is ₹60 lakh. The basic policy pays",
+"o": [
+"₹8.8 lakh",
+"₹12 lakh",
+"₹9 lakh",
+"₹11 lakh"
+],
+"a": 0,
+"e": "Total loss of part under a valued policy = 400/2,000 × ₹44 lakh = ₹8.8 lakh; the higher arrived market value is recoverable only under an IV policy.",
+"d": "t",
+"w": "Rule (valued policy, total loss of part): claim = insured value × proportion of the consignment lost; market value on arrival is irrelevant under the basic policy.\n| Working | ₹ lakh |\n| 400/2,000 × 44 | 8.8 |\nAnswer: ₹8.8 lakh (option A)"
+},
+{
+"n": 46,
+"topic": "Claims procedure",
+"t": "Marine cargo claims may be settled in foreign currency in which of the following cases?",
+"o": [
+"Export claims where the insurer is satisfied that ownership of the goods vests in a non-resident claimant",
+"Any claim where the claimant is an Indian entity that paid premium in rupees",
+"Inland transit claims of exporters for goods sent to the port",
+"All import claims of Indian importers for goods from abroad"
+],
+"a": 0,
+"e": "Exchange control permits foreign currency settlement for exports where the overseas buyer owns the goods, for government imports to facilitate replacement, and for merchanting trade; Indian claimants are paid in rupees.",
+"d": "m"
+},
+{
+"n": 47,
+"topic": "Types of cargo policies",
+"t": "The main difference between an open cover and an open policy is that",
+"o": [
+"An open cover is for inland transits only and an open policy for overseas",
+"An open cover is an unstamped agreement under which stamped certificates/policies are issued per declaration",
+"An open policy requires no declarations of shipments",
+"An open cover is issued for 24 months and an open policy for 12 months"
+],
+"a": 1,
+"e": "Both run for 12 months and oblige the insured to declare all shipments; the open cover is an agreement to insure (export/import) under which individual certificates are issued, while the open policy (mainly inland) is a stamped contract for a sum insured. Full answer: An open cover is an unstamped agreement under which stamped certificates/policies are issued per declaration, whereas an open policy is itself a stamped policy.",
+"d": "m"
+},
+{
+"n": 48,
+"topic": "Types of covers",
+"t": "Consider the following statements:\n(I) Premium under an open policy is paid in advance on the full sum insured.\n(II) Section 64VB requires premium before risk assumption, and declarations only exhaust the sum insured.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 2,
+"e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Premium under an open policy is paid in advance on the full sum insured.\" – true; \"Section 64VB requires premium before risk assumption, and declarations only exhaust the sum insured.\" – true.",
+"d": "m"
+},
+{
+"n": 49,
+"topic": "Marine hull",
+"t": "The 'Inchmaree' (additional perils) clause of ITC Hulls covers loss of or damage to the vessel caused by",
+"o": [
+"Ordinary wear and tear of machinery",
+"Negligence of master",
+"War, strikes and malicious acts",
+"Deliberate scuttling by the owner"
+],
+"a": 1,
+"e": "Clause 6.2 (named after the Inchmaree case) adds bursting of boilers, latent defect in machinery/hull, negligence of master/crew/pilots/repairers/charterers, barratry and contact with aircraft, subject to the due diligence proviso. Full answer: Negligence of master, officers, crew or pilots, latent defects and bursting of boilers, provided it did not result from want of due diligence by the owners or managers.",
+"d": "m"
+},
+{
+"n": 50,
+"topic": "Cargo practice (III question bank)",
+"t": "Where CMR convention is adopted ?",
+"o": [
+"Adopted majority countries in Europe, North Africans , Arabian and Soviet Union countries",
+"Adopted majority countries in Asia, North Africans , Arabian and Soviet Union countries",
+"Adopted majority countries in Asia, South Africas , Arabian and Soviet Union countries",
+"Adopted majority countries in Asia, South Africas, UK and Soviet Union countries",
+"Adopted majority countries in Asia, South Africas, North America and Soviet Union countries"
+],
+"a": 0,
+"e": "Correct answer: Adopted majority countries in Europe, North Africans , Arabian and Soviet Union countries. Correct answer: Adopted majority countries in Europe, North Africans , Arabian and Soviet Union countries.",
+"d": "m"
+}
 ]

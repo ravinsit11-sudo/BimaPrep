@@ -1,702 +1,711 @@
 [
- {
-  "n": 1,
-  "topic": "RIV vs MV",
-  "t": "Which of the following CANNOT be insured on reinstatement value basis?",
-  "o": [
-   "Furniture, fixtures and fittings",
-   "Plant and machinery",
-   "Factory building",
-   "Stocks of finished goods"
-  ],
-  "a": 3,
-  "e": "Reinstatement value insurance may be granted on buildings, machinery and furniture, fixtures and fittings only; stocks are always insured on market value basis.",
-  "d": "t"
- },
- {
-  "n": 2,
-  "topic": "Machinery breakdown",
-  "t": "A gear box of a mill is proposed for MBD cover on its own. The underwriter should",
-  "o": [
-   "Accept it only on an agreed value basis",
-   "Accept it as a stand-alone item at the standard rate",
-   "Decline it, since gear boxes are on the declined list",
-   "Require it to be insured together with the drive or the driven equipment"
-  ],
-  "a": 3,
-  "e": "Gear boxes should not be insured in isolation but with the drives or driven equipment; parts of machines must be included in the total value of the related machine.",
-  "d": "m"
- },
- {
-  "n": 3,
-  "topic": "Excess",
-  "t": "During the storage period of an EAR policy, the excess for a theft claim (not AOG, fire or explosion) is",
-  "o": [
-   "20% of the claim with a cap of ₹3 crore",
-   "10% of the claim subject to a minimum of the testing period excess",
-   "Nil",
-   "₹5,000"
-  ],
-  "a": 3,
-  "e": "Storage excess: 10% of claim subject to minimum testing-period excess for AOG/fire/explosion claims; ₹5,000 for other perils.",
-  "d": "e"
- },
- {
-  "n": 4,
-  "topic": "Tariff rules",
-  "t": "Under fire rating practice: (I) 'per se' rating means a building is rated according to its own occupancy without regard to the hazardous neighbour; (II) silent risks (not working for 30 days or more) get a concessional rate; (III) a factory risk with a godown block communicating with the manufacturing block is rated on the higher of the two rates; (IV) partial insurance of a building is permitted only with average. Which are correct?",
-  "o": [
-   "I, II and III",
-   "I and II",
-   "II, III and IV",
-   "All four"
-  ],
-  "a": 0,
-  "e": "Statements I–III are tariff rules; IV – partial insurance is not permitted except with specific conditions; the full value must be insured.",
-  "d": "m"
- },
- {
-  "n": 5,
-  "topic": "Rating",
-  "t": "Detached blocks of a risk protected by an automatic sprinkler installation with independent pumping arrangements are allowed a reduction on the basic rate of",
-  "o": [
-   "7.5%",
-   "10%",
-   "5%",
-   "2.5%"
-  ],
-  "a": 2,
-  "e": "Sprinklered blocks get a 5% reduction on the basic rate (step 2 of the rate computation) in Sections III, IV, V and VI; this is separate from the FEA discount.",
-  "d": "t"
- },
- {
-  "n": 6,
-  "topic": "Declaration policy",
-  "t": "Stock of ₹4 lakh is covered by an SFSP policy for ₹1 lakh and a declaration policy for ₹2 lakh. A loss of ₹3 lakh occurs. The declaration policy pays",
-  "o": [
-   "₹1.5 lakh",
-   "₹2.25 lakh",
-   "₹2 lakh",
-   "₹0.75 lakh"
-  ],
-  "a": 0,
-  "e": "The SFSP pays 3 × 1/4 = ₹0.75 lakh. The excess of stock value over the SFSP SI is ₹3 lakh, which exceeds the declaration SI, so the SI is used: 3 × 2/4 = ₹1.5 lakh; total ₹2.25 lakh.",
-  "d": "t"
- },
- {
-  "n": 7,
-  "topic": "Machinery breakdown",
-  "t": "A 9-year-old glass-lined vessel insured under MBD is damaged beyond repair by accidental impact; its replacement cost is ₹10,00,000. Ignoring excess and salvage, the amount payable is",
-  "o": [
-   "₹2,50,000",
-   "₹10,00,000",
-   "₹1,00,000",
-   "Nil, as 9 years' depreciation exceeds the value"
-  ],
-  "a": 0,
-  "e": "Glass-lined vessels: depreciation 10% per year subject to a maximum of 75%. Nine years would give 90%, but the cap limits it to 75%; payable 10,00,000 × 25% = ₹2,50,000.",
-  "d": "t"
- },
- {
-  "n": 8,
-  "topic": "Perils",
-  "t": "Which of the following is NOT covered under the fire peril of the SFSP policy?",
-  "o": [
-   "Damage by heat from a fire in the neighbouring building",
-   "Loss caused by the fire brigade's water used to put out the fire",
-   "Destruction by its own fermentation",
-   "Property damaged while being removed from a burning building"
-  ],
-  "a": 2,
-  "e": "Own fermentation, natural heating or spontaneous combustion (and undergoing any heating or drying process) is excluded from the fire peril; spontaneous combustion can be bought as an add-on.",
-  "d": "m"
- },
- {
-  "n": 9,
-  "topic": "Deductibles",
-  "t": "For an IAR policy with sum insured ₹2,000 crore per location, the FLOP time excess for a non-petrochemical risk is",
-  "o": [
-   "14 days of standard gross profit",
-   "7 days of standard gross profit",
-   "3 days of gross profit",
-   "21 days of standard gross profit"
-  ],
-  "a": 1,
-  "e": "IAR up to ₹2,500 crore: FLOP 7 days (14 days petrochemical), MLOP 14 days; above ₹2,500 crore: FLOP 14 days, MLOP 21 days.",
-  "d": "m"
- },
- {
-  "n": 10,
-  "topic": "Excess",
-  "t": "In project policies (up to ₹100 crore), two losses are treated as separate incidents for the purpose of excess if they are separated by freedom from the peril for",
-  "o": [
-   "30 consecutive days",
-   "3 consecutive days",
-   "14 consecutive days",
-   "7 consecutive days"
-  ],
-  "a": 3,
-  "e": "Excess applies per incident; a separate incident requires freedom from perils for 7 consecutive days (projects up to ₹100 crore).",
-  "d": "m"
- },
- {
-  "n": 11,
-  "topic": "Rating",
-  "t": "Under the IIB STFI rates effective 1 April 2023, the lowest band (dwellings/offices etc.) and the highest band (open storage/high flood exposure) rates are:",
-  "o": [
-   "0.075‰ and 2.25‰",
-   "0.05‰ and 0.50‰",
-   "0.22‰ and 0.52‰",
-   "0.10‰ and 1.00‰"
-  ],
-  "a": 0,
-  "e": "Correct answer: 0.075‰ and 2.25‰. STFI bands: 0.075, 0.22, 0.37, 0.52 and 2.25 per mille depending on occupancy class and exposure.",
-  "d": "m"
- },
- {
-  "n": 12,
-  "topic": "Claims",
-  "t": "Consider the following statements:\n(I) Fire claims are settled on the basis of the proximate cause.\n(II) Where two causes operate, the one that is the active efficient cause setting the chain of events in motion is the proximate cause.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 2,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Fire claims are settled on the basis of the proximate cause.\" – true; \"Where two causes operate, the one that is the active efficient cause setting the chain of events in motion is the proximate cause.\" – true.",
-  "d": "m"
- },
- {
-  "n": 13,
-  "topic": "Exclusions",
-  "t": "The policy excess under SFSP for non-AOG perils is:",
-  "o": [
-   "5% of the claim",
-   "5% subject to a minimum of Rs 25,000",
-   "1% of sum insured",
-   "Rs 5,000 flat"
-  ],
-  "a": 0,
-  "e": "5% of each claim subject to minimum Rs 10,000; for AOG perils (STFI, subsidence/landslide) the minimum is Rs 25,000; no excess applies under Bharat Griha Raksha. Full answer: 5% of the claim subject to a minimum of Rs 10,000.",
-  "d": "e"
- },
- {
-  "n": 14,
-  "topic": "Business interruption",
-  "t": "A bakery's monthly sales are ₹60,000, cost of flour ₹12,000 and fixed monthly expenses ₹8,000. The gross profit for a Fire LOP policy is",
-  "o": [
-   "₹20,000",
-   "₹48,000",
-   "₹40,000",
-   "₹52,000"
-  ],
-  "a": 1,
-  "e": "GP by difference basis = Turnover − variable expenses = 60,000 − 12,000 = ₹48,000; equivalently net profit 40,000 + standing charges 8,000 = ₹48,000 (addition basis).",
-  "d": "m"
- },
- {
-  "n": 15,
-  "topic": "Hazards",
-  "t": "Match the hazard with its nature: (A) Originating hazard (B) Contributory hazard (C) Exposure hazard (D) Construction hazard — (1) contiguity to neighbouring risks (2) causes of outbreak of fire (3) circumstances that help spread of fire (4) material of walls, floors and roof",
-  "o": [
-   "A-2, B-3, C-1, D-4",
-   "A-3, B-2, C-1, D-4",
-   "A-2, B-1, C-3, D-4",
-   "A-4, B-3, C-1, D-2"
-  ],
-  "a": 0,
-  "e": "Correct answer: A-2, B-3, C-1, D-4. Originating = causes; contributory = spread; exposure = neighbours; construction = structural hazard.",
-  "d": "m"
- },
- {
-  "n": 16,
-  "topic": "Business interruption",
-  "t": "Under contingent BI extension, the limit for named customers and suppliers is",
-  "o": [
-   "30 days of gross profit",
-   "20% of the BI sum insured/loss limit",
-   "17% of the BI SI for all perils",
-   "10% of the BI SI, FLEXA perils only"
-  ],
-  "a": 1,
-  "e": "Contingent BI limits: named customers/suppliers 20%; unnamed Indian customers/suppliers 10% (FLEXA only, none overseas); public utilities 17%; prevention of access 30 days within 5 km for mega policies. Full answer: 20% of the BI sum insured/loss limit, restricted to FLEXA perils for overseas and FLEXA plus AOG for domestic.",
-  "d": "m"
- },
- {
-  "n": 17,
-  "topic": "Contingent BI",
-  "t": "Under the contingent business interruption extension, cover for un-named customers and suppliers located in India is limited to",
-  "o": [
-   "17% of the BI sum insured for all perils",
-   "10% of the BI sum insured and restricted to FLEXA perils",
-   "5% of the BI sum insured for all perils",
-   "20% of the BI sum insured and restricted to FLEXA and AOG perils"
-  ],
-  "a": 1,
-  "e": "Named suppliers/customers: 20% (FLEXA + AOG for domestic); un-named Indian: 10% FLEXA only; public utilities 17%; no cover for un-named overseas suppliers.",
-  "d": "m"
- },
- {
-  "n": 18,
-  "topic": "Declaration policy",
-  "t": "A declaration policy (SI ₹1 crore, provisional premium ₹12,000) receives these declarations: Apr ₹1 cr; May ₹50 L; Jun ₹50 L; Jul no declaration; Aug nil; Sep nil; Oct ₹50 L; Nov ₹50 L; Dec ₹1 cr; Jan ₹50 L; Feb no declaration; Mar ₹50 L. The refund due is",
-  "o": [
-   "₹5,000",
-   "₹6,000",
-   "₹7,000",
-   "₹8,000"
-  ],
-  "a": 0,
-  "e": "Months without declaration are deemed declared at full SI (₹1 cr each); nil declarations count as zero. Total = 1+0.5+0.5+1+0+0+0.5+0.5+1+0.5+1+0.5 = ₹7 cr; average ₹58.33 L. Premium on average = 12,000 × 58.33/100 = ₹7,000; refund = 12,000 − 7,000 = ₹5,000 (within the 50% cap of ₹6,000).",
-  "d": "t"
- },
- {
-  "n": 19,
-  "topic": "Clauses",
-  "t": "The Contract Price Insurance Clause can be attached only to a policy covering",
-  "o": [
-   "Stocks in process at the insured's factory",
-   "Imported goods sold but not delivered",
-   "Goods of local manufacture held in a bonded warehouse",
-   "Goods held in trust by a transporter"
-  ],
-  "a": 1,
-  "e": "The clause applies only to imported goods (not local manufacture); liability is based on contract price when the sale contract is cancelled wholly or partly due to loss by an insured peril. Full answer: Imported goods sold but not delivered, where the sale contract is cancelled by reason of the insured perils.",
-  "d": "e"
- },
- {
-  "n": 20,
-  "topic": "RIV vs MV",
-  "t": "Under an RIV policy, if the insured does not carry out reinstatement within the stipulated period, the claim is settled",
-  "o": [
-   "On market value basis",
-   "Not at all",
-   "On reinstatement value basis in any case",
-   "At 50% of the reinstatement value"
-  ],
-  "a": 0,
-  "e": "If reinstatement is not completed within 12 months (or extended period), no payment beyond the amount payable without the memorandum, i.e. market value (RIV − depreciation), is made. Full answer: On market value basis (reinstatement value less depreciation).",
-  "d": "t"
- },
- {
-  "n": 21,
-  "topic": "Conditions",
-  "t": "Under the average (under-insurance) condition in SFSP:",
-  "o": [
-   "Each item is separately subject to average",
-   "Average is calculated on the total sum insured",
-   "Average applies only to stocks",
-   "Average never applies to buildings"
-  ],
-  "a": 0,
-  "e": "Correct answer: Each item is separately subject to average. Condition 10 – every item (if more than one) is separately subject to the condition of average.",
-  "d": "m"
- },
- {
-  "n": 22,
-  "topic": "Sum insured",
-  "t": "A DG set bought in 2015 for Rs 30 lakh has a depreciated book value of Rs 12.9 lakh; a new set costs Rs 40 lakh and a second-hand one of the same age sells at Rs 20 lakh. On a reinstatement value basis the sum insured should be:",
-  "o": [
-   "Rs 30 lakh",
-   "Rs 12.9 lakh",
-   "Rs 40 lakh",
-   "Rs 20 lakh"
-  ],
-  "a": 2,
-  "e": "RIV = cost of replacing with a new item of similar kind (Rs 40 lakh); market value basis would be Rs 20 lakh; book value is irrelevant for insurance.",
-  "d": "m"
- },
- {
-  "n": 23,
-  "topic": "FLOP",
-  "t": "Under FLOP: (I) the indemnity period may be from 3 months to 3 years; (II) the interruption period runs from the date of damage until the business recovers, limited to the indemnity period; (III) the policy responds only if the material damage claim is admitted (proviso clause); (IV) the premium rate is the basis fire rate of the process blocks plus a percentage for the indemnity period. Which are correct?",
-  "o": [
-   "All four",
-   "I, II and III",
-   "I and III",
-   "II, III and IV"
-  ],
-  "a": 0,
-  "e": "Correct answer: All four. All four are correct; storage and utility blocks are ignored in arriving at the basis rate.",
-  "d": "m"
- },
- {
-  "n": 24,
-  "topic": "Bharat products",
-  "t": "Under Bharat Griha Raksha, long-term policies are permitted up to",
-  "o": [
-   "15 years with 2% escalation",
-   "10 years",
-   "5 years with 10% escalation",
-   "3 years without escalation"
-  ],
-  "a": 1,
-  "e": "BGR allows long-term policies up to 10 years with automatic escalation of 5% per year; inbuilt covers include loss of rent, alternative accommodation rent, 5% professional fees and 2% debris removal. Full answer: 10 years, with escalation of 5% per year on the inception sum insured.",
-  "d": "e"
- },
- {
-  "n": 25,
-  "topic": "Maintenance cover",
-  "t": "A contractor asks for maintenance visits cover three months after the EAR policy was issued, before completion. The request should be",
-  "o": [
-   "Accepted on payment of short-period premium for the balance period",
-   "Declined, since maintenance covers can be granted only at inception",
-   "Accepted only if testing of the plant has not yet begun",
-   "Accepted on payment of pro-rata premium for the balance period"
-  ],
-  "a": 1,
-  "e": "Maintenance visits cover and extended maintenance cover can be granted only at inception of the policy; no refund is allowed if cancelled after the maintenance period begins.",
-  "d": "m"
- },
- {
-  "n": 26,
-  "topic": "EEI",
-  "t": "A hospital's MRI machine suffers damage from a voltage surge caused by lightning striking the supply line. Under EEI the loss is:",
-  "o": [
-   "Excluded – damage by lightning is a fire policy peril",
-   "Covered – electrical damage from surge is an insured peril under EEI",
-   "Covered only under the fire policy as lightning damage",
-   "Covered only under the MBD policy as electrical breakdown"
-  ],
-  "a": 1,
-  "e": "EEI covers short circuit, over-voltage and similar electrical causes to electronic equipment; the fire policy excludes damage to the machine itself. Full answer: Covered – electrical damage from surge is an insured peril under EEI (unlike fire policy).",
-  "d": "m"
- },
- {
-  "n": 27,
-  "topic": "Business interruption",
-  "t": "An LOP policy has an accumulated stocks clause. Reduction in turnover from the fire was initially made good by selling finished stock worth ₹10 crore; a further ₹15 crore reduction appeared next year after stocks were depleted. The rate of GP is applied to",
-  "o": [
-   "₹10 crore",
-   "Nil",
-   "₹25 crore",
-   "₹15 crore"
-  ],
-  "a": 0,
-  "e": "Accumulated stocks clause: equitable allowance is made where the shortage in turnover is postponed by maintaining turnover from accumulated finished stock, so the stock consumed (₹10 crore) is treated as reduction in turnover.",
-  "d": "t"
- },
- {
-  "n": 28,
-  "topic": "Electronic equipment",
-  "t": "In EEI, the term 'computer equipment' covers the entire system comprising",
-  "o": [
-   "CPU and monitor only, the peripherals being separate items",
-   "Hardware only, excluding system software of any kind",
-   "CPU, keyboard, monitor, printers, stabilisers, UPS and system software",
-   "CPU, keyboard and monitor only, excluding UPS and stabilisers"
-  ],
-  "a": 2,
-  "e": "The whole computer system including peripherals, stabilisers, UPS and pre-loaded system software is the insured 'equipment' under EEI.",
-  "d": "e"
- },
- {
-  "n": 29,
-  "topic": "CMI",
-  "t": "Comprehensive Machinery Insurance (CMI) offers:",
-  "o": [
-   "Breakdown cover only for the whole plant",
-   "All-risks cover of a predominantly engineering nature including breakdown",
-   "Only loss of profits following breakdown of key machines",
-   "Only natural perils affecting the plant and machinery"
-  ],
-  "a": 1,
-  "e": "Correct answer: All-risks cover of a predominantly engineering nature including breakdown, fire, lightning, chemical explosion and natural perils for the entire plant. Premium = MBD + MLOP rating plus fire/natural-peril extras for property and BI.",
-  "d": "t"
- },
- {
-  "n": 30,
-  "topic": "Add-on covers",
-  "t": "The Start-up Expenses add-on covers",
-  "o": [
-   "Start-up costs necessarily and reasonably incurred consequent upon a loss covered by the policy",
-   "Loss of profit during the period of re-starting the plant",
-   "Cost of training new workers after the loss",
-   "Expenses of setting up a new business after the loss"
-  ],
-  "a": 0,
-  "e": "Start-up expenses extension (policy rate on specified SI) pays start-up costs following an insured loss; BSUS provides ₹1 lakh and BLUS ₹5 lakh inbuilt.",
-  "d": "e"
- },
- {
-  "n": 31,
-  "topic": "Tariff rules",
-  "t": "Under fire tariff practice, a policy can be cancelled by the insured and the refund calculated on the short-period scale; for a policy that has run 4 months the premium retained is:",
-  "o": [
-   "30%",
-   "40%",
-   "50%",
-   "60%"
-  ],
-  "a": 2,
-  "e": "Correct answer: 50%. Short-period scale: 4 months = 50% of the annual premium retained, refund 50%.",
-  "d": "m"
- },
- {
-  "n": 32,
-  "topic": "Conditions",
-  "t": "Condition 7 of the SFSP policy empowers the insurer, on the happening of loss, to",
-  "o": [
-   "Repudiate the claim if the insured obstructs the surveyor",
-   "Recover the premium for the unexpired period of the policy",
-   "Enter and take possession of the premises and deal with or sell the salvage",
-   "Cancel the policy with immediate effect from the date of loss"
-  ],
-  "a": 2,
-  "e": "Condition 7: insurer may enter the premises, take possession of and dispose of property; the insured cannot abandon property to the insurer. Obstruction forfeits benefits. Full answer: Enter and take possession of the premises and deal with or sell the salvage, without being deemed to have accepted abandonment.",
-  "d": "m"
- },
- {
-  "n": 33,
-  "topic": "Large risks",
-  "t": "For property insurance, a 'large risk' is one having a total sum insured at one location of",
-  "o": [
-   "₹500 crore or more for material damage only",
-   "₹2,500 crore or more for material damage only",
-   "₹2,500 crore or more for material damage and business interruption combined",
-   "₹1,000 crore or more for material damage and business interruption combined"
-  ],
-  "a": 2,
-  "e": "Large risks are those with MD plus BI sum insured of ₹2,500 crore or more at one location; such risks may be underwritten with reinsurance-driven terms.",
-  "d": "m"
- },
- {
-  "n": 34,
-  "topic": "Project insurance",
-  "t": "Delay in Start-Up (DSU) insurance is a",
-  "o": [
-   "Operational-phase machinery cover for key plant",
-   "Project-stage cover for financial loss from delayed commencement of operations",
-   "Liability cover for contractors executing the project",
-   "Marine transit cover for the project equipment"
-  ],
-  "a": 1,
-  "e": "Delay in Start-Up (DSU) – also called Advance Loss of Profit – is bought by the principal during construction to cover the loss of anticipated profit (and continuing fixed costs, debt service) when commissioning is delayed by an insured material-damage loss under the CAR/EAR/MCE policy. It is a project-stage financial cover; Machinery Loss of Profit is its operational-phase counterpart, attaching to the Machinery Breakdown policy.",
-  "d": "e"
- },
- {
-  "n": 35,
-  "topic": "Declaration policy",
-  "t": "Under a declaration policy, monthly declarations may be based on",
-  "o": [
-   "Book value at cost on any day of the month",
-   "The closing stock on the last day of the month only",
-   "The average of values at risk on each day of the month or the highest value at risk during the month",
-   "The opening stock on the first day of the month only"
-  ],
-  "a": 2,
-  "e": "AIFT Rule 14(b): two modes – average of daily values at risk or highest value during the month; declaration due by the last day of the succeeding month.",
-  "d": "e"
- },
- {
-  "n": 36,
-  "topic": "Deductibles",
-  "t": "Match the CAR/EAR sum insured band with the multiple of the erstwhile tariff deductible: (A) up to Rs 1,500 crore (B) Rs 1,500–2,500 crore (C) above Rs 2,500 crore (D) works in water / dams / tunnels — (1) 15 times (2) 5 times (3) 10 times (4) 15 times",
-  "o": [
-   "A-2, B-3, C-1, D-4",
-   "A-3, B-2, C-1, D-4",
-   "A-2, B-1, C-3, D-4",
-   "A-2, B-3, C-4, D-1"
-  ],
-  "a": 0,
-  "e": "5× up to 1,500 crore; 10× between 1,500 and 2,500 crore; 15× above 2,500 crore and for specialised risks regardless of size.",
-  "d": "m"
- },
- {
-  "n": 37,
-  "topic": "Sum insured",
-  "t": "An insured increases the SI of a building from Rs 10 crore to Rs 14 crore mid-term for 6 remaining months. Premium is charged:",
-  "o": [
-   "Pro-rata on Rs 4 crore for 6 months",
-   "Full annual premium on Rs 4 crore",
-   "Short-period scale on Rs 4 crore",
-   "No premium"
-  ],
-  "a": 0,
-  "e": "Mid-term increase of SI under fire policies is charged pro-rata for the unexpired period; under CAR/EAR a mid-term increase is charged at the full project-period rate.",
-  "d": "m"
- },
- {
-  "n": 38,
-  "topic": "Principles",
-  "t": "In a life insurance contract, insurable interest must exist:",
-  "o": [
-   "At the time of the claim only",
-   "At inception of the policy",
-   "Both at inception and at claim",
-   "At renewal each year"
-  ],
-  "a": 1,
-  "e": "★ Core fact (asked across III papers). Life: at inception only. Marine: at the time of loss. Fire and motor: at both inception and loss.",
-  "d": "e"
- },
- {
-  "n": 39,
-  "topic": "Instalments",
-  "t": "A 30-month EAR policy with total premium ₹15 lakh is to be paid in instalments as per the tariff formula. The number of instalments and the first instalment are",
-  "o": [
-   "10 instalments; first instalment ₹2,17,500",
-   "8 instalments; first instalment ₹2,53,125",
-   "9 instalments; first instalment ₹2,33,333",
-   "9 instalments; first instalment ₹1,66,667"
-  ],
-  "a": 2,
-  "e": "n = (T − 6)/3 + 1 = (30 − 6)/3 + 1 = 9. First instalment = 0.05 × 15,00,000 + 0.95 × 15,00,000/9 = 75,000 + 1,58,333 = ₹2,33,333; the remaining eight are ₹1,58,333 each, the last falling 6 months before expiry.",
-  "d": "t"
- },
- {
-  "n": 40,
-  "topic": "Contractor's plant & machinery",
-  "t": "Machinery insured under CPM for an individual value of ₹8 lakh is damaged by flood. The claim is ₹1,00,000. The excess applicable is",
-  "o": [
-   "₹10,000",
-   "₹7,500",
-   "₹25,000",
-   "₹24,000"
-  ],
-  "a": 2,
-  "e": "★ Key fact (repeated across the mocks of this paper). CPM AOG excess for individual value over ₹5 lakh up to ₹10 lakh: 3% of SI subject to a minimum of ₹25,000; 3% of ₹8 lakh = ₹24,000, so the minimum ₹25,000 applies.",
-  "d": "t"
- },
- {
-  "n": 41,
-  "topic": "Deterioration of stocks",
-  "t": "A cold storage with the FOES extension suffers a breakdown of its standby DG set lasting 20 hours and the stock deteriorates; the loss is assessed at ₹60,000. The amount payable is",
-  "o": [
-   "₹60,000",
-   "₹54,000",
-   "₹40,000",
-   "₹48,000"
-  ],
-  "a": 2,
-  "e": "With FOES, the excess is 20% of the claim subject to a minimum of ₹20,000 (and an 8-hour time excess has been crossed): 20% of 60,000 = 12,000, so the minimum ₹20,000 applies; 60,000 − 20,000 = ₹40,000.",
-  "d": "m"
- },
- {
-  "n": 42,
-  "topic": "Period",
-  "t": "A CAR policy is issued from 1 January but the first consignment arrives on 15 February and work begins on 20 February. Cover attaches from:",
-  "o": [
-   "1 January, the date from which the policy was issued",
-   "15 February – arrival of the first consignment",
-   "20 February, the date of commencement of work at site",
-   "1 March, the first day of the month following arrival"
-  ],
-  "a": 1,
-  "e": "Cover starts on commencement of work or arrival of the first consignment at site, whichever is earlier, after unloading.",
-  "d": "m"
- },
- {
-  "n": 43,
-  "topic": "Conditions",
-  "t": "Under Condition 13 (Arbitration) of the SFSP policy, a dispute can be referred to arbitration only when",
-  "o": [
-   "Both parties agree in writing to waive court proceedings",
-   "The insurer has repudiated the claim in full",
-   "The claim amount in dispute exceeds ₹1 crore",
-   "Liability is admitted and the dispute relates only to quantum"
-  ],
-  "a": 3,
-  "e": "Arbitration under Condition 13 is available for differences as to quantum where liability is otherwise admitted; if the insurer disputes liability, the matter is not referable to arbitration.",
-  "d": "m"
- },
- {
-  "n": 44,
-  "topic": "Business interruption",
-  "t": "Under a Fire LOP policy, increased cost of working is payable subject to",
-  "o": [
-   "The time excess only, without any other limit",
-   "A maximum of the loss of gross profit thereby avoided",
-   "A maximum of 10% of the sum insured on gross profit",
-   "No limit, provided it is reasonably incurred"
-  ],
-  "a": 1,
-  "e": "ICW is payable up to the amount of GP loss saved; it is subject to under-insurance (ICW × insured standing charges / total standing charges) and any savings in standing charges are deducted. Full answer: A maximum of the loss of gross profit thereby avoided, and under-insurance in the ratio of insured to total standing charges.",
-  "d": "m"
- },
- {
-  "n": 45,
-  "topic": "Escalation clause",
-  "t": "An SFSP policy on a building is issued for ₹50 crore with an escalation of 20%. A loss occurs exactly 6 months after inception. For applying average, the value at risk will be compared with",
-  "o": [
-   "₹52.5 crore",
-   "₹60 crore",
-   "₹50 crore",
-   "₹55 crore"
-  ],
-  "a": 3,
-  "e": "Escalation accrues daily: SI at date of loss = 50 + 50 × 20% × 6/12 = ₹55 crore. Pro-rata average continues to apply on this enhanced sum insured.",
-  "d": "t"
- },
- {
-  "n": 46,
-  "topic": "EEI",
-  "t": "A bank's data centre server is destroyed; restoring the backed-up data costs Rs 5 lakh and running on a hired substitute for two weeks costs Rs 8 lakh extra. These are claimed under EEI:",
-  "o": [
-   "Section 1 only, as material damage to the server",
-   "Section 2 (data media) Rs 5 lakh and Section 3 (ICOW) Rs 8 lakh",
-   "Section 3 only, as increased cost of working",
-   "Not covered, since data and hired equipment are excluded"
-  ],
-  "a": 1,
-  "e": "Correct answer: Section 2 (data media) Rs 5 lakh and Section 3 (ICOW) Rs 8 lakh subject to the time excess. Section 1 pays the server replacement; Sections 2 and 3 need separate sums insured.",
-  "d": "m"
- },
- {
-  "n": 47,
-  "topic": "Business interruption",
-  "t": "Fire LOP policy: sum insured ₹10 crore; standard turnover ₹40 crore with an upward trend of 5%; turnover achieved during the indemnity period ₹30 crore; rate of gross profit 25%; annual turnover ₹160 crore. The claim payable for loss of gross profit is",
-  "o": [
-   "₹2.5 crore",
-   "₹3 crore",
-   "₹0.75 crore",
-   "₹1.875 crore"
-  ],
-  "a": 2,
-  "e": "Adjusted standard turnover = 40 × 1.05 = ₹42 crore; reduction = 42 − 30 = ₹12 crore; loss of GP = 25% × 12 = ₹3 crore. Sum that should have been insured = 25% × 160 = ₹40 crore; average 10/40 → 3 × 0.25 = ₹0.75 crore.",
-  "d": "t"
- },
- {
-  "n": 48,
-  "topic": "Deductibles",
-  "t": "Consider the following statements:\n(I) The deductible under a CAR policy for a Rs 3,000 crore dam project is 15 times the erstwhile tariff deductible.\n(II) Specialised risks such as dams attract 15 times the tariff deductible regardless of size, and the sum insured is also above Rs 2,500 crore.\nWhich of the above is/are correct?",
-  "o": [
-   "Only statement I is correct",
-   "Only statement II is correct",
-   "Both statements I and II are correct",
-   "Neither statement is correct"
-  ],
-  "a": 2,
-  "e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"The deductible under a CAR policy for a Rs 3,000 crore dam project is 15 times the erstwhile tariff deductible.\" – true; \"Specialised risks such as dams attract 15 times the tariff deductible regardless of size, and the sum insured is also above Rs 2,500 crore.\" – true.",
-  "d": "m"
- },
- {
-  "n": 49,
-  "topic": "Engineering statutes",
-  "t": "Which of the following is a statute specifically relevant to engineering insurance rather than to insurance generally?",
-  "o": [
-   "The Indian Boilers Act, 1923",
-   "The Indian Stamp Act, 1899",
-   "The Insurance Act, 1938",
-   "The Indian Contract Act, 1872"
-  ],
-  "a": 0,
-  "e": "Specific statutes: Factories Act 1948, Indian Boilers Act 1923 and Mines Act 1952; the Contract Act, Stamp Act, Insurance Act, Insurance Rules 1939 and IRDA Act are general.",
-  "d": "m"
- },
- {
-  "n": 50,
-  "topic": "Declaration policy",
-  "t": "A stock declaration policy with SI ₹2 crore and premium ₹20,000 receives all twelve monthly declarations on time, averaging ₹50 lakh. The refund admissible on adjustment is",
-  "o": [
-   "₹5,000",
-   "₹15,000",
-   "₹20,000",
-   "₹10,000"
-  ],
-  "a": 3,
-  "e": "Premium on average declared value = 20,000 × 50/200 = ₹5,000, giving a notional refund of ₹15,000; but AIFT GR 14(d) restricts the refund to 50% of the total premium, i.e. ₹10,000.",
-  "d": "t"
- }
+{
+"n": 1,
+"topic": "RIV vs MV",
+"t": "Which of the following CANNOT be insured on reinstatement value basis?",
+"o": [
+"Furniture, fixtures and fittings",
+"Plant and machinery",
+"Factory building",
+"Stocks of finished goods"
+],
+"a": 3,
+"e": "Reinstatement value insurance may be granted on buildings, machinery and furniture, fixtures and fittings only; stocks are always insured on market value basis.",
+"d": "t"
+},
+{
+"n": 2,
+"topic": "Machinery breakdown",
+"t": "A gear box of a mill is proposed for MBD cover on its own. The underwriter should",
+"o": [
+"Accept it only on an agreed value basis",
+"Accept it as a stand-alone item at the standard rate",
+"Decline it, since gear boxes are on the declined list",
+"Require it to be insured together with the drive or the driven equipment"
+],
+"a": 3,
+"e": "Gear boxes should not be insured in isolation but with the drives or driven equipment; parts of machines must be included in the total value of the related machine.",
+"d": "m"
+},
+{
+"n": 3,
+"topic": "Excess",
+"t": "During the storage period of an EAR policy, the excess for a theft claim (not AOG, fire or explosion) is",
+"o": [
+"20% of the claim with a cap of ₹3 crore",
+"10% of the claim subject to a minimum of the testing period excess",
+"Nil",
+"₹5,000"
+],
+"a": 3,
+"e": "Storage excess: 10% of claim subject to minimum testing-period excess for AOG/fire/explosion claims; ₹5,000 for other perils.",
+"d": "e"
+},
+{
+"n": 4,
+"topic": "Tariff rules",
+"t": "Under fire rating practice: (I) 'per se' rating means a building is rated according to its own occupancy without regard to the hazardous neighbour; (II) silent risks (not working for 30 days or more) get a concessional rate; (III) a factory risk with a godown block communicating with the manufacturing block is rated on the higher of the two rates; (IV) partial insurance of a building is permitted only with average. Which are correct?",
+"o": [
+"I, II and III",
+"I and II",
+"II, III and IV",
+"All four"
+],
+"a": 0,
+"e": "Statements I–III are tariff rules; IV – partial insurance is not permitted except with specific conditions; the full value must be insured.",
+"d": "m"
+},
+{
+"n": 5,
+"topic": "Rating",
+"t": "Detached blocks of a risk protected by an automatic sprinkler installation with independent pumping arrangements are allowed a reduction on the basic rate of",
+"o": [
+"7.5%",
+"10%",
+"5%",
+"2.5%"
+],
+"a": 2,
+"e": "Sprinklered blocks get a 5% reduction on the basic rate (step 2 of the rate computation) in Sections III, IV, V and VI; this is separate from the FEA discount.",
+"d": "t"
+},
+{
+"n": 6,
+"topic": "Declaration policy",
+"t": "Stock of ₹4 lakh is covered by an SFSP policy for ₹1 lakh and a declaration policy for ₹2 lakh. A loss of ₹3 lakh occurs. The declaration policy pays",
+"o": [
+"₹1.5 lakh",
+"₹2.25 lakh",
+"₹2 lakh",
+"₹0.75 lakh"
+],
+"a": 0,
+"e": "The SFSP pays 3 × 1/4 = ₹0.75 lakh. The excess of stock value over the SFSP SI is ₹3 lakh, which exceeds the declaration SI, so the SI is used: 3 × 2/4 = ₹1.5 lakh; total ₹2.25 lakh.",
+"d": "t",
+"w": "Given: Stock ₹4 lakh; SFSP (non-declaration) SI ₹1 lakh; declaration SI ₹2 lakh; loss ₹3 lakh.\nRule: Non-declaration policy pays its rateable share first; the declaration policy covers only the excess of stock value over the other SI, limited to its own SI.\n| Step | Working | ₹ lakh |\n| SFSP share | 3 × 1/4 | 0.75 |\n| Excess of stock over SFSP SI | 4 − 1 = 3 (> declaration SI 2 → use 2) | |\n| Declaration policy share | 3 × 2/4 | 1.50 |\n| Total recovered | | 2.25 |\nAnswer: Declaration policy pays ₹1.5 lakh (option A)"
+},
+{
+"n": 7,
+"topic": "Machinery breakdown",
+"t": "A 9-year-old glass-lined vessel insured under MBD is damaged beyond repair by accidental impact; its replacement cost is ₹10,00,000. Ignoring excess and salvage, the amount payable is",
+"o": [
+"₹2,50,000",
+"₹10,00,000",
+"₹1,00,000",
+"Nil, as 9 years' depreciation exceeds the value"
+],
+"a": 0,
+"e": "Glass-lined vessels: depreciation 10% per year subject to a maximum of 75%. Nine years would give 90%, but the cap limits it to 75%; payable 10,00,000 × 25% = ₹2,50,000.",
+"d": "t",
+"w": "Given: 9-year-old glass-lined vessel; replacement ₹10,00,000.\nRule: Glass-lined vessels – depreciation 10% per year, maximum 75%.\n| Step | Working | ₹ |\n| 9 × 10% = 90% → capped | 75% | |\n| Payable | 10,00,000 × 25% | 2,50,000 |\nAnswer: ₹2,50,000 (option A)"
+},
+{
+"n": 8,
+"topic": "Perils",
+"t": "Which of the following is NOT covered under the fire peril of the SFSP policy?",
+"o": [
+"Damage by heat from a fire in the neighbouring building",
+"Loss caused by the fire brigade's water used to put out the fire",
+"Destruction by its own fermentation",
+"Property damaged while being removed from a burning building"
+],
+"a": 2,
+"e": "Own fermentation, natural heating or spontaneous combustion (and undergoing any heating or drying process) is excluded from the fire peril; spontaneous combustion can be bought as an add-on.",
+"d": "m"
+},
+{
+"n": 9,
+"topic": "Deductibles",
+"t": "For an IAR policy with sum insured ₹2,000 crore per location, the FLOP time excess for a non-petrochemical risk is",
+"o": [
+"14 days of standard gross profit",
+"7 days of standard gross profit",
+"3 days of gross profit",
+"21 days of standard gross profit"
+],
+"a": 1,
+"e": "IAR up to ₹2,500 crore: FLOP 7 days (14 days petrochemical), MLOP 14 days; above ₹2,500 crore: FLOP 14 days, MLOP 21 days.",
+"d": "m"
+},
+{
+"n": 10,
+"topic": "Excess",
+"t": "In project policies (up to ₹100 crore), two losses are treated as separate incidents for the purpose of excess if they are separated by freedom from the peril for",
+"o": [
+"30 consecutive days",
+"3 consecutive days",
+"14 consecutive days",
+"7 consecutive days"
+],
+"a": 3,
+"e": "Excess applies per incident; a separate incident requires freedom from perils for 7 consecutive days (projects up to ₹100 crore).",
+"d": "m"
+},
+{
+"n": 11,
+"topic": "Rating",
+"t": "Under the IIB STFI rates effective 1 April 2023, the lowest band (dwellings/offices etc.) and the highest band (open storage/high flood exposure) rates are:",
+"o": [
+"0.075‰ and 2.25‰",
+"0.05‰ and 0.50‰",
+"0.22‰ and 0.52‰",
+"0.10‰ and 1.00‰"
+],
+"a": 0,
+"e": "Correct answer: 0.075‰ and 2.25‰. STFI bands: 0.075, 0.22, 0.37, 0.52 and 2.25 per mille depending on occupancy class and exposure.",
+"d": "m"
+},
+{
+"n": 12,
+"topic": "Claims",
+"t": "Consider the following statements:\n(I) Fire claims are settled on the basis of the proximate cause.\n(II) Where two causes operate, the one that is the active efficient cause setting the chain of events in motion is the proximate cause.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 2,
+"e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"Fire claims are settled on the basis of the proximate cause.\" – true; \"Where two causes operate, the one that is the active efficient cause setting the chain of events in motion is the proximate cause.\" – true.",
+"d": "m"
+},
+{
+"n": 13,
+"topic": "Exclusions",
+"t": "The policy excess under SFSP for non-AOG perils is:",
+"o": [
+"5% of the claim",
+"5% subject to a minimum of Rs 25,000",
+"1% of sum insured",
+"Rs 5,000 flat"
+],
+"a": 0,
+"e": "5% of each claim subject to minimum Rs 10,000; for AOG perils (STFI, subsidence/landslide) the minimum is Rs 25,000; no excess applies under Bharat Griha Raksha. Full answer: 5% of the claim subject to a minimum of Rs 10,000.",
+"d": "e"
+},
+{
+"n": 14,
+"topic": "Business interruption",
+"t": "A bakery's monthly sales are ₹60,000, cost of flour ₹12,000 and fixed monthly expenses ₹8,000. The gross profit for a Fire LOP policy is",
+"o": [
+"₹20,000",
+"₹48,000",
+"₹40,000",
+"₹52,000"
+],
+"a": 1,
+"e": "GP by difference basis = Turnover − variable expenses = 60,000 − 12,000 = ₹48,000; equivalently net profit 40,000 + standing charges 8,000 = ₹48,000 (addition basis).",
+"d": "m",
+"w": "Given: Monthly sales ₹60,000; flour (variable) ₹12,000; fixed expenses ₹8,000.\nRule: GP (difference basis) = turnover − variable charges; (addition basis) = net profit + standing charges.\n| Method | Working | ₹ |\n| Difference basis | 60,000 − 12,000 | 48,000 |\n| Check: addition basis | net profit 40,000 + standing charges 8,000 | 48,000 |\nAnswer: ₹48,000 (option B)"
+},
+{
+"n": 15,
+"topic": "Hazards",
+"t": "Match the hazard with its nature: (A) Originating hazard (B) Contributory hazard (C) Exposure hazard (D) Construction hazard — (1) contiguity to neighbouring risks (2) causes of outbreak of fire (3) circumstances that help spread of fire (4) material of walls, floors and roof",
+"o": [
+"A-2, B-3, C-1, D-4",
+"A-3, B-2, C-1, D-4",
+"A-2, B-1, C-3, D-4",
+"A-4, B-3, C-1, D-2"
+],
+"a": 0,
+"e": "Correct answer: A-2, B-3, C-1, D-4. Originating = causes; contributory = spread; exposure = neighbours; construction = structural hazard.",
+"d": "m"
+},
+{
+"n": 16,
+"topic": "Business interruption",
+"t": "Under contingent BI extension, the limit for named customers and suppliers is",
+"o": [
+"30 days of gross profit",
+"20% of the BI sum insured/loss limit",
+"17% of the BI SI for all perils",
+"10% of the BI SI, FLEXA perils only"
+],
+"a": 1,
+"e": "Contingent BI limits: named customers/suppliers 20%; unnamed Indian customers/suppliers 10% (FLEXA only, none overseas); public utilities 17%; prevention of access 30 days within 5 km for mega policies. Full answer: 20% of the BI sum insured/loss limit, restricted to FLEXA perils for overseas and FLEXA plus AOG for domestic.",
+"d": "m"
+},
+{
+"n": 17,
+"topic": "Contingent BI",
+"t": "Under the contingent business interruption extension, cover for un-named customers and suppliers located in India is limited to",
+"o": [
+"17% of the BI sum insured for all perils",
+"10% of the BI sum insured and restricted to FLEXA perils",
+"5% of the BI sum insured for all perils",
+"20% of the BI sum insured and restricted to FLEXA and AOG perils"
+],
+"a": 1,
+"e": "Named suppliers/customers: 20% (FLEXA + AOG for domestic); un-named Indian: 10% FLEXA only; public utilities 17%; no cover for un-named overseas suppliers.",
+"d": "m"
+},
+{
+"n": 18,
+"topic": "Declaration policy",
+"t": "A declaration policy (SI ₹1 crore, provisional premium ₹12,000) receives these declarations: Apr ₹1 cr; May ₹50 L; Jun ₹50 L; Jul no declaration; Aug nil; Sep nil; Oct ₹50 L; Nov ₹50 L; Dec ₹1 cr; Jan ₹50 L; Feb no declaration; Mar ₹50 L. The refund due is",
+"o": [
+"₹5,000",
+"₹6,000",
+"₹7,000",
+"₹8,000"
+],
+"a": 0,
+"e": "Months without declaration are deemed declared at full SI (₹1 cr each); nil declarations count as zero. Total = 1+0.5+0.5+1+0+0+0.5+0.5+1+0.5+1+0.5 = ₹7 cr; average ₹58.33 L. Premium on average = 12,000 × 58.33/100 = ₹7,000; refund = 12,000 − 7,000 = ₹5,000 (within the 50% cap of ₹6,000).",
+"d": "t",
+"w": "Given: Declaration policy SI ₹1 cr; provisional premium ₹12,000; declarations as listed.\nRule: A month with NO declaration is deemed declared at full SI; a 'nil' declaration counts as zero. Refund = provisional − premium on average declared value, max 50% of provisional.\n| Month | Declared (₹ cr) |\n| Apr | 1.0 |\n| May | 0.5 |\n| Jun | 0.5 |\n| Jul (no declaration → full SI) | 1.0 |\n| Aug (nil) | 0 |\n| Sep (nil) | 0 |\n| Oct | 0.5 |\n| Nov | 0.5 |\n| Dec | 1.0 |\n| Jan | 0.5 |\n| Feb (no declaration → full SI) | 1.0 |\n| Mar | 0.5 |\n| Total | 7.0 |\nStep 2: Average = 7/12 = ₹58.33 lakh; premium on average = 12,000 × 58.33/100 = ₹7,000; refund = 12,000 − 7,000 = ₹5,000 (≤ 50% cap of ₹6,000).\nAnswer: ₹5,000 (option A)"
+},
+{
+"n": 19,
+"topic": "Clauses",
+"t": "The Contract Price Insurance Clause can be attached only to a policy covering",
+"o": [
+"Stocks in process at the insured's factory",
+"Imported goods sold but not delivered",
+"Goods of local manufacture held in a bonded warehouse",
+"Goods held in trust by a transporter"
+],
+"a": 1,
+"e": "The clause applies only to imported goods (not local manufacture); liability is based on contract price when the sale contract is cancelled wholly or partly due to loss by an insured peril. Full answer: Imported goods sold but not delivered, where the sale contract is cancelled by reason of the insured perils.",
+"d": "e"
+},
+{
+"n": 20,
+"topic": "RIV vs MV",
+"t": "Under an RIV policy, if the insured does not carry out reinstatement within the stipulated period, the claim is settled",
+"o": [
+"On market value basis",
+"Not at all",
+"On reinstatement value basis in any case",
+"At 50% of the reinstatement value"
+],
+"a": 0,
+"e": "If reinstatement is not completed within 12 months (or extended period), no payment beyond the amount payable without the memorandum, i.e. market value (RIV − depreciation), is made. Full answer: On market value basis (reinstatement value less depreciation).",
+"d": "t"
+},
+{
+"n": 21,
+"topic": "Conditions",
+"t": "Under the average (under-insurance) condition in SFSP:",
+"o": [
+"Each item is separately subject to average",
+"Average is calculated on the total sum insured",
+"Average applies only to stocks",
+"Average never applies to buildings"
+],
+"a": 0,
+"e": "Correct answer: Each item is separately subject to average. Condition 10 – every item (if more than one) is separately subject to the condition of average.",
+"d": "m"
+},
+{
+"n": 22,
+"topic": "Sum insured",
+"t": "A DG set bought in 2015 for Rs 30 lakh has a depreciated book value of Rs 12.9 lakh; a new set costs Rs 40 lakh and a second-hand one of the same age sells at Rs 20 lakh. On a reinstatement value basis the sum insured should be:",
+"o": [
+"Rs 30 lakh",
+"Rs 12.9 lakh",
+"Rs 40 lakh",
+"Rs 20 lakh"
+],
+"a": 2,
+"e": "RIV = cost of replacing with a new item of similar kind (Rs 40 lakh); market value basis would be Rs 20 lakh; book value is irrelevant for insurance.",
+"d": "m"
+},
+{
+"n": 23,
+"topic": "FLOP",
+"t": "Under FLOP: (I) the indemnity period may be from 3 months to 3 years; (II) the interruption period runs from the date of damage until the business recovers, limited to the indemnity period; (III) the policy responds only if the material damage claim is admitted (proviso clause); (IV) the premium rate is the basis fire rate of the process blocks plus a percentage for the indemnity period. Which are correct?",
+"o": [
+"All four",
+"I, II and III",
+"I and III",
+"II, III and IV"
+],
+"a": 0,
+"e": "Correct answer: All four. All four are correct; storage and utility blocks are ignored in arriving at the basis rate.",
+"d": "m"
+},
+{
+"n": 24,
+"topic": "Bharat products",
+"t": "Under Bharat Griha Raksha, long-term policies are permitted up to",
+"o": [
+"15 years with 2% escalation",
+"10 years",
+"5 years with 10% escalation",
+"3 years without escalation"
+],
+"a": 1,
+"e": "BGR allows long-term policies up to 10 years with automatic escalation of 5% per year; inbuilt covers include loss of rent, alternative accommodation rent, 5% professional fees and 2% debris removal. Full answer: 10 years, with escalation of 5% per year on the inception sum insured.",
+"d": "e"
+},
+{
+"n": 25,
+"topic": "Maintenance cover",
+"t": "A contractor asks for maintenance visits cover three months after the EAR policy was issued, before completion. The request should be",
+"o": [
+"Accepted on payment of short-period premium for the balance period",
+"Declined, since maintenance covers can be granted only at inception",
+"Accepted only if testing of the plant has not yet begun",
+"Accepted on payment of pro-rata premium for the balance period"
+],
+"a": 1,
+"e": "Maintenance visits cover and extended maintenance cover can be granted only at inception of the policy; no refund is allowed if cancelled after the maintenance period begins.",
+"d": "m"
+},
+{
+"n": 26,
+"topic": "EEI",
+"t": "A hospital's MRI machine suffers damage from a voltage surge caused by lightning striking the supply line. Under EEI the loss is:",
+"o": [
+"Excluded – damage by lightning is a fire policy peril",
+"Covered – electrical damage from surge is an insured peril under EEI",
+"Covered only under the fire policy as lightning damage",
+"Covered only under the MBD policy as electrical breakdown"
+],
+"a": 1,
+"e": "EEI covers short circuit, over-voltage and similar electrical causes to electronic equipment; the fire policy excludes damage to the machine itself. Full answer: Covered – electrical damage from surge is an insured peril under EEI (unlike fire policy).",
+"d": "m"
+},
+{
+"n": 27,
+"topic": "Business interruption",
+"t": "An LOP policy has an accumulated stocks clause. Reduction in turnover from the fire was initially made good by selling finished stock worth ₹10 crore; a further ₹15 crore reduction appeared next year after stocks were depleted. The rate of GP is applied to",
+"o": [
+"₹10 crore",
+"Nil",
+"₹25 crore",
+"₹15 crore"
+],
+"a": 0,
+"e": "Accumulated stocks clause: equitable allowance is made where the shortage in turnover is postponed by maintaining turnover from accumulated finished stock, so the stock consumed (₹10 crore) is treated as reduction in turnover.",
+"d": "t"
+},
+{
+"n": 28,
+"topic": "Electronic equipment",
+"t": "In EEI, the term 'computer equipment' covers the entire system comprising",
+"o": [
+"CPU and monitor only, the peripherals being separate items",
+"Hardware only, excluding system software of any kind",
+"CPU, keyboard, monitor, printers, stabilisers, UPS and system software",
+"CPU, keyboard and monitor only, excluding UPS and stabilisers"
+],
+"a": 2,
+"e": "The whole computer system including peripherals, stabilisers, UPS and pre-loaded system software is the insured 'equipment' under EEI.",
+"d": "e"
+},
+{
+"n": 29,
+"topic": "CMI",
+"t": "Comprehensive Machinery Insurance (CMI) offers:",
+"o": [
+"Breakdown cover only for the whole plant",
+"All-risks cover of a predominantly engineering nature including breakdown",
+"Only loss of profits following breakdown of key machines",
+"Only natural perils affecting the plant and machinery"
+],
+"a": 1,
+"e": "Correct answer: All-risks cover of a predominantly engineering nature including breakdown, fire, lightning, chemical explosion and natural perils for the entire plant. Premium = MBD + MLOP rating plus fire/natural-peril extras for property and BI.",
+"d": "t"
+},
+{
+"n": 30,
+"topic": "Add-on covers",
+"t": "The Start-up Expenses add-on covers",
+"o": [
+"Start-up costs necessarily and reasonably incurred consequent upon a loss covered by the policy",
+"Loss of profit during the period of re-starting the plant",
+"Cost of training new workers after the loss",
+"Expenses of setting up a new business after the loss"
+],
+"a": 0,
+"e": "Start-up expenses extension (policy rate on specified SI) pays start-up costs following an insured loss; BSUS provides ₹1 lakh and BLUS ₹5 lakh inbuilt.",
+"d": "e"
+},
+{
+"n": 31,
+"topic": "Tariff rules",
+"t": "Under fire tariff practice, a policy can be cancelled by the insured and the refund calculated on the short-period scale; for a policy that has run 4 months the premium retained is:",
+"o": [
+"30%",
+"40%",
+"50%",
+"60%"
+],
+"a": 2,
+"e": "Correct answer: 50%. Short-period scale: 4 months = 50% of the annual premium retained, refund 50%.",
+"d": "m"
+},
+{
+"n": 32,
+"topic": "Conditions",
+"t": "Condition 7 of the SFSP policy empowers the insurer, on the happening of loss, to",
+"o": [
+"Repudiate the claim if the insured obstructs the surveyor",
+"Recover the premium for the unexpired period of the policy",
+"Enter and take possession of the premises and deal with or sell the salvage",
+"Cancel the policy with immediate effect from the date of loss"
+],
+"a": 2,
+"e": "Condition 7: insurer may enter the premises, take possession of and dispose of property; the insured cannot abandon property to the insurer. Obstruction forfeits benefits. Full answer: Enter and take possession of the premises and deal with or sell the salvage, without being deemed to have accepted abandonment.",
+"d": "m"
+},
+{
+"n": 33,
+"topic": "Large risks",
+"t": "For property insurance, a 'large risk' is one having a total sum insured at one location of",
+"o": [
+"₹500 crore or more for material damage only",
+"₹2,500 crore or more for material damage only",
+"₹2,500 crore or more for material damage and business interruption combined",
+"₹1,000 crore or more for material damage and business interruption combined"
+],
+"a": 2,
+"e": "Large risks are those with MD plus BI sum insured of ₹2,500 crore or more at one location; such risks may be underwritten with reinsurance-driven terms.",
+"d": "m"
+},
+{
+"n": 34,
+"topic": "Project insurance",
+"t": "Delay in Start-Up (DSU) insurance is a",
+"o": [
+"Operational-phase machinery cover for key plant",
+"Project-stage cover for financial loss from delayed commencement of operations",
+"Liability cover for contractors executing the project",
+"Marine transit cover for the project equipment"
+],
+"a": 1,
+"e": "Delay in Start-Up (DSU) – also called Advance Loss of Profit – is bought by the principal during construction to cover the loss of anticipated profit (and continuing fixed costs, debt service) when commissioning is delayed by an insured material-damage loss under the CAR/EAR/MCE policy. It is a project-stage financial cover; Machinery Loss of Profit is its operational-phase counterpart, attaching to the Machinery Breakdown policy.",
+"d": "e"
+},
+{
+"n": 35,
+"topic": "Declaration policy",
+"t": "Under a declaration policy, monthly declarations may be based on",
+"o": [
+"Book value at cost on any day of the month",
+"The closing stock on the last day of the month only",
+"The average of values at risk on each day of the month or the highest value at risk during the month",
+"The opening stock on the first day of the month only"
+],
+"a": 2,
+"e": "AIFT Rule 14(b): two modes – average of daily values at risk or highest value during the month; declaration due by the last day of the succeeding month.",
+"d": "e"
+},
+{
+"n": 36,
+"topic": "Deductibles",
+"t": "Match the CAR/EAR sum insured band with the multiple of the erstwhile tariff deductible: (A) up to Rs 1,500 crore (B) Rs 1,500–2,500 crore (C) above Rs 2,500 crore (D) works in water / dams / tunnels — (1) 15 times (2) 5 times (3) 10 times (4) 15 times",
+"o": [
+"A-2, B-3, C-1, D-4",
+"A-3, B-2, C-1, D-4",
+"A-2, B-1, C-3, D-4",
+"A-2, B-3, C-4, D-1"
+],
+"a": 0,
+"e": "5× up to 1,500 crore; 10× between 1,500 and 2,500 crore; 15× above 2,500 crore and for specialised risks regardless of size.",
+"d": "m"
+},
+{
+"n": 37,
+"topic": "Sum insured",
+"t": "An insured increases the SI of a building from Rs 10 crore to Rs 14 crore mid-term for 6 remaining months. Premium is charged:",
+"o": [
+"Pro-rata on Rs 4 crore for 6 months",
+"Full annual premium on Rs 4 crore",
+"Short-period scale on Rs 4 crore",
+"No premium"
+],
+"a": 0,
+"e": "Mid-term increase of SI under fire policies is charged pro-rata for the unexpired period; under CAR/EAR a mid-term increase is charged at the full project-period rate.",
+"d": "m"
+},
+{
+"n": 38,
+"topic": "Principles",
+"t": "In a life insurance contract, insurable interest must exist:",
+"o": [
+"At the time of the claim only",
+"At inception of the policy",
+"Both at inception and at claim",
+"At renewal each year"
+],
+"a": 1,
+"e": "★ Core fact (asked across III papers). Life: at inception only. Marine: at the time of loss. Fire and motor: at both inception and loss.",
+"d": "e"
+},
+{
+"n": 39,
+"topic": "Instalments",
+"t": "A 30-month EAR policy with total premium ₹15 lakh is to be paid in instalments as per the tariff formula. The number of instalments and the first instalment are",
+"o": [
+"10 instalments; first instalment ₹2,17,500",
+"8 instalments; first instalment ₹2,53,125",
+"9 instalments; first instalment ₹2,33,333",
+"9 instalments; first instalment ₹1,66,667"
+],
+"a": 2,
+"e": "n = (T − 6)/3 + 1 = (30 − 6)/3 + 1 = 9. First instalment = 0.05 × 15,00,000 + 0.95 × 15,00,000/9 = 75,000 + 1,58,333 = ₹2,33,333; the remaining eight are ₹1,58,333 each, the last falling 6 months before expiry.",
+"d": "t",
+"w": "Given: 30-month EAR; premium ₹15 lakh.\nRule (CAR/EAR instalments): n = (policy months − 6) ÷ 3 + 1; first instalment = 5% of premium + (95% ÷ n); every later instalment = 95% ÷ n; last instalment falls 6 months before expiry.\n| Step | Working | ₹ |\n| n | (30 − 6)/3 + 1 | 9 |\n| 95% ÷ n | 14,25,000 ÷ 9 | 1,58,333 |\n| First instalment | 75,000 + 1,58,333 | 2,33,333 |\nAnswer: 9 instalments; first ₹2,33,333 (option C)"
+},
+{
+"n": 40,
+"topic": "Contractor's plant & machinery",
+"t": "Machinery insured under CPM for an individual value of ₹8 lakh is damaged by flood. The claim is ₹1,00,000. The excess applicable is",
+"o": [
+"₹10,000",
+"₹7,500",
+"₹25,000",
+"₹24,000"
+],
+"a": 2,
+"e": "★ Key fact (repeated across the mocks of this paper). CPM AOG excess for individual value over ₹5 lakh up to ₹10 lakh: 3% of SI subject to a minimum of ₹25,000; 3% of ₹8 lakh = ₹24,000, so the minimum ₹25,000 applies.",
+"d": "t"
+},
+{
+"n": 41,
+"topic": "Deterioration of stocks",
+"t": "A cold storage with the FOES extension suffers a breakdown of its standby DG set lasting 20 hours and the stock deteriorates; the loss is assessed at ₹60,000. The amount payable is",
+"o": [
+"₹60,000",
+"₹54,000",
+"₹40,000",
+"₹48,000"
+],
+"a": 2,
+"e": "With FOES, the excess is 20% of the claim subject to a minimum of ₹20,000 (and an 8-hour time excess has been crossed): 20% of 60,000 = 12,000, so the minimum ₹20,000 applies; 60,000 − 20,000 = ₹40,000.",
+"d": "m",
+"w": "Given: Cold storage with FOES; loss ₹60,000.\nRule: FOES excess 20% of claim, minimum ₹20,000 (after the 8-hour time excess).\n| Step | Working | ₹ |\n| 20% of claim | 20% × 60,000 | 12,000 |\n| Minimum | | 20,000 |\n| Payable | 60,000 − 20,000 | 40,000 |\nAnswer: ₹40,000 (option C)"
+},
+{
+"n": 42,
+"topic": "Period",
+"t": "A CAR policy is issued from 1 January but the first consignment arrives on 15 February and work begins on 20 February. Cover attaches from:",
+"o": [
+"1 January, the date from which the policy was issued",
+"15 February – arrival of the first consignment",
+"20 February, the date of commencement of work at site",
+"1 March, the first day of the month following arrival"
+],
+"a": 1,
+"e": "Cover starts on commencement of work or arrival of the first consignment at site, whichever is earlier, after unloading.",
+"d": "m"
+},
+{
+"n": 43,
+"topic": "Conditions",
+"t": "Under Condition 13 (Arbitration) of the SFSP policy, a dispute can be referred to arbitration only when",
+"o": [
+"Both parties agree in writing to waive court proceedings",
+"The insurer has repudiated the claim in full",
+"The claim amount in dispute exceeds ₹1 crore",
+"Liability is admitted and the dispute relates only to quantum"
+],
+"a": 3,
+"e": "Arbitration under Condition 13 is available for differences as to quantum where liability is otherwise admitted; if the insurer disputes liability, the matter is not referable to arbitration.",
+"d": "m"
+},
+{
+"n": 44,
+"topic": "Business interruption",
+"t": "Under a Fire LOP policy, increased cost of working is payable subject to",
+"o": [
+"The time excess only, without any other limit",
+"A maximum of the loss of gross profit thereby avoided",
+"A maximum of 10% of the sum insured on gross profit",
+"No limit, provided it is reasonably incurred"
+],
+"a": 1,
+"e": "ICW is payable up to the amount of GP loss saved; it is subject to under-insurance (ICW × insured standing charges / total standing charges) and any savings in standing charges are deducted. Full answer: A maximum of the loss of gross profit thereby avoided, and under-insurance in the ratio of insured to total standing charges.",
+"d": "m"
+},
+{
+"n": 45,
+"topic": "Escalation clause",
+"t": "An SFSP policy on a building is issued for ₹50 crore with an escalation of 20%. A loss occurs exactly 6 months after inception. For applying average, the value at risk will be compared with",
+"o": [
+"₹52.5 crore",
+"₹60 crore",
+"₹50 crore",
+"₹55 crore"
+],
+"a": 3,
+"e": "Escalation accrues daily: SI at date of loss = 50 + 50 × 20% × 6/12 = ₹55 crore. Pro-rata average continues to apply on this enhanced sum insured.",
+"d": "t",
+"w": "Given: SI ₹50 crore; escalation 20%; loss at 6 months.\nRule: Escalation accrues daily/pro-rata through the year.\n| Working | ₹ crore |\n| 50 + 50 × 20% × 6/12 | 55 |\nAnswer: ₹55 crore (option D)"
+},
+{
+"n": 46,
+"topic": "EEI",
+"t": "A bank's data centre server is destroyed; restoring the backed-up data costs Rs 5 lakh and running on a hired substitute for two weeks costs Rs 8 lakh extra. These are claimed under EEI:",
+"o": [
+"Section 1 only, as material damage to the server",
+"Section 2 (data media) Rs 5 lakh and Section 3 (ICOW) Rs 8 lakh",
+"Section 3 only, as increased cost of working",
+"Not covered, since data and hired equipment are excluded"
+],
+"a": 1,
+"e": "Correct answer: Section 2 (data media) Rs 5 lakh and Section 3 (ICOW) Rs 8 lakh subject to the time excess. Section 1 pays the server replacement; Sections 2 and 3 need separate sums insured.",
+"d": "m"
+},
+{
+"n": 47,
+"topic": "Business interruption",
+"t": "Fire LOP policy: sum insured ₹10 crore; standard turnover ₹40 crore with an upward trend of 5%; turnover achieved during the indemnity period ₹30 crore; rate of gross profit 25%; annual turnover ₹160 crore. The claim payable for loss of gross profit is",
+"o": [
+"₹2.5 crore",
+"₹3 crore",
+"₹0.75 crore",
+"₹1.875 crore"
+],
+"a": 2,
+"e": "Adjusted standard turnover = 40 × 1.05 = ₹42 crore; reduction = 42 − 30 = ₹12 crore; loss of GP = 25% × 12 = ₹3 crore. Sum that should have been insured = 25% × 160 = ₹40 crore; average 10/40 → 3 × 0.25 = ₹0.75 crore.",
+"d": "t",
+"w": "Given: SI ₹10 crore; standard turnover ₹40 crore, trend +5%; actual turnover ₹30 crore; rate of GP 25%; annual turnover ₹160 crore.\nRule (Fire LOP): rate of GP = GP ÷ turnover; loss of GP = rate × (adjusted standard turnover − actual turnover); + increased cost of working (≤ GP saved) − savings in standing charges; average if SI < rate × annual turnover.\n| Step | Working | ₹ crore |\n| Adjusted standard turnover | 40 × 1.05 | 42 |\n| Reduction in turnover | 42 − 30 | 12 |\n| Loss of GP | 25% × 12 | 3 |\n| Sum that should have been insured | 25% × 160 | 40 |\n| After average | 3 × 10/40 | 0.75 |\nAnswer: ₹0.75 crore (option C)"
+},
+{
+"n": 48,
+"topic": "Deductibles",
+"t": "Consider the following statements:\n(I) The deductible under a CAR policy for a Rs 3,000 crore dam project is 15 times the erstwhile tariff deductible.\n(II) Specialised risks such as dams attract 15 times the tariff deductible regardless of size, and the sum insured is also above Rs 2,500 crore.\nWhich of the above is/are correct?",
+"o": [
+"Only statement I is correct",
+"Only statement II is correct",
+"Both statements I and II are correct",
+"Neither statement is correct"
+],
+"a": 2,
+"e": "Both the assertion and the reason are correct, and the reason is the true explanation of the assertion. Both true and statement II explains statement I. In short: \"The deductible under a CAR policy for a Rs 3,000 crore dam project is 15 times the erstwhile tariff deductible.\" – true; \"Specialised risks such as dams attract 15 times the tariff deductible regardless of size, and the sum insured is also above Rs 2,500 crore.\" – true.",
+"d": "m"
+},
+{
+"n": 49,
+"topic": "Engineering statutes",
+"t": "Which of the following is a statute specifically relevant to engineering insurance rather than to insurance generally?",
+"o": [
+"The Indian Boilers Act, 1923",
+"The Indian Stamp Act, 1899",
+"The Insurance Act, 1938",
+"The Indian Contract Act, 1872"
+],
+"a": 0,
+"e": "Specific statutes: Factories Act 1948, Indian Boilers Act 1923 and Mines Act 1952; the Contract Act, Stamp Act, Insurance Act, Insurance Rules 1939 and IRDA Act are general.",
+"d": "m"
+},
+{
+"n": 50,
+"topic": "Declaration policy",
+"t": "A stock declaration policy with SI ₹2 crore and premium ₹20,000 receives all twelve monthly declarations on time, averaging ₹50 lakh. The refund admissible on adjustment is",
+"o": [
+"₹5,000",
+"₹15,000",
+"₹20,000",
+"₹10,000"
+],
+"a": 3,
+"e": "Premium on average declared value = 20,000 × 50/200 = ₹5,000, giving a notional refund of ₹15,000; but AIFT GR 14(d) restricts the refund to 50% of the total premium, i.e. ₹10,000.",
+"d": "t",
+"w": "Given: Declaration policy SI ₹2 crore; premium ₹20,000; average declared ₹50 lakh.\nRule: Refund = premium − premium on average declared value, but not more than 50% of the premium.\n| Step | Working | ₹ |\n| Premium on average | 20,000 × 50/200 | 5,000 |\n| Notional refund | 20,000 − 5,000 | 15,000 |\n| Cap 50% | 50% × 20,000 | 10,000 |\nAnswer: ₹10,000 (option D)"
+}
 ]
